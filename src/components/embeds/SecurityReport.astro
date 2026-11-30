@@ -17,9 +17,11 @@ const { locale } = Astro.props;
   <p>{t(locale, 'trust.reportIntro', { repo: REPOS.product.name })}</p>
   {
     !SECURITY_REPORTING_OPEN && (
-      <p class="notice" data-reporting-closed>
-        {t(locale, 'trust.reportingClosed')}
-      </p>
+      <div class="notice" data-reporting-closed>
+        <div>
+          <p>{t(locale, 'trust.reportingClosed')}</p>
+        </div>
+      </div>
     )
   }
   <div class="btn-row">

@@ -53,7 +53,9 @@ body {
   font-size: var(--fs-body);
   font-weight: var(--fw-regular);
   line-height: var(--lh-body);
-  /* Long words break at syllables in the page language; short words never break. */
+  /* Long words break at syllables in the page language; short words never break. A word that still
+     cannot fit (an address, a long name in very large text) breaks as a last resort. */
+  overflow-wrap: break-word;
   hyphens: auto;
   -webkit-hyphens: auto;
   hyphenate-limit-chars: 10 4 4;
@@ -1223,7 +1225,10 @@ thead th {
 .timeline li,
 .legend,
 .plan .features,
-.form fieldset {
+.form fieldset,
+#steps + ol,
+.timeline,
+.rows {
   grid-template-columns: minmax(0, 1fr);
 }
 
@@ -1238,7 +1243,8 @@ thead th {
 .person > span,
 .notice > div,
 .legend li > span,
-.card .meta > * {
+.card .meta > *,
+.price > * {
   min-inline-size: 0;
 }
 
