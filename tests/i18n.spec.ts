@@ -1,0 +1,38 @@
+import { readFileSync } from 'node:fs';
+import { expect, test } from '@playwright/test';
+import { LOCALES } from '../src/i18n/locales.mjs';
+import { MESSAGES } from './helpers';
+
+// Static checks of the message files and the glossary.
+test.beforeEach(({}, info) => {
+  test.skip(info.project.name !== 'chromium', 'Static check.');
+});
+
+const keys = (node: any, prefix = ''): string[] =>
+  Object.entries(node).flatMap(([k, v]) => (v && typeof v === 'object' && !('one' in (v as any)) ? keys(v, `${prefix}${k}.`) : [`${prefix}${k}`]));
+
+test('message files have the same keys and no empty value', () => {
+  const [first, ...rest] = LOCALES.map((l) => ({ code: l.code, keys: keys(MESSAGES[l.code]).sort() }));
+  for (const other of rest) expect(other.keys, `${other.code} keys`).toEqual(first.keys);
+  for (const l of LOCALES) {
+    for (const key of first.keys) {
+      const value = key.split('.').reduce((o: any, k) => o?.[k], MESSAGES[l.code]);
+      if (typeof value === 'string') expect(value.trim(), `${l.code} ${key}`).not.toBe('');
+      else for (const form of ['one', 'other']) expect(String(value[form] ?? '').trim(), `${l.code} ${key}.${form}`).not.toBe('');
+    }
+  }
+});
+
+test('placeholders match across languages', () => {
+  const holes = (s: unknown) => (typeof s === 'string' ? (s.match(/\{\w+\}/g) ?? []).sort() : []);
+  for (const key of keys(MESSAGES['de-DE'])) {
+    const get = (code: string) => key.split('.').reduce((o: any, k) => o?.[k], MESSAGES[code]);
+    for (const l of LOCALES) expect(holes(get(l.code)), `${l.code} ${key}`).toEqual(holes(get('de-DE')));
+  }
+});
+
+test('the glossary names every term in all three languages', () => {
+  const glossary = JSON.parse(readFileSync(new URL('../src/i18n/glossary.json', import.meta.url), 'utf8'));
+  expect(glossary.terms.length).toBeGreaterThan(10);
+  for (const term of glossary.terms) for (const l of LOCALES) expect(String(term[l.code] ?? '').trim(), `${term.id} ${l.code}`).not.toBe('');
+});

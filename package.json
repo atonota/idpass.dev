@@ -4,7 +4,7 @@
   "private": true,
   "type": "module",
   "license": "MIT",
-  "description": "idp pass ürününün tanıtım sitesi (statik, GitHub Pages).",
+  "description": "idp pass ürününün tanıtım ve teknik sitesi (statik, üç dil).",
   "engines": {
     "node": ">=22.23.4"
   },
@@ -12,11 +12,14 @@
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
+    "build:pseudo": "PSEUDO_LOCALE=1 ASTRO_OUT_DIR=./dist-pseudo astro build",
     "test:e2e": "playwright test",
-    "test:turkce": "node scripts/turkce-denetim.mjs"
+    "test:pseudo": "playwright test -c playwright.pseudo.config.ts",
+    "test:turkce": "node scripts/turkce-denetim.mjs",
+    "demo:report": "node scripts/demo-report.mjs",
+    "check:publish": "node scripts/check-publish.mjs"
   },
   "dependencies": {
-    "@astrojs/sitemap": "^3.7.4",
     "@fontsource-variable/outfit": "^5.3.0",
     "@fontsource/jetbrains-mono": "^5.3.0",
     "astro": "^7.4.7"

@@ -203,7 +203,7 @@
     "features": "Dahil olanlar"
   },
   "capabilities": {
-    "note": "Durum: {note}"
+    "note": "{note}"
   },
   "flow": {
     "caption": "Bir girişin yolu, adım adım"

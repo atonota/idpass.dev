@@ -130,22 +130,20 @@ const isCurrent = (key: string) => key === routeKey;
     display: grid;
   }
 
+  /* One wrapping row: when the logo and the buttons do not fit (long labels, large text),
+     the buttons move below the logo. The primary action takes its own row on narrow headers. */
   .bar {
-    display: grid;
-    grid-template-columns: auto 1fr;
-    grid-template-areas:
-      'logo actions'
-      'primary primary';
+    display: flex;
+    flex-wrap: wrap;
     align-items: center;
     gap: var(--sp-2) var(--sp-3);
     padding-block: var(--sp-3);
   }
 
   .wordmark {
-    grid-area: logo;
     display: inline-flex;
     align-items: center;
-    justify-self: start;
+    margin-inline-end: auto;
     min-block-size: var(--hit);
     padding-inline: var(--sp-4);
     border-radius: var(--r-pill);
@@ -158,15 +156,14 @@ const isCurrent = (key: string) => key === routeKey;
   }
 
   .bar-actions {
-    grid-area: actions;
     display: flex;
-    justify-content: flex-end;
+    flex-wrap: wrap;
     align-items: center;
     gap: var(--sp-2);
   }
 
   .primary-action {
-    grid-area: primary;
+    flex: 1 0 100%;
   }
 
   .icon-btn,
@@ -320,13 +317,8 @@ const isCurrent = (key: string) => key === routeKey;
 
   /* Wide header: logo, primary action and theme on the first row; the menu as a band below it. */
   @container header (min-width: 64rem) {
-    .bar {
-      grid-template-columns: auto 1fr auto;
-      grid-template-areas: 'logo primary actions';
-    }
-
     .primary-action {
-      justify-self: end;
+      flex: 0 0 auto;
     }
 
     .menu-toggle {

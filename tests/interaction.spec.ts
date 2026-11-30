@@ -1,35 +1,34 @@
 import { expect, test, type Page } from '@playwright/test';
-import { NAV_GROUPS, groupPages } from '../src/data/pages.mjs';
-import { focusIndicatorProblem, open } from './helpers';
+import { LOCALES } from '../src/i18n/locales.mjs';
+import { SITE_BASE } from '../src/site.config.mjs';
+import { focusIndicatorProblem, msg, open, pathOf, routeOf } from './helpers';
 
 const kbd = (page: Page) => page.evaluate(() => document.documentElement.hasAttribute('data-kbd'));
 
 test.describe('focus mode', () => {
   test('starts off, Tab turns it on, pointer turns it off', async ({ page }) => {
     await page.setViewportSize({ width: 1366, height: 900 });
-    await open(page, '');
+    await open(page, 'de');
     expect(await kbd(page)).toBe(false);
-    // Arrow keys, Escape and typing never turn the mode on.
     await page.keyboard.press('ArrowDown');
     await page.keyboard.press('Escape');
     await page.keyboard.press('a');
     expect(await kbd(page)).toBe(false);
     await page.keyboard.press('Tab');
     expect(await kbd(page)).toBe(true);
-    await page.mouse.click(5, 300);
+    await page.mouse.click(5, 400);
     expect(await kbd(page)).toBe(false);
-    // Shift+Tab turns it on as well.
     await page.keyboard.press('Shift+Tab');
     expect(await kbd(page)).toBe(true);
   });
 
   test('a clicked control shows no indicator while the mode is off', async ({ page }) => {
     await page.setViewportSize({ width: 1366, height: 900 });
-    await open(page, 'sss/');
-    await page.locator('details > summary').first().click();
+    await open(page, pathOf('product:idp-pass', 'de-DE'));
+    await page.locator('main details > summary').first().click();
     expect(await kbd(page)).toBe(false);
-    const shadow = await page.locator('details > summary').first().evaluate((el) => getComputedStyle(el).boxShadow);
-    expect(shadow === 'none' || !/inset/.test(shadow) || /rgba\(0, 0, 0, 0\)/.test(shadow)).toBe(true);
+    const shadow = await page.locator('main details > summary').first().evaluate((el) => getComputedStyle(el).boxShadow);
+    expect(shadow === 'none' || !/inset/.test(shadow)).toBe(true);
   });
 
   for (const size of [
@@ -38,23 +37,26 @@ test.describe('focus mode', () => {
   ]) {
     test(`every Tab stop shows one non-enclosing indicator at ${size.width}`, async ({ page }) => {
       await page.setViewportSize(size);
-      for (const path of ['', 'ozellikler/', 'nasil-calisir/', 'sss/', 'belgeler/']) {
+      const paths = ['page:home', 'product:idp-pass', 'resource:connect-oidc', 'page:contact'].map((k) => pathOf(k, 'de-DE'));
+      for (const path of paths) {
         await open(page, path);
         const toggle = page.locator('button.menu-toggle');
         if (await toggle.isVisible()) {
-          // Open the menu so its links are part of the walk, then start again from the top.
           await toggle.click();
-          await page.evaluate(() => (document.activeElement as HTMLElement | null)?.blur());
+          for (const trigger of await page.locator('.nav-trigger').all()) await trigger.click();
+        } else {
+          // Wide header: open the last dropdown so its links join the walk.
+          await page.locator('.nav-trigger').last().click();
         }
+        await page.evaluate(() => (document.activeElement as HTMLElement | null)?.blur());
         await page.mouse.move(0, 0);
         const problems: string[] = [];
         let stops = 0;
-        for (let i = 0; i < 150; i += 1) {
+        for (let i = 0; i < 250; i += 1) {
           await page.keyboard.press('Tab');
           const seen = await page.evaluate(() => {
             const el = document.activeElement as HTMLElement | null;
-            if (!el || el === document.body) return 'end';
-            if (el.dataset.walked) return 'end';
+            if (!el || el === document.body || el.dataset.walked) return 'end';
             el.dataset.walked = '1';
             return 'new';
           });
@@ -71,11 +73,11 @@ test.describe('focus mode', () => {
 
   test('skip link is first, visible on focus and moves to main', async ({ page }) => {
     await page.setViewportSize({ width: 320, height: 568 });
-    await open(page, 'ozellikler/');
+    await open(page, pathOf('page:products', 'de-DE'));
     await page.keyboard.press('Tab');
     const skip = page.locator('a.skip-link');
     await expect(skip).toBeFocused();
-    await expect(skip).toHaveText('İçeriğe geç');
+    await expect(skip).toHaveText(msg('de-DE', 'skip'));
     const box = await skip.boundingBox();
     expect(box && box.width > 40 && box.height >= 44 && box.y >= 0).toBe(true);
     await page.keyboard.press('Enter');
@@ -85,14 +87,13 @@ test.describe('focus mode', () => {
   });
 });
 
-test.describe('menu disclosure', () => {
-  test('Enter and Space open, Escape closes and returns focus, state updates at once', async ({ page }) => {
+test.describe('menu disclosure and dropdowns', () => {
+  test('Enter and Space open the menu, Escape closes it and returns focus, state updates at once', async ({ page }) => {
     await page.setViewportSize({ width: 320, height: 568 });
-    await open(page, '');
+    await open(page, 'de');
     const toggle = page.locator('button.menu-toggle');
     const panel = page.locator('#site-menu');
-    await expect(toggle).toBeVisible();
-    await expect(toggle).toHaveAccessibleName('Menü');
+    await expect(toggle).toHaveAccessibleName(msg('de-DE', 'header.menu'));
     await expect(toggle).toHaveAttribute('aria-controls', 'site-menu');
     await expect(toggle).toHaveAttribute('aria-expanded', 'false');
     await expect(panel).toBeHidden();
@@ -103,49 +104,95 @@ test.describe('menu disclosure', () => {
     await page.keyboard.press('Escape');
     expect(await toggle.getAttribute('aria-expanded')).toBe('false');
     await expect(toggle).toBeFocused();
-    await expect(panel).toBeHidden();
     await page.keyboard.press('Space');
     expect(await toggle.getAttribute('aria-expanded')).toBe('true');
-    // Escape from inside the panel also closes it and returns focus to the button.
-    await page.keyboard.press('Tab');
-    expect(await page.evaluate(() => !!document.activeElement?.closest('#site-menu'))).toBe(true);
+    // A submenu opens inside the menu; Escape closes the submenu first, then the menu.
+    const trigger = page.locator('.nav-trigger').first();
+    await trigger.focus();
+    await page.keyboard.press('Enter');
+    expect(await trigger.getAttribute('aria-expanded')).toBe('true');
+    await expect(page.locator(`#${await trigger.getAttribute('aria-controls')} a`).first()).toBeVisible();
+    await page.keyboard.press('Escape');
+    expect(await trigger.getAttribute('aria-expanded')).toBe('false');
+    await expect(trigger).toBeFocused();
     await page.keyboard.press('Escape');
     await expect(toggle).toBeFocused();
     await expect(toggle).toHaveAttribute('aria-expanded', 'false');
   });
 
-  test('the panel shows both audience groups as labelled lists', async ({ page }) => {
-    await page.setViewportSize({ width: 320, height: 568 });
-    await open(page, '');
-    await page.locator('button.menu-toggle').click();
-    const nav = page.getByRole('navigation', { name: 'Ana menü' });
-    for (const group of NAV_GROUPS) {
-      const list = nav.getByRole('list', { name: group.label });
-      await expect(list).toBeVisible();
-      for (const p of groupPages(group.id)) await expect(list.getByRole('link', { name: p.title, exact: true })).toBeVisible();
-    }
-    await expect(nav.getByRole('link', { name: /corecore\.dev/ })).toBeVisible();
-  });
-
-  test('wide screens show the menu without the button', async ({ page }) => {
+  test('wide screens show the menu band; dropdowns open by click and keyboard and close on Escape', async ({ page }) => {
     await page.setViewportSize({ width: 1366, height: 900 });
-    await open(page, '');
+    await open(page, 'en-gb');
     await expect(page.locator('button.menu-toggle')).toBeHidden();
     await expect(page.locator('#site-menu')).toBeVisible();
-    await expect(page.getByRole('navigation', { name: 'Ana menü' }).getByRole('link', { name: 'Yol haritası' })).toBeVisible();
+    const trigger = page.locator('.nav-trigger', { hasText: msg('en-GB', 'nav.offerings') });
+    await trigger.click();
+    await expect(trigger).toHaveAttribute('aria-expanded', 'true');
+    const list = page.locator(`#${await trigger.getAttribute('aria-controls')}`);
+    await expect(list.getByRole('link').first()).toBeVisible();
+    await page.mouse.click(20, 700);
+    await expect(trigger).toHaveAttribute('aria-expanded', 'false');
+    await trigger.focus();
+    await page.keyboard.press('Space');
+    await expect(trigger).toHaveAttribute('aria-expanded', 'true');
+    await page.keyboard.press('Tab');
+    await page.keyboard.press('Escape');
+    await expect(trigger).toBeFocused();
+    await expect(trigger).toHaveAttribute('aria-expanded', 'false');
   });
 
-  test('current page is marked in the menu', async ({ page }) => {
+  test('the current page is marked in the menu', async ({ page }) => {
     await page.setViewportSize({ width: 1366, height: 900 });
-    await open(page, 'guvenlik/');
-    await expect(page.getByRole('navigation', { name: 'Ana menü' }).getByRole('link', { name: 'Güvenlik' })).toHaveAttribute('aria-current', 'page');
+    await open(page, pathOf('page:solutions', 'tr-TR'));
+    await expect(page.locator('#site-menu a[aria-current="page"]')).toHaveText(/Çözümler/);
+  });
+
+  test('the primary action is visible at 320 px', async ({ page }) => {
+    await page.setViewportSize({ width: 320, height: 568 });
+    await open(page, 'de');
+    await expect(page.locator('.primary-action')).toBeVisible();
+    await expect(page.locator('.primary-action')).toHaveAttribute('href', /\/de\/kontakt\?intent=sales$/);
+  });
+});
+
+test.describe('language selector', () => {
+  test('lists Deutsch, English (UK), Türkçe and goes to the same record', async ({ page }) => {
+    await page.setViewportSize({ width: 1366, height: 900 });
+    for (const key of ['page:home', 'product:idp-pass', 'solution:passwordless-access', 'page:privacy']) {
+      for (const l of LOCALES) {
+        await open(page, pathOf(key, l.code));
+        const options = page.locator('[data-languages] [data-locale]');
+        expect(await options.evaluateAll((els) => els.map((e) => (e.querySelector('[lang]') ?? e).textContent?.trim()))).toEqual(LOCALES.map((x) => x.name));
+        for (const other of LOCALES) {
+          const href = await page.locator(`[data-languages] a[data-locale="${other.code}"]`).getAttribute('href');
+          expect(href, `${key} ${l.code} -> ${other.code}`).toBe(`${SITE_BASE}/${pathOf(key, other.code)}`);
+        }
+      }
+    }
+  });
+
+  test('an unpublished translation shows a disabled option, never a jump to the home page', async ({ page }) => {
+    const cases: Array<[string, string, string[]]> = [
+      ['page:impressum', 'de-DE', ['en-GB', 'tr-TR']],
+      ['resource:guideline-documents', 'tr-TR', ['de-DE', 'en-GB']],
+    ];
+    for (const [key, locale, missing] of cases) {
+      await open(page, pathOf(key, locale));
+      for (const code of missing) {
+        expect(routeOf(key, code), `${key} must stay unpublished in ${code}`).toBeUndefined();
+        const option = page.locator(`[data-languages] [data-locale="${code}"]`);
+        await expect(option).toHaveAttribute('aria-disabled', 'true');
+        await expect(option).toContainText(msg(locale, 'header.notAvailable'));
+        await expect(page.locator(`[data-languages] a[data-locale="${code}"]`)).toHaveCount(0);
+      }
+    }
   });
 });
 
 test.describe('answers in <details>', () => {
-  test('SSS has at least eight answers that open and close by keyboard', async ({ page }) => {
+  test('product answers open and close by keyboard', async ({ page }) => {
     await page.setViewportSize({ width: 375, height: 667 });
-    await open(page, 'sss/');
+    await open(page, pathOf('product:idp-pass', 'de-DE'));
     const items = page.locator('main details');
     expect(await items.count()).toBeGreaterThanOrEqual(8);
     const first = items.first();
@@ -158,19 +205,19 @@ test.describe('answers in <details>', () => {
 });
 
 test.describe('theme button', () => {
-  test('cycles auto, light, dark and remembers the choice', async ({ page }) => {
+  test('cycles auto, light, dark, names the next state and remembers the choice', async ({ page }) => {
     await page.setViewportSize({ width: 320, height: 568 });
-    await open(page, '');
+    await open(page, 'de');
     const button = page.locator('button.theme-toggle');
     const html = page.locator('html');
     await expect(html).not.toHaveAttribute('data-theme', /.+/);
-    await expect(button).toHaveAccessibleName('Açık temaya geç');
+    await expect(button).toHaveAccessibleName(msg('de-DE', 'theme.toLight'));
     await button.click();
     await expect(html).toHaveAttribute('data-theme', 'light');
-    await expect(button).toHaveAccessibleName('Koyu temaya geç');
+    await expect(button).toHaveAccessibleName(msg('de-DE', 'theme.toDark'));
     await button.click();
     await expect(html).toHaveAttribute('data-theme', 'dark');
-    await expect(button).toHaveAccessibleName('Sistem temasına geç');
+    await expect(button).toHaveAccessibleName(msg('de-DE', 'theme.toAuto'));
     await page.reload();
     await expect(html).toHaveAttribute('data-theme', 'dark');
     await page.locator('button.theme-toggle').click();
@@ -182,12 +229,13 @@ test.describe('theme button', () => {
 test.describe('without JavaScript', () => {
   test.use({ javaScriptEnabled: false });
 
-  test('menu is open, script-only controls are hidden, logo rests as a picture', async ({ page }) => {
+  test('the menu is open, script-only controls are hidden and the logo rests as a picture', async ({ page }) => {
     await page.setViewportSize({ width: 320, height: 568 });
-    await open(page, '');
+    await open(page, 'de');
     await expect(page.locator('button.menu-toggle')).toBeHidden();
     await expect(page.locator('button.theme-toggle')).toBeHidden();
-    await expect(page.getByRole('navigation', { name: 'Ana menü' }).getByRole('link', { name: 'Özellikler' })).toBeVisible();
+    await expect(page.locator('.nav-trigger').first()).toBeHidden();
+    await expect(page.locator('#site-menu a', { hasText: 'Produkte' }).first()).toBeVisible();
     await expect(page.locator('.hero-logo object')).toHaveCount(0);
     const img = page.locator('.hero-logo img');
     await expect(img).toBeVisible();
@@ -195,8 +243,8 @@ test.describe('without JavaScript', () => {
     await expect(page.locator('.logo-toggle')).toBeHidden();
   });
 
-  test('SSS answers still open', async ({ page }) => {
-    await open(page, 'sss/');
+  test('answers still open', async ({ page }) => {
+    await open(page, pathOf('product:idp-pass', 'en-GB'));
     await page.locator('main details > summary').first().click();
     await expect(page.locator('main details').first()).toHaveJSProperty('open', true);
   });

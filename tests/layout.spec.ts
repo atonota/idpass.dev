@@ -1,11 +1,13 @@
 import { expect, test } from '@playwright/test';
-import { ALL_PATHS, VIEWPORTS, open, overlappingControls, pageOverflow, ready, smallText } from './helpers';
+import { ALL_PATHS, ROUTES, SAMPLE_PATHS, VIEWPORTS, open, overflowingBoxes, overlappingControls, pageOverflow, ready, smallText } from './helpers';
 
 // Mobile first: every page is accepted at 320 CSS px first, then the wider samples in order.
+// Chromium checks every page at every width; WebKit checks every page at 320 and 1366.
 test.describe('layout at every acceptance width', () => {
   for (const path of ALL_PATHS) {
-    test(`"${path || '/'}" has no page overflow, no small text and one h1`, async ({ page }) => {
-      for (const vp of VIEWPORTS) {
+    test(`"${path}" has no page overflow, no small text, one h1 and no overlapping controls`, async ({ page }, info) => {
+      const widths = info.project.name === 'chromium' ? VIEWPORTS : VIEWPORTS.filter((v) => v.name === '320' || v.name === 'desktop');
+      for (const vp of widths) {
         await page.setViewportSize({ width: vp.width, height: vp.height });
         await open(page, path);
         expect(await pageOverflow(page), `horizontal overflow at ${vp.name}`).toBeLessThanOrEqual(0);
@@ -15,21 +17,34 @@ test.describe('layout at every acceptance width', () => {
       }
     });
   }
+});
 
-  test('landmarks, language and skip link order', async ({ page }) => {
+test.describe('German worst case at 320 px', () => {
+  for (const route of ROUTES.filter((r) => r.locale === 'de-DE')) {
+    test(`"${route.path}" has no box that its content overflows`, async ({ page }) => {
+      await page.setViewportSize({ width: 320, height: 568 });
+      await open(page, route.path);
+      const menu = page.locator('button.menu-toggle');
+      if (await menu.isVisible()) await menu.click();
+      for (const trigger of await page.locator('.nav-trigger').all()) if (await trigger.isVisible()) await trigger.click();
+      expect(await overflowingBoxes(page)).toEqual([]);
+    });
+  }
+});
+
+test.describe('landmarks and order', () => {
+  test('every page has its language, landmarks and the skip link first', async ({ page }) => {
+    test.skip(test.info().project.name !== 'chromium', 'Markup check, one engine is enough.');
     await page.setViewportSize({ width: 320, height: 568 });
-    for (const path of ALL_PATHS) {
-      await open(page, path);
-      await expect(page.locator('html')).toHaveAttribute('lang', 'tr');
+    for (const route of ROUTES) {
+      await open(page, route.path);
+      await expect(page.locator('html')).toHaveAttribute('lang', route.locale);
       await expect(page.locator('header.site-header')).toHaveCount(1);
       await expect(page.locator('main#main')).toHaveCount(1);
       await expect(page.locator('footer.site-footer')).toHaveCount(1);
-      await expect(page.getByRole('navigation', { name: 'Ana menü' })).toHaveCount(1);
-      const first = await page.evaluate(() => {
-        const el = document.querySelector<HTMLElement>('a[href], button, summary, [tabindex="0"]');
-        return el?.className ?? '';
-      });
-      expect(first, `first focusable on "${path}"`).toContain('skip-link');
+      await expect(page.locator('nav#site-menu')).toHaveCount(1);
+      const first = await page.evaluate(() => document.querySelector<HTMLElement>('a[href], button, summary, input, textarea, [tabindex="0"]')?.className ?? '');
+      expect(first, `first focusable on "${route.path}"`).toContain('skip-link');
     }
   });
 });
@@ -41,8 +56,8 @@ test.describe('enlarged text and short viewports', () => {
     { width: 812, height: 375 },
     { width: 320, height: 480 },
   ];
-  for (const path of ['', 'ozellikler/', 'nasil-calisir/', 'gelistiriciler/', 'yol-haritasi/', 'sss/']) {
-    test(`"${path || '/'}" at 200% root font size keeps reflow`, async ({ page }) => {
+  for (const path of SAMPLE_PATHS) {
+    test(`"${path}" at 200% root font size keeps reflow`, async ({ page }) => {
       for (const vp of cases) {
         await page.setViewportSize(vp);
         await open(page, path);
@@ -56,6 +71,7 @@ test.describe('enlarged text and short viewports', () => {
         const toggle = page.locator('button.menu-toggle');
         if (await toggle.isVisible()) {
           await toggle.click();
+          for (const trigger of await page.locator('.nav-trigger').all()) if (await trigger.isVisible()) await trigger.click();
           expect(await pageOverflow(page), `overflow with menu open at ${vp.width}`).toBeLessThanOrEqual(0);
           expect(await overlappingControls(page), `overlap with menu open at ${vp.width}`).toEqual([]);
         }

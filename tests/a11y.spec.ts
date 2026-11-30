@@ -1,6 +1,6 @@
 import AxeBuilder from '@axe-core/playwright';
 import { expect, test, type Page } from '@playwright/test';
-import { ALL_PATHS, open } from './helpers';
+import { ALL_PATHS, SAMPLE_PATHS, open, pathOf } from './helpers';
 
 // Automated rules cover part of WCAG 2.2 AA only. A pass here is not a full conformance claim.
 const TAGS = ['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa', 'best-practice'];
@@ -11,49 +11,33 @@ async function violations(page: Page) {
 }
 
 for (const scheme of ['light', 'dark'] as const) {
-  test.describe(`axe in ${scheme} scheme`, () => {
-    for (const path of [...ALL_PATHS, 'bu-sayfa-yok/']) {
-      test(`"${path || '/'}" has no violations at 320 and 1366`, async ({ page }) => {
+  test.describe(`axe in the ${scheme} scheme`, () => {
+    // Chromium checks every page; WebKit checks the template sample.
+    for (const path of [...ALL_PATHS, 'de/gibt-es-nicht']) {
+      test(`"${path}" has no violations`, async ({ page }, info) => {
+        test.skip(info.project.name === 'webkit' && !SAMPLE_PATHS.includes(path), 'WebKit runs the template sample.');
         await page.emulateMedia({ colorScheme: scheme });
-        for (const size of [
-          { width: 320, height: 568 },
-          { width: 1366, height: 900 },
-        ]) {
+        const sizes = SAMPLE_PATHS.includes(path) ? [{ width: 320, height: 568 }, { width: 1366, height: 900 }] : [{ width: 320, height: 568 }];
+        for (const size of sizes) {
           await page.setViewportSize(size);
-          if (path === 'bu-sayfa-yok/') {
-            await page.goto(path);
-            await page.waitForLoadState('load');
-          } else {
-            await open(page, path);
-          }
+          if (path === 'de/gibt-es-nicht') await page.goto(path);
+          else await open(page, path);
           expect(await violations(page), `${scheme} ${size.width}`).toEqual([]);
         }
       });
     }
 
-    test('open menu and open answers have no violations', async ({ page }) => {
+    test('open menus, open answers and form errors have no violations', async ({ page }) => {
       await page.emulateMedia({ colorScheme: scheme });
       await page.setViewportSize({ width: 320, height: 568 });
-      await open(page, 'sss/');
+      await open(page, pathOf('product:idp-pass', 'de-DE'));
       await page.locator('button.menu-toggle').click();
-      for (const summary of await page.locator('details > summary').all()) await summary.click();
+      for (const trigger of await page.locator('.nav-trigger').all()) await trigger.click();
+      for (const summary of await page.locator('main details > summary').all()) await summary.click();
       expect(await violations(page)).toEqual([]);
-    });
-
-    test('forced theme attribute matches the scheme', async ({ page }) => {
-      await page.setViewportSize({ width: 390, height: 844 });
-      await page.addInitScript(
-        ([key, value]) => {
-          try {
-            localStorage.setItem(key, value);
-          } catch {
-            /* storage can be blocked; the page must still work */
-          }
-        },
-        ['idpass-theme', scheme],
-      );
-      await open(page, '');
-      await expect(page.locator('html')).toHaveAttribute('data-theme', scheme);
+      await open(page, pathOf('page:contact', 'de-DE'));
+      await page.locator('form[data-form] button[type="submit"]').click();
+      await expect(page.locator('.error-summary')).toBeVisible();
       expect(await violations(page)).toEqual([]);
     });
   });

@@ -1,0 +1,376 @@
+# Demo içerik listesi
+
+Bu dosyayı `npm run demo:report` komutu üretir. Dosyayı elle düzenlemeyin.
+
+Sitede örnek içerik vardır. Örnek içerik gerçek değildir. Yayından önce her satırdaki içeriği gerçek içerikle değiştirin. Sonra o dosyadaki `demo: true` satırını silin.
+
+Listede 45 kayıt ve 225 satır var.
+
+## Ayarlar
+
+- Form adresi boştur. Formlar bu yüzden hiçbir şey göndermez. Adresi `src/site.config.mjs` dosyasında `CONTACT_CHANNELS.form_endpoint` alanına yazın.
+- Şirket bilgisi boştur: `legal_company_name`. Bu bilgiyi `src/site.config.mjs` dosyasında `COMPANY` alanına yazın.
+- Şirket bilgisi boştur: `registered_address`. Bu bilgiyi `src/site.config.mjs` dosyasında `COMPANY` alanına yazın.
+- Şirket bilgisi boştur: `registration_number`. Bu bilgiyi `src/site.config.mjs` dosyasında `COMPANY` alanına yazın.
+
+## Kayıtlar
+
+### customer-stories/atlas-olcum
+
+- Kayıt verisi: `src/content/customer-stories/atlas-olcum/record.json`. Not: Fictional customer story. The company, the people, the pilot, the dates and every figure are invented. The product rules and statuses it mentions are real.
+- Kayıt verisindeki demo liste öğesi: 7
+- Almanca metin (yayında): `src/content/customer-stories/atlas-olcum/de-DE.md`
+- İngilizce metin (yayında): `src/content/customer-stories/atlas-olcum/en-GB.md`
+- Türkçe metin (yayında): `src/content/customer-stories/atlas-olcum/tr-TR.md`
+
+### customer-stories/brightwell-analytics
+
+- Kayıt verisi: `src/content/customer-stories/brightwell-analytics/record.json`. Not: Fictional customer story. The company, the people, the pilot, the dates and every figure are invented. The product rules it mentions are real.
+- Kayıt verisindeki demo liste öğesi: 7
+- Almanca metin (yayında): `src/content/customer-stories/brightwell-analytics/de-DE.md`
+- İngilizce metin (yayında): `src/content/customer-stories/brightwell-analytics/en-GB.md`
+- Türkçe metin (yayında): `src/content/customer-stories/brightwell-analytics/tr-TR.md`
+
+### customer-stories/nordlicht-logistik
+
+- Kayıt verisi: `src/content/customer-stories/nordlicht-logistik/record.json`. Not: Fictional customer story. The company, the people, the pilot, the dates and every figure are invented. The product rules it mentions are real.
+- Kayıt verisindeki demo liste öğesi: 7
+- Almanca metin (yayında): `src/content/customer-stories/nordlicht-logistik/de-DE.md`
+- İngilizce metin (yayında): `src/content/customer-stories/nordlicht-logistik/en-GB.md`
+- Türkçe metin (yayında): `src/content/customer-stories/nordlicht-logistik/tr-TR.md`
+
+### jobs/customer-success-manager
+
+- Kayıt verisi: `src/content/jobs/customer-success-manager/record.json`. Not: The job advert, location, salary and benefits are demo content. Real: the product is not live yet, sign-in and permission are separate.
+- Kayıt verisindeki demo liste öğesi: 3
+- Almanca metin (yayında): `src/content/jobs/customer-success-manager/de-DE.md`
+- İngilizce metin (yayında): `src/content/jobs/customer-success-manager/en-GB.md`
+- Türkçe metin (yayında): `src/content/jobs/customer-success-manager/tr-TR.md`
+
+### jobs/frontend-engineer
+
+- Kayıt verisi: `src/content/jobs/frontend-engineer/record.json`. Not: The job advert, location, salary and benefits are demo content. Real: sign-in screens are planned with Keycloakify and React, the WCAG 2.2 AA target, three languages.
+- Kayıt verisindeki demo liste öğesi: 3
+- Almanca metin (yayında): `src/content/jobs/frontend-engineer/de-DE.md`
+- İngilizce metin (yayında): `src/content/jobs/frontend-engineer/en-GB.md`
+- Türkçe metin (yayında): `src/content/jobs/frontend-engineer/tr-TR.md`
+
+### jobs/identity-engineer
+
+- Kayıt verisi: `src/content/jobs/identity-engineer/record.json`. Not: The job advert, location, salary and benefits are demo content. Real: Keycloak handles sign-in and sessions, its code stays unchanged, the sign-in platforms and the second step.
+- Kayıt verisindeki demo liste öğesi: 3
+- Almanca metin (yayında): `src/content/jobs/identity-engineer/de-DE.md`
+- İngilizce metin (yayında): `src/content/jobs/identity-engineer/en-GB.md`
+- Türkçe metin (yayında): `src/content/jobs/identity-engineer/tr-TR.md`
+
+### jobs/senior-backend-engineer
+
+- Kayıt verisi: `src/content/jobs/senior-backend-engineer/record.json`. Not: The job advert, location, salary and benefits are demo content. Real: the Frappe part decides about actions and is built with the corecore SDK.
+- Kayıt verisindeki demo liste öğesi: 3
+- Almanca metin (yayında): `src/content/jobs/senior-backend-engineer/de-DE.md`
+- İngilizce metin (yayında): `src/content/jobs/senior-backend-engineer/en-GB.md`
+- Türkçe metin (yayında): `src/content/jobs/senior-backend-engineer/tr-TR.md`
+
+### pages/careers
+
+- Kayıt verisi: `src/content/pages/careers/record.json`. Not: Benefits, salary figures and the hiring steps are demo content. The way of working (tests first, open code, three languages) is real.
+- Kayıt verisindeki demo liste öğesi: 3
+- Almanca metin (yayında): `src/content/pages/careers/de-DE.md`
+- İngilizce metin (yayında): `src/content/pages/careers/en-GB.md`
+- Türkçe metin (yayında): `src/content/pages/careers/tr-TR.md`
+
+### pages/company
+
+- Kayıt verisi: `src/content/pages/company/record.json`. Not: Real: the way of working, the relation to corecore, the website languages and the milestones of 23, 24 and 30 Nov 2026. Demo: team, offices, the other figures and the earlier milestones.
+- Kayıt verisindeki demo liste öğesi: 18
+- Almanca metin (yayında): `src/content/pages/company/de-DE.md`
+- İngilizce metin (yayında): `src/content/pages/company/en-GB.md`
+- Türkçe metin (yayında): `src/content/pages/company/tr-TR.md`
+
+### pages/customers
+
+- Kayıt verisi: `src/content/pages/customers/record.json`. Not: All customer stories, companies and figures are fictional demo content.
+- Kayıt verisindeki demo liste öğesi: 3
+- Almanca metin (yayında): `src/content/pages/customers/de-DE.md`
+- İngilizce metin (yayında): `src/content/pages/customers/en-GB.md`
+- Türkçe metin (yayında): `src/content/pages/customers/tr-TR.md`
+
+### pages/data_processing
+
+- Kayıt verisi: `src/content/pages/data_processing/record.json`. Not: The whole agreement summary is demo content (periods, notice times, audit rules, backup and deletion periods). Real: raw document and face data stay out of the decision record, administrators sign in with a passkey or hardware key.
+- Kayıt verisindeki demo liste öğesi: 3
+- Almanca metin (yayında): `src/content/pages/data_processing/de-DE.md`
+- İngilizce metin (yayında): `src/content/pages/data_processing/en-GB.md`
+- Türkçe metin (yayında): `src/content/pages/data_processing/tr-TR.md`
+
+### pages/governance
+
+- Kayıt verisi: `src/content/pages/governance/record.json`. Not: Management structure, board members, committees, policies and the risk process are demo content.
+- Kayıt verisindeki demo liste öğesi: 9
+- Almanca metin (yayında): `src/content/pages/governance/de-DE.md`
+- İngilizce metin (yayında): `src/content/pages/governance/en-GB.md`
+- Türkçe metin (yayında): `src/content/pages/governance/tr-TR.md`
+
+### pages/home
+
+- Kayıt verisi: `src/content/pages/home/record.json`. Not: Value propositions, statuses and the four sign-in steps are real product facts. The key figures, customer wordmarks and the quote are demo content.
+- Kayıt verisindeki demo liste öğesi: 12
+- Almanca metin (yayında): `src/content/pages/home/de-DE.md`
+- İngilizce metin (yayında): `src/content/pages/home/en-GB.md`
+- Türkçe metin (yayında): `src/content/pages/home/tr-TR.md`
+
+### pages/impressum
+
+- Kayıt verisi: `src/content/pages/impressum/record.json`. Not: All provider data is the German placeholder convention (Musterfirma GmbH, Max Mustermann, HRB 12345, DE123456789, info@example.com, +49 30 1234567). Only de-DE is published. Replace everything with the real company data before launch.
+- Kayıt verisindeki demo liste öğesi: 3
+- Almanca metin (yayında): `src/content/pages/impressum/de-DE.md`
+- İngilizce metin (taslak): `src/content/pages/impressum/en-GB.md`
+- Türkçe metin (taslak): `src/content/pages/impressum/tr-TR.md`
+
+### pages/investors
+
+- Kayıt verisi: `src/content/pages/investors/record.json`. Not: All figures, the financial calendar, the investment highlights and the investor e-mail address are demo content. Real: the product is not live, MIT licence, Keycloak and Frappe stay unchanged, corecore uses idp pass as its default sign-in.
+- Kayıt verisindeki demo liste öğesi: 7
+- Almanca metin (yayında): `src/content/pages/investors/de-DE.md`
+- İngilizce metin (yayında): `src/content/pages/investors/en-GB.md`
+- Türkçe metin (yayında): `src/content/pages/investors/tr-TR.md`
+
+### pages/partners
+
+- Kayıt verisi: `src/content/pages/partners/record.json`. Not: The partner programme, its tiers, discounts and benefits are demo content. Real: the product is not live yet.
+- Kayıt verisindeki demo liste öğesi: 3
+- Almanca metin (yayında): `src/content/pages/partners/de-DE.md`
+- İngilizce metin (yayında): `src/content/pages/partners/en-GB.md`
+- Türkçe metin (yayında): `src/content/pages/partners/tr-TR.md`
+
+### pages/privacy
+
+- Kayıt verisi: `src/content/pages/privacy/record.json`. Not: Only the controller (Musterfirma GmbH, address, datenschutz@example.com) is demo content. Everything else describes this static site truthfully: no cookies, no analytics, no third-party requests, self-hosted fonts, theme choice in local storage, hosting by the configured host, forms that send nothing until an endpoint is set.
+- Kayıt verisindeki demo liste öğesi: 3
+- Almanca metin (yayında): `src/content/pages/privacy/de-DE.md`
+- İngilizce metin (yayında): `src/content/pages/privacy/en-GB.md`
+- Türkçe metin (yayında): `src/content/pages/privacy/tr-TR.md`
+
+### pages/products
+
+- Kayıt verisi: `src/content/pages/products/record.json`. Not: The line-up of three modules around the real product is demo packaging. Product facts and statuses come from the idp-pass record.
+- Kayıt verisindeki demo liste öğesi: 3
+- Almanca metin (yayında): `src/content/pages/products/de-DE.md`
+- İngilizce metin (yayında): `src/content/pages/products/en-GB.md`
+- Türkçe metin (yayında): `src/content/pages/products/tr-TR.md`
+
+### pages/responsibility
+
+- Kayıt verisi: `src/content/pages/responsibility/record.json`. Not: Real: MIT licence, Keycloak and Frappe stay unchanged, the WCAG 2.2 AA target, no trackers on the website. Demo: the other figures and the environment and people measures.
+- Kayıt verisindeki demo liste öğesi: 6
+- Almanca metin (yayında): `src/content/pages/responsibility/de-DE.md`
+- İngilizce metin (yayında): `src/content/pages/responsibility/en-GB.md`
+- Türkçe metin (yayında): `src/content/pages/responsibility/tr-TR.md`
+
+### pages/services
+
+- Kayıt verisi: `src/content/pages/services/record.json`. Not: The four service packages, their steps, durations and prices are demo content.
+- Kayıt verisindeki demo liste öğesi: 3
+- Almanca metin (yayında): `src/content/pages/services/de-DE.md`
+- İngilizce metin (yayında): `src/content/pages/services/en-GB.md`
+- Türkçe metin (yayında): `src/content/pages/services/tr-TR.md`
+
+### pages/solutions
+
+- Kayıt verisi: `src/content/pages/solutions/record.json`. Not: The industry and use-case framing is marketing copy written for the template. Capability statuses on the solution pages are real.
+- Kayıt verisindeki demo liste öğesi: 3
+- Almanca metin (yayında): `src/content/pages/solutions/de-DE.md`
+- İngilizce metin (yayında): `src/content/pages/solutions/en-GB.md`
+- Türkçe metin (yayında): `src/content/pages/solutions/tr-TR.md`
+
+### pages/speak_up
+
+- Kayıt verisi: `src/content/pages/speak_up/record.json`. Not: The reporting office, its process and the team behind it are demo content and need legal review. The deadlines of seven days and three months follow the EU Whistleblowing Directive.
+- Kayıt verisindeki demo liste öğesi: 3
+- Almanca metin (yayında): `src/content/pages/speak_up/de-DE.md`
+- İngilizce metin (yayında): `src/content/pages/speak_up/en-GB.md`
+- Türkçe metin (yayında): `src/content/pages/speak_up/tr-TR.md`
+
+### pages/subprocessors
+
+- Kayıt verisi: `src/content/pages/subprocessors/record.json`. Not: Real: Hetzner hosts the platform, the verification provider is not chosen yet, the website is served by the configured host. Demo: the e-mail, support desk and backup companies (fictional), the 30-day notice period.
+- Kayıt verisindeki demo liste öğesi: 3
+- Almanca metin (yayında): `src/content/pages/subprocessors/de-DE.md`
+- İngilizce metin (yayında): `src/content/pages/subprocessors/en-GB.md`
+- Türkçe metin (yayında): `src/content/pages/subprocessors/tr-TR.md`
+
+### pages/suppliers
+
+- Kayıt verisi: `src/content/pages/suppliers/record.json`. Not: Onboarding steps, requirements, payment terms and the invoice address are demo content. Real: platform servers at Hetzner.
+- Kayıt verisindeki demo liste öğesi: 3
+- Almanca metin (yayında): `src/content/pages/suppliers/de-DE.md`
+- İngilizce metin (yayında): `src/content/pages/suppliers/en-GB.md`
+- Türkçe metin (yayında): `src/content/pages/suppliers/tr-TR.md`
+
+### pages/support
+
+- Kayıt verisi: `src/content/pages/support/record.json`. Not: Real: technical questions go to the issues of the product repository, vulnerabilities go to the trust centre. Demo: the support plans, hours and response targets.
+- Kayıt verisindeki demo liste öğesi: 3
+- Almanca metin (yayında): `src/content/pages/support/de-DE.md`
+- İngilizce metin (yayında): `src/content/pages/support/en-GB.md`
+- Türkçe metin (yayında): `src/content/pages/support/tr-TR.md`
+
+### pages/terms
+
+- Kayıt verisi: `src/content/pages/terms/record.json`. Not: The operator (Musterfirma GmbH and its address) is demo content. Real: the site only informs, the product is not live, the site code is MIT licensed.
+- Kayıt verisindeki demo liste öğesi: 3
+- Almanca metin (yayında): `src/content/pages/terms/de-DE.md`
+- İngilizce metin (yayında): `src/content/pages/terms/en-GB.md`
+- Türkçe metin (yayında): `src/content/pages/terms/tr-TR.md`
+
+### pages/thank_you
+
+- Kayıt verisi: `src/content/pages/thank_you/record.json`. Not: The reply promise (two working days, reply by e-mail) is demo content. In this version the forms send nothing and only lead to this page.
+- Kayıt verisindeki demo liste öğesi: 3
+- Almanca metin (yayında): `src/content/pages/thank_you/de-DE.md`
+- İngilizce metin (yayında): `src/content/pages/thank_you/en-GB.md`
+- Türkçe metin (yayında): `src/content/pages/thank_you/tr-TR.md`
+
+### pages/trust
+
+- Kayıt verisi: `src/content/pages/trust/record.json`. Not: Real: the security principles (guideline product page, section Güvenlik kuralları), session cookie, PKCE and exact return address, Hetzner hosting, raw document and face data kept out of the decision record, the separate verification provider, the four environments and all licences. Demo: the availability and recovery targets, the certificates, the penetration test and the offer of audit reports.
+- Kayıt verisindeki demo liste öğesi: 3
+- Almanca metin (yayında): `src/content/pages/trust/de-DE.md`
+- İngilizce metin (yayında): `src/content/pages/trust/en-GB.md`
+- Türkçe metin (yayında): `src/content/pages/trust/tr-TR.md`
+
+### products/idp-pass
+
+- Kayıt verisi: `src/content/products/idp-pass/record.json`. Not: Capabilities, statuses and requirement ids are real product facts (guideline status tables, 24 Nov 2026). The pricing plans and the testimonial are demo content.
+- Kayıt verisindeki demo liste öğesi: 7
+- Almanca metin (yayında): `src/content/products/idp-pass/de-DE.md`
+- İngilizce metin (yayında): `src/content/products/idp-pass/en-GB.md`
+- Türkçe metin (yayında): `src/content/products/idp-pass/tr-TR.md`
+
+### products/organisations
+
+- Kayıt verisi: `src/content/products/organisations/record.json`. Not: The module packaging and the pricing plans are demo content. The capabilities, their statuses and the decision rules in the text are real product facts (guideline status tables, 24 Nov 2026).
+- Kayıt verisindeki demo liste öğesi: 6
+- Almanca metin (yayında): `src/content/products/organisations/de-DE.md`
+- İngilizce metin (yayında): `src/content/products/organisations/en-GB.md`
+- Türkçe metin (yayında): `src/content/products/organisations/tr-TR.md`
+
+### products/strong-auth
+
+- Kayıt verisi: `src/content/products/strong-auth/record.json`. Not: The module packaging and the pricing plans are demo content. The capabilities, their statuses and the security rules in the text are real product facts (guideline status tables, 24 Nov 2026).
+- Kayıt verisindeki demo liste öğesi: 6
+- Almanca metin (yayında): `src/content/products/strong-auth/de-DE.md`
+- İngilizce metin (yayında): `src/content/products/strong-auth/en-GB.md`
+- Türkçe metin (yayında): `src/content/products/strong-auth/tr-TR.md`
+
+### products/verify
+
+- Kayıt verisi: `src/content/products/verify/record.json`. Not: The module packaging and the pricing plans are demo content. The capabilities, their statuses and the verification rules in the text are real product facts (guideline status tables, 24 Nov 2026).
+- Kayıt verisindeki demo liste öğesi: 6
+- Almanca metin (yayında): `src/content/products/verify/de-DE.md`
+- İngilizce metin (yayında): `src/content/products/verify/en-GB.md`
+- Türkçe metin (yayında): `src/content/products/verify/tr-TR.md`
+
+### resources/b2b-sign-in-checklist
+
+- Kayıt verisi: `src/content/resources/b2b-sign-in-checklist/record.json`. Not: The article framing and the number of interviewed teams (42) are demo content. The product facts in the checklist and in the last section are real.
+- Kayıt verisindeki demo liste öğesi: 3
+- Almanca metin (yayında): `src/content/resources/b2b-sign-in-checklist/de-DE.md`
+- İngilizce metin (yayında): `src/content/resources/b2b-sign-in-checklist/en-GB.md`
+- Türkçe metin (yayında): `src/content/resources/b2b-sign-in-checklist/tr-TR.md`
+
+### resources/news-funding-round
+
+- Kayıt verisi: `src/content/resources/news-funding-round/record.json`. Not: The funding round, the investor, the amount and the quote are demo content.
+- Kayıt verisindeki demo liste öğesi: 3
+- Almanca metin (yayında): `src/content/resources/news-funding-round/de-DE.md`
+- İngilizce metin (yayında): `src/content/resources/news-funding-round/en-GB.md`
+- Türkçe metin (yayında): `src/content/resources/news-funding-round/tr-TR.md`
+
+### resources/news-identity-days-talk
+
+- Kayıt verisi: `src/content/resources/news-identity-days-talk/record.json`. Not: The conference, the talk and the audience figure are demo content. Real: the four principles match the product's requirements G-160, G-161 and G-167.
+- Kayıt verisindeki demo liste öğesi: 3
+- Almanca metin (yayında): `src/content/resources/news-identity-days-talk/de-DE.md`
+- İngilizce metin (yayında): `src/content/resources/news-identity-days-talk/en-GB.md`
+- Türkçe metin (yayında): `src/content/resources/news-identity-days-talk/tr-TR.md`
+
+### resources/news-new-office
+
+- Kayıt verisi: `src/content/resources/news-new-office/record.json`. Not: The office, its address, size and staff numbers are demo content. Real: project documents are written in Turkish first.
+- Kayıt verisindeki demo liste öğesi: 3
+- Almanca metin (yayında): `src/content/resources/news-new-office/de-DE.md`
+- İngilizce metin (yayında): `src/content/resources/news-new-office/en-GB.md`
+- Türkçe metin (yayında): `src/content/resources/news-new-office/tr-TR.md`
+
+### resources/passkeys-webinar
+
+- Kayıt verisi: `src/content/resources/passkeys-webinar/record.json`. Not: The webinar, its date, time, seat count, agenda and speakers are demo content. The product statements (second step exists and is tested locally, recovery is not built, not live) are real.
+- Kayıt verisindeki demo liste öğesi: 6
+- Almanca metin (yayında): `src/content/resources/passkeys-webinar/de-DE.md`
+- İngilizce metin (yayında): `src/content/resources/passkeys-webinar/en-GB.md`
+- Türkçe metin (yayında): `src/content/resources/passkeys-webinar/tr-TR.md`
+
+### services/managed-operations
+
+- Kayıt verisi: `src/content/services/managed-operations/record.json`. Not: The service package, its response times, duration and price are demo content. Hetzner as the platform host is a real product fact.
+- Kayıt verisindeki demo liste öğesi: 3
+- Almanca metin (yayında): `src/content/services/managed-operations/de-DE.md`
+- İngilizce metin (yayında): `src/content/services/managed-operations/en-GB.md`
+- Türkçe metin (yayında): `src/content/services/managed-operations/tr-TR.md`
+
+### services/migration
+
+- Kayıt verisi: `src/content/services/migration/record.json`. Not: The service package, its steps, duration and price are demo content. The account-linking rule it describes is a real product fact.
+- Kayıt verisindeki demo liste öğesi: 3
+- Almanca metin (yayında): `src/content/services/migration/de-DE.md`
+- İngilizce metin (yayında): `src/content/services/migration/en-GB.md`
+- Türkçe metin (yayında): `src/content/services/migration/tr-TR.md`
+
+### services/onboarding
+
+- Kayıt verisi: `src/content/services/onboarding/record.json`. Not: The service package, its steps, duration and price are demo content. The product rules it names (OIDC, PKCE, sign-in platforms, unchanged Keycloak code) are real.
+- Kayıt verisindeki demo liste öğesi: 3
+- Almanca metin (yayında): `src/content/services/onboarding/de-DE.md`
+- İngilizce metin (yayında): `src/content/services/onboarding/en-GB.md`
+- Türkçe metin (yayında): `src/content/services/onboarding/tr-TR.md`
+
+### services/security-review
+
+- Kayıt verisi: `src/content/services/security-review/record.json`. Not: The service package, its steps, duration and price are demo content. The product rules it checks (PKCE, exact return address, session cookie, company provider check, exception records, at least one mandatory check per action) are real.
+- Kayıt verisindeki demo liste öğesi: 3
+- Almanca metin (yayında): `src/content/services/security-review/de-DE.md`
+- İngilizce metin (yayında): `src/content/services/security-review/en-GB.md`
+- Türkçe metin (yayında): `src/content/services/security-review/tr-TR.md`
+
+### solutions/company-enforced-sign-in
+
+- Kayıt verisi: `src/content/solutions/company-enforced-sign-in/record.json`. Not: The use-case framing is marketing copy. The account-linking rule, the exception record with approval by a second person and the capability statuses are real product facts (guideline, G-160, 24 Nov 2026).
+- Kayıt verisindeki demo liste öğesi: 3
+- Almanca metin (yayında): `src/content/solutions/company-enforced-sign-in/de-DE.md`
+- İngilizce metin (yayında): `src/content/solutions/company-enforced-sign-in/en-GB.md`
+- Türkçe metin (yayında): `src/content/solutions/company-enforced-sign-in/tr-TR.md`
+
+### solutions/financial-services
+
+- Kayıt verisi: `src/content/solutions/financial-services/record.json`. Not: The industry framing and the recommended approach are marketing copy. The capabilities and statuses are real (guideline status tables, 24 Nov 2026). Second step and action decision are in development, recovery and identity verification are planned.
+- Kayıt verisindeki demo liste öğesi: 3
+- Almanca metin (yayında): `src/content/solutions/financial-services/de-DE.md`
+- İngilizce metin (yayında): `src/content/solutions/financial-services/en-GB.md`
+- Türkçe metin (yayında): `src/content/solutions/financial-services/tr-TR.md`
+
+### solutions/passwordless-access
+
+- Kayıt verisi: `src/content/solutions/passwordless-access/record.json`. Not: The use-case framing is marketing copy. The single-use link, the same answer for everyone, the separate confirmation and the capability statuses are real product facts (guideline, G-162, 24 Nov 2026).
+- Kayıt verisindeki demo liste öğesi: 3
+- Almanca metin (yayında): `src/content/solutions/passwordless-access/de-DE.md`
+- İngilizce metin (yayında): `src/content/solutions/passwordless-access/en-GB.md`
+- Türkçe metin (yayında): `src/content/solutions/passwordless-access/tr-TR.md`
+
+### solutions/saas-providers
+
+- Kayıt verisi: `src/content/solutions/saas-providers/record.json`. Not: The industry framing and the recommended approach are marketing copy. The capabilities and statuses are real (guideline status tables, 24 Nov 2026). Own-domain sign-in is planned.
+- Kayıt verisindeki demo liste öğesi: 3
+- Almanca metin (yayında): `src/content/solutions/saas-providers/de-DE.md`
+- İngilizce metin (yayında): `src/content/solutions/saas-providers/en-GB.md`
+- Türkçe metin (yayında): `src/content/solutions/saas-providers/tr-TR.md`
