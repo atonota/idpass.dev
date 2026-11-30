@@ -1,0 +1,24 @@
+{
+  "id": "organisations",
+  "type": "product",
+  "owner": "product",
+  "order": 2,
+  "status": "progress",
+  "demo": true,
+  "demo_note": "The module packaging and the pricing plans are demo content. The capabilities, their statuses and the decision rules in the text are real product facts (guideline status tables, 24 Nov 2026).",
+  "capability_ids": ["company-sign-in", "no-email-linking", "action-decision", "missing-rule", "domain-dns-check"],
+  "pricing": [
+    { "id": "org-team", "price": 90, "demo": true,
+      "name": { "de-DE": "Team", "en-GB": "Team", "tr-TR": "Ekip" },
+      "description": { "de-DE": "Für Anwendungen mit wenigen Kundenorganisationen.", "en-GB": "For applications with a few customer organisations.", "tr-TR": "Az sayıda müşteri kuruluşu olan uygulamalar için." },
+      "features": { "de-DE": ["Bis zu 25 Organisationen", "Mitgliedschaften und Rollen pro Organisation", "Entscheidung über jede einzelne Aktion", "Prüfprotokoll für 90 Tage"], "en-GB": ["Up to 25 organisations", "Memberships and roles per organisation", "A decision on every single action", "Audit log kept for 90 days"], "tr-TR": ["En çok 25 kuruluş", "Her kuruluş için üyelik ve rol", "Her işleme ayrı karar", "90 gün saklanan inceleme kaydı"] } },
+    { "id": "org-business", "price": 240, "highlight": true, "demo": true,
+      "name": { "de-DE": "Business", "en-GB": "Business", "tr-TR": "İşletme" },
+      "description": { "de-DE": "Für SaaS-Anbieter mit vielen Kundenorganisationen.", "en-GB": "For SaaS providers with many customer organisations.", "tr-TR": "Çok sayıda müşteri kuruluşu olan SaaS şirketleri için." },
+      "features": { "de-DE": ["Bis zu 250 Organisationen", "Firmenanmeldung pro Organisation", "Ausnahmeeinträge mit Freigabe durch eine zweite Person", "Prüfprotokoll für 12 Monate"], "en-GB": ["Up to 250 organisations", "Company sign-in per organisation", "Exception records approved by a second person", "Audit log kept for 12 months"], "tr-TR": ["En çok 250 kuruluş", "Her kuruluş için şirket girişi", "İkinci kişinin onayladığı istisna kaydı", "12 ay saklanan inceleme kaydı"] } },
+    { "id": "org-enterprise", "price": null, "demo": true,
+      "name": { "de-DE": "Enterprise", "en-GB": "Enterprise", "tr-TR": "Kurumsal" },
+      "description": { "de-DE": "Für Plattformen mit eigenen Regeln für Mandanten.", "en-GB": "For platforms with their own rules for tenants.", "tr-TR": "Kiracıları için kendi kuralları olan platformlar için." },
+      "features": { "de-DE": ["Unbegrenzte Organisationen", "Eigene Regeln für Aktionen", "Export des Prüfprotokolls", "Persönliche Ansprechperson"], "en-GB": ["Unlimited organisations", "Your own rules for actions", "Export of the audit log", "Named contact person"], "tr-TR": ["Sınırsız kuruluş", "İşlemler için size özel kurallar", "İnceleme kaydını dışa aktarma", "Size özel bir sorumlu kişi"] } }
+  ]
+}

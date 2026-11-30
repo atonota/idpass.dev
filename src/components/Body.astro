@@ -1,0 +1,28 @@
+---
+// A record's Markdown body for one locale, with its embeds rendered in place. Tables get their own
+// scroll box; code boxes come prepared from the content loader.
+import { t } from '../i18n/index.mjs';
+import type { Locale, Site, SiteRecord } from '../lib/content';
+import Embed from './Embed.astro';
+
+interface Props {
+  record: SiteRecord;
+  locale: Locale;
+  site: Site;
+}
+
+const { record, locale, site } = Astro.props;
+const html = site
+  .body(record, locale)
+  .replace(/<table>/g, `<div class="table-wrap" tabindex="0" data-scroll-box role="region" aria-label="${t(locale, 'body.table')}"><table>`)
+  .replace(/<\/table>/g, '</table></div>');
+const parts = html.split(/<div data-embed="([a-z-]+)"\s*><\/div>/);
+---
+
+{
+  html.trim() && (
+    <div class="body">
+      {parts.map((part, i) => (i % 2 === 0 ? <Fragment set:html={part} /> : <Embed name={part} record={record} locale={locale} site={site} />))}
+    </div>
+  )
+}

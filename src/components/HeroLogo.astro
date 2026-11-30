@@ -1,0 +1,120 @@
+---
+// The moving logo, home page only (reference: ProductLogo.astro on branch pc/aja4308-idp-pass-logo).
+// Without script the still picture shows (pictures never run scripts). With script, an <object> plays
+// the file's own animation and a visible button pauses and restarts it (WCAG 2.2.2). The button stays
+// hidden and disabled until the logo script answers. With reduced motion the logo rests and the
+// button offers to play. The <object> is not a control, so it is kept out of the Tab order.
+import { t } from '../i18n/index.mjs';
+import { PRODUCT_NAME } from '../site.config.mjs';
+import { hrefOf } from '../lib/routes.mjs';
+
+interface Props {
+  locale: string;
+}
+
+const { locale } = Astro.props;
+// Canvas of public/brand/idp-pass-logo.svg (viewBox -210 -80 420 160).
+const LOGO = { path: 'brand/idp-pass-logo.svg', width: 420, height: 160 };
+const src = hrefOf(LOGO.path);
+const name = t(locale, 'logo.name', { product: PRODUCT_NAME });
+---
+
+<div class="hero-logo" data-src={src} data-name={name} data-pause={t(locale, 'logo.pause')} data-play={t(locale, 'logo.play')}>
+  <div class="logo-box">
+    <noscript><img src={src} alt={name} width={LOGO.width} height={LOGO.height} /></noscript>
+  </div>
+  <button type="button" class="logo-toggle" data-ready="false" disabled>{t(locale, 'logo.pause')}</button>
+</div>
+
+<script>
+  type LogoDemo = { play(): void; pause(): void; state(): { playing: boolean } };
+
+  for (const host of document.querySelectorAll<HTMLElement>('.hero-logo')) {
+    const box = host.querySelector<HTMLElement>('.logo-box');
+    const button = host.querySelector<HTMLButtonElement>('.logo-toggle');
+    const { src = '', name = '', pause = '', play = '' } = host.dataset;
+    if (!box || !button || !src) continue;
+    const object = document.createElement('object');
+    object.type = 'image/svg+xml';
+    object.data = src;
+    object.width = '420';
+    object.height = '160';
+    object.tabIndex = -1;
+    object.setAttribute('role', 'img');
+    object.setAttribute('aria-label', name);
+    // The SVG document shares the page origin; its script defines window.logoDemo once it has run.
+    const demo = () => (object.contentDocument?.defaultView as (Window & { logoDemo?: LogoDemo }) | null)?.logoDemo;
+    const paint = () => {
+      const logo = demo();
+      button.disabled = !logo;
+      button.dataset.ready = String(!!logo);
+      if (logo) button.textContent = logo.state().playing ? pause : play;
+    };
+    button.addEventListener('click', () => {
+      const logo = demo();
+      if (!logo) return;
+      if (logo.state().playing) logo.pause();
+      else logo.play();
+      paint();
+    });
+    object.addEventListener('load', paint);
+    // The logo follows the motion setting by itself; the label follows it after that change.
+    matchMedia('(prefers-reduced-motion: reduce)').addEventListener('change', () => requestAnimationFrame(paint));
+    box.append(object);
+  }
+</script>
+
+<style>
+  .hero-logo {
+    display: grid;
+    justify-items: center;
+    gap: var(--sp-3);
+    padding: var(--sp-4);
+    border-radius: var(--r-lg);
+    background: var(--c-logo-ground);
+  }
+
+  .logo-box {
+    inline-size: 100%;
+    max-inline-size: 30rem;
+    aspect-ratio: 420 / 160;
+  }
+
+  .logo-box :global(object),
+  .logo-box :global(img) {
+    display: block;
+    inline-size: 100%;
+    block-size: auto;
+    aspect-ratio: 420 / 160;
+  }
+
+  .logo-toggle {
+    display: inline-flex;
+    align-items: center;
+    min-block-size: var(--hit);
+    padding: var(--sp-2) var(--sp-4);
+    border: 0;
+    border-radius: var(--r-md);
+    background: var(--c-surface-3);
+    color: var(--c-ink);
+    font-weight: var(--fw-strong);
+    cursor: pointer;
+    transition: background-color var(--dur-fast) var(--ease);
+    --focus-color: var(--c-accent);
+  }
+
+  /* Space stays reserved while the logo loads, so the page does not jump when the button appears. */
+  .logo-toggle[data-ready='false'] {
+    visibility: hidden;
+  }
+
+  :global(:root:not(.js)) .logo-toggle {
+    display: none;
+  }
+
+  @media (hover: hover) {
+    .logo-toggle:hover:not(:disabled) {
+      background: var(--c-surface-2);
+    }
+  }
+</style>

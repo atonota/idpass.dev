@@ -1,0 +1,44 @@
+---
+// Sign-in and gateway addresses per environment, built from configuration.
+import { t } from '../../i18n/index.mjs';
+import { ENVIRONMENTS, identityHost } from '../../site.config.mjs';
+import type { Locale } from '../../lib/content';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const rows = [
+  { name: t(locale, 'environments.production'), env: undefined },
+  ...ENVIRONMENTS.map((e) => ({ name: e, env: e })),
+];
+---
+
+<div class="embed table-wrap" tabindex="0" data-scroll-box role="region" aria-labelledby="env-caption">
+  <table>
+    <caption id="env-caption">{t(locale, 'environments.caption')}</caption>
+    <thead>
+      <tr>
+        <th scope="col">{t(locale, 'environments.environment')}</th>
+        <th scope="col">{t(locale, 'environments.login')}</th>
+        <th scope="col">{t(locale, 'environments.api')}</th>
+      </tr>
+    </thead>
+    <tbody>
+      {
+        rows.map((r) => (
+          <tr>
+            <th scope="row">{r.name}</th>
+            <td>
+              <code>{identityHost('login', r.env)}</code>
+            </td>
+            <td>
+              <code>{identityHost('api', r.env)}</code>
+            </td>
+          </tr>
+        ))
+      }
+    </tbody>
+  </table>
+</div>

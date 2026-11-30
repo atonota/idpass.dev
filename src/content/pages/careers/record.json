@@ -1,0 +1,9 @@
+{
+  "id": "careers",
+  "type": "page",
+  "owner": "people",
+  "order": 1,
+  "parent": "company",
+  "demo": true,
+  "demo_note": "Benefits, salary figures and the hiring steps are demo content. The way of working (tests first, open code, three languages) is real."
+}

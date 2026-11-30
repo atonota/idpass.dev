@@ -1,0 +1,48 @@
+---
+// Requirements G-157 to G-167, each linked to its row on the guideline site.
+import { t } from '../../i18n/index.mjs';
+import { requirementUrl } from '../../site.config.mjs';
+import type { Locale, SiteRecord } from '../../lib/content';
+import Status from '../Status.astro';
+
+interface Props {
+  record: SiteRecord;
+  locale: Locale;
+}
+
+const { record, locale } = Astro.props;
+const items: any[] = (record as any).requirements ?? [];
+---
+
+<section class="embed" aria-labelledby="requirements-title">
+  <h2 id="requirements-title">{t(locale, 'report.requirementsTitle')}</h2>
+  <p class="muted">{t(locale, 'report.requirementsText')}</p>
+  <ul class="rows" role="list">
+    {
+      items.map((r) => (
+        <li data-req={r.id}>
+          <div class="meta">
+            <a class="hit-link" href={requirementUrl(r.id)} hreflang="tr">
+              {r.id}
+            </a>
+            <Status status={r.status} locale={locale} />
+          </div>
+          <span>{r.topic[locale]}</span>
+        </li>
+      ))
+    }
+  </ul>
+</section>
+
+<style>
+  section > * + * {
+    margin-block-start: var(--sp-3);
+  }
+
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--sp-2) var(--sp-3);
+  }
+</style>

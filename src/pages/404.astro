@@ -1,0 +1,46 @@
+---
+// One error page for every address GitHub Pages cannot find. It speaks all three languages; a small
+// script puts the visitor's language first by the address prefix. Not indexed.
+import Base from '../layouts/Base.astro';
+import { DEFAULT_LOCALE, LOCALES } from '../i18n/locales.mjs';
+import { t } from '../i18n/index.mjs';
+import { loadSite, type Locale } from '../lib/content';
+import { hrefOf } from '../lib/routes.mjs';
+
+const site = await loadSite();
+const blocks = LOCALES.map((l) => ({ code: l.code as Locale, prefix: l.prefix, home: site.index.get('page:home', l.code) })).filter((b) => b.home);
+---
+
+<Base locale={DEFAULT_LOCALE as Locale} title={t(DEFAULT_LOCALE, 'notFound.title')} description={t(DEFAULT_LOCALE, 'notFound.text')} routeKey={null} indexable={false}>
+  <section class="page-head on-ground">
+    <div class="wrap">
+      <h1>{t(DEFAULT_LOCALE, 'notFound.title')}</h1>
+    </div>
+  </section>
+  <div class="section">
+    <div class="wrap grid not-found">
+      {
+        blocks.map((b) => (
+          <section class="card" lang={b.code} data-prefix={b.prefix}>
+            <h2>{t(b.code, 'notFound.title')}</h2>
+            <p>{t(b.code, 'notFound.text')}</p>
+            <p>
+              <a class="btn btn-primary" href={hrefOf(b.home.path)}>
+                {t(b.code, 'notFound.home')}
+              </a>
+            </p>
+          </section>
+        ))
+      }
+    </div>
+  </div>
+  <script is:inline>
+    (() => {
+      const grid = document.querySelector('.not-found');
+      if (!grid) return;
+      for (const block of grid.querySelectorAll('[data-prefix]')) {
+        if (location.pathname.includes(`/${block.dataset.prefix}/`) || location.pathname.endsWith(`/${block.dataset.prefix}`)) grid.prepend(block);
+      }
+    })();
+  </script>
+</Base>

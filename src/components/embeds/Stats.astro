@@ -1,0 +1,31 @@
+---
+// Key figures. Numbers are formatted with Intl in the page locale.
+import type { Locale, SiteRecord } from '../../lib/content';
+
+interface Props {
+  record: SiteRecord;
+  locale: Locale;
+}
+
+const { record, locale } = Astro.props;
+const stats: any[] = (record as any).stats ?? [];
+const format = (s: any) => {
+  if (s.format === 'percent') return new Intl.NumberFormat(locale, { style: 'percent', maximumFractionDigits: 1 }).format(s.value);
+  if (s.format === 'decimal') return new Intl.NumberFormat(locale, { maximumFractionDigits: 2 }).format(s.value);
+  return new Intl.NumberFormat(locale).format(s.value);
+};
+---
+
+<ul class="embed stats" role="list">
+  {
+    stats.map((s) => (
+      <li>
+        <span class="stat-value">
+          {format(s)}
+          {s.suffix?.[locale] ? ` ${s.suffix[locale].trim()}` : ''}
+        </span>
+        <span>{s.label[locale]}</span>
+      </li>
+    ))
+  }
+</ul>

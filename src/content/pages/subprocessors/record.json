@@ -1,0 +1,10 @@
+{
+  "id": "subprocessors",
+  "type": "page",
+  "owner": "legal",
+  "order": 2,
+  "parent": "trust",
+  "legal_draft": false,
+  "demo": true,
+  "demo_note": "Real: Hetzner hosts the platform, the verification provider is not chosen yet, the website is served by the configured host. Demo: the e-mail, support desk and backup companies (fictional), the 30-day notice period."
+}

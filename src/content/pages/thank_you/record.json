@@ -1,0 +1,8 @@
+{
+  "id": "thank_you",
+  "type": "page",
+  "owner": "marketing",
+  "order": 16,
+  "demo": true,
+  "demo_note": "The reply promise (two working days, reply by e-mail) is demo content. In this version the forms send nothing and only lead to this page."
+}

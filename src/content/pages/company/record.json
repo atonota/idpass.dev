@@ -1,0 +1,54 @@
+{
+  "id": "company",
+  "type": "page",
+  "owner": "marketing",
+  "order": 7,
+  "demo": true,
+  "demo_note": "Real: the way of working, the relation to corecore, the website languages and the milestones of 23, 24 and 30 Nov 2026. Demo: team, offices, the other figures and the earlier milestones.",
+  "team": [
+    { "name": "Dr. Katharina Brandt", "demo": true,
+      "role": { "de-DE": "Geschäftsführerin", "en-GB": "Managing Director", "tr-TR": "Genel müdür" } },
+    { "name": "Emre Yıldız", "demo": true,
+      "role": { "de-DE": "Technischer Leiter", "en-GB": "Chief Technology Officer", "tr-TR": "Teknoloji yöneticisi" } },
+    { "name": "Sophie Wagner", "demo": true,
+      "role": { "de-DE": "Leiterin Identität und Sicherheit", "en-GB": "Head of Identity and Security", "tr-TR": "Kimlik ve güvenlik yöneticisi" } },
+    { "name": "Daniel Okafor", "demo": true,
+      "role": { "de-DE": "Leiter Produkt", "en-GB": "Head of Product", "tr-TR": "Ürün yöneticisi" } },
+    { "name": "Elif Aksoy", "demo": true,
+      "role": { "de-DE": "Leiterin Kundenerfolg", "en-GB": "Head of Customer Success", "tr-TR": "Müşteri başarısı yöneticisi" } },
+    { "name": "Jonas Richter", "demo": true,
+      "role": { "de-DE": "Geschäftsführer Finanzen und Recht", "en-GB": "Managing Director, Finance and Legal", "tr-TR": "Finans ve hukuk müdürü" } }
+  ],
+  "offices": [
+    { "address": "Musterstraße 1, 12345 Musterstadt", "demo": true,
+      "label": { "de-DE": "Hauptsitz Deutschland", "en-GB": "Head office, Germany", "tr-TR": "Almanya merkez ofisi" } },
+    { "address": "1 Example Street, Exampletown EX1 2AB", "demo": true,
+      "label": { "de-DE": "Büro Vereinigtes Königreich", "en-GB": "Office, United Kingdom", "tr-TR": "Birleşik Krallık ofisi" } },
+    { "address": "Örnek Sokak No. 5, 34000 Örnekkent", "demo": true,
+      "label": { "de-DE": "Büro Türkei", "en-GB": "Office, Türkiye", "tr-TR": "Türkiye ofisi" } }
+  ],
+  "stats": [
+    { "value": 24, "format": "number", "demo": true,
+      "label": { "de-DE": "Mitarbeitende", "en-GB": "Employees", "tr-TR": "Çalışan" } },
+    { "value": 9, "format": "number", "demo": true,
+      "label": { "de-DE": "Herkunftsländer im Team", "en-GB": "Home countries in the team", "tr-TR": "Ekibimizin geldiği ülke" } },
+    { "value": 3, "format": "number", "demo": true,
+      "label": { "de-DE": "Standorte", "en-GB": "Offices", "tr-TR": "Ofis" } },
+    { "value": 3, "format": "number",
+      "label": { "de-DE": "Sprachen dieser Website", "en-GB": "Languages of this website", "tr-TR": "Bu sitenin dili" } }
+  ],
+  "timeline": [
+    { "date": "2024-04-15", "demo": true,
+      "text": { "de-DE": "Gründung des Unternehmens in Musterstadt.", "en-GB": "The company is founded in Musterstadt.", "tr-TR": "Şirket Musterstadt şehrinde kuruldu." } },
+    { "date": "2026-07-14", "demo": true,
+      "text": { "de-DE": "Abschluss einer Finanzierungsrunde über 4,8 Mio. EUR.", "en-GB": "A funding round of EUR 4.8 million closes.", "tr-TR": "4,8 milyon avroluk yatırım turu tamamlandı." } },
+    { "date": "2026-09-08", "demo": true,
+      "text": { "de-DE": "Eröffnung des Büros in Örnekkent.", "en-GB": "The office in Örnekkent opens.", "tr-TR": "Örnekkent ofisi açıldı." } },
+    { "date": "2026-11-23",
+      "text": { "de-DE": "Die Produktentscheidungen sind getroffen. Die Entwicklung von {{PRODUCT_NAME}} beginnt.", "en-GB": "The product decisions are taken. Development of {{PRODUCT_NAME}} begins.", "tr-TR": "Ürün kararları alındı. {{PRODUCT_NAME}} ürününün geliştirmesi başladı." } },
+    { "date": "2026-11-24",
+      "text": { "de-DE": "Der erste Statusbericht erscheint. Die Produktgrenze mit zwei getrennten Lizenzen ist fertig.", "en-GB": "The first status record is published. The product boundary with two separate licences is finished.", "tr-TR": "İlk durum kaydı yazıldı. Ürün sınırı ve iki ayrı lisans tamamlandı." } },
+    { "date": "2026-11-30",
+      "text": { "de-DE": "Die Marke steht fest: der Produktname, die Domain {{IDENTITY_DOMAIN}}, das bewegte Logo und eine Website auf Deutsch, Englisch und Türkisch.", "en-GB": "The brand is set: the product name, the domain {{IDENTITY_DOMAIN}}, the moving logo and a website in German, English and Turkish.", "tr-TR": "Marka kararları alındı. Ürünün adı, {{IDENTITY_DOMAIN}} alan adı ve hareketli logo belirlendi. Site Almanca, İngilizce ve Türkçe olacak." } }
+  ]
+}

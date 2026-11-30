@@ -1,0 +1,9 @@
+{
+  "id": "identity-engineer",
+  "type": "job",
+  "owner": "people",
+  "order": 2,
+  "date": "2026-11-26",
+  "demo": true,
+  "demo_note": "The job advert, location, salary and benefits are demo content. Real: Keycloak handles sign-in and sessions, its code stays unchanged, the sign-in platforms and the second step."
+}

@@ -1,0 +1,25 @@
+{
+  "id": "atlas-olcum",
+  "type": "customer_story",
+  "owner": "marketing",
+  "order": 3,
+  "demo": true,
+  "demo_note": "Fictional customer story. The company, the people, the pilot, the dates and every figure are invented. The product rules and statuses it mentions are real.",
+  "date": "2026-11-19",
+  "product_ids": ["idp-pass", "strong-auth", "verify"],
+  "service_ids": ["security-review", "managed-operations"],
+  "solution_ids": ["financial-services"],
+  "stats": [
+    { "value": 4, "format": "number", "demo": true,
+      "label": { "de-DE": "sensible Aktionen verlangen vor der Freigabe einen frischen zweiten Schritt", "en-GB": "sensitive actions require a fresh second step before approval", "tr-TR": "hassas işlem onaydan önce yeni bir ikinci adım ister" } },
+    { "value": 1, "format": "percent", "demo": true,
+      "label": { "de-DE": "der Auszahlungsfreigaben im Pilot mit frischem zweitem Schritt", "en-GB": "of payout approvals in the pilot with a fresh second step", "tr-TR": "deneme projesinde yeni ikinci adımla yapılan ödeme onaylarının payı" } },
+    { "value": 2.5, "format": "decimal", "demo": true,
+      "label": { "de-DE": "Tage für die Prüfnachweise statt bisher neun", "en-GB": "days to prepare audit evidence instead of nine", "tr-TR": "günde hazırlanan denetim kanıtları (önceden dokuz gün)" } }
+  ],
+  "testimonials": [
+    { "demo": true, "name": "Elif Yıldırım", "company": "Atlas Ölçüm A.Ş.",
+      "role": { "de-DE": "Direktorin Informationssicherheit", "en-GB": "Director of Information Security", "tr-TR": "Bilgi güvenliği direktörü" },
+      "quote": { "de-DE": "Eine Auszahlung hängt nicht mehr an einer Anmeldung von heute Morgen. Vor jeder Freigabe fragt das System erneut nach dem Schlüssel. Unsere Prüfnachweise stellen wir jetzt in zweieinhalb Tagen zusammen.", "en-GB": "A payout no longer rests on a sign-in from this morning. Before every approval the system asks for the key again. We now put together our audit evidence in two and a half days.", "tr-TR": "Bir ödeme artık sabah yapılan bir girişe dayanmıyor. Sistem her onaydan önce anahtarı yeniden istiyor. Denetim kanıtlarımızı artık iki buçuk günde hazırlıyoruz." } }
+  ]
+}

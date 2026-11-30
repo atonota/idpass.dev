@@ -1,0 +1,21 @@
+---
+// Customer names as plain text wordmarks: no logo images.
+import { t } from '../../i18n/index.mjs';
+import { PRODUCT_NAME } from '../../site.config.mjs';
+import type { Locale, SiteRecord } from '../../lib/content';
+
+interface Props {
+  record: SiteRecord;
+  locale: Locale;
+}
+
+const { record, locale } = Astro.props;
+const logos: any[] = (record as any).logos ?? [];
+---
+
+<div class="embed">
+  <p class="small muted" id={`logos-${record.id}`}>{t(locale, 'logos.label', { product: PRODUCT_NAME })}</p>
+  <ul class="logos" role="list" aria-labelledby={`logos-${record.id}`}>
+    {logos.map((l) => <li>{l.name}</li>)}
+  </ul>
+</div>

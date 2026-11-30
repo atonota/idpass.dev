@@ -1,0 +1,9 @@
+{
+  "id": "senior-backend-engineer",
+  "type": "job",
+  "owner": "people",
+  "order": 1,
+  "date": "2026-11-25",
+  "demo": true,
+  "demo_note": "The job advert, location, salary and benefits are demo content. Real: the Frappe part decides about actions and is built with the corecore SDK."
+}

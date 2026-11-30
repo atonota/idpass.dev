@@ -1,0 +1,186 @@
+---
+// Every registry page except the home page: head, body, and what the page id adds (record listings,
+// contact intents and form, support and speak-up forms, the human sitemap).
+import Body from '../components/Body.astro';
+import Card from '../components/Card.astro';
+import Form from '../components/Form.astro';
+import PageHead from '../components/PageHead.astro';
+import { collator, plural, t } from '../i18n/index.mjs';
+import { CONTACT_CHANNELS, EXTERNAL_LINKS, PRODUCT_NAME, REPOS } from '../site.config.mjs';
+import { keyOf, type Locale, type Route, type Site, type SiteRecord } from '../lib/content';
+import { crumbsFor } from '../lib/crumbs';
+import { hrefOf } from '../lib/routes.mjs';
+
+interface Props {
+  site: Site;
+  record: SiteRecord;
+  route: Route;
+}
+
+const { site, record, route } = Astro.props;
+const locale = route.locale as Locale;
+const tr = record.t[locale];
+
+/** Listing pages and the records they list. */
+const LISTS: Record<string, { type: string; filter?: (r: SiteRecord) => boolean; count?: string; groupBy?: string }> = {
+  products: { type: 'product', count: 'count.products' },
+  services: { type: 'service' },
+  solutions: { type: 'solution', count: 'count.solutions', groupBy: 'kind' },
+  customers: { type: 'customer_story' },
+  resources: { type: 'resource', filter: (r) => r.kind !== 'news', count: 'count.resources', groupBy: 'kind' },
+  news: { type: 'resource', filter: (r) => r.kind === 'news' },
+  careers: { type: 'job' },
+};
+const list = LISTS[record.id];
+let items: SiteRecord[] = [];
+if (list) {
+  items = site.published(list.type, locale).filter(list.filter ?? (() => true));
+  if (record.id === 'news') items.sort((a, b) => String(b.date ?? '').localeCompare(String(a.date ?? '')));
+}
+const groups = list?.groupBy
+  ? [...new Set(items.map((r) => (r as any)[list.groupBy!]))].map((g) => ({ id: g, label: t(locale, `kind.${g}`), items: items.filter((r) => (r as any)[list.groupBy!] === g) }))
+  : [{ id: '', label: '', items }];
+
+/** Contact page: titles of records a context link may name. */
+const topics: Record<string, string> = {};
+if (record.id === 'contact') {
+  for (const r of site.records) if (['product', 'service', 'solution'].includes(r.type) && site.href(keyOf(r), locale)) topics[`${r.type}:${r.id}`] = r.t[locale].title;
+}
+
+/** Human sitemap: published pages of this locale under their parents. */
+let tree: any[] = [];
+if (record.id === 'site_map') {
+  const routes = site.routes.filter((r: Route) => r.locale === locale && r.key !== 'page:thank_you');
+  const label = (r: Route) => site.byKey.get(r.key)!.t[locale].nav ?? site.byKey.get(r.key)!.t[locale].title;
+  const sort = collator(locale);
+  const build = (parentKey: string | null): any[] =>
+    routes
+      .filter((r: Route) => r.parentKey === parentKey)
+      .map((r: Route) => ({ href: hrefOf(r.path), label: label(r), children: build(r.key) }))
+      .sort((a: any, b: any) => sort.compare(a.label, b.label));
+  const home = routes.find((r: Route) => r.key === 'page:home')!;
+  tree = [{ href: hrefOf(home.path), label: label(home), children: build('page:home') }];
+}
+const isLegal = !!(record as any).legal_draft;
+---
+
+<PageHead locale={locale} title={tr.title} lead={tr.summary} crumbs={crumbsFor(site, route)} draft={isLegal} />
+
+<div class="section">
+  <div class="wrap stack-page">
+    <Body record={record} locale={locale} site={site} />
+
+    {
+      list && (
+        <div class="listing">
+          {list.count && <p class="muted">{plural(locale, list.count, items.length)}</p>}
+          {items.length === 0 && <p>{t(locale, 'listing.empty')}</p>}
+          {groups.map((g) => (
+            <section aria-labelledby={g.id ? `group-${g.id}` : undefined}>
+              {g.label && <h2 id={`group-${g.id}`}>{g.label}</h2>}
+              <div class="grid">
+                {g.items.map((r) => (
+                  <Card record={r} href={site.mustHref(keyOf(r), locale)} locale={locale} level={g.label ? 3 : 2} />
+                ))}
+              </div>
+            </section>
+          ))}
+        </div>
+      )
+    }
+
+    {
+      record.id === 'resources' && (
+        <aside class="card docs-centre" aria-labelledby="docs-title">
+          <h2 id="docs-title">{t(locale, 'listing.docsTitle')}</h2>
+          <p>{t(locale, 'listing.docsText')}</p>
+          <p>
+            <a class="btn btn-secondary" href={EXTERNAL_LINKS.guideline} hreflang="tr">
+              {t(locale, 'listing.docsLink')}
+            </a>
+          </p>
+        </aside>
+      )
+    }
+
+    {
+      record.id === 'contact' && (
+        <>
+          <section aria-labelledby="intents-title">
+            <h2 id="intents-title">{t(locale, 'contact.intentTitle')}</h2>
+            <dl class="grid intents">
+              {['sales', 'demo', 'partnership', 'supplier', 'media', 'general'].map((i) => (
+                <div class="card">
+                  <dt>
+                    <strong>{t(locale, `contact.intent.${i}`)}</strong>
+                  </dt>
+                  <dd>{t(locale, `contact.intentText.${i}`, { product: PRODUCT_NAME })}</dd>
+                </div>
+              ))}
+            </dl>
+          </section>
+          <Form kind="contact" locale={locale} site={site} topics={topics} />
+          <section aria-labelledby="channels-title">
+            <h2 id="channels-title">{t(locale, 'contact.channelsTitle')}</h2>
+            <ul class="link-list" role="list">
+              <li>
+                <a href={CONTACT_CHANNELS.technical_issues_url}>{t(locale, 'contact.technicalLink', { repo: REPOS.product.name })}</a>
+              </li>
+              <li>
+                <a href={`${site.mustHref('page:trust', locale)}#report`}>{t(locale, 'contact.securityLink')}</a>
+              </li>
+            </ul>
+          </section>
+        </>
+      )
+    }
+
+    {record.id === 'support' && <Form kind="support" locale={locale} site={site} />}
+    {record.id === 'speak_up' && <Form kind="speak_up" locale={locale} site={site} />}
+
+    {
+      record.id === 'site_map' && (
+        <nav aria-labelledby="sitemap-title" class="sitemap">
+          <p id="sitemap-title" class="muted">
+            {t(locale, 'sitemap.intro')}
+          </p>
+          <ul class="link-list tree" role="list">
+            {tree.map(function node(n: any): any {
+              return (
+                <li>
+                  <a href={n.href}>{n.label}</a>
+                  {n.children.length > 0 && <ul class="link-list tree" role="list">{n.children.map(node)}</ul>}
+                </li>
+              );
+            })}
+          </ul>
+        </nav>
+      )
+    }
+  </div>
+</div>
+
+<style>
+  .stack-page {
+    display: grid;
+    gap: var(--sp-7);
+  }
+
+  .listing,
+  .listing section {
+    display: grid;
+    gap: var(--sp-4);
+  }
+
+  .intents dd {
+    margin: 0;
+  }
+
+  .intents {
+    margin-block-start: var(--sp-4);
+  }
+
+  .tree .tree {
+    padding-inline-start: var(--sp-5);
+  }
+</style>

@@ -1,0 +1,24 @@
+---
+// Milestones in date order, each with a formatted date.
+import { formatDate } from '../../i18n/index.mjs';
+import { fillText, type Locale, type SiteRecord } from '../../lib/content';
+
+interface Props {
+  record: SiteRecord;
+  locale: Locale;
+}
+
+const { record, locale } = Astro.props;
+const items: any[] = [...((record as any).timeline ?? [])].sort((a, b) => a.date.localeCompare(b.date));
+---
+
+<ol class="embed timeline">
+  {
+    items.map((m) => (
+      <li>
+        <time datetime={m.date}>{formatDate(locale, m.date)}</time>
+        <span>{fillText(m.text[locale])}</span>
+      </li>
+    ))
+  }
+</ol>

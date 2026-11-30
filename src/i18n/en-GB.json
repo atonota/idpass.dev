@@ -1,0 +1,261 @@
+{
+  "meta": {
+    "description": "{product} is a sign-in product built on Keycloak. This site describes the product, its solutions and its development status.",
+    "languageName": "English (UK)",
+    "published": "Published on {date}",
+    "eventDate": "Date: {date}",
+    "location": "Location: {value}",
+    "employment": "Type: {value}"
+  },
+  "skip": "Skip to content",
+  "header": {
+    "logoName": "{product}, Home",
+    "menu": "Menu",
+    "navLabel": "Main navigation",
+    "language": "Language",
+    "languageButton": "Language: {language}",
+    "notAvailable": "Not yet available"
+  },
+  "nav": {
+    "offerings": "Products & services",
+    "resources": "Resources",
+    "company": "Company",
+    "primaryAction": "Talk to our team"
+  },
+  "theme": {
+    "toLight": "Use the light theme",
+    "toDark": "Use the dark theme",
+    "toAuto": "Use the system theme"
+  },
+  "footer": {
+    "label": "Footer",
+    "explore": "Explore",
+    "resources": "Resources",
+    "company": "Company",
+    "trust": "Trust & responsibility",
+    "legal": "Legal notices",
+    "cookieSettings": "Cookie settings",
+    "notLive": "{product} is not live yet.",
+    "noCookies": "This site sets no cookies and does not measure visits.",
+    "checked": "The texts were checked against the project documents on {date}.",
+    "copyright": "© {year} {company}"
+  },
+  "status": {
+    "label": "Status",
+    "ready": "Ready",
+    "progress": "In development",
+    "planned": "Planned",
+    "readyMeaning": "Code and tests exist. The tests have only run locally so far.",
+    "progressMeaning": "The code is written and tested locally. Some of the work is still open.",
+    "plannedMeaning": "Not built yet. The product does not offer this today.",
+    "legend": "What the statuses mean",
+    "asOf": "Status as of {date}. The source is the status tables in the project documents."
+  },
+  "notice": {
+    "notLiveTitle": "Not live yet",
+    "notLive": "{product} is not live yet. You cannot use the product today. Every capability on this site shows its current status."
+  },
+  "logo": {
+    "name": "{product} logo",
+    "pause": "Pause the logo",
+    "play": "Play the logo"
+  },
+  "breadcrumb": {
+    "label": "Breadcrumb"
+  },
+  "req": "Requirement {id}",
+  "legal": {
+    "draft": "Draft, awaiting legal review"
+  },
+  "related": {
+    "products": "Products used",
+    "solutions": "Related solutions",
+    "resources": "Further resources",
+    "capabilities": "Capabilities and their status",
+    "back": "Back to “{page}”",
+    "more": "Read more: {title}",
+    "services": "Related services",
+    "stories": "Customer stories",
+    "jobs": "Open positions",
+    "cta": "Do you have questions about this? Our team will help."
+  },
+  "kind": {
+    "guide": "Guide",
+    "report": "Report",
+    "article": "Article",
+    "event": "Event",
+    "news": "News",
+    "use_case": "Use case",
+    "industry": "Industry"
+  },
+  "count": {
+    "products": {
+      "one": "{count} product",
+      "other": "{count} products"
+    },
+    "solutions": {
+      "one": "{count} solution",
+      "other": "{count} solutions"
+    },
+    "resources": {
+      "one": "{count} resource",
+      "other": "{count} resources"
+    }
+  },
+  "home": {
+    "ctaProduct": "See the product",
+    "ctaSolutions": "See the solutions",
+    "valueTitle": "What {product} will offer you",
+    "valueIntro": "The product will offer you seven things. None of them can be used today. Each card shows the current status.",
+    "audienceTitle": "Where would you like to continue?",
+    "businessTitle": "For organisations",
+    "businessText": "Read which problem {product} solves and how your organisation controls sign-in.",
+    "developersTitle": "For development teams",
+    "developersText": "Read how to connect an application over OIDC and what is already finished.",
+    "docsCentre": "Technical documentation (in Turkish)"
+  },
+  "listing": {
+    "docsTitle": "Technical documentation",
+    "docsText": "Requirements, decisions and the detailed development status are on the project's guideline site. That site is in Turkish.",
+    "docsLink": "Open the guideline site (in Turkish)",
+    "empty": "There are no published entries here yet."
+  },
+  "product": {
+    "overall": "Overall product status",
+    "talk": "Talk to us about {product}",
+    "groupSignIn": "Sign-in",
+    "groupAccount": "Account protection",
+    "groupPermission": "Permission and rules",
+    "groupVerification": "Identity verification",
+    "groupPlatform": "Screens, addresses and licences"
+  },
+  "report": {
+    "ready": "Finished",
+    "progress": "In progress",
+    "planned": "Not started",
+    "evidence": "Evidence: {file}",
+    "why": "Why not yet: {reason}",
+    "requirementsTitle": "Requirements G-157 to G-167",
+    "requirementsText": "Each requirement leads to its row on the guideline site. That site is in Turkish."
+  },
+  "trust": {
+    "reportingClosed": "Private reporting through GitHub is not yet switched on for this repository. Until then you cannot send a confidential report there. Please do not publish a vulnerability as an open issue.",
+    "reportLink": "Report a vulnerability in confidence",
+    "securityTxt": "Machine-readable details in security.txt",
+    "statusPage": "Service status page",
+    "reportIntro": "Report vulnerabilities in confidence through GitHub's private reporting in the {repo} repository."
+  },
+  "contact": {
+    "intentTitle": "What is your enquiry about?",
+    "contextIntent": "Your enquiry: {intent}",
+    "contextTopic": "It is about: {topic}",
+    "channelsTitle": "Channels that exist today",
+    "technical": "Ask technical questions as an issue in the {repo} repository.",
+    "technicalLink": "Open the issues of {repo}",
+    "security": "Please do not report vulnerabilities in public. Read the trust centre first.",
+    "securityLink": "Go to the trust centre",
+    "noChannel": "There is no channel for customer enquiries yet. There is no e-mail address, no telephone number and no form. When a channel is ready, it will appear on this page.",
+    "intent": {
+      "sales": "Sales",
+      "demo": "Demonstration",
+      "partnership": "Partnership",
+      "supplier": "Suppliers",
+      "media": "Media",
+      "general": "General question"
+    },
+    "intentText": {
+      "sales": "You would like to use {product} for your own applications later. The plan and price are not decided yet.",
+      "demo": "You would like to see the product. A demonstration is only possible once the product is live.",
+      "partnership": "You would like to work with us. There is no partner model yet.",
+      "supplier": "You would like to offer us something. There is no supplier process yet.",
+      "media": "You are writing about {product}. The project documents are public.",
+      "general": "You have another question. You can already ask technical questions as an issue."
+    },
+    "formTitle": "Send a message",
+    "formName": "Name",
+    "formEmail": "E-mail address",
+    "formMessage": "Message",
+    "formSend": "Send"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "text": "This address does not exist on this site. It may have moved.",
+    "home": "Go to the home page"
+  },
+  "redirect": {
+    "title": "Redirect to the home page",
+    "text": "This address leads to the German home page.",
+    "link": "Continue to the home page in German"
+  },
+  "sitemap": {
+    "intro": "This page lists every published page in English."
+  },
+  "body": {
+    "code": "Code example",
+    "table": "Table"
+  },
+  "pricing": {
+    "perMonth": "per month",
+    "free": "Free",
+    "onRequest": "On request",
+    "popular": "Popular",
+    "cta": "Ask about this plan",
+    "features": "Included"
+  },
+  "capabilities": {
+    "note": "Status: {note}"
+  },
+  "flow": {
+    "caption": "The path of a sign-in, step by step"
+  },
+  "environments": {
+    "caption": "Addresses per environment",
+    "environment": "Environment",
+    "login": "Sign-in screen",
+    "api": "Programme gateway",
+    "production": "Production"
+  },
+  "logos": {
+    "label": "Organisations trying {product}"
+  },
+  "team": {
+    "initials": "Initials of {name}"
+  },
+  "form": {
+    "required": "Required",
+    "optional": "optional",
+    "errorsTitle": "Please check your details.",
+    "errorRequired": "Please fill in “{field}”.",
+    "errorEmail": "Please enter a valid e-mail address.",
+    "errorChoice": "Please choose an option for “{field}”.",
+    "errorConsent": "Please confirm the privacy notice.",
+    "name": "Name",
+    "email": "E-mail address",
+    "company": "Company",
+    "phone": "Telephone",
+    "message": "Message",
+    "subject": "Subject",
+    "profile": "Link to your profile or CV",
+    "consent": "I have read the privacy notice.",
+    "consentLink": "Read the privacy notice",
+    "send": "Send",
+    "contactTitle": "Message to our team",
+    "supportTitle": "Ask for support",
+    "speakUpTitle": "Make a report",
+    "applyTitle": "Apply now",
+    "category": "Type of concern",
+    "categoryCorruption": "Bribery or fraud",
+    "categoryDiscrimination": "Discrimination or harassment",
+    "categoryPrivacy": "Privacy or data security",
+    "categoryOther": "Other misconduct",
+    "anonymous": "I want to stay anonymous.",
+    "contactOptional": "Contact for follow-up questions",
+    "description": "Description",
+    "size": "How many people will sign in?",
+    "preferredDate": "Preferred date",
+    "website": "Your company's website",
+    "offer": "What would you like to offer?",
+    "outlet": "Publication or newsroom",
+    "demoNote": "In this version the form sends nothing. After sending you only see the thank-you page."
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "financial-services",
+  "type": "solution",
+  "owner": "marketing",
+  "order": 2,
+  "kind": "industry",
+  "status": "progress",
+  "demo": true,
+  "demo_note": "The industry framing and the recommended approach are marketing copy. The capabilities and statuses are real (guideline status tables, 24 Nov 2026). Second step and action decision are in development, recovery and identity verification are planned.",
+  "product_ids": ["idp-pass", "strong-auth", "verify"],
+  "service_ids": ["security-review", "managed-operations"],
+  "capability_ids": ["second-step", "recovery", "id-verification", "action-decision"]
+}

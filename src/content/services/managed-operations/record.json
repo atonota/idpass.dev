@@ -1,0 +1,9 @@
+{
+  "id": "managed-operations",
+  "type": "service",
+  "owner": "marketing",
+  "order": 4,
+  "demo": true,
+  "demo_note": "The service package, its response times, duration and price are demo content. Hetzner as the platform host is a real product fact.",
+  "product_ids": ["idp-pass", "organisations", "strong-auth", "verify"]
+}

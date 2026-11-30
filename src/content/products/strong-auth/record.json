@@ -1,0 +1,24 @@
+{
+  "id": "strong-auth",
+  "type": "product",
+  "owner": "product",
+  "order": 3,
+  "status": "progress",
+  "demo": true,
+  "demo_note": "The module packaging and the pricing plans are demo content. The capabilities, their statuses and the security rules in the text are real product facts (guideline status tables, 24 Nov 2026).",
+  "capability_ids": ["second-step", "magic-link", "recovery", "same-answer"],
+  "pricing": [
+    { "id": "strong-standard", "price": 60, "demo": true,
+      "name": { "de-DE": "Standard", "en-GB": "Standard", "tr-TR": "Standart" },
+      "description": { "de-DE": "Für Anwendungen mit wenigen Administratoren.", "en-GB": "For applications with a few administrators.", "tr-TR": "Az sayıda yöneticisi olan uygulamalar için." },
+      "features": { "de-DE": ["Hardwareschlüssel für bis zu 10 Administratoren", "Erneute Prüfung vor sensiblen Aktionen", "Geräteübersicht für jede Person", "Abmeldung mit wählbarem Umfang"], "en-GB": ["Hardware keys for up to 10 administrators", "A fresh check before sensitive actions", "Device overview for every person", "Sign-out with a chosen scope"], "tr-TR": ["En çok 10 yönetici için donanım anahtarı", "Hassas işlemden önce yeniden doğrulama", "Her kişi için cihaz listesi", "Kapsamı seçilebilen çıkış"] } },
+    { "id": "strong-plus", "price": 180, "highlight": true, "demo": true,
+      "name": { "de-DE": "Plus", "en-GB": "Plus", "tr-TR": "Gelişmiş" },
+      "description": { "de-DE": "Für Teams mit hohen Anforderungen an die Sicherheit.", "en-GB": "For teams with high security requirements.", "tr-TR": "Güvenlik beklentisi yüksek ekipler için." },
+      "features": { "de-DE": ["Hardwareschlüssel für bis zu 100 Administratoren", "Eigene Liste sensibler Aktionen", "Wiederherstellung mit eigener Prüfung", "Abmeldung auf allen Geräten mit einem Klick"], "en-GB": ["Hardware keys for up to 100 administrators", "Your own list of sensitive actions", "Recovery with a separate review", "Sign-out on all devices in one click"], "tr-TR": ["En çok 100 yönetici için donanım anahtarı", "Size özel hassas işlem listesi", "Ayrı incelemeyle hesap kurtarma", "Tek tıkla bütün cihazlardan çıkış"] } },
+    { "id": "strong-enterprise", "price": null, "demo": true,
+      "name": { "de-DE": "Enterprise", "en-GB": "Enterprise", "tr-TR": "Kurumsal" },
+      "description": { "de-DE": "Für Unternehmen mit eigenen Vorgaben für Prüfungen.", "en-GB": "For companies with their own audit rules.", "tr-TR": "Denetim için kendi kuralları olan şirketler için." },
+      "features": { "de-DE": ["Unbegrenzte Administratoren", "Regeln zur Wiederherstellung nach Ihren Vorgaben", "Berichte für Ihre Prüfer", "Persönliche Ansprechperson"], "en-GB": ["Unlimited administrators", "Recovery rules set by you", "Reports for your auditors", "Named contact person"], "tr-TR": ["Sınırsız yönetici", "Kurallarınıza göre hesap kurtarma", "Denetçileriniz için raporlar", "Size özel bir sorumlu kişi"] } }
+  ]
+}

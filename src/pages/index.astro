@@ -1,0 +1,56 @@
+---
+// Site root. GitHub Pages cannot answer with a 301, so this page sends visitors to the German home
+// page (the owner's default locale) with a refresh, a canonical address and a visible link. It never
+// redirects by browser language or location.
+import { DEFAULT_LOCALE, LOCALES } from '../i18n/locales.mjs';
+import { t } from '../i18n/index.mjs';
+import { PRODUCT_NAME } from '../site.config.mjs';
+import { loadSite, type Locale } from '../lib/content';
+import { absoluteOf, hrefOf } from '../lib/routes.mjs';
+
+const site = await loadSite();
+const homes = LOCALES.map((l) => ({ ...l, route: site.index.get('page:home', l.code) })).filter((l) => l.route);
+const target = homes.find((l) => l.code === DEFAULT_LOCALE)!;
+const locale = DEFAULT_LOCALE as Locale;
+---
+
+<!doctype html>
+<html lang={locale}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <meta http-equiv="refresh" content={`0; url=${hrefOf(target.route.path)}`} />
+    <link rel="canonical" href={absoluteOf(target.route.path)} />
+    <title>{`${PRODUCT_NAME}: ${t(locale, 'redirect.title')}`}</title>
+    <style>
+      body {
+        margin: 0;
+        padding: 1.5rem;
+        font: 1rem/1.5 system-ui, sans-serif;
+      }
+      a {
+        display: inline-flex;
+        align-items: center;
+        min-height: 44px;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>{t(locale, 'redirect.title')}</h1>
+      <p>{t(locale, 'redirect.text')}</p>
+      <ul>
+        {
+          homes.map((l) => (
+            <li lang={l.code}>
+              <a href={hrefOf(l.route.path)} hreflang={l.code}>
+                {l.code === DEFAULT_LOCALE ? t(locale, 'redirect.link') : l.name}
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+    </main>
+  </body>
+</html>

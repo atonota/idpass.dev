@@ -1,0 +1,21 @@
+{
+  "id": "passkeys-webinar",
+  "type": "resource",
+  "owner": "marketing",
+  "order": 7,
+  "kind": "event",
+  "status": "progress",
+  "demo": true,
+  "demo_note": "The webinar, its date, time, seat count, agenda and speakers are demo content. The product statements (second step exists and is tested locally, recovery is not built, not live) are real.",
+  "date": "2027-01-21",
+  "product_ids": ["idp-pass"],
+  "solution_ids": ["passwordless-access"],
+  "team": [
+    { "name": "Katharina Brandt", "demo": true,
+      "role": { "de-DE": "Produktleiterin Identität", "en-GB": "Head of Identity Product", "tr-TR": "Kimlik ürünü yöneticisi" } },
+    { "name": "James Whitfield", "demo": true,
+      "role": { "de-DE": "Sicherheitsarchitekt", "en-GB": "Security Architect", "tr-TR": "Güvenlik mimarı" } },
+    { "name": "Elif Demirtaş", "demo": true,
+      "role": { "de-DE": "Entwicklerin für Anmeldeabläufe", "en-GB": "Sign-in Flow Engineer", "tr-TR": "Giriş akışı geliştiricisi" } }
+  ]
+}

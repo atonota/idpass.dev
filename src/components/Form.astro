@@ -1,0 +1,162 @@
+---
+// Contact, support, speak-up and application forms. While contact_channels.form_endpoint is empty the
+// form is in demo mode: it sends nothing, personal fields carry no name (so nothing lands in an
+// address), and a valid submission only opens the thank-you page. With an endpoint set, the same form
+// posts there. Validation errors are announced in a summary and next to each field.
+import { t } from '../i18n/index.mjs';
+import { CONTACT_CHANNELS } from '../site.config.mjs';
+import type { Locale, Site } from '../lib/content';
+
+type Kind = 'contact' | 'support' | 'speak_up' | 'apply';
+
+interface Props {
+  kind: Kind;
+  locale: Locale;
+  site: Site;
+  /** Hidden context values, for example { job_id: 'identity-engineer' }. */
+  context?: Record<string, string>;
+  /** Titles of records the contact context may name, by "type:id". */
+  topics?: Record<string, string>;
+}
+
+const { kind, locale, site, context = {}, topics = {} } = Astro.props;
+const endpoint = CONTACT_CHANNELS.form_endpoint;
+const demo = !endpoint;
+const thanks = site.mustHref('page:thank_you', locale);
+const privacy = site.mustHref('page:privacy', locale);
+const id = (name: string) => `${kind}-${name}`;
+/** Personal fields get a name only when the form really sends. */
+const nameAttr = (name: string) => (demo ? undefined : name);
+const TITLES: Record<Kind, string> = { contact: 'form.contactTitle', support: 'form.supportTitle', speak_up: 'form.speakUpTitle', apply: 'form.applyTitle' };
+const INTENTS = ['sales', 'demo', 'partnership', 'supplier', 'media', 'general'];
+const EXTRA: Record<string, { field: string; type: string }> = {
+  sales: { field: 'size', type: 'text' },
+  demo: { field: 'preferredDate', type: 'text' },
+  partnership: { field: 'website', type: 'url' },
+  supplier: { field: 'offer', type: 'text' },
+  media: { field: 'outlet', type: 'text' },
+};
+const CATEGORIES = ['Corruption', 'Discrimination', 'Privacy', 'Other'];
+
+type Field = { name: string; label: string; type: string; required: boolean; intent?: string };
+const text = (name: string, required: boolean, type = 'text', intent?: string): Field => ({ name, label: t(locale, `form.${name}`), type, required, intent });
+const fields: Field[] = [];
+if (kind !== 'speak_up') fields.push(text('name', true), text('email', true, 'email'));
+if (kind === 'contact') {
+  fields.push(text('company', false));
+  for (const [intent, extra] of Object.entries(EXTRA)) fields.push(text(extra.field, false, extra.type, intent));
+}
+if (kind === 'support') fields.push(text('subject', true));
+if (kind === 'apply') fields.push(text('phone', false, 'tel'), text('profile', false, 'url'));
+if (kind === 'speak_up') fields.push(text('contactOptional', false), { ...text('description', true, 'textarea') });
+else fields.push(text('message', true, 'textarea'));
+const autocomplete: Record<string, string> = { name: 'name', email: 'email', company: 'organization', phone: 'tel', website: 'url' };
+---
+
+<form
+  class="form"
+  data-form={kind}
+  data-demo={String(demo)}
+  action={demo ? thanks : endpoint}
+  method={demo ? 'get' : 'post'}
+  aria-labelledby={id('title')}
+  data-error-required={t(locale, 'form.errorRequired', { field: '{field}' })}
+  data-error-email={t(locale, 'form.errorEmail')}
+  data-error-choice={t(locale, 'form.errorChoice', { field: '{field}' })}
+  data-error-consent={t(locale, 'form.errorConsent')}
+  data-context-intent={t(locale, 'contact.contextIntent', { intent: '{intent}' })}
+  data-context-topic={t(locale, 'contact.contextTopic', { topic: '{topic}' })}
+  data-topics={JSON.stringify(topics)}
+  data-intents={JSON.stringify(Object.fromEntries(INTENTS.map((i) => [i, t(locale, `contact.intent.${i}`)])))}
+>
+  <h2 id={id('title')}>{t(locale, TITLES[kind])}</h2>
+  <div class="error-summary" role="alert" tabindex="-1" hidden>
+    <p><strong>{t(locale, 'form.errorsTitle')}</strong></p>
+    <ul></ul>
+  </div>
+  {kind === 'contact' && <p class="context-box" data-context hidden></p>}
+  {Object.entries(context).map(([name, value]) => <input type="hidden" name={name} value={value} />)}
+  {
+    kind === 'contact' && (
+      <>
+        <input type="hidden" name="product_id" value="" data-context-field="product" />
+        <input type="hidden" name="service_id" value="" data-context-field="service" />
+        <input type="hidden" name="solution_id" value="" data-context-field="solution" />
+        <fieldset data-required data-label={t(locale, 'contact.intentTitle')} aria-describedby={id('intent-error')}>
+          <legend>
+            {t(locale, 'contact.intentTitle')} <span class="field-hint">({t(locale, 'form.required')})</span>
+          </legend>
+          <div class="choices">
+            {INTENTS.map((intent) => (
+              <label class="choice">
+                <input type="radio" name="intent" value={intent} required />
+                <span class="choice-text">{t(locale, `contact.intent.${intent}`)}</span>
+              </label>
+            ))}
+          </div>
+          <p class="field-error" id={id('intent-error')}></p>
+        </fieldset>
+      </>
+    )
+  }
+  {
+    kind === 'speak_up' && (
+      <fieldset data-required data-label={t(locale, 'form.category')} aria-describedby={id('category-error')}>
+        <legend>
+          {t(locale, 'form.category')} <span class="field-hint">({t(locale, 'form.required')})</span>
+        </legend>
+        <div class="choices">
+          {CATEGORIES.map((c) => (
+            <label class="choice">
+              <input type="radio" name="category" value={c.toLowerCase()} required />
+              <span class="choice-text">{t(locale, `form.category${c}`)}</span>
+            </label>
+          ))}
+        </div>
+        <p class="field-error" id={id('category-error')}></p>
+      </fieldset>
+    )
+  }
+  {
+    kind === 'speak_up' && (
+      <label class="choice">
+        <input type="checkbox" id={id('anonymous')} name={nameAttr('anonymous')} />
+        <span class="choice-text">{t(locale, 'form.anonymous')}</span>
+      </label>
+    )
+  }
+  {
+    fields.map((f) => (
+      <div class="field" data-intent={f.intent}>
+        <label for={id(f.name)}>
+          {f.label} <span class="field-hint">({t(locale, f.required ? 'form.required' : 'form.optional')})</span>
+        </label>
+        {f.type === 'textarea' ? (
+          <textarea id={id(f.name)} name={nameAttr(f.name)} required={f.required} data-label={f.label} aria-describedby={id(`${f.name}-error`)} rows="5" />
+        ) : (
+          <input
+            id={id(f.name)}
+            type={f.type}
+            name={nameAttr(f.name)}
+            required={f.required}
+            data-label={f.label}
+            autocomplete={autocomplete[f.name]}
+            aria-describedby={id(`${f.name}-error`)}
+          />
+        )}
+        <p class="field-error" id={id(`${f.name}-error`)} />
+      </div>
+    ))
+  }
+  <div class="field">
+    <label class="choice">
+      <input type="checkbox" id={id('consent')} required data-consent aria-describedby={id('consent-error')} />
+      <span class="choice-text">{t(locale, 'form.consent')}</span>
+    </label>
+    <p class="small"><a href={privacy}>{t(locale, 'form.consentLink')}</a></p>
+    <p class="field-error" id={id('consent-error')}></p>
+  </div>
+  <div class="btn-row">
+    <button type="submit" class="btn btn-primary">{t(locale, 'form.send')}</button>
+  </div>
+</form>

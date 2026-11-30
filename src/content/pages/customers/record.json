@@ -1,0 +1,8 @@
+{
+  "id": "customers",
+  "type": "page",
+  "owner": "marketing",
+  "order": 5,
+  "demo": true,
+  "demo_note": "All customer stories, companies and figures are fictional demo content."
+}

@@ -1,0 +1,12 @@
+{
+  "id": "news-identity-days-talk",
+  "type": "resource",
+  "kind": "news",
+  "owner": "marketing",
+  "order": 2,
+  "status": "progress",
+  "product_ids": ["idp-pass"],
+  "date": "2026-10-21",
+  "demo": true,
+  "demo_note": "The conference, the talk and the audience figure are demo content. Real: the four principles match the product's requirements G-160, G-161 and G-167."
+}

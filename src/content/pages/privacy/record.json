@@ -1,0 +1,9 @@
+{
+  "id": "privacy",
+  "type": "page",
+  "owner": "legal",
+  "order": 11,
+  "legal_draft": true,
+  "demo": true,
+  "demo_note": "Only the controller (Musterfirma GmbH, address, datenschutz@example.com) is demo content. Everything else describes this static site truthfully: no cookies, no analytics, no third-party requests, self-hosted fonts, theme choice in local storage, hosting by the configured host, forms that send nothing until an endpoint is set."
+}

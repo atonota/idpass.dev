@@ -1,0 +1,28 @@
+---
+// People with initials and roles.
+import type { Locale, SiteRecord } from '../../lib/content';
+import Initials from './Initials.astro';
+
+interface Props {
+  record: SiteRecord;
+  locale: Locale;
+}
+
+const { record, locale } = Astro.props;
+const people: any[] = (record as any).team ?? [];
+---
+
+<ul class="embed team grid grid-sm" role="list">
+  {
+    people.map((p) => (
+      <li class="card person">
+        <Initials name={p.name} />
+        <span>
+          <strong>{p.name}</strong>
+          <br />
+          <span class="muted">{p.role[locale]}</span>
+        </span>
+      </li>
+    ))
+  }
+</ul>

@@ -1,0 +1,10 @@
+{
+  "id": "news-brand-decisions",
+  "type": "resource",
+  "kind": "news",
+  "owner": "marketing",
+  "order": 1,
+  "status": "progress",
+  "product_ids": ["idp-pass"],
+  "date": "2026-11-30"
+}

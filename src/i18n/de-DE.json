@@ -1,0 +1,261 @@
+{
+  "meta": {
+    "description": "{product} ist ein Anmeldeprodukt auf Basis von Keycloak. Diese Website beschreibt Produkt, Lösungen und Entwicklungsstand.",
+    "languageName": "Deutsch",
+    "published": "Veröffentlicht am {date}",
+    "eventDate": "Termin: {date}",
+    "location": "Ort: {value}",
+    "employment": "Art: {value}"
+  },
+  "skip": "Zum Inhalt springen",
+  "header": {
+    "logoName": "{product}, Startseite",
+    "menu": "Menü",
+    "navLabel": "Hauptnavigation",
+    "language": "Sprache",
+    "languageButton": "Sprache: {language}",
+    "notAvailable": "Noch nicht verfügbar"
+  },
+  "nav": {
+    "offerings": "Produkte & Dienstleistungen",
+    "resources": "Ressourcen",
+    "company": "Unternehmen",
+    "primaryAction": "Mit unserem Team sprechen"
+  },
+  "theme": {
+    "toLight": "Helles Design verwenden",
+    "toDark": "Dunkles Design verwenden",
+    "toAuto": "Design des Systems verwenden"
+  },
+  "footer": {
+    "label": "Fußzeile",
+    "explore": "Entdecken",
+    "resources": "Ressourcen",
+    "company": "Unternehmen",
+    "trust": "Vertrauen & Verantwortung",
+    "legal": "Rechtliche Hinweise",
+    "cookieSettings": "Cookie-Einstellungen",
+    "notLive": "{product} ist noch nicht in Betrieb.",
+    "noCookies": "Diese Website setzt keine Cookies und misst keine Besuche.",
+    "checked": "Die Texte wurden am {date} mit der Projektdokumentation abgeglichen.",
+    "copyright": "© {year} {company}"
+  },
+  "status": {
+    "label": "Stand",
+    "ready": "Fertig",
+    "progress": "In Entwicklung",
+    "planned": "Geplant",
+    "readyMeaning": "Code und Tests sind vorhanden. Die Tests liefen bisher nur lokal.",
+    "progressMeaning": "Der Code ist geschrieben und lokal getestet. Ein Teil der Arbeit ist noch offen.",
+    "plannedMeaning": "Noch nicht umgesetzt. Das Produkt bietet dies heute nicht an.",
+    "legend": "Was die Statusangaben bedeuten",
+    "asOf": "Stand der Angaben: {date}. Quelle sind die Statustabellen der Projektdokumentation."
+  },
+  "notice": {
+    "notLiveTitle": "Noch nicht in Betrieb",
+    "notLive": "{product} ist noch nicht in Betrieb. Sie können das Produkt heute noch nicht nutzen. Jede Funktion auf dieser Website zeigt ihren aktuellen Stand."
+  },
+  "logo": {
+    "name": "Logo von {product}",
+    "pause": "Logo anhalten",
+    "play": "Logo abspielen"
+  },
+  "breadcrumb": {
+    "label": "Pfadnavigation"
+  },
+  "req": "Anforderung {id}",
+  "legal": {
+    "draft": "Entwurf: rechtliche Prüfung ausstehend"
+  },
+  "related": {
+    "products": "Verwendete Produkte",
+    "solutions": "Passende Lösungen",
+    "resources": "Weiterführende Ressourcen",
+    "capabilities": "Funktionen und ihr Stand",
+    "back": "Zur Übersicht „{page}“",
+    "more": "Weiterlesen: {title}",
+    "services": "Passende Dienstleistungen",
+    "stories": "Kundengeschichten",
+    "jobs": "Offene Stellen",
+    "cta": "Haben Sie Fragen dazu? Unser Team hilft Ihnen weiter."
+  },
+  "kind": {
+    "guide": "Leitfaden",
+    "report": "Bericht",
+    "article": "Artikel",
+    "event": "Veranstaltung",
+    "news": "Neuigkeit",
+    "use_case": "Anwendungsfall",
+    "industry": "Branche"
+  },
+  "count": {
+    "products": {
+      "one": "{count} Produkt",
+      "other": "{count} Produkte"
+    },
+    "solutions": {
+      "one": "{count} Lösung",
+      "other": "{count} Lösungen"
+    },
+    "resources": {
+      "one": "{count} Ressource",
+      "other": "{count} Ressourcen"
+    }
+  },
+  "home": {
+    "ctaProduct": "Produkt ansehen",
+    "ctaSolutions": "Lösungen ansehen",
+    "valueTitle": "Was {product} Ihnen bieten wird",
+    "valueIntro": "Das Produkt wird Ihnen sieben Dinge bieten. Heute ist noch keines davon nutzbar. Jede Karte zeigt den aktuellen Stand.",
+    "audienceTitle": "Wo möchten Sie weiterlesen?",
+    "businessTitle": "Für Unternehmen",
+    "businessText": "Lesen Sie, welches Problem {product} löst und wie Ihr Unternehmen die Anmeldung steuert.",
+    "developersTitle": "Für Entwicklungsteams",
+    "developersText": "Lesen Sie, wie Sie eine Anwendung per OIDC anbinden und was heute schon fertig ist.",
+    "docsCentre": "Technische Dokumentation (auf Türkisch)"
+  },
+  "listing": {
+    "docsTitle": "Technische Dokumentation",
+    "docsText": "Anforderungen, Entscheidungen und der genaue Entwicklungsstand stehen auf der Leitfaden-Website des Projekts. Diese Website ist auf Türkisch.",
+    "docsLink": "Leitfaden-Website öffnen (auf Türkisch)",
+    "empty": "Hier gibt es noch keine veröffentlichten Einträge."
+  },
+  "product": {
+    "overall": "Gesamtstand des Produkts",
+    "talk": "Über {product} sprechen",
+    "groupSignIn": "Anmeldung",
+    "groupAccount": "Kontoschutz",
+    "groupPermission": "Berechtigung und Regeln",
+    "groupVerification": "Identitätsprüfung",
+    "groupPlatform": "Oberfläche, Adressen und Lizenzen"
+  },
+  "report": {
+    "ready": "Fertig",
+    "progress": "In Arbeit",
+    "planned": "Noch nicht begonnen",
+    "evidence": "Nachweis: {file}",
+    "why": "Warum noch nicht: {reason}",
+    "requirementsTitle": "Anforderungen G-157 bis G-167",
+    "requirementsText": "Jede Anforderung führt zu ihrer Zeile auf der Leitfaden-Website. Diese Website ist auf Türkisch."
+  },
+  "trust": {
+    "reportingClosed": "Die private Meldung über GitHub ist für dieses Repository noch nicht eingeschaltet. Bis dahin können Sie dort keine vertrauliche Meldung senden. Bitte veröffentlichen Sie eine Lücke nicht als offenes Issue.",
+    "reportLink": "Sicherheitslücke vertraulich melden",
+    "securityTxt": "Maschinenlesbare Angaben in security.txt",
+    "statusPage": "Statusseite des Dienstes",
+    "reportIntro": "Sicherheitslücken melden Sie vertraulich über die private Meldung von GitHub im Repository {repo}."
+  },
+  "contact": {
+    "intentTitle": "Worum geht es?",
+    "contextIntent": "Ihr Anliegen: {intent}",
+    "contextTopic": "Es geht um: {topic}",
+    "channelsTitle": "Kanäle, die es heute gibt",
+    "technical": "Technische Fragen stellen Sie als Issue im Repository {repo}.",
+    "technicalLink": "Issues von {repo} öffnen",
+    "security": "Sicherheitslücken melden Sie bitte nicht öffentlich. Lesen Sie zuerst das Trust Center.",
+    "securityLink": "Zum Trust Center",
+    "noChannel": "Für Kundenanfragen gibt es noch keinen Kanal. Es gibt noch keine E-Mail-Adresse, kein Telefon und kein Formular. Sobald ein Kanal bereitsteht, steht er auf dieser Seite.",
+    "intent": {
+      "sales": "Vertrieb",
+      "demo": "Vorführung",
+      "partnership": "Partnerschaft",
+      "supplier": "Lieferanten",
+      "media": "Presse",
+      "general": "Allgemeine Frage"
+    },
+    "intentText": {
+      "sales": "Sie möchten {product} später für Ihre eigenen Anwendungen nutzen. Plan und Preis stehen noch nicht fest.",
+      "demo": "Sie möchten das Produkt sehen. Eine Vorführung ist erst möglich, wenn das Produkt in Betrieb ist.",
+      "partnership": "Sie möchten mit uns zusammenarbeiten. Ein Partnermodell gibt es noch nicht.",
+      "supplier": "Sie möchten uns etwas anbieten. Ein Verfahren für Lieferanten gibt es noch nicht.",
+      "media": "Sie schreiben über {product}. Die Projektdokumentation ist öffentlich.",
+      "general": "Sie haben eine andere Frage. Technische Fragen können Sie heute schon als Issue stellen."
+    },
+    "formTitle": "Nachricht senden",
+    "formName": "Name",
+    "formEmail": "E-Mail-Adresse",
+    "formMessage": "Nachricht",
+    "formSend": "Senden"
+  },
+  "notFound": {
+    "title": "Seite nicht gefunden",
+    "text": "Diese Adresse gibt es auf dieser Website nicht. Vielleicht wurde sie verschoben.",
+    "home": "Zur Startseite"
+  },
+  "redirect": {
+    "title": "Weiterleitung zur Startseite",
+    "text": "Diese Adresse führt zur deutschen Startseite.",
+    "link": "Weiter zur Startseite auf Deutsch"
+  },
+  "sitemap": {
+    "intro": "Hier finden Sie alle veröffentlichten Seiten in deutscher Sprache."
+  },
+  "body": {
+    "code": "Codebeispiel",
+    "table": "Tabelle"
+  },
+  "pricing": {
+    "perMonth": "pro Monat",
+    "free": "Kostenlos",
+    "onRequest": "Auf Anfrage",
+    "popular": "Beliebt",
+    "cta": "Plan anfragen",
+    "features": "Enthalten"
+  },
+  "capabilities": {
+    "note": "Stand: {note}"
+  },
+  "flow": {
+    "caption": "Der Weg einer Anmeldung, Schritt für Schritt"
+  },
+  "environments": {
+    "caption": "Adressen je Umgebung",
+    "environment": "Umgebung",
+    "login": "Anmeldeseite",
+    "api": "Programm-Gateway",
+    "production": "Produktion"
+  },
+  "logos": {
+    "label": "Organisationen, die {product} erproben"
+  },
+  "team": {
+    "initials": "Initialen von {name}"
+  },
+  "form": {
+    "required": "Pflichtfeld",
+    "optional": "optional",
+    "errorsTitle": "Bitte prüfen Sie Ihre Angaben.",
+    "errorRequired": "Bitte füllen Sie das Feld „{field}“ aus.",
+    "errorEmail": "Bitte geben Sie eine gültige E-Mail-Adresse ein.",
+    "errorChoice": "Bitte wählen Sie eine Option für „{field}“.",
+    "errorConsent": "Bitte bestätigen Sie den Datenschutzhinweis.",
+    "name": "Name",
+    "email": "E-Mail-Adresse",
+    "company": "Unternehmen",
+    "phone": "Telefon",
+    "message": "Nachricht",
+    "subject": "Betreff",
+    "profile": "Link zu Ihrem Profil oder Lebenslauf",
+    "consent": "Ich habe den Datenschutzhinweis gelesen.",
+    "consentLink": "Datenschutzhinweis lesen",
+    "send": "Senden",
+    "contactTitle": "Nachricht an unser Team",
+    "supportTitle": "Supportanfrage stellen",
+    "speakUpTitle": "Hinweis abgeben",
+    "applyTitle": "Jetzt bewerben",
+    "category": "Art des Hinweises",
+    "categoryCorruption": "Korruption oder Betrug",
+    "categoryDiscrimination": "Diskriminierung oder Belästigung",
+    "categoryPrivacy": "Datenschutz oder Datensicherheit",
+    "categoryOther": "Anderer Verstoß",
+    "anonymous": "Ich möchte anonym bleiben.",
+    "contactOptional": "Kontakt für Rückfragen",
+    "description": "Beschreibung",
+    "size": "Wie viele Personen melden sich an?",
+    "preferredDate": "Wunschtermin",
+    "website": "Website Ihres Unternehmens",
+    "offer": "Was möchten Sie anbieten?",
+    "outlet": "Medium oder Redaktion",
+    "demoNote": "In dieser Version sendet das Formular nichts. Nach dem Absenden sehen Sie nur die Dankeseite."
+  }
+}

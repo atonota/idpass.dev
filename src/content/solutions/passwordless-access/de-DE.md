@@ -1,0 +1,29 @@
+---
+title: "Anmeldung ohne Passwort"
+summary: "Ihre Nutzer melden sich mit einem Link per E-Mail an, der nur einmal gilt. Das System verrät dabei nicht, ob ein Konto besteht."
+slug: "anmeldung-ohne-passwort"
+status: "published"
+demo: true
+---
+
+## Für wen und welches Problem
+
+Passwörter werden vergessen, wiederverwendet und gestohlen. Bei Anwendungen, die Menschen nur gelegentlich nutzen, ist das Passwort oft die größte Hürde. Jedes vergessene Passwort erzeugt eine Anfrage beim Support.
+
+Gleichzeitig darf eine Anmeldung ohne Passwort keine neue Lücke öffnen. Sie darf nicht verraten, welche E-Mail-Adressen ein Konto haben. Und sie darf keine Konten heimlich verknüpfen.
+
+## Unser empfohlener Ansatz
+
+1. **Link statt Passwort:** Die Person gibt ihre E-Mail-Adresse ein und erhält einen Anmeldelink. Der Link gilt nur einmal.
+2. **Gleiche Antwort für alle:** Das System antwortet immer: „Prüfen Sie Ihr E-Mail-Postfach.“ So erfährt niemand, ob zu einer Adresse ein Konto besteht.
+3. **Eigene Bestätigung:** Nach dem Öffnen des Links bestätigt die Person die Anmeldung noch einmal auf dem Bildschirm. Das bloße Öffnen des Links meldet also niemanden an.
+4. **Keine Verknüpfung über E-Mail:** Ein Link per E-Mail verknüpft nie zwei Konten.
+5. **Mehr Schutz bei Bedarf:** Mit [{{PRODUCT_NAME}} Strong Auth](product:strong-auth) fügen Sie einen Passkey als zweiten Schritt hinzu.
+
+## Welche Funktionen diese Lösung nutzt
+
+<div data-embed="capabilities"></div>
+
+## Ehrlicher Stand und nächster Schritt
+
+Der Link gilt schon heute nur einmal. Die gleiche Antwort für alle und die eigene Bestätigung sind noch nicht erprobt. Haben Ihre Nutzer heute Passwörter, plant die [Migration](service:migration) den Umstieg. Für eine neue Anwendung beginnen Sie mit dem [Integrations-Onboarding](service:onboarding).

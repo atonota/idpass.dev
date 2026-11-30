@@ -1,0 +1,68 @@
+---
+title: "{{PRODUCT_NAME}} Strong Auth"
+summary: "Zweiter Schritt, Passkeys und Hardwareschlüssel für Administratoren. Dazu eine Anmeldung ohne Passwort und eine sichere Wiederherstellung von Konten."
+slug: "strong-auth"
+status: "published"
+demo: true
+---
+
+## Mehr Schutz, wo er zählt
+
+Ein Passwort allein schützt ein Konto schlecht. {{PRODUCT_NAME}} Strong Auth ergänzt die Anmeldung um einen zweiten Schritt. Personen bestätigen die Anmeldung mit einem Passkey oder einem Code auf dem Telefon. Ein Passkey ist ein Schlüssel, der sicher auf Ihrem Gerät liegt und ein Passwort ersetzt.
+
+Administratoren nutzen einen Passkey oder einen Hardwareschlüssel. Vor einer sensiblen Aktion fragt das System erneut nach dem zweiten Schritt.
+
+<div data-embed="capabilities"></div>
+
+## Anmeldung ohne Passwort
+
+Wer kein Passwort möchte, erhält einen Anmeldelink per E-Mail. Der Link gilt nur einmal. Geplant ist außerdem eine gleiche Antwort für alle: „Prüfen Sie Ihr E-Mail-Postfach.“ So verrät das System nicht, ob ein Konto besteht. Mehr dazu in der Lösung [Anmeldung ohne Passwort](solution:passwordless-access).
+
+## Wiederherstellung und Geräte
+
+Die Kontowiederherstellung wird eine eigene Prüfung. Der Zugriff auf das E-Mail-Postfach allein stellt kein Konto wieder her. Auch ein Gesichtsabgleich allein reicht nicht.
+
+Ein gespeichertes Gerät ist kein Identitätsnachweis. Wenn Sie ein Gerät vergessen, enden alle Sitzungen dieses Geräts. Bei der Abmeldung wählen Sie den Umfang: diese Sitzung, eine andere Sitzung oder alle Geräte. Diese Abläufe sind noch geplant.
+
+## Preise
+
+Strong Auth ergänzt einen Plan von {{PRODUCT_NAME}}. Zweiter Schritt und Passkeys sind bereits im Plan Business enthalten. Das Modul fügt Hardwareschlüssel, Wiederherstellung und Geräteverwaltung hinzu. Alle Preise verstehen sich pro Monat in Euro zuzüglich Umsatzsteuer.
+
+<div data-embed="pricing"></div>
+
+## Häufige Fragen
+
+<details>
+<summary>Kann ich Strong Auth heute schon nutzen?</summary>
+
+Noch nicht. {{PRODUCT_NAME}} ist noch nicht in Betrieb. Den zweiten Schritt gibt es bereits im Anmeldeablauf. Wiederherstellung, Geräteverwaltung und Abmeldeumfang sind noch nicht gebaut.
+
+</details>
+
+<details>
+<summary>Welche zweiten Schritte gibt es?</summary>
+
+Einen Passkey oder einen Code auf dem Telefon. Administratoren nutzen einen Passkey oder einen Hardwareschlüssel.
+
+</details>
+
+<details>
+<summary>Was passiert, wenn ich mein Telefon verliere?</summary>
+
+Dann beginnt eine eigene Prüfung zur Wiederherstellung. Der Zugriff auf Ihr E-Mail-Postfach allein reicht dafür nicht. Diese Prüfung ist noch geplant.
+
+</details>
+
+<details>
+<summary>Ist der Anmeldelink per E-Mail sicher?</summary>
+
+Der Link gilt nur einmal. Geplant ist eine eigene Bestätigung auf dem Bildschirm, nachdem Sie den Link geöffnet haben. Ein Link verknüpft außerdem nie zwei Konten.
+
+</details>
+
+<details>
+<summary>Wie ist der Anmeldeablauf geschützt?</summary>
+
+Der Ablauf nutzt PKCE. PKCE schützt den Anmeldecode davor, unterwegs gestohlen zu werden. Das Sitzungscookie ist für Skripte gesperrt und wird nur über verschlüsselte Verbindungen gesendet. Die Rücksprungadresse muss genau einer erlaubten Adresse entsprechen.
+
+</details>

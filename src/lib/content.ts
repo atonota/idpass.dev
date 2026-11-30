@@ -1,0 +1,104 @@
+// Loads the content records once per build and gives pages one model: records with their three
+// translations, the published routes, and helpers that turn record references into addresses.
+import { getCollection, type CollectionEntry } from 'astro:content';
+import { LOCALES } from '../i18n/locales.mjs';
+import { formatDate, t } from '../i18n/index.mjs';
+import { EXTERNAL_LINKS, PLACEHOLDERS } from '../site.config.mjs';
+import { buildRoutes, hrefOf, routeIndex } from './routes.mjs';
+
+export type Locale = 'de-DE' | 'en-GB' | 'tr-TR';
+export type Translation = CollectionEntry<'texts'>['data'];
+export type SiteRecord = CollectionEntry<'records'>['data'] & {
+  [key: string]: any;
+  t: Record<Locale, Translation>;
+  entries: Record<Locale, CollectionEntry<'texts'>>;
+};
+export type Route = { key: string; recordId: string; type: string; locale: Locale; prefix: string; path: string; parentKey: string | null };
+
+export const keyOf = (r: { type: string; id: string }) => (r.type === 'page' ? `page:${r.id}` : `${r.type}:${r.id}`);
+
+const escapeHtml = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+
+/** Fills {{NAME}} placeholders in plain text (titles, summaries, structured lists). */
+export function fillText(text: string): string {
+  return text.replace(/\{\{([A-Z_]+)\}\}/g, (_all, name: string) => {
+    if (!(name in PLACEHOLDERS)) throw new Error(`Unknown placeholder {{${name}}}`);
+    return PLACEHOLDERS[name as keyof typeof PLACEHOLDERS];
+  });
+}
+
+let cached: Promise<ReturnType<typeof makeSite>> | undefined;
+
+async function makeSite() {
+  const recordEntries = await getCollection('records');
+  const texts = await getCollection('texts');
+  const textById = new Map(texts.map((entry) => [entry.id, entry]));
+  const records: SiteRecord[] = recordEntries.map((entry) => {
+    const folderId = entry.id.split('/')[1];
+    if (folderId !== entry.data.id) throw new Error(`Folder ${entry.id} holds a record with id ${entry.data.id}`);
+    const t = {} as Record<Locale, Translation>;
+    const entries = {} as Record<Locale, CollectionEntry<'texts'>>;
+    for (const { code } of LOCALES) {
+      const text = textById.get(`${entry.id}/${code}`);
+      if (!text) throw new Error(`Missing translation file ${entry.id}/${code}.md`);
+      t[code as Locale] = { ...text.data, title: fillText(text.data.title), summary: fillText(text.data.summary) };
+      entries[code as Locale] = text;
+    }
+    return { ...(entry.data as any), t, entries };
+  });
+  records.sort((a, b) => (a.order ?? 99) - (b.order ?? 99));
+  const routes = buildRoutes(records) as Route[];
+  const index = routeIndex(routes);
+  const byKey = new Map(records.map((r) => [keyOf(r), r]));
+
+  /** Site-relative address of a record in a locale, or null when it is not published there. */
+  const href = (key: string, locale: Locale) => {
+    const route = index.get(key, locale) as Route | null;
+    return route ? hrefOf(route.path) : null;
+  };
+  /** Like href, but a missing page stops the build: used for links the content asks for. */
+  const mustHref = (key: string, locale: Locale) => {
+    const found = href(key, locale);
+    if (!found) throw new Error(`Link to ${key} in ${locale}: the target is not published`);
+    return found;
+  };
+  const published = (type: string, locale: Locale) =>
+    records.filter((r) => r.type === type && r.t[locale].status === 'published' && index.get(keyOf(r), locale));
+
+  /** Turns the rendered Markdown body into the page's HTML: placeholders, dates, links, code boxes. */
+  const body = (record: SiteRecord, locale: Locale) => {
+    let html = record.entries[locale].rendered?.html ?? '';
+    html = html.replace(/\{\{date:(\d{4}-\d{2}-\d{2})\}\}/g, (_a, iso: string) => `<time datetime="${iso}">${escapeHtml(formatDate(locale, iso))}</time>`);
+    html = html.replace(/\{\{([A-Z_]+)\}\}/g, (_a, name: string) => escapeHtml(fillText(`{{${name}}}`)));
+    html = html.replace(/href="([a-z_]+):([^"]*)"/g, (all, scheme: string, rest: string) => {
+      if (['http', 'https'].includes(scheme)) return all;
+      // Demo contact links may only use the reserved example domains and fictional numbers.
+      if (scheme === 'mailto') {
+        if (!/@example\.(com|org|net)$/.test(rest)) throw new Error(`mailto:${rest} is not on an example domain`);
+        return all;
+      }
+      if (scheme === 'tel') return all;
+      const cut = rest.search(/[?#]/);
+      const target = cut === -1 ? rest : rest.slice(0, cut);
+      const tail = cut === -1 ? '' : rest.slice(cut);
+      if (scheme === 'ext') {
+        const url = EXTERNAL_LINKS[target as keyof typeof EXTERNAL_LINKS];
+        if (!url) throw new Error(`Unknown outside link ext:${target}`);
+        return `href="${url}${tail}"`;
+      }
+      return `href="${mustHref(`${scheme}:${target}`, locale)}${tail}"`;
+    });
+    // A code block that is wider than its box scrolls inside it and needs a keyboard stop.
+    html = html.replace(/<pre(\s|>)/g, `<pre tabindex="0" data-scroll-box role="region" aria-label="${escapeHtml(t(locale, 'body.code'))}"$1`);
+    return html;
+  };
+
+  return { records, routes, index, byKey, href, mustHref, published, body };
+}
+
+export function loadSite() {
+  cached ??= makeSite();
+  return cached;
+}
+
+export type Site = Awaited<ReturnType<typeof loadSite>>;

@@ -1,0 +1,144 @@
+/*
+ * idp pass design tokens (Flat 2.0). Same token names and scales as corecore's tokens.css,
+ * own colours derived from the idp pass logo: deep navy ground and six soft pastels.
+ * The logo is drawn for a dark surface; --c-logo-ground stays navy in both themes.
+ */
+:root {
+  color-scheme: light dark;
+
+  /* Colour: warm paper ground, deep ink, burnt-orange "core" accent, teal second accent. */
+  --c-bg: #f5f2ea;
+  --c-surface: #ffffff;
+  --c-surface-2: #ece8dc;
+  --c-surface-3: #e1dccd;
+  --c-ink: #141829;
+  --c-ink-2: #3f4560;
+  --c-line: #d3cdbb;
+  --c-accent: #3346a8;
+  --c-accent-hover: #2a3b91;
+  --c-accent-press: #22307a;
+  --c-on-accent: #ffffff;
+  --c-accent-soft: #e3e7fb;
+  --c-teal: #0b6e75;
+  --c-teal-soft: #d6eef0;
+  --c-sun: #f7e39a;
+  --c-focus: #3346a8;
+  --c-status-ready: #2f6b2a;
+  --c-status-progress: #7a5a00;
+  --c-status-planned: #3f4560;
+  --c-logo-ground: #141829;
+  --c-pastel-red: #f7a8a2;
+  --c-pastel-yellow: #f7e39a;
+  --c-pastel-green: #aee5a0;
+  --c-pastel-cyan: #9adde3;
+  --c-pastel-blue: #a9b8f5;
+  --c-pastel-magenta: #e3aeeb;
+
+  /* Type: Outfit for text, JetBrains Mono for code. */
+  --font-sans: "Outfit Variable", "Outfit", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  --fs-small: 0.875rem;
+  --fs-body: 1rem;
+  --fs-lead: 1.25rem;
+  --fs-h3: 1.375rem;
+  --fs-h2: clamp(1.625rem, 1.2rem + 1.6vw, 2.25rem);
+  --fs-h1: clamp(2.125rem, 1.4rem + 3.2vw, 3.5rem);
+  --lh-body: 1.5;
+  --lh-head: 1.15;
+  --fw-regular: 400;
+  --fw-medium: 500;
+  --fw-strong: 650;
+  --fw-heavy: 750;
+
+  /* Space */
+  --sp-1: 0.25rem;
+  --sp-2: 0.5rem;
+  --sp-3: 0.75rem;
+  --sp-4: 1rem;
+  --sp-5: 1.5rem;
+  --sp-6: 2rem;
+  --sp-7: 3rem;
+  --sp-8: 4rem;
+  --sp-9: 5rem;
+  --sp-10: 6rem;
+  --gutter: 1rem;
+  --page-max: 72rem;
+  --text-max: 42rem;
+
+  /* Shape and depth (Flat 2.0: flat fills, one soft shadow step) */
+  --r-sm: 6px;
+  --r-md: 10px;
+  --r-lg: 16px;
+  --r-pill: 999px;
+  --sh-1: 0 1px 2px rgb(21 23 28 / 0.06);
+  --sh-2: 0 6px 18px rgb(21 23 28 / 0.08);
+
+  /* Interaction */
+  --hit: 44px;
+  --focus-bar: 3px;
+
+  /* Motion: owner's contract, symmetric easeInOut cubic, positive durations both ways */
+  --ease: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-fast: 160ms;
+  --dur: 240ms;
+}
+
+@media (any-pointer: coarse) {
+  :root { --hit: 48px; }
+}
+
+@media (min-width: 48rem) {
+  :root { --gutter: 1.5rem; }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --c-bg: #0d1020;
+    --c-surface: #141829;
+    --c-surface-2: #1c2136;
+    --c-surface-3: #262c45;
+    --c-ink: #f2eee3;
+    --c-ink-2: #b8bccb;
+    --c-line: #343a55;
+    --c-accent: #a9b8f5;
+    --c-accent-hover: #bcc8f8;
+    --c-accent-press: #cfd7fa;
+    --c-on-accent: #0d1020;
+    --c-accent-soft: #262c4a;
+    --c-teal: #9adde3;
+    --c-teal-soft: #16323a;
+    --c-focus: #a9b8f5;
+    --c-status-ready: #aee5a0;
+    --c-status-progress: #f7e39a;
+    --c-status-planned: #b8bccb;
+    --sh-1: 0 1px 2px rgb(0 0 0 / 0.35);
+    --sh-2: 0 6px 18px rgb(0 0 0 / 0.35);
+  }
+}
+
+:root[data-theme="dark"] {
+  --c-bg: #0d1020;
+  --c-surface: #141829;
+  --c-surface-2: #1c2136;
+  --c-surface-3: #262c45;
+  --c-ink: #f2eee3;
+  --c-ink-2: #b8bccb;
+  --c-line: #343a55;
+  --c-accent: #a9b8f5;
+  --c-accent-hover: #bcc8f8;
+  --c-accent-press: #cfd7fa;
+  --c-on-accent: #0d1020;
+  --c-accent-soft: #262c4a;
+  --c-teal: #9adde3;
+  --c-teal-soft: #16323a;
+  --c-focus: #a9b8f5;
+  --c-status-ready: #aee5a0;
+  --c-status-progress: #f7e39a;
+  --c-status-planned: #b8bccb;
+  --sh-1: 0 1px 2px rgb(0 0 0 / 0.35);
+  --sh-2: 0 6px 18px rgb(0 0 0 / 0.35);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root { --dur-fast: 1ms; --dur: 1ms; }
+}

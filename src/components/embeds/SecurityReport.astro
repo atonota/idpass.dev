@@ -1,0 +1,29 @@
+---
+// How to report a vulnerability: GitHub private reporting on the product repository, security.txt,
+// and a plain note while private reporting is still switched off.
+import { t } from '../../i18n/index.mjs';
+import { REPOS, SECURITY_REPORT_URL, SECURITY_REPORTING_OPEN } from '../../site.config.mjs';
+import { hrefOf } from '../../lib/routes.mjs';
+import type { Locale } from '../../lib/content';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+---
+
+<div class="embed security-report stack">
+  <p>{t(locale, 'trust.reportIntro', { repo: REPOS.product.name })}</p>
+  {
+    !SECURITY_REPORTING_OPEN && (
+      <p class="notice" data-reporting-closed>
+        {t(locale, 'trust.reportingClosed')}
+      </p>
+    )
+  }
+  <div class="btn-row">
+    <a class="btn btn-primary" href={SECURITY_REPORT_URL}>{t(locale, 'trust.reportLink')}</a>
+    <a class="btn btn-secondary" href={hrefOf('.well-known/security.txt')}>{t(locale, 'trust.securityTxt')}</a>
+  </div>
+</div>

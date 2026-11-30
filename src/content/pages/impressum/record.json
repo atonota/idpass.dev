@@ -1,0 +1,9 @@
+{
+  "id": "impressum",
+  "type": "page",
+  "owner": "legal",
+  "order": 17,
+  "legal_draft": true,
+  "demo": true,
+  "demo_note": "All provider data is the German placeholder convention (Musterfirma GmbH, Max Mustermann, HRB 12345, DE123456789, info@example.com, +49 30 1234567). Only de-DE is published. Replace everything with the real company data before launch."
+}

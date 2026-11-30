@@ -1,0 +1,90 @@
+---
+// Real product capabilities with their honest status. A product with its own list shows it grouped;
+// other records show the capabilities they name in capability_ids.
+import { formatDate, t } from '../../i18n/index.mjs';
+import { STATUS_AS_OF } from '../../site.config.mjs';
+import { fillText, type Locale, type Site, type SiteRecord } from '../../lib/content';
+import { capabilityIndex } from '../../lib/nav';
+import Status from '../Status.astro';
+
+interface Props {
+  record: SiteRecord;
+  locale: Locale;
+  site: Site;
+  /** Show only the value propositions (home page). */
+  valueOnly?: boolean;
+  headingLevel?: 2 | 3;
+}
+
+const { record, locale, site, valueOnly = false, headingLevel = 2 } = Astro.props;
+const index = capabilityIndex(site);
+const own: any[] = (record as any).capabilities ?? [];
+let list: any[] = own.length ? own : ((record as any).capability_ids ?? []).map((id: string) => {
+  const found = index.get(id);
+  if (!found) throw new Error(`${record.id}: unknown capability ${id}`);
+  return found;
+});
+if (valueOnly) list = list.filter((c) => c.value_prop);
+const GROUPS = ['signIn', 'account', 'permission', 'verification', 'platform'];
+const grouped = own.length > 0 && !valueOnly;
+const groups = grouped
+  ? GROUPS.map((g) => ({ id: g, label: t(locale, `product.group${g[0].toUpperCase()}${g.slice(1)}`), items: list.filter((c) => c.group === g) })).filter((g) => g.items.length)
+  : [{ id: 'all', label: '', items: list }];
+const H = `h${headingLevel}`;
+const GroupH = `h${headingLevel + 1}`;
+const CardH = grouped ? `h${headingLevel + 2}` : `h${headingLevel + 1}`;
+const SHAPES = ['red', 'yellow', 'green', 'cyan', 'blue', 'magenta'];
+---
+
+<div class="embed capabilities">
+  {!valueOnly && <H>{t(locale, 'related.capabilities')}</H>}
+  {
+    groups.map((group) => (
+      <div class="cap-group">
+        {grouped && <GroupH>{group.label}</GroupH>}
+        <div class="grid">
+          {group.items.map((c: any, i: number) => (
+            <article class="card" data-capability={c.id} data-req={c.req ?? ''} data-value-prop={valueOnly ? '' : undefined}>
+              {valueOnly && <span class={`shape ${SHAPES[i % SHAPES.length]}`} aria-hidden="true" />}
+              <div class="meta">
+                <Status status={c.status} locale={locale} />
+                {c.req && <span class="req">{t(locale, 'req', { id: c.req })}</span>}
+              </div>
+              <CardH>{fillText(c.title[locale])}</CardH>
+              <p>{fillText(c.text[locale])}</p>
+              <p class="small muted">{t(locale, 'capabilities.note', { note: fillText(c.note[locale]) })}</p>
+            </article>
+          ))}
+        </div>
+      </div>
+    ))
+  }
+  <ul class="legend small" role="list" aria-label={t(locale, 'status.legend')}>
+    {
+      (['ready', 'progress', 'planned'] as const).map((s) => (
+        <li>
+          <Status status={s} locale={locale} />
+          <span>{t(locale, `status.${s}Meaning`)}</span>
+        </li>
+      ))
+    }
+    <li><span>{t(locale, 'status.asOf', { date: formatDate(locale, STATUS_AS_OF) })}</span></li>
+  </ul>
+</div>
+
+<style>
+  .capabilities {
+    display: grid;
+    gap: var(--sp-5);
+  }
+
+  .cap-group {
+    display: grid;
+    gap: var(--sp-4);
+  }
+
+  .legend {
+    list-style: none;
+    padding: 0;
+  }
+</style>

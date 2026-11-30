@@ -1,0 +1,261 @@
+{
+  "meta": {
+    "description": "{product} Keycloak üzerine kurulan bir giriş ürünüdür. Bu site ürünü, çözümleri ve geliştirme durumunu anlatır.",
+    "languageName": "Türkçe",
+    "published": "Yayın tarihi: {date}",
+    "eventDate": "Tarih: {date}",
+    "location": "Yer: {value}",
+    "employment": "Çalışma biçimi: {value}"
+  },
+  "skip": "İçeriğe geç",
+  "header": {
+    "logoName": "{product}, Ana sayfa",
+    "menu": "Menü",
+    "navLabel": "Ana menü",
+    "language": "Dil",
+    "languageButton": "Dil: {language}",
+    "notAvailable": "Henüz mevcut değil"
+  },
+  "nav": {
+    "offerings": "Ürün ve hizmetler",
+    "resources": "Kaynaklar",
+    "company": "Şirket",
+    "primaryAction": "Ekibimizle görüşün"
+  },
+  "theme": {
+    "toLight": "Açık temaya geç",
+    "toDark": "Koyu temaya geç",
+    "toAuto": "Sistem temasına geç"
+  },
+  "footer": {
+    "label": "Alt bilgi",
+    "explore": "Keşfet",
+    "resources": "Kaynaklar",
+    "company": "Şirket",
+    "trust": "Güven ve sorumluluk",
+    "legal": "Yasal metinler",
+    "cookieSettings": "Çerez tercihleri",
+    "notLive": "{product} henüz canlıda değildir.",
+    "noCookies": "Bu site çerez kullanmaz. Bu site ziyaretinizi ölçmez.",
+    "checked": "Metinler {date} günü proje belgeleriyle karşılaştırıldı.",
+    "copyright": "© {year} {company}"
+  },
+  "status": {
+    "label": "Durum",
+    "ready": "Hazır",
+    "progress": "Geliştiriliyor",
+    "planned": "Planlandı",
+    "readyMeaning": "Kodu ve testi var. Testler şimdilik yalnız yerel ortamda geçti.",
+    "progressMeaning": "Kodu yazıldı ve yerel testten geçti. Ama kalan bir iş var.",
+    "plannedMeaning": "Henüz yapılmadı. Ürün bunu bugün sunmaz.",
+    "legend": "Durumlar ne anlatır?",
+    "asOf": "Durumlar {date} günkü kayda dayanır. Kaynak, proje belgelerindeki durum tablolarıdır."
+  },
+  "notice": {
+    "notLiveTitle": "Henüz canlıda değil",
+    "notLive": "{product} henüz canlıda değildir. Ürünü bugün kullanamazsınız. Bu sitedeki her özellik bugünkü durumunu gösterir."
+  },
+  "logo": {
+    "name": "{product} logosu",
+    "pause": "Logoyu durdur",
+    "play": "Logoyu oynat"
+  },
+  "breadcrumb": {
+    "label": "Gezinti yolu"
+  },
+  "req": "Gereksinim {id}",
+  "legal": {
+    "draft": "Taslak: hukukçu onayı bekliyor"
+  },
+  "related": {
+    "products": "Kullanılan ürünler",
+    "solutions": "İlgili çözümler",
+    "resources": "İlgili kaynaklar",
+    "capabilities": "Özellikler ve durumları",
+    "back": "“{page}” sayfasına dönün",
+    "more": "Devamını okuyun: {title}",
+    "services": "İlgili hizmetler",
+    "stories": "Müşteri hikâyeleri",
+    "jobs": "Açık pozisyonlar",
+    "cta": "Bu konuda sorunuz mu var? Ekibimiz size yardım eder."
+  },
+  "kind": {
+    "guide": "Rehber",
+    "report": "Rapor",
+    "article": "Makale",
+    "event": "Etkinlik",
+    "news": "Haber",
+    "use_case": "Kullanım örneği",
+    "industry": "Sektör"
+  },
+  "count": {
+    "products": {
+      "one": "{count} ürün",
+      "other": "{count} ürün"
+    },
+    "solutions": {
+      "one": "{count} çözüm",
+      "other": "{count} çözüm"
+    },
+    "resources": {
+      "one": "{count} kaynak",
+      "other": "{count} kaynak"
+    }
+  },
+  "home": {
+    "ctaProduct": "Ürünü inceleyin",
+    "ctaSolutions": "Çözümleri inceleyin",
+    "valueTitle": "{product} size neler sunacak?",
+    "valueIntro": "Ürün size yedi şey sunacak. Bugün hiçbiri kullanıma açık değildir. Her kart bugünkü durumu gösterir.",
+    "audienceTitle": "Nereden devam etmek istersiniz?",
+    "businessTitle": "Şirketler için",
+    "businessText": "{product} ürününün hangi sorunu çözdüğünü okuyun. Şirketinizin girişi nasıl yönettiğini okuyun.",
+    "developersTitle": "Geliştirici ekipler için",
+    "developersText": "Bir uygulamayı OIDC ile nasıl bağlayacağınızı okuyun. Bugün nelerin hazır olduğunu görün.",
+    "docsCentre": "Teknik belgeler (yönerge sitesi)"
+  },
+  "listing": {
+    "docsTitle": "Teknik belgeler",
+    "docsText": "Gereksinimler, kararlar ve ayrıntılı geliştirme durumu projenin yönerge sitesindedir.",
+    "docsLink": "Yönerge sitesini açın",
+    "empty": "Burada henüz yayımlanmış bir kayıt yok."
+  },
+  "product": {
+    "overall": "Ürünün genel durumu",
+    "talk": "{product} hakkında görüşün",
+    "groupSignIn": "Giriş",
+    "groupAccount": "Hesap koruması",
+    "groupPermission": "Yetki ve kurallar",
+    "groupVerification": "Kimlik doğrulama",
+    "groupPlatform": "Ekranlar, adresler ve lisanslar"
+  },
+  "report": {
+    "ready": "Bitti",
+    "progress": "Sürüyor",
+    "planned": "Başlamadı",
+    "evidence": "Kanıt dosyası: {file}",
+    "why": "Neden henüz yok? {reason}",
+    "requirementsTitle": "G-157 ile G-167 arasındaki gereksinimler",
+    "requirementsText": "Her gereksinim yönerge sitesindeki kendi satırına gider."
+  },
+  "trust": {
+    "reportingClosed": "GitHub üzerinden gizli bildirim bu depoda henüz açılmadı. Bu yüzden şimdilik oradan gizli bildirim gönderemezsiniz. Lütfen açığı herkese açık bir konu olarak yazmayın.",
+    "reportLink": "Güvenlik açığını gizli bildirin",
+    "securityTxt": "security.txt dosyasındaki bilgiler",
+    "statusPage": "Hizmet durum sayfası",
+    "reportIntro": "Güvenlik açıklarını {repo} deposunda GitHub'ın gizli bildirim yoluyla bildirin."
+  },
+  "contact": {
+    "intentTitle": "Konunuz nedir?",
+    "contextIntent": "Talebiniz: {intent}",
+    "contextTopic": "Konu: {topic}",
+    "channelsTitle": "Bugün açık olan kanallar",
+    "technical": "Teknik sorularınızı {repo} deposunda konu açarak sorun.",
+    "technicalLink": "{repo} deposunun konularını açın",
+    "security": "Güvenlik açığını herkese açık yazmayın. Önce güven merkezi sayfasını okuyun.",
+    "securityLink": "Güven merkezine gidin",
+    "noChannel": "Müşteri talepleri için kanal henüz açılmadı. E-posta adresi, telefon ve form yoktur. Kanal açılınca bu sayfada yazacak.",
+    "intent": {
+      "sales": "Satış",
+      "demo": "Tanıtım",
+      "partnership": "İş ortaklığı",
+      "supplier": "Tedarikçi",
+      "media": "Basın",
+      "general": "Genel soru"
+    },
+    "intentText": {
+      "sales": "{product} ürününü ileride kendi uygulamalarınızda kullanmak istiyorsunuz. Plan ve fiyat henüz belli değil.",
+      "demo": "Ürünü görmek istiyorsunuz. Tanıtım ancak ürün canlıya çıkınca yapılabilir.",
+      "partnership": "Bizimle birlikte çalışmak istiyorsunuz. Bir iş ortaklığı modeli henüz yok.",
+      "supplier": "Bize bir şey sunmak istiyorsunuz. Tedarikçi süreci henüz yok.",
+      "media": "{product} hakkında yazıyorsunuz. Proje belgeleri herkese açıktır.",
+      "general": "Başka bir sorunuz var. Teknik sorularınızı bugün konu açarak sorabilirsiniz."
+    },
+    "formTitle": "Mesaj gönderin",
+    "formName": "Adınız",
+    "formEmail": "E-posta adresiniz",
+    "formMessage": "Mesajınız",
+    "formSend": "Gönderin"
+  },
+  "notFound": {
+    "title": "Sayfa bulunamadı",
+    "text": "Bu adres sitede yok. Sayfa taşınmış olabilir.",
+    "home": "Ana sayfaya dönün"
+  },
+  "redirect": {
+    "title": "Ana sayfaya yönlendirme",
+    "text": "Bu adres Almanca ana sayfaya gider.",
+    "link": "Almanca ana sayfaya geçin"
+  },
+  "sitemap": {
+    "intro": "Bu sayfa Türkçe yayımlanan bütün sayfaları gösterir."
+  },
+  "body": {
+    "code": "Kod örneği",
+    "table": "Tablo"
+  },
+  "pricing": {
+    "perMonth": "aylık",
+    "free": "Ücretsiz",
+    "onRequest": "Teklif üzerine",
+    "popular": "En çok seçilen",
+    "cta": "Bu planı sorun",
+    "features": "Dahil olanlar"
+  },
+  "capabilities": {
+    "note": "Durum: {note}"
+  },
+  "flow": {
+    "caption": "Bir girişin yolu, adım adım"
+  },
+  "environments": {
+    "caption": "Ortamlara göre adresler",
+    "environment": "Ortam",
+    "login": "Giriş ekranı",
+    "api": "Program kapısı",
+    "production": "Canlı ortam"
+  },
+  "logos": {
+    "label": "{product} ürününü deneyen kuruluşlar"
+  },
+  "team": {
+    "initials": "{name} adının baş harfleri"
+  },
+  "form": {
+    "required": "Zorunlu",
+    "optional": "isteğe bağlı",
+    "errorsTitle": "Lütfen bilgilerinizi denetleyin.",
+    "errorRequired": "Lütfen “{field}” alanını doldurun.",
+    "errorEmail": "Lütfen geçerli bir e-posta adresi yazın.",
+    "errorChoice": "Lütfen “{field}” için bir seçenek seçin.",
+    "errorConsent": "Lütfen gizlilik bildirimini onaylayın.",
+    "name": "Adınız",
+    "email": "E-posta adresiniz",
+    "company": "Şirketiniz",
+    "phone": "Telefon",
+    "message": "Mesajınız",
+    "subject": "Konu",
+    "profile": "Profilinizin ya da özgeçmişinizin bağlantısı",
+    "consent": "Gizlilik bildirimini okudum.",
+    "consentLink": "Gizlilik bildirimini okuyun",
+    "send": "Gönderin",
+    "contactTitle": "Ekibimize mesaj",
+    "supportTitle": "Destek isteyin",
+    "speakUpTitle": "Bildirim yapın",
+    "applyTitle": "Hemen başvurun",
+    "category": "Bildirimin türü",
+    "categoryCorruption": "Rüşvet ya da dolandırıcılık",
+    "categoryDiscrimination": "Ayrımcılık ya da taciz",
+    "categoryPrivacy": "Kişisel veri ya da veri güvenliği",
+    "categoryOther": "Başka bir kural ihlali",
+    "anonymous": "Adımın gizli kalmasını istiyorum.",
+    "contactOptional": "Geri dönüş için iletişim bilgisi",
+    "description": "Açıklama",
+    "size": "Kaç kişi giriş yapacak?",
+    "preferredDate": "İstediğiniz tarih",
+    "website": "Şirketinizin web sitesi",
+    "offer": "Ne sunmak istiyorsunuz?",
+    "outlet": "Yayın ya da yayın kuruluşu",
+    "demoNote": "Bu sürümde form hiçbir şey göndermez. Gönderince yalnız teşekkür sayfası açılır."
+  }
+}

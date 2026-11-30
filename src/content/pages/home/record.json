@@ -1,0 +1,25 @@
+{
+  "id": "home",
+  "type": "page",
+  "owner": "marketing",
+  "order": 0,
+  "demo": true,
+  "demo_note": "Value propositions, statuses and the four sign-in steps are real product facts. The key figures, customer wordmarks and the quote are demo content.",
+  "stats": [
+    { "value": 3, "format": "number", "label": { "de-DE": "Kundenportale in einer Woche vereinheitlicht", "en-GB": "customer portals unified in one week", "tr-TR": "müşteri portalı bir haftada birleşti" }, "demo": true },
+    { "value": 0.62, "format": "percent", "label": { "de-DE": "weniger Supportanfragen zu Passwörtern", "en-GB": "fewer support requests about passwords", "tr-TR": "daha az parola destek talebi" }, "demo": true },
+    { "value": 40, "format": "number", "label": { "de-DE": "Organisationen in einer Pilotumgebung", "en-GB": "organisations in one pilot environment", "tr-TR": "kuruluş tek bir deneme ortamında" }, "demo": true }
+  ],
+  "logos": [
+    { "name": "Nordlicht Logistik", "demo": true },
+    { "name": "Brightwell Analytics", "demo": true },
+    { "name": "Atlas Ölçüm", "demo": true },
+    { "name": "Kestrel Health", "demo": true },
+    { "name": "Lindenhof Versicherung", "demo": true }
+  ],
+  "testimonials": [
+    { "demo": true, "name": "Priya Raman", "company": "Brightwell Analytics Ltd.",
+      "role": { "de-DE": "Produktleiterin", "en-GB": "Head of Product", "tr-TR": "Ürün yöneticisi" },
+      "quote": { "de-DE": "Unsere Kundschaft meldet sich jetzt per Link an und vergisst keine Passwörter mehr. Wichtiger noch: Wir wissen bei jeder Aktion, warum sie erlaubt ist.", "en-GB": "Our customers now sign in with a link and no longer forget passwords. More importantly, we know for every action why it is allowed.", "tr-TR": "Müşterilerimiz artık bağlantıyla giriş yapıyor. Parola unutma sorunu bitti. Daha önemlisi, her işlemin neden izinli olduğunu biliyoruz." } }
+  ]
+}

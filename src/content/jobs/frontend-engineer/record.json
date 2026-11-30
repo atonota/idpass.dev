@@ -1,0 +1,9 @@
+{
+  "id": "frontend-engineer",
+  "type": "job",
+  "owner": "people",
+  "order": 3,
+  "date": "2026-11-27",
+  "demo": true,
+  "demo_note": "The job advert, location, salary and benefits are demo content. Real: sign-in screens are planned with Keycloakify and React, the WCAG 2.2 AA target, three languages."
+}

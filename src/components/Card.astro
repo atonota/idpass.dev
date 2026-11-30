@@ -1,0 +1,37 @@
+---
+// One record as a card in listings and related lists: title link, kind, status, date and summary.
+import { formatDate, t } from '../i18n/index.mjs';
+import type { Locale, SiteRecord } from '../lib/content';
+import Status from './Status.astro';
+
+interface Props {
+  record: SiteRecord;
+  href: string;
+  locale: Locale;
+  level?: 2 | 3 | 4;
+}
+
+const { record, href, locale, level = 3 } = Astro.props;
+const tr = record.t[locale];
+const Heading = `h${level}`;
+const date = tr.date ?? record.date;
+const kindKey = record.kind ? `kind.${record.kind}` : null;
+---
+
+<article class="card" data-record={`${record.type}:${record.id}`}>
+  <div class="meta">
+    {kindKey && <span class="kind">{t(locale, kindKey)}</span>}
+    {record.status && record.kind !== 'news' && <Status status={record.status} locale={locale} />}
+    {date && <span class="kind"><time datetime={date}>{formatDate(locale, date)}</time></span>}
+  </div>
+  <Heading><a class="card-link" href={href}>{tr.title}</a></Heading>
+  <p class="muted">{tr.summary}</p>
+  {
+    record.type === 'job' && (tr.location || tr.employment) && (
+      <div class="meta small muted">
+        {tr.location && <span>{t(locale, 'meta.location', { value: tr.location })}</span>}
+        {tr.employment && <span>{t(locale, 'meta.employment', { value: tr.employment })}</span>}
+      </div>
+    )
+  }
+</article>

@@ -1,0 +1,133 @@
+---
+// Footer from the owner's information architecture: four columns, the bottom legal links, company
+// information and social links only when configured, and the site's own notes.
+import { formatDate, t } from '../i18n/index.mjs';
+import { COMPANY, CONTENT_AS_OF, PRODUCT_NAME } from '../site.config.mjs';
+import type { Locale, Site } from '../lib/content';
+import { footerModel } from '../lib/nav';
+import Wordmark from './Wordmark.astro';
+
+interface Props {
+  site: Site;
+  locale: Locale;
+}
+
+const { site, locale } = Astro.props;
+const model = footerModel(site, locale);
+const companyLines = [COMPANY.legal_company_name, COMPANY.registered_address, COMPANY.registration_number].filter(Boolean);
+const year = new Date().getUTCFullYear();
+---
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="cols">
+      {
+        model.columns.map((col) => (
+          <section aria-labelledby={`footer-${col.id}`}>
+            <h2 id={`footer-${col.id}`}>{col.label}</h2>
+            <ul role="list" class="link-list">
+              {col.links.map((l) => (
+                <li>
+                  <a href={l.href}>{l.label}</a>
+                </li>
+              ))}
+            </ul>
+          </section>
+        ))
+      }
+    </div>
+    <nav class="bottom" aria-label={t(locale, 'footer.legal')}>
+      <ul role="list" class="link-list">
+        {
+          model.bottom.map((l) => (
+            <li>
+              <a href={l.href}>{l.label}</a>
+            </li>
+          ))
+        }
+      </ul>
+    </nav>
+    {
+      COMPANY.social_links.length > 0 && (
+        <ul role="list" class="link-list social">
+          {COMPANY.social_links.map((s: any) => (
+            <li>
+              <a href={s.url}>{s.label}</a>
+            </li>
+          ))}
+        </ul>
+      )
+    }
+    <div class="notes">
+      <span class="pill" aria-hidden="true"><Wordmark /></span>
+      {companyLines.length > 0 && <p>{companyLines.join(', ')}</p>}
+      {COMPANY.legal_company_name && <p>{t(locale, 'footer.copyright', { year, company: COMPANY.legal_company_name })}</p>}
+      <p>{t(locale, 'footer.notLive', { product: PRODUCT_NAME })}</p>
+      <p>{t(locale, 'footer.noCookies')}</p>
+      <p>{t(locale, 'footer.checked', { date: formatDate(locale, CONTENT_AS_OF) })}</p>
+    </div>
+  </div>
+</footer>
+
+<style>
+  .site-footer {
+    margin-block-start: var(--sp-8);
+    padding-block: var(--sp-7) var(--sp-6);
+    background: var(--c-surface-2);
+    color: var(--c-ink);
+  }
+
+  .cols {
+    display: grid;
+    gap: var(--sp-6);
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 13rem), 1fr));
+  }
+
+  h2 {
+    margin-block-end: var(--sp-2);
+    font-size: var(--fs-body);
+    font-weight: var(--fw-strong);
+  }
+
+  .link-list a {
+    color: var(--c-ink);
+  }
+
+  @media (hover: hover) {
+    .link-list a:hover {
+      color: var(--c-accent);
+    }
+  }
+
+  .bottom {
+    margin-block-start: var(--sp-6);
+  }
+
+  .bottom ul,
+  .social {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 var(--sp-5);
+  }
+
+  .notes {
+    display: grid;
+    gap: var(--sp-2);
+    justify-items: start;
+    margin-block-start: var(--sp-6);
+    color: var(--c-ink-2);
+  }
+
+  .pill {
+    display: inline-flex;
+    align-items: center;
+    min-block-size: var(--hit);
+    padding-inline: var(--sp-4);
+    margin-block-end: var(--sp-2);
+    border-radius: var(--r-pill);
+    background: var(--c-logo-ground);
+    font-size: var(--fs-lead);
+    font-weight: var(--fw-heavy);
+    line-height: 1;
+  }
+</style>

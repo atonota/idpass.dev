@@ -1,0 +1,95 @@
+---
+// Home page: hero with the moving logo, the not-live notice, the seven value propositions with their
+// real statuses, the record's body (permission, four steps, figures, quotes) and the audience block.
+import Body from '../components/Body.astro';
+import Capabilities from '../components/embeds/Capabilities.astro';
+import HeroLogo from '../components/HeroLogo.astro';
+import { t } from '../i18n/index.mjs';
+import { EXTERNAL_LINKS, PRODUCT_NAME } from '../site.config.mjs';
+import type { Locale, Site, SiteRecord } from '../lib/content';
+import { pageLink } from '../lib/nav';
+
+interface Props {
+  site: Site;
+  record: SiteRecord;
+  locale: Locale;
+}
+
+const { site, record, locale } = Astro.props;
+const tr = record.t[locale];
+const product = site.byKey.get('product:idp-pass')!;
+const productHref = site.mustHref('product:idp-pass', locale);
+const link = (id: string) => pageLink(site, id, locale);
+const business = ['products', 'solutions', 'trust', 'contact'].map(link).filter(Boolean) as any[];
+const developers = [
+  link('resources'),
+  ...['connect-oidc', 'development-status'].map((id) => {
+    const href = site.href(`resource:${id}`, locale);
+    return href ? { href, label: site.byKey.get(`resource:${id}`)!.t[locale].title } : null;
+  }),
+  { href: EXTERNAL_LINKS.guideline, label: t(locale, 'home.docsCentre') },
+].filter(Boolean) as any[];
+---
+
+<section class="hero on-ground">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="pastels" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span></span>
+      <h1>{tr.title}</h1>
+      <p class="lead">{tr.summary}</p>
+      <div class="btn-row">
+        <a class="btn btn-pastel" href={productHref}>{t(locale, 'home.ctaProduct')}</a>
+        <a class="btn btn-pastel alt" href={link('solutions')?.href}>{t(locale, 'home.ctaSolutions')}</a>
+      </div>
+    </div>
+    <HeroLogo locale={locale} />
+  </div>
+</section>
+
+<div class="wrap">
+  <div class="notice" data-not-live style="margin-block-start: var(--sp-6)">
+    <span class="shape" aria-hidden="true"></span>
+    <div>
+      <p><strong>{t(locale, 'notice.notLiveTitle')}</strong></p>
+      <p>{t(locale, 'notice.notLive', { product: PRODUCT_NAME })}</p>
+    </div>
+  </div>
+</div>
+
+<section class="section" aria-labelledby="value-title">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="value-title">{t(locale, 'home.valueTitle', { product: PRODUCT_NAME })}</h2>
+      <p class="lead">{t(locale, 'home.valueIntro')}</p>
+    </div>
+    <Capabilities record={product} locale={locale} site={site} valueOnly />
+  </div>
+</section>
+
+<section class="section section--surface">
+  <div class="wrap">
+    <Body record={record} locale={locale} site={site} />
+  </div>
+</section>
+
+<section class="section" aria-labelledby="audience-title">
+  <div class="wrap">
+    <h2 id="audience-title" class="section-head">{t(locale, 'home.audienceTitle')}</h2>
+    <div class="audience">
+      <div class="card" data-audience="business">
+        <h3>{t(locale, 'home.businessTitle')}</h3>
+        <p>{t(locale, 'home.businessText', { product: PRODUCT_NAME })}</p>
+        <ul class="link-list" role="list">
+          {business.map((l) => <li><a href={l.href}>{l.label}</a></li>)}
+        </ul>
+      </div>
+      <div class="card" data-audience="developers">
+        <h3>{t(locale, 'home.developersTitle')}</h3>
+        <p>{t(locale, 'home.developersText')}</p>
+        <ul class="link-list" role="list">
+          {developers.map((l) => <li><a href={l.href}>{l.label}</a></li>)}
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>

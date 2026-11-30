@@ -1,0 +1,112 @@
+---
+// One record's page: head with status, kind and dates, body, application form for jobs, related
+// records on both sides of every relation, a call to action and the way back to the listing page.
+import Body from '../components/Body.astro';
+import Card from '../components/Card.astro';
+import Form from '../components/Form.astro';
+import PageHead from '../components/PageHead.astro';
+import Status from '../components/Status.astro';
+import { formatDate, t } from '../i18n/index.mjs';
+import { keyOf, type Locale, type Route, type Site, type SiteRecord } from '../lib/content';
+import { crumbsFor } from '../lib/crumbs';
+import { related } from '../lib/nav';
+import { hrefOf } from '../lib/routes.mjs';
+
+interface Props {
+  site: Site;
+  record: SiteRecord;
+  route: Route;
+}
+
+const { site, record, route } = Astro.props;
+const locale = route.locale as Locale;
+const tr = record.t[locale];
+const parent = site.index.get(route.parentKey!, locale) as Route;
+const parentRecord = site.byKey.get(route.parentKey!)!;
+const parentLabel = parentRecord.t[locale].nav ?? parentRecord.t[locale].title;
+const date = tr.date ?? (record as any).date;
+const SECTIONS = [
+  { type: 'product', label: 'related.products' },
+  { type: 'service', label: 'related.services' },
+  { type: 'solution', label: 'related.solutions' },
+  { type: 'customer_story', label: 'related.stories' },
+  { type: 'resource', label: 'related.resources' },
+];
+const relatedSections = record.type === 'job' ? [] : SECTIONS.map((s) => ({ ...s, items: related(site, record, s.type, locale) })).filter((s) => s.items.length);
+const contactBase = site.mustHref('page:contact', locale);
+const ctaQuery = ['product', 'service', 'solution'].includes(record.type) ? `intent=sales&${record.type}_id=${record.id}` : 'intent=general';
+---
+
+<PageHead locale={locale} title={tr.title} lead={tr.summary} crumbs={crumbsFor(site, route)}>
+  {record.kind && <span class="kind on-ground-kind">{t(locale, `kind.${record.kind}`)}</span>}
+  {record.status && record.kind !== 'news' && <Status status={record.status} locale={locale} />}
+  {
+    date && (
+      <span>
+        {record.kind === 'event' ? t(locale, 'meta.eventDate', { date: '' }) : t(locale, 'meta.published', { date: '' })}
+        <time datetime={date}>{formatDate(locale, date)}</time>
+      </span>
+    )
+  }
+  {tr.location && <span>{t(locale, 'meta.location', { value: tr.location })}</span>}
+  {tr.employment && <span>{t(locale, 'meta.employment', { value: tr.employment })}</span>}
+</PageHead>
+
+<div class="section">
+  <div class="wrap stack-page">
+    <Body record={record} locale={locale} site={site} />
+
+    {record.type === 'job' && <Form kind="apply" locale={locale} site={site} context={{ job_id: record.id }} />}
+
+    {
+      relatedSections.map((s) => (
+        <section aria-labelledby={`rel-${s.type}`}>
+          <h2 id={`rel-${s.type}`}>{t(locale, s.label)}</h2>
+          <div class="grid">
+            {s.items.map((r) => (
+              <Card record={r} href={site.mustHref(keyOf(r), locale)} locale={locale} level={3} />
+            ))}
+          </div>
+        </section>
+      ))
+    }
+
+    {
+      record.type !== 'job' && (
+        <aside class="notice cta" aria-label={t(locale, 'nav.primaryAction')}>
+          <span class="shape" aria-hidden="true" />
+          <div>
+            <p>{t(locale, 'related.cta')}</p>
+            <p>
+              <a class="btn btn-primary" href={`${contactBase}?${ctaQuery}`}>
+                {t(locale, 'nav.primaryAction')}
+              </a>
+            </p>
+          </div>
+        </aside>
+      )
+    }
+
+    <p>
+      <a class="hit-link back-link" href={hrefOf(parent.path)} data-back>
+        {t(locale, 'related.back', { page: parentLabel })}
+      </a>
+    </p>
+  </div>
+</div>
+
+<style>
+  .stack-page {
+    display: grid;
+    gap: var(--sp-7);
+  }
+
+  section {
+    display: grid;
+    gap: var(--sp-4);
+  }
+
+  .on-ground-kind {
+    color: var(--on-ground-2);
+  }
+</style>

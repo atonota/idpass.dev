@@ -1,0 +1,9 @@
+{
+  "id": "customer-success-manager",
+  "type": "job",
+  "owner": "people",
+  "order": 4,
+  "date": "2026-11-27",
+  "demo": true,
+  "demo_note": "The job advert, location, salary and benefits are demo content. Real: the product is not live yet, sign-in and permission are separate."
+}

@@ -1,0 +1,13 @@
+{
+  "id": "company-enforced-sign-in",
+  "type": "solution",
+  "owner": "marketing",
+  "order": 3,
+  "kind": "use_case",
+  "status": "progress",
+  "demo": true,
+  "demo_note": "The use-case framing is marketing copy. The account-linking rule, the exception record with approval by a second person and the capability statuses are real product facts (guideline, G-160, 24 Nov 2026).",
+  "product_ids": ["idp-pass", "organisations"],
+  "service_ids": ["onboarding", "security-review"],
+  "capability_ids": ["company-sign-in", "no-email-linking", "domain-dns-check"]
+}

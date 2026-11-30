@@ -1,0 +1,61 @@
+---
+// Development status in three groups from the guideline's status tables. No dates, no estimates.
+import { t } from '../../i18n/index.mjs';
+import { fillText, type Locale, type SiteRecord } from '../../lib/content';
+import Status from '../Status.astro';
+
+interface Props {
+  record: SiteRecord;
+  locale: Locale;
+}
+
+const { record, locale } = Astro.props;
+const roadmap = (record as any).roadmap ?? {};
+const GROUPS = ['ready', 'progress', 'planned'] as const;
+---
+
+<div class="embed roadmap">
+  {
+    GROUPS.map((g) => (
+      <section id={g} aria-labelledby={`roadmap-${g}`}>
+        <h2 id={`roadmap-${g}`}>{t(locale, `report.${g}`)}</h2>
+        <ul class="rows" role="list">
+          {(roadmap[g] ?? []).map((row: any) => (
+            <li data-req={row.req}>
+              <div class="meta">
+                <Status status={g} locale={locale} />
+                <span class="req">{t(locale, 'req', { id: row.req })}</span>
+              </div>
+              <strong>{fillText(row.title[locale])}</strong>
+              {row.file && (
+                <span class="small muted">
+                  {t(locale, 'report.evidence', { file: '' })}
+                  <code>{row.file}</code>
+                </span>
+              )}
+              {row.why && <span class="small muted">{t(locale, 'report.why', { reason: fillText(row.why[locale]) })}</span>}
+            </li>
+          ))}
+        </ul>
+      </section>
+    ))
+  }
+</div>
+
+<style>
+  .roadmap {
+    display: grid;
+    gap: var(--sp-6);
+  }
+
+  .roadmap h2 {
+    margin-block-end: var(--sp-4);
+  }
+
+  .rows .meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--sp-2) var(--sp-3);
+  }
+</style>

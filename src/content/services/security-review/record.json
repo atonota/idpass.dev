@@ -1,0 +1,9 @@
+{
+  "id": "security-review",
+  "type": "service",
+  "owner": "security",
+  "order": 3,
+  "demo": true,
+  "demo_note": "The service package, its steps, duration and price are demo content. The product rules it checks (PKCE, exact return address, session cookie, company provider check, exception records, at least one mandatory check per action) are real.",
+  "product_ids": ["idp-pass", "organisations", "strong-auth"]
+}

@@ -1,0 +1,393 @@
+---
+// Site header from the owner's information architecture: logo to home, menus as buttons with real
+// links (depth two), the primary action, the language selector and the theme button. One structure
+// serves every width: a container query on the header turns the menu into a band when it fits and
+// keeps it a disclosure otherwise (German labels are the long case).
+import { t } from '../i18n/index.mjs';
+import { PRODUCT_NAME } from '../site.config.mjs';
+import type { Locale, Site } from '../lib/content';
+import { headerModel, languageOptions } from '../lib/nav';
+import Wordmark from './Wordmark.astro';
+
+interface Props {
+  site: Site;
+  locale: Locale;
+  routeKey: string | null;
+}
+
+const { site, locale, routeKey } = Astro.props;
+const model = headerModel(site, locale);
+const languages = languageOptions(site, routeKey, locale);
+const current = languages.find((l) => l.current)!;
+const isCurrent = (key: string) => key === routeKey;
+---
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="bar">
+      <a class="wordmark" href={model.home?.href} aria-label={t(locale, 'header.logoName', { product: PRODUCT_NAME })}><Wordmark /></a>
+      <div class="bar-actions">
+        <button type="button" class="icon-btn theme-toggle" data-state="auto" data-label-light={t(locale, 'theme.toLight')} data-label-dark={t(locale, 'theme.toDark')} data-label-auto={t(locale, 'theme.toAuto')}>
+          <svg class="i-auto" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2"></circle>
+            <path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"></path>
+          </svg>
+          <svg class="i-light" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <circle cx="12" cy="12" r="4.5" fill="currentColor"></circle>
+            <path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
+          </svg>
+          <svg class="i-dark" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="currentColor"></path>
+          </svg>
+          <span class="sr-only theme-label">{t(locale, 'theme.toLight')}</span>
+        </button>
+        <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="site-menu">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
+          </svg>
+          <span>{t(locale, 'header.menu')}</span>
+        </button>
+      </div>
+      {model.primary && <a class="btn btn-primary primary-action" href={model.primary.href}>{model.primary.label}</a>}
+    </div>
+    <nav class="site-nav" id="site-menu" aria-label={t(locale, 'header.navLabel')}>
+      <ul class="nav-list" role="list">
+        {
+          model.items.map((item) =>
+            item.type === 'link' ? (
+              <li class="nav-item">
+                <a class="nav-link" href={item.link.href} aria-current={isCurrent(item.link.key) ? 'page' : undefined}>
+                  {item.link.label}
+                </a>
+              </li>
+            ) : (
+              <li class:list={['nav-item has-sub', { 'is-current': item.links.some((l) => isCurrent(l.key)) }]}>
+                <span class="nav-label">{item.label}</span>
+                <button type="button" class="nav-trigger" aria-expanded="false" aria-controls={`sub-${item.id}`}>
+                  <span>{item.label}</span>
+                  <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </button>
+                <ul class="sub-list" id={`sub-${item.id}`} role="list">
+                  {item.links.map((l) => (
+                    <li>
+                      <a href={l.href} aria-current={isCurrent(l.key) ? 'page' : undefined}>
+                        {l.label}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </li>
+            ),
+          )
+        }
+        <li class="nav-item has-sub lang">
+          <span class="nav-label">{t(locale, 'header.language')}</span>
+          <button type="button" class="nav-trigger" aria-expanded="false" aria-controls="sub-language">
+            <svg class="globe" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"></circle>
+              <path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z" fill="none" stroke="currentColor" stroke-width="2"></path>
+            </svg>
+            <span><span class="sr-only">{t(locale, 'header.language')}: </span>{current.name}</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </button>
+          <ul class="sub-list" id="sub-language" role="list" data-languages>
+            {
+              languages.map((l) => (
+                <li>
+                  {l.href ? (
+                    <a href={l.href} lang={l.code} hreflang={l.code} aria-current={l.current ? 'true' : undefined} data-locale={l.code}>
+                      {l.name}
+                    </a>
+                  ) : (
+                    <span class="unavailable" data-locale={l.code} aria-disabled="true">
+                      <span lang={l.code}>{l.name}</span>
+                      <span class="small">{t(locale, 'header.notAvailable')}</span>
+                    </span>
+                  )}
+                </li>
+              ))
+            }
+          </ul>
+        </li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<style>
+  .site-header {
+    container: header / inline-size;
+    position: relative;
+    z-index: 10;
+    background: var(--c-surface);
+  }
+
+  .header-inner {
+    display: grid;
+  }
+
+  .bar {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    grid-template-areas:
+      'logo actions'
+      'primary primary';
+    align-items: center;
+    gap: var(--sp-2) var(--sp-3);
+    padding-block: var(--sp-3);
+  }
+
+  .wordmark {
+    grid-area: logo;
+    display: inline-flex;
+    align-items: center;
+    justify-self: start;
+    min-block-size: var(--hit);
+    padding-inline: var(--sp-4);
+    border-radius: var(--r-pill);
+    background: var(--c-logo-ground);
+    font-size: var(--fs-lead);
+    font-weight: var(--fw-heavy);
+    line-height: 1;
+    text-decoration: none;
+    --focus-color: var(--c-pastel-yellow);
+  }
+
+  .bar-actions {
+    grid-area: actions;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: var(--sp-2);
+  }
+
+  .primary-action {
+    grid-area: primary;
+  }
+
+  .icon-btn,
+  .menu-toggle,
+  .nav-trigger {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--sp-2);
+    min-inline-size: var(--hit);
+    min-block-size: var(--hit);
+    padding-inline: var(--sp-3);
+    border: 0;
+    border-radius: var(--r-md);
+    background: var(--c-surface-2);
+    color: var(--c-ink);
+    font-weight: var(--fw-strong);
+    text-align: start;
+    cursor: pointer;
+    transition: background-color var(--dur-fast) var(--ease);
+  }
+
+  .icon-btn {
+    padding: 0;
+  }
+
+  svg {
+    inline-size: var(--sp-5);
+    block-size: var(--sp-5);
+    flex: none;
+  }
+
+  .theme-toggle svg {
+    display: none;
+  }
+
+  .theme-toggle[data-state='auto'] .i-auto,
+  .theme-toggle[data-state='light'] .i-light,
+  .theme-toggle[data-state='dark'] .i-dark {
+    display: block;
+  }
+
+  @media (hover: hover) {
+    .icon-btn:hover,
+    .menu-toggle:hover,
+    .nav-trigger:hover {
+      background: var(--c-surface-3);
+    }
+  }
+
+  .menu-toggle[aria-expanded='true'],
+  .nav-trigger[aria-expanded='true'] {
+    background: var(--c-accent-soft);
+  }
+
+  .nav-trigger[aria-expanded='true'] svg:last-child {
+    transform: rotate(180deg);
+  }
+
+  /* Script-only controls leave the page when scripts do not run; plain labels show instead. */
+  :global(:root:not(.js)) .theme-toggle,
+  :global(:root:not(.js)) .menu-toggle,
+  :global(:root:not(.js)) .nav-trigger {
+    display: none;
+  }
+
+  :global(:root.js) .nav-label {
+    display: none;
+  }
+
+  .nav-label {
+    display: block;
+    padding-block: var(--sp-2) var(--sp-1);
+    font-size: var(--fs-small);
+    font-weight: var(--fw-strong);
+    color: var(--c-ink-2);
+  }
+
+  .nav-list,
+  .sub-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  .nav-list {
+    display: grid;
+    gap: var(--sp-1);
+    padding-block: var(--sp-2) var(--sp-5);
+  }
+
+  .nav-trigger {
+    inline-size: 100%;
+    justify-content: space-between;
+  }
+
+  .nav-trigger > span {
+    flex: 1;
+  }
+
+  .nav-link,
+  .sub-list a,
+  .unavailable {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0 var(--sp-2);
+    min-block-size: var(--hit);
+    padding: var(--sp-1) var(--sp-3);
+    border-radius: var(--r-md);
+    color: var(--c-ink);
+    font-weight: var(--fw-medium);
+    text-decoration: none;
+    transition:
+      background-color var(--dur-fast) var(--ease),
+      color var(--dur-fast) var(--ease);
+  }
+
+  .unavailable {
+    color: var(--c-ink-2);
+  }
+
+  @media (hover: hover) {
+    .nav-link:hover,
+    .sub-list a:hover {
+      background: var(--c-surface-2);
+      color: var(--c-ink);
+    }
+  }
+
+  .nav-link[aria-current='page'],
+  .sub-list a[aria-current] {
+    background: var(--c-accent-soft);
+    font-weight: var(--fw-strong);
+  }
+
+  .sub-list {
+    display: grid;
+    gap: var(--sp-1);
+    padding-inline-start: var(--sp-3);
+  }
+
+  :global(:root.js) .sub-list:not([data-open='true']) {
+    display: none;
+  }
+
+  /* Narrow header with script: the whole menu is one disclosure. */
+  :global(:root.js) .site-nav:not([data-open='true']) {
+    display: none;
+  }
+
+  /* Wide header: logo, primary action and theme on the first row; the menu as a band below it. */
+  @container header (min-width: 64rem) {
+    .bar {
+      grid-template-columns: auto 1fr auto;
+      grid-template-areas: 'logo primary actions';
+    }
+
+    .primary-action {
+      justify-self: end;
+    }
+
+    .menu-toggle {
+      display: none;
+    }
+
+    .site-nav,
+    :global(:root.js) .site-nav:not([data-open='true']) {
+      display: block;
+    }
+
+    .nav-list {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: var(--sp-1) var(--sp-2);
+      padding-block: 0 var(--sp-3);
+    }
+
+    .nav-item {
+      position: relative;
+    }
+
+    .nav-item.lang {
+      margin-inline-start: auto;
+    }
+
+    .nav-trigger {
+      inline-size: auto;
+      background: transparent;
+    }
+
+    .nav-trigger > span {
+      flex: none;
+    }
+
+    .is-current > .nav-trigger {
+      background: var(--c-accent-soft);
+    }
+
+    .sub-list {
+      position: absolute;
+      inset-block-start: calc(100% + var(--sp-1));
+      inset-inline-start: 0;
+      min-inline-size: max(100%, 14rem);
+      max-inline-size: min(22rem, calc(100cqi - 2 * var(--gutter)));
+      padding: var(--sp-2);
+      border-radius: var(--r-md);
+      background: var(--c-surface);
+      box-shadow: var(--sh-2);
+    }
+
+    .lang .sub-list {
+      inset-inline-start: auto;
+      inset-inline-end: 0;
+    }
+
+    :global(:root:not(.js)) .sub-list {
+      position: static;
+      box-shadow: none;
+      padding: 0;
+    }
+  }
+</style>

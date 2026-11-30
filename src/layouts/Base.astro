@@ -1,0 +1,92 @@
+---
+// Page shell: language, canonical and hreflang from the published records, skip link, header,
+// main landmark and footer. Content arrives through the slot.
+import '../styles/tokens.css';
+import '../styles/fonts.css';
+import '../styles/global.css';
+import outfitLatin from '@fontsource-variable/outfit/files/outfit-latin-wght-normal.woff2?url';
+import Footer from '../components/Footer.astro';
+import Header from '../components/Header.astro';
+import { DEFAULT_LOCALE } from '../i18n/locales.mjs';
+import { t } from '../i18n/index.mjs';
+import { PRODUCT_NAME, THEME_STORAGE_KEY } from '../site.config.mjs';
+import { loadSite, type Locale } from '../lib/content';
+import { absoluteOf } from '../lib/routes.mjs';
+
+interface Props {
+  locale: Locale;
+  title: string;
+  description: string;
+  /** Record key of this page; null for system pages without a record. */
+  routeKey: string | null;
+  /** False for pages that must not be indexed (thank you, 404). */
+  indexable?: boolean;
+  /** Title already includes the product name (home page). */
+  fullTitle?: boolean;
+}
+
+const { locale, title, description, routeKey, indexable = true, fullTitle = false } = Astro.props;
+const site = await loadSite();
+const own = routeKey ? site.index.get(routeKey, locale) : null;
+const alternates = indexable && routeKey ? site.index.alternates(routeKey) : [];
+const xDefault = alternates.find((r: any) => r.locale === DEFAULT_LOCALE);
+const pageTitle = fullTitle ? title : `${title} | ${PRODUCT_NAME}`;
+// A tiny data URI icon avoids a request (and a 404 on hosts without a root favicon).
+const icon =
+  "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23141829'/%3E%3Crect x='7' y='7' width='8' height='8' rx='2' fill='%23f7a8a2'/%3E%3Crect x='17' y='7' width='8' height='8' rx='2' fill='%23aee5a0'/%3E%3Crect x='7' y='17' width='8' height='8' rx='2' fill='%239adde3'/%3E%3Crect x='17' y='17' width='8' height='8' rx='2' fill='%23e3aeeb'/%3E%3C/svg%3E";
+---
+
+<!doctype html>
+<html lang={locale}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>{pageTitle}</title>
+    <meta name="description" content={description} />
+    <meta name="color-scheme" content="light dark" />
+    {indexable && own ? <link rel="canonical" href={absoluteOf(own.path)} /> : <meta name="robots" content="noindex" />}
+    {alternates.map((r: any) => <link rel="alternate" hreflang={r.locale} href={absoluteOf(r.path)} />)}
+    {xDefault && <link rel="alternate" hreflang="x-default" href={absoluteOf(xDefault.path)} />}
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content={locale.replace('-', '_')} />
+    <meta property="og:site_name" content={PRODUCT_NAME} />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={description} />
+    {indexable && own && <meta property="og:url" content={absoluteOf(own.path)} />}
+    <link rel="icon" href={icon} />
+    <link rel="preload" href={outfitLatin} as="font" type="font/woff2" crossorigin />
+    <!-- Runs before the first paint: marks script support, applies a stored theme and starts focus mode. -->
+    <script is:inline define:vars={{ key: THEME_STORAGE_KEY }}>
+      const root = document.documentElement;
+      root.classList.add('js');
+      try {
+        const saved = localStorage.getItem(key);
+        if (saved === 'light' || saved === 'dark') root.setAttribute('data-theme', saved);
+      } catch (error) {
+        /* Storage can be blocked; the system theme then applies. */
+      }
+      // Focus mode: only Tab and Shift+Tab turn the visible focus mark on; a pointer turns it off.
+      addEventListener(
+        'keydown',
+        (event) => {
+          if (event.key === 'Tab' && !event.altKey && !event.ctrlKey && !event.metaKey) root.setAttribute('data-kbd', '');
+        },
+        true,
+      );
+      const off = () => root.removeAttribute('data-kbd');
+      addEventListener('pointerdown', off, true);
+      addEventListener('touchstart', off, { capture: true, passive: true });
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">{t(locale, 'skip')}</a>
+    <Header site={site} locale={locale} routeKey={routeKey} />
+    <main id="main" tabindex="-1">
+      <slot />
+    </main>
+    <Footer site={site} locale={locale} />
+    <script>
+      import '../scripts/site.ts';
+    </script>
+  </body>
+</html>

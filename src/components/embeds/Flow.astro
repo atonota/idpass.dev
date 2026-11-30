@@ -1,0 +1,82 @@
+---
+// Sign-in path as a flat vertical diagram. Box labels come from the record in the page language and
+// wrap inside their box; the ordered list next to it carries the same steps as text.
+import { t } from '../../i18n/index.mjs';
+import { fillText, type Locale, type SiteRecord } from '../../lib/content';
+
+interface Props {
+  record: SiteRecord;
+  locale: Locale;
+}
+
+const { record, locale } = Astro.props;
+const steps: any[] = (record as any).flow ?? [];
+const W = 320;
+const BOX = 272;
+const LINE = 22;
+const PAD = 14;
+const GAP = 30;
+const MAX_CHARS = 24;
+const wrap = (text: string) => {
+  const lines: string[] = [];
+  for (const word of text.split(/\s+/)) {
+    const last = lines[lines.length - 1];
+    if (last && `${last} ${word}`.length <= MAX_CHARS) lines[lines.length - 1] = `${last} ${word}`;
+    else lines.push(word);
+  }
+  return lines;
+};
+let y = 4;
+const boxes = steps.map((s, i) => {
+  const lines = wrap(fillText(s.label[locale]));
+  const h = PAD * 2 + lines.length * LINE;
+  const box = { y, h, lines, alt: i === 0 || i === steps.length - 1 };
+  y += h + GAP;
+  return box;
+});
+const height = y - GAP + 4;
+---
+
+<figure class="embed flow">
+  <svg viewBox={`0 0 ${W} ${height}`} aria-hidden="true" focusable="false">
+    <defs>
+      <marker id="flow-head" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+        <path class="arrow-head" d="M0 0 10 5 0 10z"></path>
+      </marker>
+    </defs>
+    {
+      boxes.map((b, i) => (
+        <g>
+          <rect class:list={['box', { alt: b.alt }]} x={(W - BOX) / 2} y={b.y} width={BOX} height={b.h} rx="10" />
+          <text class:list={['label', { alt: b.alt }]} x={W / 2} y={b.y + PAD + LINE * 0.75} text-anchor="middle" font-size="16">
+            {b.lines.map((line, n) => (
+              <tspan x={W / 2} dy={n === 0 ? 0 : LINE}>
+                {line}
+              </tspan>
+            ))}
+          </text>
+          {i < boxes.length - 1 && <path class="arrow" d={`M${W / 2} ${b.y + b.h + 2}V${b.y + b.h + GAP - 6}`} stroke-width="2" marker-end="url(#flow-head)" />}
+        </g>
+      ))
+    }
+  </svg>
+  <figcaption>
+    <strong>{t(locale, 'flow.caption')}</strong>
+    <ol>
+      {steps.map((s) => <li>{fillText(s.text[locale])}</li>)}
+    </ol>
+  </figcaption>
+</figure>
+
+<style>
+  figcaption {
+    display: grid;
+    gap: var(--sp-3);
+  }
+
+  ol {
+    display: grid;
+    gap: var(--sp-2);
+    padding-inline-start: var(--sp-5);
+  }
+</style>

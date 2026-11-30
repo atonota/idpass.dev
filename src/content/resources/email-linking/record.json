@@ -1,0 +1,11 @@
+{
+  "id": "email-linking",
+  "type": "resource",
+  "owner": "product",
+  "order": 2,
+  "kind": "guide",
+  "status": "progress",
+  "product_ids": ["idp-pass"],
+  "solution_ids": ["company-enforced-sign-in", "passwordless-access"],
+  "capability_ids": ["no-email-linking", "company-sign-in", "domain-dns-check", "facebook-x"]
+}

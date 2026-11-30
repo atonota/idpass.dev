@@ -1,0 +1,53 @@
+---
+// Plan cards. One currency (EUR) in every locale; Intl formats the amount for the page locale.
+import { t } from '../../i18n/index.mjs';
+import type { Locale, Site, SiteRecord } from '../../lib/content';
+
+interface Props {
+  record: SiteRecord;
+  locale: Locale;
+  site: Site;
+}
+
+const { record, locale, site } = Astro.props;
+const plans: any[] = (record as any).pricing ?? [];
+const money = new Intl.NumberFormat(locale, { style: 'currency', currency: 'EUR', maximumFractionDigits: 0 });
+const contact = site.mustHref('page:contact', locale);
+const idField = record.type === 'service' ? 'service_id' : 'product_id';
+---
+
+<ul class="embed grid" role="list">
+  {
+    plans.map((p) => (
+      <li class:list={['card plan', { highlight: p.highlight }]}>
+        <div class="meta">
+          <h3>{p.name[locale]}</h3>
+          {p.highlight && <span class="status">{t(locale, 'pricing.popular')}</span>}
+        </div>
+        <p class="price">
+          {p.price === null ? (
+            <span class="price-value">{t(locale, 'pricing.onRequest')}</span>
+          ) : p.price === 0 ? (
+            <span class="price-value">{t(locale, 'pricing.free')}</span>
+          ) : (
+            <>
+              <span class="price-value">{money.format(p.price)}</span>
+              <span class="muted">{t(locale, 'pricing.perMonth')}</span>
+            </>
+          )}
+        </p>
+        <p class="muted">{p.description[locale]}</p>
+        <p class="small">
+          <strong>{t(locale, 'pricing.features')}</strong>
+        </p>
+        <ul class="features">
+          {p.features[locale].map((f: string) => <li>{f}</li>)}
+        </ul>
+        <a class={p.highlight ? 'btn btn-pastel' : 'btn btn-secondary'} href={`${contact}?intent=sales&${idField}=${record.id}`}>
+          {t(locale, 'pricing.cta')}
+          <span class="sr-only">: {p.name[locale]}</span>
+        </a>
+      </li>
+    ))
+  }
+</ul>

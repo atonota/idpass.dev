@@ -1,0 +1,8 @@
+{
+  "id": "products",
+  "type": "page",
+  "owner": "marketing",
+  "order": 2,
+  "demo": true,
+  "demo_note": "The line-up of three modules around the real product is demo packaging. Product facts and statuses come from the idp-pass record."
+}

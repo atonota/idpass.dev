@@ -1,0 +1,27 @@
+{
+  "about": "Agreed terms in the three languages. Use them in messages and content. Brand and product names (idp pass, corecore, Keycloak, Frappe, Keycloakify, OIDC) are never translated.",
+  "terms": [
+    { "id": "sign-in", "de-DE": "Anmeldung", "en-GB": "sign-in", "tr-TR": "giriş" },
+    { "id": "permission", "de-DE": "Berechtigung", "en-GB": "permission", "tr-TR": "yetki" },
+    { "id": "approval", "de-DE": "Freigabe", "en-GB": "approval", "tr-TR": "onay" },
+    { "id": "tenant", "de-DE": "Mandant", "en-GB": "tenant", "tr-TR": "kiracı" },
+    { "id": "organisation", "de-DE": "Organisation", "en-GB": "organisation", "tr-TR": "kuruluş" },
+    { "id": "membership", "de-DE": "Mitgliedschaft", "en-GB": "membership", "tr-TR": "üyelik" },
+    { "id": "action", "de-DE": "Aktion", "en-GB": "action", "tr-TR": "işlem" },
+    { "id": "account-linking", "de-DE": "Kontoverknüpfung", "en-GB": "account linking", "tr-TR": "hesap bağlama" },
+    { "id": "identity-provider", "de-DE": "Identitätsanbieter", "en-GB": "identity provider", "tr-TR": "kimlik sağlayıcı" },
+    { "id": "company-sign-in", "de-DE": "Firmenanmeldung", "en-GB": "company sign-in", "tr-TR": "şirket girişi" },
+    { "id": "passkey", "de-DE": "Passkey", "en-GB": "passkey", "tr-TR": "geçiş anahtarı" },
+    { "id": "second-step", "de-DE": "zweiter Schritt", "en-GB": "second step", "tr-TR": "ikinci adım" },
+    { "id": "magic-link", "de-DE": "Anmeldelink per E-Mail", "en-GB": "e-mail sign-in link", "tr-TR": "e-posta bağlantısı" },
+    { "id": "requirement", "de-DE": "Anforderung", "en-GB": "requirement", "tr-TR": "gereksinim" },
+    { "id": "guideline-site", "de-DE": "Leitfaden-Website", "en-GB": "guideline site", "tr-TR": "yönerge sitesi" },
+    { "id": "not-live", "de-DE": "noch nicht in Betrieb", "en-GB": "not live yet", "tr-TR": "henüz canlıda değil" },
+    { "id": "ready", "de-DE": "Fertig", "en-GB": "Ready", "tr-TR": "Hazır" },
+    { "id": "in-development", "de-DE": "In Entwicklung", "en-GB": "In development", "tr-TR": "Geliştiriliyor" },
+    { "id": "planned", "de-DE": "Geplant", "en-GB": "Planned", "tr-TR": "Planlandı" },
+    { "id": "trust-centre", "de-DE": "Trust Center", "en-GB": "trust centre", "tr-TR": "güven merkezi" },
+    { "id": "sdk", "de-DE": "SDK", "en-GB": "SDK", "tr-TR": "SDK" },
+    { "id": "saas", "de-DE": "SaaS", "en-GB": "SaaS", "tr-TR": "SaaS" }
+  ]
+}

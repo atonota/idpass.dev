@@ -1,0 +1,29 @@
+---
+// Office cards with a label and an address.
+import type { Locale, SiteRecord } from '../../lib/content';
+
+interface Props {
+  record: SiteRecord;
+  locale: Locale;
+}
+
+const { record, locale } = Astro.props;
+const offices: any[] = (record as any).offices ?? [];
+---
+
+<ul class="embed offices grid" role="list">
+  {
+    offices.map((o) => (
+      <li class="card">
+        <strong>{o.label[locale]}</strong>
+        <address class="muted">{o.address}</address>
+      </li>
+    ))
+  }
+</ul>
+
+<style>
+  address {
+    font-style: normal;
+  }
+</style>

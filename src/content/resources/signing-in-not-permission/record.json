@@ -1,0 +1,11 @@
+{
+  "id": "signing-in-not-permission",
+  "type": "resource",
+  "owner": "product",
+  "order": 3,
+  "kind": "guide",
+  "status": "progress",
+  "product_ids": ["idp-pass"],
+  "solution_ids": ["saas-providers", "financial-services"],
+  "capability_ids": ["action-decision", "missing-rule", "paid-plan-gate"]
+}

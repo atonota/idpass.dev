@@ -1,0 +1,35 @@
+---
+// Quotes with the person's initials, name, role and company.
+import type { Locale, SiteRecord } from '../../lib/content';
+import Initials from './Initials.astro';
+
+interface Props {
+  record: SiteRecord;
+  locale: Locale;
+}
+
+const { record, locale } = Astro.props;
+const items: any[] = (record as any).testimonials ?? [];
+---
+
+<div class="embed quotes">
+  {
+    items.map((q) => (
+      <figure class="quote">
+        <blockquote>
+          <p>{q.quote[locale]}</p>
+        </blockquote>
+        <figcaption class="person">
+          <Initials name={q.name} />
+          <span>
+            <strong>{q.name}</strong>
+            <br />
+            <span class="muted">
+              {q.role[locale]}, {q.company}
+            </span>
+          </span>
+        </figcaption>
+      </figure>
+    ))
+  }
+</div>

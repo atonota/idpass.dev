@@ -1,0 +1,32 @@
+---
+// Builds every published page of every locale from the content records.
+import Base from '../layouts/Base.astro';
+import { PRODUCT_NAME } from '../site.config.mjs';
+import { loadSite, type Locale, type Route } from '../lib/content';
+import DetailView from '../views/DetailView.astro';
+import HomeView from '../views/HomeView.astro';
+import PageView from '../views/PageView.astro';
+
+export async function getStaticPaths() {
+  const site = await loadSite();
+  return site.routes.map((route: Route) => ({ params: { route: route.path }, props: { route } }));
+}
+
+interface Props {
+  route: Route;
+}
+
+const { route } = Astro.props;
+const site = await loadSite();
+const record = site.byKey.get(route.key)!;
+const locale = route.locale as Locale;
+const tr = record.t[locale];
+const isHome = route.key === 'page:home';
+const indexable = route.key !== 'page:thank_you';
+---
+
+<Base locale={locale} title={isHome ? `${PRODUCT_NAME}: ${tr.title}` : tr.title} fullTitle={isHome} description={tr.summary} routeKey={route.key} indexable={indexable}>
+  {isHome && <HomeView site={site} record={record} locale={locale} />}
+  {!isHome && route.type === 'page' && <PageView site={site} record={record} route={route} />}
+  {route.type !== 'page' && <DetailView site={site} record={record} route={route} />}
+</Base>

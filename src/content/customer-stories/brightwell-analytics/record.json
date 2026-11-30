@@ -1,0 +1,25 @@
+{
+  "id": "brightwell-analytics",
+  "type": "customer_story",
+  "owner": "marketing",
+  "order": 2,
+  "demo": true,
+  "demo_note": "Fictional customer story. The company, the people, the pilot, the dates and every figure are invented. The product rules it mentions are real.",
+  "date": "2026-11-05",
+  "product_ids": ["idp-pass", "strong-auth"],
+  "service_ids": ["migration", "onboarding"],
+  "solution_ids": ["passwordless-access", "saas-providers"],
+  "stats": [
+    { "value": 9200, "format": "number", "demo": true,
+      "label": { "de-DE": "Konten im Pilot umgezogen, ohne Verknüpfung allein über die E-Mail-Adresse", "en-GB": "accounts moved in the pilot without linking by e-mail address alone", "tr-TR": "hesap, yalnız e-postaya dayanmadan taşındı" } },
+    { "value": 0.64, "format": "percent", "demo": true,
+      "label": { "de-DE": "der Anmeldungen im Pilot liefen ohne Passwort", "en-GB": "of sign-ins in the pilot used no password", "tr-TR": "deneme projesindeki girişlerin parolasız yapılan payı" } },
+    { "value": 0.52, "format": "percent", "demo": true,
+      "label": { "de-DE": "weniger Supportanfragen zu Passwörtern", "en-GB": "fewer support requests about passwords", "tr-TR": "parola için daha az destek isteği" } }
+  ],
+  "testimonials": [
+    { "demo": true, "name": "Oliver Bennett", "company": "Brightwell Analytics Ltd.",
+      "role": { "de-DE": "Technischer Leiter", "en-GB": "Chief Technology Officer", "tr-TR": "Teknoloji yöneticisi" },
+      "quote": { "de-DE": "Unsere Kunden melden sich zweimal im Monat an. Ein Passwort war dafür das falsche Werkzeug. Mit dem Link per E-Mail haben sich die Passwort-Tickets im Pilot halbiert.", "en-GB": "Our customers sign in twice a month. A password was the wrong tool for that. With the e-mail link, password tickets halved in the pilot.", "tr-TR": "Müşterilerimiz ayda iki kez giriş yapıyor. Bunun için parola yanlış bir araçtı. Deneme projesinde e-posta bağlantısıyla parola istekleri yarıya indi." } }
+  ]
+}

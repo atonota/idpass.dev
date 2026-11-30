@@ -1,0 +1,9 @@
+{
+  "id": "guideline-documents",
+  "type": "resource",
+  "owner": "product",
+  "order": 5,
+  "kind": "guide",
+  "status": "progress",
+  "product_ids": ["idp-pass"]
+}

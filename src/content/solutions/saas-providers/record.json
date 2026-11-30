@@ -1,0 +1,13 @@
+{
+  "id": "saas-providers",
+  "type": "solution",
+  "owner": "marketing",
+  "order": 1,
+  "kind": "industry",
+  "status": "progress",
+  "demo": true,
+  "demo_note": "The industry framing and the recommended approach are marketing copy. The capabilities and statuses are real (guideline status tables, 24 Nov 2026). Own-domain sign-in is planned.",
+  "product_ids": ["idp-pass", "organisations"],
+  "service_ids": ["onboarding", "migration"],
+  "capability_ids": ["social-sign-in", "company-sign-in", "action-decision", "own-domain"]
+}

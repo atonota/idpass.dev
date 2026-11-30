@@ -1,0 +1,34 @@
+---
+title: "Customer Success Manager"
+summary: "You guide the first companies that introduce {{PRODUCT_NAME}}, from planning to daily use."
+slug: "customer-success-manager"
+status: "published"
+demo: true
+date: "2026-11-27"
+location: "Exampletown or remote within the United Kingdom"
+employment: "Full time"
+---
+
+## About the role
+
+{{PRODUCT_NAME}} is not live yet. Once it is, the first companies will need a dedicated guide. You will be that guide. You help customers connect their applications and make sure they see the benefit quickly. Until then, you prepare everything for this start together with the product team.
+
+## Your tasks
+
+- You plan the introduction with new companies, from the first conversation to the first sign-in.
+- You run workshops on sign-in methods, roles and permissions.
+- You collect feedback and pass it on to the product team in a structured way.
+- You write guides in clear and simple language.
+- You work closely with our [partners](page:partners).
+
+## Your profile
+
+- At least three years of experience in customer success for B2B SaaS
+- Basic knowledge of sign-in and identity, for example single sign-on or OIDC
+- Enjoyment of explaining technology in an understandable way
+- Confidence in workshops, including with technical teams
+- Very good English and German. Turkish is a plus.
+
+## What we offer
+
+You receive an annual salary between EUR 58,000 and EUR 70,000. On top come 30 days of leave, a learning budget of EUR 2,000 a year and five days for open-source contributions. Read all benefits on the [Careers](page:careers) page.

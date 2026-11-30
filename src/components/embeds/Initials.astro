@@ -1,0 +1,17 @@
+---
+// A round mark with a person's initials instead of a photo.
+interface Props {
+  name: string;
+}
+
+const { name } = Astro.props;
+const initials = name
+  .split(/\s+/)
+  .filter(Boolean)
+  .map((part) => part[0])
+  .slice(0, 2)
+  .join('')
+  .toUpperCase();
+---
+
+<span class="avatar" aria-hidden="true">{initials}</span>

@@ -1,0 +1,9 @@
+{
+  "id": "partners",
+  "type": "page",
+  "owner": "sales",
+  "order": 2,
+  "parent": "company",
+  "demo": true,
+  "demo_note": "The partner programme, its tiers, discounts and benefits are demo content. Real: the product is not live yet."
+}

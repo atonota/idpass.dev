@@ -1,0 +1,23 @@
+{
+  "id": "governance",
+  "type": "page",
+  "owner": "legal",
+  "order": 5,
+  "parent": "company",
+  "demo": true,
+  "demo_note": "Management structure, board members, committees, policies and the risk process are demo content.",
+  "team": [
+    { "name": "Dr. Katharina Brandt", "demo": true,
+      "role": { "de-DE": "Geschäftsführerin", "en-GB": "Managing Director", "tr-TR": "Genel müdür" } },
+    { "name": "Jonas Richter", "demo": true,
+      "role": { "de-DE": "Geschäftsführer Finanzen und Recht", "en-GB": "Managing Director, Finance and Legal", "tr-TR": "Finans ve hukuk müdürü" } },
+    { "name": "Prof. Dr. Henrike Albers", "demo": true,
+      "role": { "de-DE": "Vorsitzende des Beirats", "en-GB": "Chair of the Advisory Board", "tr-TR": "Danışma kurulu başkanı" } },
+    { "name": "Alistair Penrose", "demo": true,
+      "role": { "de-DE": "Mitglied des Beirats und Vorsitz Prüfungsausschuss", "en-GB": "Advisory Board member and Chair of the Audit Committee", "tr-TR": "Danışma kurulu üyesi ve denetim komitesi başkanı" } },
+    { "name": "Zeynep Korkmaz", "demo": true,
+      "role": { "de-DE": "Mitglied des Beirats für Informationssicherheit", "en-GB": "Advisory Board member for information security", "tr-TR": "Bilgi güvenliğinden sorumlu kurul üyesi" } },
+    { "name": "Maren Sörensen", "demo": true,
+      "role": { "de-DE": "Compliance-Beauftragte", "en-GB": "Compliance Officer", "tr-TR": "Kurallara uyum sorumlusu" } }
+  ]
+}

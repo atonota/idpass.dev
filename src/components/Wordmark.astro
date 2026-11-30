@@ -1,0 +1,30 @@
+---
+// Text wordmark letters in the logo's resting colours: "id" red, "p" green, "pass" cyan. The parent
+// element draws the navy pill. The still logo image is too small to read at 320 px header size (its
+// letters would be about 12 px tall) and would add the 19 KB logo file to every page.
+import { PRODUCT_NAME } from '../site.config.mjs';
+
+const [first, second] = PRODUCT_NAME.split(' ');
+const head = first.slice(0, -1);
+const tail = first.slice(-1);
+---
+
+<span class="wm"><span class="wm-red">{head}</span><span class="wm-green">{tail}</span> <span class="wm-cyan">{second}</span></span>
+
+<style>
+  .wm {
+    white-space: nowrap;
+  }
+
+  .wm-red {
+    color: var(--c-pastel-red);
+  }
+
+  .wm-green {
+    color: var(--c-pastel-green);
+  }
+
+  .wm-cyan {
+    color: var(--c-pastel-cyan);
+  }
+</style>

@@ -1,0 +1,10 @@
+{
+  "id": "data_processing",
+  "type": "page",
+  "owner": "legal",
+  "order": 1,
+  "parent": "trust",
+  "legal_draft": true,
+  "demo": true,
+  "demo_note": "The whole agreement summary is demo content (periods, notice times, audit rules, backup and deletion periods). Real: raw document and face data stay out of the decision record, administrators sign in with a passkey or hardware key."
+}
