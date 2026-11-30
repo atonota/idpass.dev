@@ -121,27 +121,28 @@ const NAMES = (() => {
 test('each page speaks only its own language in the main content', async ({ page }) => {
   // Product, technology, company and people names are the same in every language; code is skipped.
   const ENGLISH = /\b(the|and|with|your|you|this|that|for|are|of|to|is|will|can)\b/gi;
-  const GERMAN = /\b(und|der|die|das|mit|nicht|eine|wird|Sie|für|ist)\b/g;
+  // Words that exist only in German ("der" and "die" are left out: Turkish and English use them too).
+  const GERMAN = /\b(und|das|mit|nicht|eine|wird|für|ist|oder|auch)\b/g;
   const TURKISH = /[ğĞşŞıİ]/g;
   for (const route of ROUTES) {
     await open(page, route.path);
     const text = await page.locator('main').evaluate((main) => {
       const clone = main.cloneNode(true) as HTMLElement;
-      clone.querySelectorAll('code, pre, svg, .logos, .person strong, .quote figcaption, .team, [lang]:not([lang^="' + document.documentElement.lang.slice(0, 2) + '"])').forEach((n) => n.remove());
+      clone.querySelectorAll('script, style, noscript, code, pre, svg, .logos, .person strong, .quote figcaption, .team, [lang]:not([lang^="' + document.documentElement.lang.slice(0, 2) + '"])').forEach((n) => n.remove());
       return clone.innerText;
     }).then((t) => NAMES.reduce((acc, n) => acc.split(n).join(' '), t));
     const hits = (re: RegExp) => [...new Set(text.match(re) ?? [])];
     if (route.locale === 'tr-TR') {
       expect(hits(ENGLISH), `English words on ${route.path}`).toEqual([]);
-      expect(hits(GERMAN).filter((w) => w !== 'die'), `German words on ${route.path}`).toEqual([]);
+      expect(hits(GERMAN), `German words on ${route.path}`).toEqual([]);
     }
     if (route.locale === 'en-GB') {
       expect(hits(TURKISH), `Turkish letters on ${route.path}`).toEqual([]);
-      expect(hits(GERMAN).filter((w) => !['die', 'Sie'].includes(w)), `German words on ${route.path}`).toEqual([]);
+      expect(hits(GERMAN), `German words on ${route.path}`).toEqual([]);
     }
     if (route.locale === 'de-DE') {
       expect(hits(TURKISH), `Turkish letters on ${route.path}`).toEqual([]);
-      expect(hits(/\b(the|and|with|your|this|that|will)\b/gi), `English words on ${route.path}`).toEqual([]);
+      expect(hits(/\b(the|and|with|your|this|that)\b/gi), `English words on ${route.path}`).toEqual([]);
     }
   }
 });

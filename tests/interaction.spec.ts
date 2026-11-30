@@ -1,12 +1,12 @@
 import { expect, test, type Page } from '@playwright/test';
 import { LOCALES } from '../src/i18n/locales.mjs';
 import { SITE_BASE } from '../src/site.config.mjs';
-import { focusIndicatorProblem, msg, open, pathOf, routeOf } from './helpers';
+import { focusIndicatorProblem, msg, open, pathOf, routeOf, tabKey } from './helpers';
 
 const kbd = (page: Page) => page.evaluate(() => document.documentElement.hasAttribute('data-kbd'));
 
 test.describe('focus mode', () => {
-  test('starts off, Tab turns it on, pointer turns it off', async ({ page }) => {
+  test('starts off, Tab turns it on, pointer turns it off', async ({ page, browserName }) => {
     await page.setViewportSize({ width: 1366, height: 900 });
     await open(page, 'de');
     expect(await kbd(page)).toBe(false);
@@ -14,11 +14,11 @@ test.describe('focus mode', () => {
     await page.keyboard.press('Escape');
     await page.keyboard.press('a');
     expect(await kbd(page)).toBe(false);
-    await page.keyboard.press('Tab');
+    await page.keyboard.press(tabKey(browserName));
     expect(await kbd(page)).toBe(true);
     await page.mouse.click(5, 400);
     expect(await kbd(page)).toBe(false);
-    await page.keyboard.press('Shift+Tab');
+    await page.keyboard.press(tabKey(browserName, true));
     expect(await kbd(page)).toBe(true);
   });
 
@@ -35,7 +35,7 @@ test.describe('focus mode', () => {
     { width: 320, height: 568 },
     { width: 1366, height: 900 },
   ]) {
-    test(`every Tab stop shows one non-enclosing indicator at ${size.width}`, async ({ page }) => {
+    test(`every Tab stop shows one non-enclosing indicator at ${size.width}`, async ({ page, browserName }) => {
       await page.setViewportSize(size);
       const paths = ['page:home', 'product:idp-pass', 'resource:connect-oidc', 'page:contact'].map((k) => pathOf(k, 'de-DE'));
       for (const path of paths) {
@@ -53,7 +53,7 @@ test.describe('focus mode', () => {
         const problems: string[] = [];
         let stops = 0;
         for (let i = 0; i < 250; i += 1) {
-          await page.keyboard.press('Tab');
+          await page.keyboard.press(tabKey(browserName));
           const seen = await page.evaluate(() => {
             const el = document.activeElement as HTMLElement | null;
             if (!el || el === document.body || el.dataset.walked) return 'end';
@@ -71,10 +71,10 @@ test.describe('focus mode', () => {
     });
   }
 
-  test('skip link is first, visible on focus and moves to main', async ({ page }) => {
+  test('skip link is first, visible on focus and moves to main', async ({ page, browserName }) => {
     await page.setViewportSize({ width: 320, height: 568 });
     await open(page, pathOf('page:products', 'de-DE'));
-    await page.keyboard.press('Tab');
+    await page.keyboard.press(tabKey(browserName));
     const skip = page.locator('a.skip-link');
     await expect(skip).toBeFocused();
     await expect(skip).toHaveText(msg('de-DE', 'skip'));
@@ -82,7 +82,7 @@ test.describe('focus mode', () => {
     expect(box && box.width > 40 && box.height >= 44 && box.y >= 0).toBe(true);
     await page.keyboard.press('Enter');
     await expect(page.locator('main#main')).toBeFocused();
-    await page.keyboard.press('Tab');
+    await page.keyboard.press(tabKey(browserName));
     expect(await page.evaluate(() => !!document.activeElement?.closest('main'))).toBe(true);
   });
 });
@@ -120,7 +120,7 @@ test.describe('menu disclosure and dropdowns', () => {
     await expect(toggle).toHaveAttribute('aria-expanded', 'false');
   });
 
-  test('wide screens show the menu band; dropdowns open by click and keyboard and close on Escape', async ({ page }) => {
+  test('wide screens show the menu band; dropdowns open by click and keyboard and close on Escape', async ({ page, browserName }) => {
     await page.setViewportSize({ width: 1366, height: 900 });
     await open(page, 'en-gb');
     await expect(page.locator('button.menu-toggle')).toBeHidden();
@@ -135,7 +135,7 @@ test.describe('menu disclosure and dropdowns', () => {
     await trigger.focus();
     await page.keyboard.press('Space');
     await expect(trigger).toHaveAttribute('aria-expanded', 'true');
-    await page.keyboard.press('Tab');
+    await page.keyboard.press(tabKey(browserName));
     await page.keyboard.press('Escape');
     await expect(trigger).toBeFocused();
     await expect(trigger).toHaveAttribute('aria-expanded', 'false');

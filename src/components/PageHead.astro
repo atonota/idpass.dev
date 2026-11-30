@@ -20,7 +20,7 @@ const { locale, title, lead, crumbs = [], draft = false } = Astro.props;
         <nav class="breadcrumbs" aria-label={t(locale, 'breadcrumb.label')}>
           <ol>
             {crumbs.map((c) => (
-              <li>{c.href ? <a href={c.href}>{c.label}</a> : <span aria-current="page">{c.label}</span>}</li>
+              <li>{c.href ? <a href={c.href}><span>{c.label}</span></a> : <span aria-current="page">{c.label}</span>}</li>
             ))}
           </ol>
         </nav>

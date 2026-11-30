@@ -89,7 +89,7 @@ const autocomplete: Record<string, string> = { name: 'name', email: 'email', com
           <div class="choices">
             {INTENTS.map((intent) => (
               <label class="choice">
-                <input type="radio" name="intent" value={intent} required />
+                <input type="radio" id={id(`intent-${intent}`)} name="intent" value={intent} required />
                 <span class="choice-text">{t(locale, `contact.intent.${intent}`)}</span>
               </label>
             ))}
@@ -108,7 +108,7 @@ const autocomplete: Record<string, string> = { name: 'name', email: 'email', com
         <div class="choices">
           {CATEGORIES.map((c) => (
             <label class="choice">
-              <input type="radio" name="category" value={c.toLowerCase()} required />
+              <input type="radio" id={id(`category-${c.toLowerCase()}`)} name="category" value={c.toLowerCase()} required />
               <span class="choice-text">{t(locale, `form.category${c}`)}</span>
             </label>
           ))}

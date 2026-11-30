@@ -182,8 +182,8 @@ strong {
 
 /* Links: a thick underline in the focus colour. Without script the browser's keyboard heuristics
    decide when :focus-visible applies, so keyboard users still see the mark. */
-:root:not(.js) a:focus-visible,
-:root[data-kbd] a:focus-visible {
+:root:not(.js) a[href]:focus-visible,
+:root[data-kbd] a[href]:focus-visible {
   text-decoration-line: underline;
   text-decoration-thickness: var(--focus-bar);
   text-decoration-color: var(--focus-color);
@@ -220,6 +220,11 @@ strong {
 }
 
 /* ---------- Helpers ---------- */
+
+/* The hidden attribute always wins over a component's display value. */
+[hidden] {
+  display: none !important;
+}
 
 .sr-only {
   position: absolute;
@@ -316,10 +321,10 @@ strong {
   text-decoration: none;
   text-align: center;
   cursor: pointer;
+  /* The focus bar (an inset shadow) appears at once, so box-shadow is not transitioned. */
   transition:
     background-color var(--dur-fast) var(--ease),
-    color var(--dur-fast) var(--ease),
-    box-shadow var(--dur-fast) var(--ease);
+    color var(--dur-fast) var(--ease);
 }
 
 .btn-primary {
@@ -475,6 +480,7 @@ strong {
   display: inline-flex;
   align-items: center;
   min-block-size: var(--hit);
+  min-inline-size: var(--hit);
 }
 
 /* ---------- Cards and grids ---------- */
@@ -509,6 +515,19 @@ strong {
   flex-wrap: wrap;
   align-items: center;
   gap: var(--sp-2) var(--sp-3);
+}
+
+/* Card titles keep one size in every listing, whatever their heading level. */
+.card-title {
+  font-size: var(--fs-h3);
+  font-weight: var(--fw-strong);
+}
+
+/* Text inside a flex link may shrink below its longest word, so hyphenation and the last-resort
+   break can work in narrow cards and long breadcrumbs. */
+.card-link > span,
+.breadcrumbs a > span {
+  min-inline-size: 0;
 }
 
 .card-link {
@@ -912,6 +931,11 @@ thead th {
   color: var(--on-ground-2);
 }
 
+.plan.highlight .status {
+  background: var(--c-pastel-yellow);
+  color: var(--c-logo-ground);
+}
+
 .plan .features {
   display: grid;
   gap: var(--sp-2);
@@ -1157,4 +1181,37 @@ thead th {
 
 .context-box[hidden] {
   display: none;
+}
+
+/* ---------- Single-column grids never grow past their container ---------- */
+/* An implicit grid column is sized "auto" and grows to the widest content, such as a table or a code
+   box. A minmax(0, 1fr) column keeps wide content inside its own scroll box instead. */
+.stack-page,
+.listing,
+.listing section,
+.capabilities,
+.cap-group,
+.roadmap,
+.hero-grid,
+.flow,
+.form,
+.field,
+.rows > li,
+.quote,
+.stats li,
+.timeline li,
+.legend {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+@media (min-width: 60rem) {
+  .hero-grid {
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+  }
+}
+
+@media (min-width: 56rem) {
+  .flow {
+    grid-template-columns: minmax(0, 26rem) minmax(0, 1fr);
+  }
 }

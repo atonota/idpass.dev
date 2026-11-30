@@ -7,7 +7,12 @@ const TAGS = ['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa', 'best-prac
 
 async function violations(page: Page) {
   const result = await new AxeBuilder({ page }).withTags(TAGS).analyze();
-  return result.violations.map((v) => `${v.id} (${v.impact}): ${v.nodes.map((n) => n.target.join(' ')).slice(0, 4).join(' | ')}`);
+  // Contrast failures carry the measured colours so the cause is visible in the report.
+  const detail = (n: any) => {
+    const data = n.any?.[0]?.data;
+    return data?.fgColor ? `${n.target.join(' ')} [${data.fgColor} on ${data.bgColor} = ${data.contrastRatio}]` : n.target.join(' ');
+  };
+  return result.violations.map((v) => `${v.id} (${v.impact}): ${v.nodes.map(detail).slice(0, 4).join(' | ')}`);
 }
 
 for (const scheme of ['light', 'dark'] as const) {

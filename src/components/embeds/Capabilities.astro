@@ -30,6 +30,8 @@ const grouped = own.length > 0 && !valueOnly;
 const groups = grouped
   ? GROUPS.map((g) => ({ id: g, label: t(locale, `product.group${g[0].toUpperCase()}${g.slice(1)}`), items: list.filter((c) => c.group === g) })).filter((g) => g.items.length)
   : [{ id: 'all', label: '', items: list }];
+// Solution bodies give this list its own heading; elsewhere the embed adds one.
+const withHeading = !valueOnly && record.type !== 'solution';
 const H = `h${headingLevel}`;
 const GroupH = `h${headingLevel + 1}`;
 const CardH = grouped ? `h${headingLevel + 2}` : `h${headingLevel + 1}`;
@@ -37,7 +39,7 @@ const SHAPES = ['red', 'yellow', 'green', 'cyan', 'blue', 'magenta'];
 ---
 
 <div class="embed capabilities">
-  {!valueOnly && <H>{t(locale, 'related.capabilities')}</H>}
+  {withHeading && <H>{t(locale, 'related.capabilities')}</H>}
   {
     groups.map((group) => (
       <div class="cap-group">

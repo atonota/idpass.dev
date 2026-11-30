@@ -49,6 +49,9 @@ export const VIEWPORTS = [
   { name: 'desktop', width: 1366, height: 900 },
 ] as const;
 
+/** The key that walks every focusable element: Safari and WebKit reach links only with Option+Tab. */
+export const tabKey = (browserName: string, shift = false) => `${shift ? 'Shift+' : ''}${browserName === 'webkit' ? 'Alt+' : ''}Tab`;
+
 /** Waits for fonts so measurements use the final text metrics. */
 export async function ready(page: Page) {
   await page.waitForLoadState('load');
@@ -57,7 +60,8 @@ export async function ready(page: Page) {
 
 export async function open(page: Page, path: string) {
   const response = await page.goto(path);
-  expect(response?.status(), `HTTP status for "${path}"`).toBe(200);
+  // A revisit may be answered from the browser cache after revalidation.
+  expect([200, 304], `HTTP status for "${path}"`).toContain(response?.status());
   await ready(page);
 }
 

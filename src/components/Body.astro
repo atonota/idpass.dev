@@ -12,9 +12,16 @@ interface Props {
 }
 
 const { record, locale, site } = Astro.props;
-const html = site
-  .body(record, locale)
-  .replace(/<table>/g, `<div class="table-wrap" tabindex="0" data-scroll-box role="region" aria-label="${t(locale, 'body.table')}"><table>`)
+const raw = site.body(record, locale);
+const tableCount = (raw.match(/<table>/g) ?? []).length;
+let tableIndex = 0;
+// Region names must be unique on a page, so several tables are numbered.
+const html = raw
+  .replace(/<table>/g, () => {
+    tableIndex += 1;
+    const label = tableCount > 1 ? `${t(locale, 'body.table')} ${new Intl.NumberFormat(locale).format(tableIndex)}` : t(locale, 'body.table');
+    return `<div class="table-wrap" tabindex="0" data-scroll-box role="region" aria-label="${label}"><table>`;
+  })
   .replace(/<\/table>/g, '</table></div>');
 const parts = html.split(/<div data-embed="([a-z-]+)"\s*><\/div>/);
 ---

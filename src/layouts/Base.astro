@@ -65,11 +65,12 @@ const icon =
       } catch (error) {
         /* Storage can be blocked; the system theme then applies. */
       }
-      // Focus mode: only Tab and Shift+Tab turn the visible focus mark on; a pointer turns it off.
+      // Focus mode: only the Tab key turns the visible focus mark on (with Shift, or with Option as
+      // Safari needs to reach links); a pointer turns it off. Ctrl+Tab and Cmd+Tab switch browser tabs.
       addEventListener(
         'keydown',
         (event) => {
-          if (event.key === 'Tab' && !event.altKey && !event.ctrlKey && !event.metaKey) root.setAttribute('data-kbd', '');
+          if (event.key === 'Tab' && !event.ctrlKey && !event.metaKey) root.setAttribute('data-kbd', '');
         },
         true,
       );

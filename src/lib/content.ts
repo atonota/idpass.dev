@@ -89,7 +89,14 @@ async function makeSite() {
       return `href="${mustHref(`${scheme}:${target}`, locale)}${tail}"`;
     });
     // A code block that is wider than its box scrolls inside it and needs a keyboard stop.
-    html = html.replace(/<pre(\s|>)/g, `<pre tabindex="0" data-scroll-box role="region" aria-label="${escapeHtml(t(locale, 'body.code'))}"$1`);
+    // Region names must be unique on a page, so several boxes are numbered.
+    const codeCount = (html.match(/<pre(\s|>)/g) ?? []).length;
+    let codeIndex = 0;
+    html = html.replace(/<pre(\s|>)/g, (_a, after: string) => {
+      codeIndex += 1;
+      const label = codeCount > 1 ? `${t(locale, 'body.code')} ${new Intl.NumberFormat(locale).format(codeIndex)}` : t(locale, 'body.code');
+      return `<pre tabindex="0" data-scroll-box role="region" aria-label="${escapeHtml(label)}"${after}`;
+    });
     return html;
   };
 

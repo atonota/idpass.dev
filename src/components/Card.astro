@@ -24,7 +24,7 @@ const kindKey = record.kind ? `kind.${record.kind}` : null;
     {record.status && record.kind !== 'news' && <Status status={record.status} locale={locale} />}
     {date && <span class="kind"><time datetime={date}>{formatDate(locale, date)}</time></span>}
   </div>
-  <Heading><a class="card-link" href={href}>{tr.title}</a></Heading>
+  <Heading class="card-title"><a class="card-link" href={href}><span>{tr.title}</span></a></Heading>
   <p class="muted">{tr.summary}</p>
   {
     record.type === 'job' && (tr.location || tr.employment) && (
