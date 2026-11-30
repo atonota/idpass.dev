@@ -1,5 +1,5 @@
 import { expect, test } from '@playwright/test';
-import { ALL_PATHS, ROUTES, SAMPLE_PATHS, VIEWPORTS, open, overflowingBoxes, overlappingControls, pageOverflow, ready, smallText } from './helpers';
+import { ALL_PATHS, ROUTES, SAMPLE_PATHS, VIEWPORTS, open, overflowingBoxes, overlappingControls, pageOverflow, ready, smallText, widestElements } from './helpers';
 
 // Mobile first: every page is accepted at 320 CSS px first, then the wider samples in order.
 // Chromium checks every page at every width; WebKit checks every page at 320 and 1366.
@@ -10,7 +10,7 @@ test.describe('layout at every acceptance width', () => {
       for (const vp of widths) {
         await page.setViewportSize({ width: vp.width, height: vp.height });
         await open(page, path);
-        expect(await pageOverflow(page), `horizontal overflow at ${vp.name}`).toBeLessThanOrEqual(0);
+        expect(await pageOverflow(page), `horizontal overflow at ${vp.name}: ${await widestElements(page)}`).toBeLessThanOrEqual(0);
         expect(await smallText(page), `text below 14px at ${vp.name}`).toEqual([]);
         await expect(page.locator('h1'), `one h1 at ${vp.name}`).toHaveCount(1);
         expect(await overlappingControls(page), `overlapping controls at ${vp.name}`).toEqual([]);
@@ -66,13 +66,13 @@ test.describe('enlarged text and short viewports', () => {
           document.documentElement.style.fontSize = '200%';
         });
         await ready(page);
-        expect(await pageOverflow(page), `overflow at ${vp.width}x${vp.height}`).toBeLessThanOrEqual(0);
+        expect(await pageOverflow(page), `overflow at ${vp.width}x${vp.height}: ${await widestElements(page)}`).toBeLessThanOrEqual(0);
         expect(await overlappingControls(page), `overlap at ${vp.width}x${vp.height}`).toEqual([]);
         const toggle = page.locator('button.menu-toggle');
         if (await toggle.isVisible()) {
           await toggle.click();
           for (const trigger of await page.locator('.nav-trigger').all()) if (await trigger.isVisible()) await trigger.click();
-          expect(await pageOverflow(page), `overflow with menu open at ${vp.width}`).toBeLessThanOrEqual(0);
+          expect(await pageOverflow(page), `overflow with menu open at ${vp.width}: ${await widestElements(page)}`).toBeLessThanOrEqual(0);
           expect(await overlappingControls(page), `overlap with menu open at ${vp.width}`).toEqual([]);
         }
       }

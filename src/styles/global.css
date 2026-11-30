@@ -115,8 +115,14 @@ th,
 figcaption,
 summary,
 label,
-legend {
+legend,
+a,
+button {
   overflow-wrap: break-word;
+}
+
+.choice-text {
+  min-inline-size: 0;
 }
 
 img,
@@ -168,6 +174,13 @@ textarea {
 
 strong {
   font-weight: var(--fw-strong);
+}
+
+/* No transition runs before the page has loaded (see the head script in Base.astro). */
+:root.preload *,
+:root.preload *::before,
+:root.preload *::after {
+  transition: none !important;
 }
 
 /* ---------- Focus (owner's rule: no enclosing ring; only Tab turns the mode on) ---------- */
@@ -307,10 +320,12 @@ strong {
 /* ---------- Buttons and standalone links ---------- */
 
 .btn {
-  display: inline-flex;
+  /* A one-column grid that may shrink: long words in large text hyphenate or break instead of
+     sticking out of the button. */
+  display: inline-grid;
+  grid-template-columns: minmax(0, 1fr);
   align-items: center;
-  justify-content: center;
-  gap: var(--sp-2);
+  justify-items: center;
   min-block-size: var(--hit);
   min-inline-size: var(--hit);
   padding: var(--sp-2) var(--sp-5);
@@ -378,7 +393,8 @@ strong {
 
 .link-list a,
 .hit-link {
-  display: inline-flex;
+  display: inline-grid;
+  grid-template-columns: minmax(0, 1fr);
   align-items: center;
   min-block-size: var(--hit);
   min-inline-size: var(--hit);
@@ -477,7 +493,8 @@ strong {
 }
 
 .breadcrumbs a {
-  display: inline-flex;
+  display: inline-grid;
+  grid-template-columns: minmax(0, 1fr);
   align-items: center;
   min-block-size: var(--hit);
   min-inline-size: var(--hit);
@@ -531,7 +548,8 @@ strong {
 }
 
 .card-link {
-  display: inline-flex;
+  display: inline-grid;
+  grid-template-columns: minmax(0, 1fr);
   align-items: center;
   min-block-size: var(--hit);
   color: var(--c-ink);
@@ -692,16 +710,19 @@ strong {
 }
 
 #steps + ol > li {
-  display: grid;
-  grid-template-columns: auto 1fr;
-  gap: var(--sp-3) var(--sp-4);
-  align-items: start;
+  /* Text stays in normal flow (bold lead-in, text and code wrap together); the number sits beside it. */
+  position: relative;
+  min-block-size: var(--sp-7);
   margin: 0;
+  padding-inline-start: calc(var(--sp-7) + var(--sp-4));
   counter-increment: step;
 }
 
 #steps + ol > li::before {
   content: counter(step);
+  position: absolute;
+  inset-inline-start: 0;
+  inset-block-start: 0;
   display: grid;
   place-items: center;
   inline-size: var(--sp-7);
@@ -1200,8 +1221,25 @@ thead th {
 .quote,
 .stats li,
 .timeline li,
-.legend {
+.legend,
+.plan .features,
+.form fieldset {
   grid-template-columns: minmax(0, 1fr);
+}
+
+/* Flex children that hold text may shrink below their longest word (large text, long words). */
+.status,
+.logos li {
+  max-inline-size: 100%;
+}
+
+.status > span,
+.logos li,
+.person > span,
+.notice > div,
+.legend li > span,
+.card .meta > * {
+  min-inline-size: 0;
 }
 
 @media (min-width: 60rem) {

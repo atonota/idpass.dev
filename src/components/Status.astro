@@ -22,5 +22,5 @@ const { status, locale } = Astro.props;
       )
     }
     {status === 'planned' && <circle cx="6" cy="6" r="5" fill="none" stroke="currentColor" stroke-width="2" />}
-  </svg>{t(locale, `status.${status}`)}</span
+  </svg><span>{t(locale, `status.${status}`)}</span></span
 >

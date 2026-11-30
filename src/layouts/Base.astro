@@ -58,7 +58,9 @@ const icon =
     <!-- Runs before the first paint: marks script support, applies a stored theme and starts focus mode. -->
     <script is:inline define:vars={{ key: THEME_STORAGE_KEY }}>
       const root = document.documentElement;
-      root.classList.add('js');
+      // "preload" holds transitions back until the page has loaded, so nothing fades in on first paint.
+      root.classList.add('js', 'preload');
+      addEventListener('load', () => requestAnimationFrame(() => root.classList.remove('preload')));
       try {
         const saved = localStorage.getItem(key);
         if (saved === 'light' || saved === 'dark') root.setAttribute('data-theme', saved);

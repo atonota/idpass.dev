@@ -73,6 +73,22 @@ export async function pageOverflow(page: Page) {
   });
 }
 
+/** The deepest elements that reach past the right edge of the viewport (for failure messages). */
+export async function widestElements(page: Page) {
+  return page.evaluate(() => {
+    const width = document.documentElement.clientWidth;
+    const out: string[] = [];
+    for (const el of Array.from(document.querySelectorAll<HTMLElement>('body *'))) {
+      if (el.closest('svg, .sr-only, [data-scroll-box], .table-wrap, pre')) continue;
+      const r = el.getBoundingClientRect();
+      if (r.width === 0 || r.right <= width + 1) continue;
+      const child = Array.from(el.children).some((c) => c.getBoundingClientRect().right > width + 1);
+      if (!child) out.push(`${el.tagName.toLowerCase()}.${String(el.className).split(' ')[0]} right ${Math.round(r.right)} "${(el.textContent || '').trim().slice(0, 24)}"`);
+    }
+    return out.slice(0, 6).join(' | ');
+  });
+}
+
 /** Elements whose content sticks out of their own box (scroll boxes and hidden text excepted). */
 export async function overflowingBoxes(page: Page) {
   return page.evaluate(() => {
