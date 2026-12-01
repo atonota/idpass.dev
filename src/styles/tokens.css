@@ -116,6 +116,11 @@
   /* The consent banner covers this share of the view (owner's brief: 30 to 45 percent). */
   --consent-min: 30vh;
   --consent-max: 45vh;
+  /* With very large text (200 %) the answers alone need more than 45 %: the banner may then grow to
+     this text-sized height, so no answer is cut. At normal text sizes 45 % is the larger value. */
+  --consent-cap: max(var(--consent-max), 14rem);
+  /* Bottom padding of the banner's answers: clears the home indicator of phones without a button. */
+  --consent-pad-end: max(var(--sp-4), env(safe-area-inset-bottom));
 
   /* Form controls: check box and radio size, line width and corner radius. */
   --control-box: 1.25rem;

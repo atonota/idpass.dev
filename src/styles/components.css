@@ -1170,9 +1170,8 @@
   display: flex;
   flex-direction: column;
   min-block-size: var(--consent-min);
-  /* 45 % of the visible screen. With very large text (200 %) the answers alone would need more, so
-     the limit grows with the text size (14rem) and the answers stay readable and whole. */
-  max-block-size: max(var(--consent-max), 14rem);
+  /* 45 % of the visible screen; with very large text a little more (--consent-cap in tokens.css). */
+  max-block-size: var(--consent-cap);
   /* The banner itself never scrolls: its text part scrolls inside, the answers stay at the bottom. */
   overflow: hidden;
   border-start-start-radius: var(--r-lg);
@@ -1278,7 +1277,7 @@
   flex-wrap: wrap;
   gap: var(--sp-3);
   /* The bottom edge clears the home indicator of phones without a button (safe area). */
-  padding-block: var(--sp-4) max(var(--sp-4), env(safe-area-inset-bottom));
+  padding-block: var(--sp-4) var(--consent-pad-end);
   background: var(--c-inverse);
 }
 
