@@ -23,25 +23,6 @@ Sign-in is the front door to every application. If it sticks, nobody gets in. If
 
 <div data-embed="gallery"></div>
 
-## What we offer
+## Your role is not listed?
 
-- 30 days of annual leave and flexible working hours
-- Work in the office or from home, within your country
-- A learning budget of EUR 2,000 a year for courses, books and conferences
-- Five working days a year for your own contributions to open-source projects
-- A laptop and equipment of your choice
-- A contribution to your workplace pension and to public transport
-
-## How the hiring process works
-
-Five steps, with a clear answer at the end.
-
-1. **Send your application:** send us your CV through the form on the job advert. We do not need a cover letter.
-2. **First conversation:** we talk for 30 minutes by video about your experience and the questions you have for us.
-3. **Technical conversation:** with two future colleagues, you work through a real task from our day-to-day work. We do not set take-home tests.
-4. **Getting to know each other:** you meet the team and the management, and they get to know you.
-5. **Decision:** you will have our answer within five working days of the last conversation.
-
-## Open positions
-
-You will find all open positions on this page. Is your role not listed? Then introduce yourself through the [contact form](page:contact?intent=general). Some of the best conversations start without an advert.
+Introduce yourself through the [contact form](page:contact?intent=general). Some of the best conversations start without an advert.

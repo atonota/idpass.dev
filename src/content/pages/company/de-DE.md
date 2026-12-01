@@ -13,6 +13,8 @@ Fast jede Anwendung hat ihr eigenes, selbst gezimmertes Schloss an der Tür: ein
 
 Wir bauen {{PRODUCT_NAME}} für SaaS-Anbieter und für Unternehmen, die mehrere Anwendungen betreiben. Diese Teams haben Besseres zu tun, als Passwörter, Anmeldeverfahren und Regeln in jeder Anwendung neu zu erfinden. Noch ist {{PRODUCT_NAME}} nicht in Betrieb. Wie weit jede einzelne Funktion ist, zeigt die [Produktseite](product:idp-pass) ohne Beschönigung.
 
+<div data-embed="section:mission"></div>
+
 ## So arbeiten wir
 
 Vier Regeln bestimmen unseren Alltag, und keine davon steht nur auf dem Papier.
@@ -45,6 +47,12 @@ Ein paar Zahlen, die zeigen, wer wir heute sind.
 Die Entwicklung von {{PRODUCT_NAME}} begann am {{date:2026-11-23}}. Seit diesem Tag halten wir jeden wichtigen Schritt schriftlich fest, und die Liste unten wächst mit jeder Entscheidung.
 
 <div data-embed="timeline"></div>
+
+## Unser Investor
+
+Seit dem Sommer 2026 ist AtonotA an uns beteiligt, eine Holding, die in offene, in Europa gebaute Infrastruktur investiert und auch corecore hält. AtonotA gibt uns Kapital und einen langen Atem. Über Fahrplan, Funktionen und Preise entscheiden weiterhin wir, und {{PRODUCT_NAME}} bleibt ein eigenständiges, markenneutrales Produkt für jede Anwendung.
+
+Warum AtonotA investiert hat, wofür das Geld arbeitet und wie die Governance geregelt ist, lesen Sie unter [Investor Relations](page:investors). Die Holding selbst stellt sich auf [atonota.com](ext:atonota) vor.
 
 ## {{PRODUCT_NAME}} und corecore
 

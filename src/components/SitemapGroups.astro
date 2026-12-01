@@ -1,0 +1,83 @@
+---
+// The human sitemap: every published page of this locale in five named groups, each with a heading, a
+// short description and its page count. A group lists its main pages in bold with their sub-pages
+// beneath. On wide screens the groups stand side by side in up to three columns.
+import { collator, plural, t } from '../i18n/index.mjs';
+import type { Locale, Route, Site } from '../lib/content';
+import { hrefOf } from '../lib/routes.mjs';
+
+interface Props {
+  site: Site;
+  locale: Locale;
+}
+
+const { site, locale } = Astro.props;
+/** Main pages of each group, in reading order. A page's sub-pages follow it automatically. */
+const GROUPS: Array<{ id: string; pages: string[] }> = [
+  { id: 'offer', pages: ['products', 'services', 'solutions', 'customers'] },
+  { id: 'knowledge', pages: ['resources', 'news'] },
+  { id: 'company', pages: ['company'] },
+  { id: 'trust', pages: ['trust', 'privacy', 'cookies', 'terms', 'accessibility', 'impressum'] },
+  { id: 'service', pages: ['home', 'contact', 'support', 'site_map'] },
+];
+const routes = site.routes.filter((r: Route) => r.locale === locale && r.key !== 'page:thank_you');
+const label = (r: Route) => site.byKey.get(r.key)!.t[locale].nav ?? site.byKey.get(r.key)!.t[locale].title;
+const sort = collator(locale);
+type Node = { href: string; label: string; key: string; children: Node[] };
+const childrenOf = (parentKey: string): Node[] =>
+  routes
+    .filter((r: Route) => r.parentKey === parentKey && r.key !== 'page:home')
+    .map((r: Route) => ({ href: hrefOf(r.path), label: label(r), key: r.key, children: childrenOf(r.key) }))
+    .sort((a, b) => sort.compare(a.label, b.label));
+const size = (n: Node): number => 1 + n.children.reduce((sum, c) => sum + size(c), 0);
+const groups = GROUPS.map((g) => {
+  const nodes = g.pages
+    .map((id) => routes.find((r: Route) => r.key === `page:${id}`))
+    .filter(Boolean)
+    .map((r: any) => ({ href: hrefOf(r.path), label: label(r), key: r.key, children: r.key === 'page:home' ? [] : childrenOf(r.key) }));
+  return { id: g.id, nodes, count: nodes.reduce((sum, n) => sum + size(n), 0) };
+}).filter((g) => g.nodes.length);
+// Every published page must land in exactly one group.
+const listed = new Set<string>();
+const walk = (n: Node) => (listed.add(n.key), n.children.forEach(walk));
+groups.forEach((g) => g.nodes.forEach(walk));
+const missing = routes.filter((r: Route) => !listed.has(r.key)).map((r: Route) => r.key);
+if (missing.length) throw new Error(`Sitemap groups miss ${missing.join(', ')} in ${locale}`);
+const total = groups.reduce((sum, g) => sum + g.count, 0);
+---
+
+<nav class="sitemap" aria-labelledby="sitemap-title" data-sitemap>
+  <p id="sitemap-title" class="sitemap-intro">
+    <span>{t(locale, 'sitemap.intro')}</span>
+    <span class="chip">{plural(locale, 'count.pages', total)}</span>
+  </p>
+  <div class="sitemap-groups">
+    {
+      groups.map((g) => (
+        <div class="sitemap-group" data-group={g.id}>
+          <div class="sm-head">
+            <h2 id={`sm-${g.id}`}>{t(locale, `sitemapGroups.${g.id}.title`)}</h2>
+            <span class="chip" data-count={g.count}>
+              {plural(locale, 'count.pages', g.count)}
+            </span>
+          </div>
+          <p class="muted">{t(locale, `sitemapGroups.${g.id}.text`)}</p>
+          <ul class="sm-list" role="list">
+            {g.nodes.map(function item(n: Node): any {
+              return (
+                <li>
+                  <a href={n.href}>{n.label}</a>
+                  {n.children.length > 0 && (
+                    <ul class="sm-sub" role="list">
+                      {n.children.map(item)}
+                    </ul>
+                  )}
+                </li>
+              );
+            })}
+          </ul>
+        </div>
+      ))
+    }
+  </div>
+</nav>

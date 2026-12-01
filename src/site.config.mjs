@@ -107,6 +107,9 @@ export const CORECORE = {
   app: { label: 'corecore.app', url: 'https://corecore.app' },
 };
 
+/** The holding that invested in corecore and idp pass. */
+export const ATONOTA = { name: 'AtonotA', url: 'https://atonota.com' };
+
 /**
  * Company settings from the owner's information architecture. All are empty on 30 Nov 2026:
  * the footer and the pages show a field only when it holds a verified value.
@@ -114,7 +117,6 @@ export const CORECORE = {
 export const COMPANY = {
   legal_company_name: '',
   registered_address: '',
-  registration_number: '',
   /** Real profile addresses only, for example { label: 'GitHub', url: '…' }. */
   social_links: [],
   /** Optional external status page. Shown in the trust centre only when set. */
@@ -139,6 +141,12 @@ export const CONTENT_AS_OF = '2026-11-30';
 
 /** Storage key for the theme choice (kept only in the visitor's browser). */
 export const THEME_STORAGE_KEY = 'idpass-theme';
+
+/**
+ * Storage key for the cookie consent choice (kept only in the visitor's browser for 12 months). The
+ * site loads no analytics or advertising service in any state; the choice is kept for future use.
+ */
+export const CONSENT_STORAGE_KEY = 'idpass-consent';
 
 /** Hosting provider named in the legal drafts. */
 export const HOSTING = {
@@ -177,4 +185,5 @@ export const EXTERNAL_LINKS = {
   corecoreApp: CORECORE.app.url,
   securityReport: SECURITY_REPORT_URL,
   hostingPrivacy: HOSTING.privacyUrl,
+  atonota: ATONOTA.url,
 };

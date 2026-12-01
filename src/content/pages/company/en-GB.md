@@ -13,6 +13,8 @@ Almost every application has its own home-made lock on the door: its own passwor
 
 We are building {{PRODUCT_NAME}} for SaaS providers and for companies that run several applications. Those teams have better things to do than reinvent passwords, sign-in methods and rules in every application. {{PRODUCT_NAME}} is not live yet. The [product page](product:idp-pass) shows, without varnish, how far each capability has come.
 
+<div data-embed="section:mission"></div>
+
 ## How we work
 
 Four rules shape our days, and none of them exists only on paper.
@@ -45,6 +47,12 @@ A few numbers that show who we are today.
 Development of {{PRODUCT_NAME}} began on {{date:2026-11-23}}. Since that day we have recorded every important step in writing, and the list below grows with each decision.
 
 <div data-embed="timeline"></div>
+
+## Our investor
+
+Since the summer of 2026 we have been backed by AtonotA, a holding that invests in open, European-built infrastructure and also holds corecore. AtonotA gives us capital and staying power. We still decide the roadmap, the features and the prices, and {{PRODUCT_NAME}} remains an independent, brand-neutral product for any application.
+
+Why AtonotA invested, what the money pays for and how governance is arranged are set out under [Investor relations](page:investors). The holding introduces itself at [atonota.com](ext:atonota).
 
 ## {{PRODUCT_NAME}} and corecore
 

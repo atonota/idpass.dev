@@ -23,25 +23,6 @@ Die Anmeldung ist die erste Tür zu jeder Anwendung. Klemmt sie, kommt niemand h
 
 <div data-embed="gallery"></div>
 
-## Was wir bieten
+## Ihre Stelle ist nicht dabei?
 
-- 30 Tage Urlaub im Jahr und flexible Arbeitszeiten
-- Arbeit im Büro oder von zu Hause, innerhalb Ihres Landes
-- 2.000 EUR Lernbudget pro Jahr für Kurse, Bücher und Konferenzen
-- Fünf Arbeitstage im Jahr für eigene Beiträge zu Open-Source-Projekten
-- Laptop und Ausstattung nach Ihrer Wahl
-- Zuschuss zur betrieblichen Altersvorsorge und zum Nahverkehr
-
-## So läuft Ihre Bewerbung ab
-
-Fünf Schritte, und am Ende steht eine klare Antwort.
-
-1. **Bewerbung senden:** Sie schicken uns Ihren Lebenslauf über das Formular der Stellenanzeige. Ein Anschreiben brauchen wir nicht.
-2. **Erstes Gespräch:** Wir sprechen 30 Minuten per Video über Ihre Erfahrung und über Ihre Fragen an uns.
-3. **Fachgespräch:** Mit zwei künftigen Kolleginnen oder Kollegen gehen Sie eine echte Aufgabe aus unserem Alltag durch. Hausaufgaben gibt es bei uns nicht.
-4. **Kennenlernen:** Sie lernen das Team und die Geschäftsführung kennen, und beide lernen Sie kennen.
-5. **Entscheidung:** Spätestens fünf Werktage nach dem letzten Gespräch haben Sie unsere Antwort.
-
-## Offene Stellen
-
-Alle offenen Stellen finden Sie auf dieser Seite. Ihre Stelle ist nicht dabei? Dann stellen Sie sich über das [Kontaktformular](page:contact?intent=general) vor. Manche der besten Gespräche beginnen ohne Anzeige.
+Stellen Sie sich über das [Kontaktformular](page:contact?intent=general) vor. Manche der besten Gespräche beginnen ohne Anzeige.

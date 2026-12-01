@@ -4,7 +4,9 @@
 import '../styles/tokens.css';
 import '../styles/fonts.css';
 import '../styles/global.css';
+import '../styles/components.css';
 import outfitLatin from '@fontsource-variable/outfit/files/outfit-latin-wght-normal.woff2?url';
+import Consent from '../components/Consent.astro';
 import Footer from '../components/Footer.astro';
 import HeadBoot from '../components/HeadBoot.astro';
 import Header from '../components/Header.astro';
@@ -100,6 +102,7 @@ const icon =
   </head>
   <body>
     <a class="skip-link" href="#main">{t(locale, 'skip')}</a>
+    <Consent site={site} locale={locale} />
     <Header site={site} locale={locale} routeKey={routeKey} />
     <main id="main" tabindex="-1">
       <slot />

@@ -3,5 +3,7 @@
   "type": "page",
   "owner": "legal",
   "order": 12,
-  "legal_draft": true
+  "legal_draft": true,
+  "demo": true,
+  "demo_note": "Draft cookie policy awaiting legal review. Real today: the site sets no cookie and loads none of the listed services; the consent choice and the theme live only in local storage (idpass-consent, idpass-theme). Demo: the vendor list (Yandex Metrica, Google Analytics 4, Meta Business Pixel, Criteo, AdRoll, Taboola), the cookie names and lifetimes as the vendors publish them (check each against the vendor's current documentation), the retention choices, the joint-controllership and transfer statements, and the controller placeholder (Musterfirma GmbH, datenschutz@example.com)."
 }

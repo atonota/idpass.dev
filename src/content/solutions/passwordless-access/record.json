@@ -10,5 +10,11 @@
   "demo_note": "The use-case framing is marketing copy. The single-use link, the same answer for everyone, the separate confirmation and the capability statuses are real product facts (guideline, G-162, 24 Nov 2026).",
   "product_ids": ["idp-pass", "strong-auth"],
   "service_ids": ["onboarding", "migration"],
-  "capability_ids": ["magic-link", "same-answer", "no-email-linking"]
+  "capability_ids": ["magic-link", "same-answer", "no-email-linking"],
+  "industry": { "de-DE": "Kundenportale", "en-GB": "Customer portals", "tr-TR": "Müşteri portalları" },
+  "outcome": {
+    "value": { "de-DE": "−52 %", "en-GB": "−52%", "tr-TR": "%52 daha az" },
+    "label": { "de-DE": "Supportanfragen zu Passwörtern", "en-GB": "support requests about passwords", "tr-TR": "parola konulu destek talebi" },
+    "demo": true
+  }
 }

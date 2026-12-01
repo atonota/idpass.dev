@@ -7,10 +7,12 @@ import Body from '../components/Body.astro';
 import Capabilities from '../components/embeds/Capabilities.astro';
 import HeroLogo from '../components/HeroLogo.astro';
 import Photo from '../components/Photo.astro';
+import Section from '../components/Section.astro';
 import { t } from '../i18n/index.mjs';
 import { EXTERNAL_LINKS, PRODUCT_NAME } from '../site.config.mjs';
 import { fillText, type Locale, type Site, type SiteRecord } from '../lib/content';
 import { pageLink } from '../lib/nav';
+import { sectionsOf } from '../lib/sections';
 
 interface Props {
   site: Site;
@@ -36,6 +38,10 @@ const showcase: any[] = (record as any).showcase ?? [];
 const audience = (record as any).audience ?? {};
 const band = (record as any).band;
 const contactHref = site.mustHref('page:contact', locale);
+// The closing photo band is the home page's call to action, so a cta section is not shown again.
+const sections = sectionsOf(site, record, locale);
+const tabs = sections.after.filter((s) => s.type === 'tabs');
+const laterSections = sections.after.filter((s) => s.type !== 'tabs');
 ---
 
 <section class="hero on-ground">
@@ -62,6 +68,16 @@ const contactHref = site.mustHref('page:contact', locale);
     </div>
   </div>
 </div>
+
+{
+  sections.before.length > 0 && (
+    <section class="section">
+      <div class="wrap stack-home">
+        {sections.before.map((sec) => <Section section={sec} record={record} locale={locale} site={site} />)}
+      </div>
+    </section>
+  )
+}
 
 {
   showcase.length > 0 && (
@@ -103,6 +119,16 @@ const contactHref = site.mustHref('page:contact', locale);
   </div>
 </section>
 
+{
+  tabs.length > 0 && (
+    <section class="section">
+      <div class="wrap">
+        {tabs.map((sec) => <Section section={sec} record={record} locale={locale} site={site} />)}
+      </div>
+    </section>
+  )
+}
+
 <section class="section" aria-labelledby="audience-title">
   <div class="wrap">
     <h2 id="audience-title" class="section-head">{t(locale, 'home.audienceTitle')}</h2>
@@ -126,6 +152,16 @@ const contactHref = site.mustHref('page:contact', locale);
     </div>
   </div>
 </section>
+
+{
+  laterSections.length > 0 && (
+    <section class="section section--surface">
+      <div class="wrap stack-home">
+        {laterSections.map((sec) => <Section section={sec} record={record} locale={locale} site={site} />)}
+      </div>
+    </section>
+  )
+}
 
 {
   band && (

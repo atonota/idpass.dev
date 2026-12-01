@@ -5,5 +5,45 @@
   "image": "head-solutions",
   "order": 4,
   "demo": true,
-  "demo_note": "The industry and use-case framing is marketing copy written for the template. Capability statuses on the solution pages are real."
+  "demo_note": "The industry and use-case framing is marketing copy written for the template. Capability statuses on the solution pages are real.",
+  "sections": [
+    {
+      "id": "outcomes",
+      "type": "icons",
+      "demo": true,
+      "title": { "de-DE": "Was sich verändert", "en-GB": "What changes", "tr-TR": "Neler değişir" },
+      "lead": { "de-DE": "Ganz gleich, ob Branche oder Anwendungsfall: Diese vier Veränderungen ziehen sich durch jede Lösung.", "en-GB": "Whether an industry or a use case, these four changes run through every solution.", "tr-TR": "Bir sektör de olsa bir kullanım alanı da olsa bu dört değişiklik her çözümde kendini gösterir." },
+      "items": [
+        {
+          "icon": "lock",
+          "title": { "de-DE": "Weniger offene Türen", "en-GB": "Fewer open doors", "tr-TR": "Daha az açık kapı" },
+          "text": { "de-DE": "Wer das Unternehmen verlässt, verliert mit der Mitgliedschaft auch jede Berechtigung.", "en-GB": "Whoever leaves the company loses every permission along with the membership.", "tr-TR": "Şirketten ayrılan kişi üyeliğiyle birlikte bütün yetkilerini de geride bırakır." }
+        },
+        {
+          "icon": "spark",
+          "title": { "de-DE": "Weniger Ärger mit Passwörtern", "en-GB": "Less trouble with passwords", "tr-TR": "Parolayla daha az uğraş" },
+          "text": { "de-DE": "Ein Link oder ein Passkey ersetzt das Passwort, das am Monatsende längst vergessen ist.", "en-GB": "A link or a passkey replaces the password that was forgotten long before the month ends.", "tr-TR": "Ay sonu gelmeden çoktan unutulan parolanın yerini bir bağlantı ya da passkey alır." }
+        },
+        {
+          "icon": "check",
+          "title": { "de-DE": "Nachvollziehbare Entscheidungen", "en-GB": "Decisions you can trace", "tr-TR": "İzlenebilir kararlar" },
+          "text": { "de-DE": "Zu jeder Aktion steht fest, warum sie erlaubt wurde.", "en-GB": "For every action it is on record why it was allowed.", "tr-TR": "Her işlemin neden izin aldığı kayıtta durur." }
+        },
+        {
+          "icon": "building",
+          "title": { "de-DE": "Ordnung für jede Organisation", "en-GB": "Order for every organisation", "tr-TR": "Her kuruluşa düzen" },
+          "text": { "de-DE": "Jede Kundenorganisation bekommt ihre eigene Firmenanmeldung und ihre eigenen Regeln.", "en-GB": "Every customer organisation gets its own company sign-in and its own rules.", "tr-TR": "Her müşteri kuruluşu kendi şirket girişine ve kendi kurallarına kavuşur." }
+        }
+      ]
+    },
+    {
+      "id": "cta",
+      "type": "cta",
+      "intent": "sales",
+      "demo": true,
+      "title": { "de-DE": "Ihre Branche fehlt?", "en-GB": "Is your industry missing?", "tr-TR": "Sektörünüz listede yok mu?" },
+      "lead": { "de-DE": "Die Bausteine passen auf viele Aufgaben. Erzählen Sie uns von Ihrer, und wir zeigen, welcher Zuschnitt passt.", "en-GB": "The building blocks fit many tasks. Tell us about yours, and we will show you which set-up fits.", "tr-TR": "Yapı taşları pek çok işe uyar. Bize kendi işinizi anlatın, hangi düzenin uyduğunu gösterelim." },
+      "action": { "de-DE": "Lösung besprechen", "en-GB": "Discuss a solution", "tr-TR": "Çözümü konuşalım" }
+    }
+  ]
 }

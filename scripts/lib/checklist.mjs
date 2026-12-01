@@ -31,7 +31,7 @@ export function ownerChecklist() {
     if (photo.demo === true) problems.push({ kind: 'image', file: photo.file, id: photo.id, portrait: photo.kind === 'portrait' });
   }
   if (!CONTACT_CHANNELS.form_endpoint) problems.push({ kind: 'setting', key: 'CONTACT_CHANNELS.form_endpoint' });
-  for (const key of ['legal_company_name', 'registered_address', 'registration_number']) {
+  for (const key of ['legal_company_name', 'registered_address']) {
     if (!COMPANY[key]) problems.push({ kind: 'setting', key: `COMPANY.${key}` });
   }
   return problems;

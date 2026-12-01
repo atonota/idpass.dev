@@ -3,5 +3,31 @@
   "type": "page",
   "owner": "marketing",
   "image": "head-contact",
-  "order": 10
+  "order": 10,
+  "sections": [
+    {
+      "id": "faq",
+      "type": "faq",
+      "demo": true,
+      "title": { "de-DE": "Bevor Sie schreiben", "en-GB": "Before you write", "tr-TR": "Yazmadan önce" },
+      "items": [
+        {
+          "q": { "de-DE": "Wie schnell antworten Sie?", "en-GB": "How quickly do you reply?", "tr-TR": "Ne kadar sürede yanıt veriyorsunuz?" },
+          "a": { "de-DE": "An Werktagen in der Regel innerhalb eines Tages. Presseanfragen beantworten wir innerhalb von 24 Stunden.", "en-GB": "On working days, usually within one day. Press enquiries are answered within 24 hours.", "tr-TR": "İş günlerinde genellikle bir gün içinde. Basın sorularını 24 saat içinde yanıtlıyoruz." }
+        },
+        {
+          "q": { "de-DE": "In welchen Sprachen kann ich schreiben?", "en-GB": "Which languages can I write in?", "tr-TR": "Hangi dillerde yazabilirim?" },
+          "a": { "de-DE": "Auf Deutsch, Englisch oder Türkisch. Wir antworten in der Sprache Ihrer Nachricht.", "en-GB": "German, English or Turkish. We reply in the language of your message.", "tr-TR": "Almanca, İngilizce ya da Türkçe. Mesajınız hangi dildeyse o dilde yanıt veririz." }
+        },
+        {
+          "q": { "de-DE": "Was geschieht mit meinen Angaben?", "en-GB": "What happens to my details?", "tr-TR": "Bilgilerime ne olur?" },
+          "a": { "de-DE": "Wir nutzen sie nur, um Ihre Anfrage zu beantworten. Heute sendet das Formular noch gar nichts, es führt nur zur Dankeseite.", "en-GB": "We use them only to answer your enquiry. Today the form sends nothing at all, it only leads to the thank-you page.", "tr-TR": "Bilgilerinizi yalnız sorunuzu yanıtlamak için kullanırız. Form bugün hiçbir şey göndermez, yalnız teşekkür sayfasını açar." }
+        },
+        {
+          "q": { "de-DE": "Kann ich einen Termin vereinbaren?", "en-GB": "Can I book a meeting?", "tr-TR": "Görüşme ayarlayabilir miyim?" },
+          "a": { "de-DE": "Ja. Wählen Sie im Formular Ihr Anliegen, und wir schlagen Ihnen passende Termine vor.", "en-GB": "Yes. Choose your topic in the form, and we will suggest suitable times.", "tr-TR": "Evet. Formda konunuzu seçin, size uygun saatler önerelim." }
+        }
+      ]
+    }
+  ]
 }

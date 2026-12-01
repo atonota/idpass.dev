@@ -10,5 +10,11 @@
   "demo_note": "The industry framing and the recommended approach are marketing copy. The capabilities and statuses are real (guideline status tables, 24 Nov 2026). Own-domain sign-in is planned.",
   "product_ids": ["idp-pass", "organisations"],
   "service_ids": ["onboarding", "migration"],
-  "capability_ids": ["social-sign-in", "company-sign-in", "action-decision", "own-domain"]
+  "capability_ids": ["social-sign-in", "company-sign-in", "action-decision", "own-domain"],
+  "industry": { "de-DE": "B2B-Software", "en-GB": "B2B software", "tr-TR": "B2B yazılım" },
+  "outcome": {
+    "value": { "de-DE": "40", "en-GB": "40", "tr-TR": "40" },
+    "label": { "de-DE": "Organisationen in einer Pilotumgebung", "en-GB": "organisations in one pilot environment", "tr-TR": "kuruluş tek bir deneme ortamında" },
+    "demo": true
+  }
 }

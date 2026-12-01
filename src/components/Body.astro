@@ -23,7 +23,7 @@ const html = raw
     return `<div class="table-wrap" tabindex="0" data-scroll-box role="region" aria-label="${label}"><table>`;
   })
   .replace(/<\/table>/g, '</table></div>');
-const parts = html.split(/<div data-embed="([a-z-]+)"\s*><\/div>/);
+const parts = html.split(/<div data-embed="([a-z-]+(?::[a-z0-9_-]+)?)"\s*><\/div>/);
 ---
 
 {

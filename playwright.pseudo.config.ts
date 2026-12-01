@@ -1,5 +1,5 @@
 import { defineConfig, devices } from '@playwright/test';
-import { SITE_BASE } from './src/site.config.mjs';
+import { CONSENT_STORAGE_KEY, SITE_BASE } from './src/site.config.mjs';
 
 // Pseudo-localisation run: build with "npm run build:pseudo" first. Every message string is about
 // 40 percent longer and accented; layouts must still hold at 320, 375, 768 and 1366 px.
@@ -12,7 +12,14 @@ export default defineConfig({
   retries: 0,
   reporter: process.env.CI ? [['github']] : [['list']],
   timeout: 180_000,
-  use: { baseURL: `http://127.0.0.1:${PORT}${SITE_BASE}/` },
+  use: {
+    baseURL: `http://127.0.0.1:${PORT}${SITE_BASE}/`,
+    // A stored cookie choice keeps the consent banner closed during the layout checks.
+    storageState: {
+      cookies: [],
+      origins: [{ origin: `http://127.0.0.1:${PORT}`, localStorage: [{ name: CONSENT_STORAGE_KEY, value: JSON.stringify({ v: 1, date: new Date().toISOString(), analytics: false, marketing: false }) }] }],
+    },
+  },
   webServer: {
     command: `ASTRO_OUT_DIR=./dist-pseudo npx astro preview --ignore-lock --host 127.0.0.1 --port ${PORT}`,
     url: `http://127.0.0.1:${PORT}${SITE_BASE}/`,

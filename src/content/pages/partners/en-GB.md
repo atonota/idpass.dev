@@ -23,22 +23,6 @@ A company that sets out to unify its sign-in rarely faces just one problem. Ther
 
 The discount applies to every plan you pass on to your customers. We invoice all amounts in euros.
 
-## Your benefits
-
-- Free training and certification for your team
-- Your own test environment for demonstrations to customers
-- A named contact person from the Certified tier upwards
-- Joint customer meetings and joint marketing
-- Early insight into the roadmap and a direct line to the product team
-- A listing in the partner directory on this website
-
 ## Who fits with us
 
 We are looking for partners who take identity and security as seriously as we do. Good partners know OIDC, Keycloak or Frappe. OIDC is the open standard that applications use to verify a sign-in. Our partners work with companies that run several applications, for example in logistics, insurance or healthcare. There, every locked-out user costs real working time, and every overly generous permission carries real risk.
-
-## How to become a partner
-
-1. Send us a short enquiry through the [partner contact form](page:contact?intent=partnership).
-2. We reply within five working days and arrange a call.
-3. In the call, we discuss your customers, your experience and the right tier.
-4. You sign the partner agreement and start the training.

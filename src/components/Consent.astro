@@ -1,0 +1,56 @@
+---
+// Cookie consent banner: a labelled region (not a modal) that slides in from the bottom in the inverse
+// theme. "Accept all" and "Reject all" look and weigh the same; "Settings" opens the category
+// switches. The choice stays on the device (local storage) and the footer link reopens the banner.
+// The site loads no tracker in any state: the choice is only exposed for future use (see consent.ts).
+// Without script the banner stays hidden and the footer link opens the cookie policy instead.
+import { t } from '../i18n/index.mjs';
+import type { Locale, Site } from '../lib/content';
+
+interface Props {
+  site: Site;
+  locale: Locale;
+}
+
+const { site, locale } = Astro.props;
+const policy = site.href('page:cookies', locale);
+const CATEGORIES = ['analytics', 'marketing'] as const;
+---
+
+<section class="consent" id="consent" aria-labelledby="consent-title" data-consent-banner hidden>
+  <div class="wrap consent-inner">
+    <div class="consent-text">
+      <h2 id="consent-title" tabindex="-1">{t(locale, 'consent.title')}</h2>
+      <p>{t(locale, 'consent.text')}</p>
+      {policy && <p><a class="hit-link" href={policy}>{t(locale, 'consent.policy')}</a></p>}
+    </div>
+    <div class="consent-settings" id="consent-settings" hidden data-consent-panel>
+      <div class="consent-cat">
+        <label class="choice">
+          <input type="checkbox" checked disabled />
+          <span class="choice-text"><strong>{t(locale, 'consent.necessary')}</strong> ({t(locale, 'consent.always')})</span>
+        </label>
+        <p class="small">{t(locale, 'consent.necessaryText')}</p>
+      </div>
+      {
+        CATEGORIES.map((c) => (
+          <div class="consent-cat">
+            <label class="choice">
+              <input type="checkbox" data-consent-category={c} />
+              <span class="choice-text">
+                <strong>{t(locale, `consent.${c}`)}</strong>
+              </span>
+            </label>
+            <p class="small">{t(locale, `consent.${c}Text`)}</p>
+          </div>
+        ))
+      }
+      <p><button type="button" class="btn btn-consent" data-consent-action="save">{t(locale, 'consent.save')}</button></p>
+    </div>
+    <div class="consent-actions">
+      <button type="button" class="btn btn-consent" data-consent-action="accept">{t(locale, 'consent.accept')}</button>
+      <button type="button" class="btn btn-consent" data-consent-action="reject">{t(locale, 'consent.reject')}</button>
+      <button type="button" class="btn btn-consent-quiet" aria-expanded="false" aria-controls="consent-settings" data-consent-toggle>{t(locale, 'consent.settings')}</button>
+    </div>
+  </div>
+</section>

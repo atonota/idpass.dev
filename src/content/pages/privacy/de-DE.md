@@ -18,7 +18,8 @@ Verantwortlich für diese Website ist die Musterfirma GmbH, Musterstraße 1, 123
 - Die Website setzt keine Cookies.
 - Sie nutzt keine Werkzeuge zur Analyse oder zum Tracking.
 - Sie lädt keine Inhalte von Dritten. Auch die Schriften kommen vom selben Server wie die Website.
-- Ihre Wahl zwischen hellem und dunklem Design bleibt in Ihrem Browser.
+- Ihre Wahl zwischen hellem und dunklem Design bleibt in Ihrem Browser, ebenso Ihre Entscheidung im Cookie-Banner.
+- Wie wir mit Cookies umgehen und welche Dienste nur mit Ihrer Einwilligung laufen dürften, beschreibt die [Cookie-Richtlinie](page:cookies).
 
 ## Bereitstellung durch {{HOSTING_NAME}}
 
@@ -27,6 +28,14 @@ Diese Website wird von {{HOSTING_NAME}} ausgeliefert. Beim Aufruf einer Seite ve
 ## Speicherung in Ihrem Browser
 
 Sie können zwischen hellem Design, dunklem Design und dem Design Ihres Systems wählen. Wählen Sie hell oder dunkel, speichert die Website diese Wahl im lokalen Speicher Ihres Browsers. Wählen Sie das Design Ihres Systems, löscht sie den Eintrag wieder. Der Eintrag verlässt Ihr Gerät nie. Sie können ihn jederzeit in den Einstellungen Ihres Browsers löschen. Mehr dazu steht in der [Cookie-Richtlinie](page:cookies).
+
+## Cookies und Ihre Einwilligung
+
+Beim ersten Besuch gleitet am unteren Rand ein Banner ins Bild. Dort entscheiden Sie, ob künftig Dienste zur Reichweitenmessung und zu Marketingzwecken laufen dürfen: mit „Alle akzeptieren“, mit „Alle ablehnen“ oder Kategorie für Kategorie unter „Einstellungen“. Ablehnen ist dabei genauso leicht wie Zustimmen.
+
+Ihre Entscheidung speichert die Website mit Datum ausschließlich im lokalen Speicher Ihres Browsers, unter dem Schlüssel `idpass-consent`. Ein Cookie entsteht dabei nicht, und der Eintrag verlässt Ihr Gerät nie. Heute lädt die Website keinen einzigen Analyse- oder Werbedienst, ganz gleich, wie Sie sich entscheiden.
+
+Über den Link „Cookie-Einstellungen“ im Seitenfuß holen Sie das Banner jederzeit zurück und ändern oder widerrufen Ihre Wahl. Welche Dienste infrage kämen, welche Cookies sie setzen würden und wie lange diese bestehen, erklärt die [Cookie-Richtlinie](page:cookies) Anbieter für Anbieter.
 
 ## Formulare
 

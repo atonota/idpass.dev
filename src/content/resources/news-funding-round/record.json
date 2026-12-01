@@ -6,8 +6,10 @@
   "image": "news-funding-round",
   "order": 4,
   "status": "progress",
-  "product_ids": ["idp-pass"],
+  "product_ids": [
+    "idp-pass"
+  ],
   "date": "2026-07-14",
   "demo": true,
-  "demo_note": "The funding round, the investor, the amount and the quote are demo content."
+  "demo_note": "AtonotA (atonota.com) as the investor is real. The amount, the date, the use of funds, the quotes and the AtonotA profile are demo content."
 }

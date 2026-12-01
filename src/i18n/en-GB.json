@@ -38,7 +38,7 @@
     "legal": "Legal notices",
     "cookieSettings": "Cookie settings",
     "notLive": "{product} is not live yet.",
-    "noCookies": "This site sets no cookies and does not measure visits.",
+    "noCookies": "This site sets no cookies and loads no analytics or advertising services.",
     "checked": "The texts were checked against the project documents on {date}.",
     "copyright": "© {year} {company}"
   },
@@ -102,6 +102,10 @@
     "resources": {
       "one": "{count} resource",
       "other": "{count} resources"
+    },
+    "pages": {
+      "one": "{count} page",
+      "other": "{count} pages"
     }
   },
   "home": {
@@ -268,5 +272,74 @@
   "seo": {
     "rights": "Code: MIT Licence. Text and photos of this site: all rights reserved, not licensed for training AI models. Photos: the licence of each source, as listed in the image credits.",
     "defaultImageAlt": "{product}: the colours of the logo on a navy ground"
+  },
+  "consent": {
+    "label": "Cookie consent",
+    "title": "Your choice, your data",
+    "text": "We would like to use anonymous usage statistics and marketing services in future, but only with your consent. Today this site loads none of them. Rejecting is as easy as accepting, and you can change your mind at any time.",
+    "accept": "Accept all",
+    "reject": "Reject all",
+    "settings": "Settings",
+    "save": "Save my choice",
+    "necessary": "Necessary",
+    "necessaryText": "Keeps your theme and cookie choice on your device. Always on.",
+    "always": "Always on",
+    "analytics": "Analytics",
+    "analyticsText": "For example Google Analytics or Yandex Metrica, to learn which pages help.",
+    "marketing": "Marketing",
+    "marketingText": "For example Meta Pixel, Criteo, AdRoll or Taboola, to make advertising more relevant.",
+    "policy": "Read the cookie policy",
+    "saved": "Your choice has been saved."
+  },
+  "combo": {
+    "choose": "Please choose"
+  },
+  "card": {
+    "more": "Learn more",
+    "story": "Read the story",
+    "read": "Read on",
+    "featured": "Featured",
+    "latest": "Latest news"
+  },
+  "compare": {
+    "yes": "Yes",
+    "no": "No",
+    "feature": "Feature"
+  },
+  "filter": {
+    "label": "Filter by type",
+    "all": "All"
+  },
+  "jobs": {
+    "title": "Open roles",
+    "role": "Role",
+    "location": "Location",
+    "employment": "Employment",
+    "open": "View role"
+  },
+  "news": {
+    "all": "All news"
+  },
+  "sitemapGroups": {
+    "offer": {
+      "title": "What we offer",
+      "text": "Products, services, solutions and what our customers experienced."
+    },
+    "knowledge": {
+      "title": "Knowledge and news",
+      "text": "Guides, reports, events and announcements."
+    },
+    "company": {
+      "title": "Company",
+      "text": "Who we are, how we work and how you can work with us."
+    },
+    "trust": {
+      "title": "Trust and legal",
+      "text": "Security, privacy, contracts and legal notices."
+    },
+    "service": {
+      "title": "Service",
+      "text": "Home page, contact, help and this overview."
+    }
   }
 }

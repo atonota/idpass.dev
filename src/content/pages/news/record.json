@@ -3,5 +3,44 @@
   "type": "page",
   "owner": "marketing",
   "image": "head-news",
-  "order": 6
+  "order": 6,
+  "sections": [
+    {
+      "id": "press",
+      "type": "icons",
+      "demo": true,
+      "title": { "de-DE": "Für die Presse", "en-GB": "For the press", "tr-TR": "Basın için" },
+      "items": [
+        {
+          "icon": "mail",
+          "title": { "de-DE": "Pressekontakt", "en-GB": "Press contact", "tr-TR": "Basın iletişimi" },
+          "text": { "de-DE": "Marlene Vogt beantwortet Ihre Fragen unter presse@example.com.", "en-GB": "Marlene Vogt answers your questions at presse@example.com.", "tr-TR": "Marlene Vogt sorularınızı presse@example.com adresinden yanıtlar." }
+        },
+        {
+          "icon": "book",
+          "title": { "de-DE": "Pressemappe", "en-GB": "Press kit", "tr-TR": "Basın dosyası" },
+          "text": { "de-DE": "Logos, Produktfotos und Kurzprofile senden wir Ihnen auf Anfrage zu.", "en-GB": "Logos, product photos and short profiles are yours on request.", "tr-TR": "Logoları, ürün fotoğraflarını ve kısa tanıtımları istek üzerine gönderiyoruz." }
+        },
+        {
+          "icon": "clock",
+          "title": { "de-DE": "Antwortzeit", "en-GB": "Response time", "tr-TR": "Yanıt süresi" },
+          "text": { "de-DE": "Presseanfragen beantworten wir an Werktagen innerhalb von 24 Stunden.", "en-GB": "We answer press enquiries within 24 hours on working days.", "tr-TR": "Basın sorularını iş günlerinde 24 saat içinde yanıtlıyoruz." }
+        },
+        {
+          "icon": "globe",
+          "title": { "de-DE": "Drei Sprachen", "en-GB": "Three languages", "tr-TR": "Üç dil" },
+          "text": { "de-DE": "Interviews führen wir auf Deutsch, Englisch und Türkisch.", "en-GB": "We give interviews in German, English and Turkish.", "tr-TR": "Röportajları Almanca, İngilizce ve Türkçe veriyoruz." }
+        }
+      ]
+    },
+    {
+      "id": "cta",
+      "type": "cta",
+      "intent": "media",
+      "demo": true,
+      "title": { "de-DE": "Sie schreiben über Identität und Sicherheit?", "en-GB": "Writing about identity and security?", "tr-TR": "Kimlik ve güvenlik üzerine mi yazıyorsunuz?" },
+      "lead": { "de-DE": "Wir erklären gern, warum eine Anmeldung noch keine Berechtigung ist, und vermitteln Ihnen Gesprächspartner aus Produkt und Technik.", "en-GB": "We are happy to explain why signing in is not yet permission, and to put you in touch with people from product and engineering.", "tr-TR": "Giriş yapmanın neden henüz yetki anlamına gelmediğini memnuniyetle anlatırız. Sizi ürün ve teknik ekiplerimizden konuşmacılarla da buluştururuz." },
+      "action": { "de-DE": "Presseanfrage senden", "en-GB": "Send a press enquiry", "tr-TR": "Basın talebi gönderin" }
+    }
+  ]
 }

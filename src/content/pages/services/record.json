@@ -5,5 +5,107 @@
   "image": "head-services",
   "order": 3,
   "demo": true,
-  "demo_note": "The four service packages, their steps, durations and prices are demo content."
+  "demo_note": "The four service packages, their steps, durations and prices are demo content.",
+  "sections": [
+    {
+      "id": "engagement",
+      "type": "steps",
+      "demo": true,
+      "title": { "de-DE": "So läuft ein Projekt", "en-GB": "How an engagement runs", "tr-TR": "Bir proje nasıl ilerler" },
+      "lead": { "de-DE": "Fünf Schritte vom ersten Gespräch bis zur ruhigen Routine. Kein Schritt beginnt, bevor der vorige abgeschlossen ist.", "en-GB": "Five steps from the first conversation to a calm routine. No step begins before the previous one is finished.", "tr-TR": "İlk görüşmeden sakin bir düzene uzanan beş adım. Bir adım bitmeden sonraki başlamaz." },
+      "items": [
+        {
+          "title": { "de-DE": "Erstgespräch", "en-GB": "First conversation", "tr-TR": "İlk görüşme" },
+          "text": { "de-DE": "Wir hören zu: Welche Anwendungen, welche Konten, welche Regeln? Am Ende steht ein gemeinsames Bild Ihrer Ausgangslage.", "en-GB": "We listen: which applications, which accounts, which rules? We finish with a shared picture of where you stand.", "tr-TR": "Önce dinliyoruz: Hangi uygulamalar, hangi hesaplar, hangi kurallar? Görüşmenin sonunda başlangıç noktanızın ortak bir resmi çıkar." }
+        },
+        {
+          "title": { "de-DE": "Angebot zum Festpreis", "en-GB": "Fixed-price proposal", "tr-TR": "Sabit fiyatlı teklif" },
+          "text": { "de-DE": "Sie erhalten ein schriftliches Angebot mit festem Preis in Euro, klarem Umfang und benannten Ergebnissen.", "en-GB": "You receive a written proposal with a fixed price in euros, a clear scope and named results.", "tr-TR": "Avro cinsinden sabit fiyatlı, kapsamı belli ve sonuçları adıyla yazılmış bir teklif alırsınız." }
+        },
+        {
+          "title": { "de-DE": "Umsetzung mit Probelauf", "en-GB": "Delivery with a dry run", "tr-TR": "Deneme çalıştırmasıyla uygulama" },
+          "text": { "de-DE": "Wir arbeiten in kleinen Schritten, jeder mit Test und Probelauf. Nichts geht live, bevor es in einer Testumgebung bestanden hat.", "en-GB": "We work in small steps, each with a test and a dry run. Nothing goes live before it has passed in a test environment.", "tr-TR": "Küçük adımlarla ilerliyoruz. Her adımın kendi testi ve deneme çalıştırması vardır. Deneme ortamında geçmeyen hiçbir şey canlıya çıkmaz." }
+        },
+        {
+          "title": { "de-DE": "Übergabe", "en-GB": "Handover", "tr-TR": "Teslim" },
+          "text": { "de-DE": "Ihr Team erhält Dokumentation, Checkliste und eine Schulung. Danach wissen Sie genau, was Sie selbst betreiben.", "en-GB": "Your team receives documentation, a checklist and a training session. Afterwards you know exactly what you run yourselves.", "tr-TR": "Ekibiniz belgeleri, kontrol listesini ve bir eğitimi teslim alır. Bundan sonra neyi kendiniz işleteceğinizi tam olarak bilirsiniz." }
+        },
+        {
+          "title": { "de-DE": "Begleitung", "en-GB": "Ongoing care", "tr-TR": "Sürekli destek" },
+          "text": { "de-DE": "Auf Wunsch bleiben wir an Ihrer Seite: mit Betrieb, Überwachung und einem monatlichen Bericht.", "en-GB": "If you wish, we stay at your side with operations, monitoring and a monthly report.", "tr-TR": "İsterseniz yanınızda kalırız. İşletim, izleme ve aylık bir raporla." }
+        }
+      ]
+    },
+    {
+      "id": "included",
+      "type": "icons",
+      "demo": true,
+      "title": { "de-DE": "In jedem Paket enthalten", "en-GB": "Included in every package", "tr-TR": "Her pakette olanlar" },
+      "items": [
+        {
+          "icon": "euro",
+          "title": { "de-DE": "Festpreis in Euro", "en-GB": "Fixed price in euros", "tr-TR": "Avro cinsinden sabit fiyat" },
+          "text": { "de-DE": "Kein Stundenzähler, keine Überraschung auf der Rechnung.", "en-GB": "No ticking meter, no surprise on the invoice.", "tr-TR": "Saat sayacı yok, faturada sürpriz yok." }
+        },
+        {
+          "icon": "users",
+          "title": { "de-DE": "Feste Ansprechperson", "en-GB": "One named contact", "tr-TR": "Sabit bir muhatap" },
+          "text": { "de-DE": "Eine Person kennt Ihr Projekt vom ersten bis zum letzten Tag.", "en-GB": "One person knows your project from the first day to the last.", "tr-TR": "Projenizi ilk günden son güne kadar tek bir kişi tanır." }
+        },
+        {
+          "icon": "shield",
+          "title": { "de-DE": "Die Sicherheitsregeln des Produkts", "en-GB": "The product’s security rules", "tr-TR": "Ürünün güvenlik kuralları" },
+          "text": { "de-DE": "Wir prüfen jede Einstellung gegen PKCE, exakte Rücksprungadresse und sichere Sitzungscookies.", "en-GB": "We check every setting against PKCE, an exact return address and secure session cookies.", "tr-TR": "Her ayarı PKCE, birebir dönüş adresi ve güvenli oturum çerezine göre denetleriz." }
+        },
+        {
+          "icon": "book",
+          "title": { "de-DE": "Dokumentation in drei Sprachen", "en-GB": "Documentation in three languages", "tr-TR": "Üç dilde belgeler" },
+          "text": { "de-DE": "Deutsch, Englisch oder Türkisch, ganz wie Ihr Team arbeitet.", "en-GB": "German, English or Turkish, whichever your team works in.", "tr-TR": "Almanca, İngilizce ya da Türkçe. Ekibiniz hangi dilde çalışıyorsa o dilde." }
+        },
+        {
+          "icon": "clock",
+          "title": { "de-DE": "Ein Weg zurück", "en-GB": "A way back", "tr-TR": "Bir geri dönüş yolu" },
+          "text": { "de-DE": "Für jeden Schritt gibt es einen Rückfallplan, falls etwas nicht wie geplant läuft.", "en-GB": "Every step has a fallback plan in case something does not go as planned.", "tr-TR": "Bir şey planlandığı gibi gitmezse her adımın bir geri dönüş planı vardır." }
+        },
+        {
+          "icon": "code",
+          "title": { "de-DE": "Keine Eingriffe in Keycloak", "en-GB": "No changes inside Keycloak", "tr-TR": "Keycloak koduna dokunmadan" },
+          "text": { "de-DE": "Wir arbeiten an den vorgesehenen Erweiterungspunkten, nie im Keycloak-Code selbst.", "en-GB": "We work at the intended extension points, never inside the Keycloak code itself.", "tr-TR": "Yalnız öngörülen genişletme noktalarında çalışırız. Keycloak kodunun içine asla girmeyiz." }
+        }
+      ]
+    },
+    {
+      "id": "faq",
+      "type": "faq",
+      "demo": true,
+      "title": { "de-DE": "Fragen zu den Dienstleistungen", "en-GB": "Questions about the services", "tr-TR": "Hizmetlerle ilgili sorular" },
+      "items": [
+        {
+          "q": { "de-DE": "Was kosten die Pakete?", "en-GB": "What do the packages cost?", "tr-TR": "Paketlerin ücreti ne kadar?" },
+          "a": { "de-DE": "Jedes Paket hat einen Festpreis in Euro zuzüglich Umsatzsteuer. Den Preis finden Sie auf der Seite des jeweiligen Pakets.", "en-GB": "Every package has a fixed price in euros plus VAT. You will find the price on the page of each package.", "tr-TR": "Her paketin avro cinsinden sabit bir fiyatı vardır, KDV ayrıca eklenir. Fiyatı her paketin kendi sayfasında bulursunuz." }
+        },
+        {
+          "q": { "de-DE": "Kann ich Pakete kombinieren?", "en-GB": "Can I combine packages?", "tr-TR": "Paketleri birleştirebilir miyim?" },
+          "a": { "de-DE": "Ja. Die vier Pakete bauen aufeinander auf. Viele beginnen mit dem Onboarding und ergänzen später den Betrieb.", "en-GB": "Yes. The four packages build on one another. Many start with onboarding and add operations later.", "tr-TR": "Evet. Dört paket birbirinin üzerine kurulur. Birçok müşteri işe başlangıç desteğiyle başlar, işletim paketini sonra ekler." }
+        },
+        {
+          "q": { "de-DE": "Arbeiten Sie vor Ort?", "en-GB": "Do you work on site?", "tr-TR": "Yerinde çalışıyor musunuz?" },
+          "a": { "de-DE": "Meist arbeiten wir aus der Ferne. Für Workshops kommen wir gern zu Ihnen, in Deutschland, im Vereinigten Königreich und in der Türkei.", "en-GB": "Mostly we work remotely. For workshops we gladly come to you, in Germany, the United Kingdom and Türkiye.", "tr-TR": "Çoğunlukla uzaktan çalışırız. Atölye çalışmaları için Almanya, Birleşik Krallık ve Türkiye’de memnuniyetle yanınıza geliriz." }
+        },
+        {
+          "q": { "de-DE": "Was geschieht, wenn eine Funktion noch nicht fertig ist?", "en-GB": "What happens if a feature is not finished yet?", "tr-TR": "Bir özellik henüz bitmemişse ne olur?" },
+          "a": { "de-DE": "Wir sagen Ihnen vorher offen, welche Funktion noch in Entwicklung ist. Ein Paket startet nur mit dem, was wirklich steht.", "en-GB": "We tell you openly beforehand which feature is still in development. A package starts only with what truly stands.", "tr-TR": "Hangi özelliğin hâlâ geliştirildiğini size önceden açıkça söyleriz. Bir paket yalnız gerçekten hazır olanla başlar." }
+        }
+      ]
+    },
+    {
+      "id": "cta",
+      "type": "cta",
+      "intent": "sales",
+      "demo": true,
+      "title": { "de-DE": "Ein Paket für Ihren Start", "en-GB": "A package for your start", "tr-TR": "Başlangıcınız için bir paket" },
+      "lead": { "de-DE": "Beschreiben Sie Ihr Vorhaben in ein paar Sätzen. Sie erhalten ein Angebot mit festem Preis und klarem Umfang.", "en-GB": "Describe your plans in a few sentences. You will receive a proposal with a fixed price and a clear scope.", "tr-TR": "Planınızı birkaç cümleyle anlatın. Sabit fiyatlı ve kapsamı belli bir teklif alırsınız." },
+      "action": { "de-DE": "Angebot anfragen", "en-GB": "Request a proposal", "tr-TR": "Teklif isteyin" }
+    }
+  ]
 }

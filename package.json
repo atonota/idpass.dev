@@ -17,7 +17,8 @@
     "test:pseudo": "playwright test -c playwright.pseudo.config.ts",
     "test:turkce": "node scripts/turkce-denetim.mjs",
     "demo:report": "node scripts/demo-report.mjs",
-    "images:credits": "node scripts/image-credits.mjs"
+    "images:credits": "node scripts/image-credits.mjs",
+    "screens": "node scripts/screens.mjs"
   },
   "dependencies": {
     "@fontsource-variable/outfit": "^5.3.0",

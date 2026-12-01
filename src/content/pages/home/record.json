@@ -6,38 +6,508 @@
   "demo": true,
   "demo_note": "Value propositions, statuses and the four sign-in steps are real product facts. The key figures, customer wordmarks and the quote are demo content.",
   "stats": [
-    { "value": 3, "format": "number", "label": { "de-DE": "Kundenportale in einer Woche vereinheitlicht", "en-GB": "customer portals unified in one week", "tr-TR": "müşteri portalı bir haftada birleşti" }, "demo": true },
-    { "value": 0.62, "format": "percent", "label": { "de-DE": "weniger Supportanfragen zu Passwörtern", "en-GB": "fewer support requests about passwords", "tr-TR": "daha az parola destek talebi" }, "demo": true },
-    { "value": 40, "format": "number", "label": { "de-DE": "Organisationen in einer Pilotumgebung", "en-GB": "organisations in one pilot environment", "tr-TR": "kuruluş tek bir deneme ortamında" }, "demo": true }
+    {
+      "value": 3,
+      "format": "number",
+      "label": {
+        "de-DE": "Kundenportale in einer Woche vereinheitlicht",
+        "en-GB": "customer portals unified in one week",
+        "tr-TR": "müşteri portalı bir haftada birleşti"
+      },
+      "demo": true
+    },
+    {
+      "value": 0.62,
+      "format": "percent",
+      "label": {
+        "de-DE": "weniger Supportanfragen zu Passwörtern",
+        "en-GB": "fewer support requests about passwords",
+        "tr-TR": "daha az parola destek talebi"
+      },
+      "demo": true
+    },
+    {
+      "value": 40,
+      "format": "number",
+      "label": {
+        "de-DE": "Organisationen in einer Pilotumgebung",
+        "en-GB": "organisations in one pilot environment",
+        "tr-TR": "kuruluş tek bir deneme ortamında"
+      },
+      "demo": true
+    }
   ],
   "logos": [
-    { "name": "Nordlicht Logistik", "demo": true },
-    { "name": "Brightwell Analytics", "demo": true },
-    { "name": "Atlas Ölçüm", "demo": true },
-    { "name": "Kestrel Health", "demo": true },
-    { "name": "Lindenhof Versicherung", "demo": true }
+    {
+      "name": "Nordlicht Logistik",
+      "demo": true
+    },
+    {
+      "name": "Brightwell Analytics",
+      "demo": true
+    },
+    {
+      "name": "Atlas Ölçüm",
+      "demo": true
+    },
+    {
+      "name": "Kestrel Health",
+      "demo": true
+    },
+    {
+      "name": "Lindenhof Versicherung",
+      "demo": true
+    }
   ],
   "testimonials": [
-    { "demo": true, "name": "Priya Raman", "portrait": "portrait-priya-raman", "company": "Brightwell Analytics Ltd.",
-      "role": { "de-DE": "Produktleiterin", "en-GB": "Head of Product", "tr-TR": "Ürün yöneticisi" },
-      "quote": { "de-DE": "Unsere Kundschaft meldet sich jetzt per Link an und vergisst keine Passwörter mehr. Wichtiger noch: Wir wissen bei jeder Aktion, warum sie erlaubt ist.", "en-GB": "Our customers now sign in with a link and no longer forget passwords. More importantly, we know for every action why it is allowed.", "tr-TR": "Müşterilerimiz artık bağlantıyla giriş yapıyor. Parola unutma sorunu bitti. Daha önemlisi, her işlemin neden izinli olduğunu biliyoruz." } }
+    {
+      "demo": true,
+      "name": "Priya Raman",
+      "portrait": "portrait-priya-raman",
+      "company": "Brightwell Analytics Ltd.",
+      "role": {
+        "de-DE": "Produktleiterin",
+        "en-GB": "Head of Product",
+        "tr-TR": "Ürün yöneticisi"
+      },
+      "quote": {
+        "de-DE": "Unsere Kundschaft meldet sich jetzt per Link an und vergisst keine Passwörter mehr. Wichtiger noch: Wir wissen bei jeder Aktion, warum sie erlaubt ist.",
+        "en-GB": "Our customers now sign in with a link and no longer forget passwords. More importantly, we know for every action why it is allowed.",
+        "tr-TR": "Müşterilerimiz artık bağlantıyla giriş yapıyor. Parola unutma sorunu bitti. Daha önemlisi, her işlemin neden izinli olduğunu biliyoruz."
+      }
+    }
   ],
   "showcase": [
-    { "image": "home-sign-in-cafe", "demo": true,
-      "title": { "de-DE": "8:02 Uhr, zwischen Kaffee und erstem Termin", "en-GB": "8.02 am, between coffee and the first meeting", "tr-TR": "Saat 8.02, kahveyle ilk toplantı arasında" },
-      "text": { "de-DE": "Mara öffnet das Kundenportal auf dem Smartphone. Kein Passwort, an das sie sich erinnern müsste, kein Zettel unter der Tastatur: ein Link in ihrem Postfach, ein Tippen, und sie ist angemeldet. Der Kaffee ist noch warm.", "en-GB": "Mara opens the customer portal on her phone. No password to remember, no sticky note under the keyboard: a link in her inbox, one tap, and she is in. Her coffee is still warm.", "tr-TR": "Mara müşteri portalını telefonunda açıyor. Ne hatırlaması gereken bir parola var ne de klavyenin altına sıkıştırılmış bir kâğıt. E-postasına düşen bağlantıya bir kez dokunuyor ve içeride. Kahvesi henüz soğumadı bile." } },
-    { "image": "home-team-table", "demo": true,
-      "title": { "de-DE": "10:30 Uhr, die Teamleitung behält den Überblick", "en-GB": "10.30 am, a team lead with the full picture", "tr-TR": "Saat 10.30, ekip lideri resmin tamamını görüyor" },
-      "text": { "de-DE": "Im Besprechungsraum geht es um Zugänge. Wer gehört zur Organisation, wer darf Bestellungen freigeben? Die Antwort steht nicht in einer vergessenen Tabelle, sondern in klaren Mitgliedschaften. Wer das Unternehmen verlässt, verliert mit der Mitgliedschaft auch die Berechtigung.", "en-GB": "In the meeting room the topic is access. Who belongs to the organisation, and who may approve orders? The answer lives not in a forgotten spreadsheet but in clear memberships. Whoever leaves the company loses the permission along with the membership.", "tr-TR": "Toplantı odasında konu erişim. Kuruluşa kimler üye, siparişleri kim onaylayabilir? Cevap unutulmuş bir tabloda değil, açık seçik üyeliklerde yazıyor. Şirketten ayrılan kişi üyeliğiyle birlikte yetkisini de geride bırakıyor." } },
-    { "image": "home-developer-screens", "demo": true,
-      "title": { "de-DE": "15:15 Uhr, eine neue Anwendung geht an den Start", "en-GB": "3.15 pm, a new application goes live", "tr-TR": "Saat 15.15, yeni bir uygulama yola çıkıyor" },
-      "text": { "de-DE": "Zwei Entwicklerinnen binden das neue Händlerportal an. Kein eigenes Passwortfeld, keine eigene Benutzertabelle: Die Anwendung wird zum gewöhnlichen OIDC-Client und fragt bei jeder Aktion gesondert, ob sie erlaubt ist.", "en-GB": "Two developers connect the new dealer portal. No password field of its own, no user table of its own: the application becomes an ordinary OIDC client and asks separately, for every action, whether it is allowed.", "tr-TR": "İki yazılımcı yeni bayi portalını bağlıyor. Uygulamanın kendine ait bir parola alanı da kullanıcı tablosu da yok. Sıradan bir OIDC istemcisine dönüşüyor ve her işlemden önce o işleme izin olup olmadığını ayrıca soruyor." } }
+    {
+      "image": "home-sign-in-cafe",
+      "demo": true,
+      "title": {
+        "de-DE": "8:02 Uhr, zwischen Kaffee und erstem Termin",
+        "en-GB": "8.02 am, between coffee and the first meeting",
+        "tr-TR": "Saat 8.02, kahveyle ilk toplantı arasında"
+      },
+      "text": {
+        "de-DE": "Mara öffnet das Kundenportal auf dem Smartphone. Kein Passwort, an das sie sich erinnern müsste, kein Zettel unter der Tastatur: ein Link in ihrem Postfach, ein Tippen, und sie ist angemeldet. Der Kaffee ist noch warm.",
+        "en-GB": "Mara opens the customer portal on her phone. No password to remember, no sticky note under the keyboard: a link in her inbox, one tap, and she is in. Her coffee is still warm.",
+        "tr-TR": "Mara müşteri portalını telefonunda açıyor. Ne hatırlaması gereken bir parola var ne de klavyenin altına sıkıştırılmış bir kâğıt. E-postasına düşen bağlantıya bir kez dokunuyor ve içeride. Kahvesi henüz soğumadı bile."
+      }
+    },
+    {
+      "image": "home-team-table",
+      "demo": true,
+      "title": {
+        "de-DE": "10:30 Uhr, die Teamleitung behält den Überblick",
+        "en-GB": "10.30 am, a team lead with the full picture",
+        "tr-TR": "Saat 10.30, ekip lideri resmin tamamını görüyor"
+      },
+      "text": {
+        "de-DE": "Im Besprechungsraum geht es um Zugänge. Wer gehört zur Organisation, wer darf Bestellungen freigeben? Die Antwort steht nicht in einer vergessenen Tabelle, sondern in klaren Mitgliedschaften. Wer das Unternehmen verlässt, verliert mit der Mitgliedschaft auch die Berechtigung.",
+        "en-GB": "In the meeting room the topic is access. Who belongs to the organisation, and who may approve orders? The answer lives not in a forgotten spreadsheet but in clear memberships. Whoever leaves the company loses the permission along with the membership.",
+        "tr-TR": "Toplantı odasında konu erişim. Kuruluşa kimler üye, siparişleri kim onaylayabilir? Cevap unutulmuş bir tabloda değil, açık seçik üyeliklerde yazıyor. Şirketten ayrılan kişi üyeliğiyle birlikte yetkisini de geride bırakıyor."
+      }
+    },
+    {
+      "image": "home-developer-screens",
+      "demo": true,
+      "title": {
+        "de-DE": "15:15 Uhr, eine neue Anwendung geht an den Start",
+        "en-GB": "3.15 pm, a new application goes live",
+        "tr-TR": "Saat 15.15, yeni bir uygulama yola çıkıyor"
+      },
+      "text": {
+        "de-DE": "Zwei Entwicklerinnen binden das neue Händlerportal an. Kein eigenes Passwortfeld, keine eigene Benutzertabelle: Die Anwendung wird zum gewöhnlichen OIDC-Client und fragt bei jeder Aktion gesondert, ob sie erlaubt ist.",
+        "en-GB": "Two developers connect the new dealer portal. No password field of its own, no user table of its own: the application becomes an ordinary OIDC client and asks separately, for every action, whether it is allowed.",
+        "tr-TR": "İki yazılımcı yeni bayi portalını bağlıyor. Uygulamanın kendine ait bir parola alanı da kullanıcı tablosu da yok. Sıradan bir OIDC istemcisine dönüşüyor ve her işlemden önce o işleme izin olup olmadığını ayrıca soruyor."
+      }
+    }
   ],
   "audience": {
-    "business": { "image": "home-audience-business" },
-    "developers": { "image": "home-audience-developers" }
+    "business": {
+      "image": "home-audience-business"
+    },
+    "developers": {
+      "image": "home-audience-developers"
+    }
   },
-  "band": { "image": "home-band-office", "demo": true,
-    "title": { "de-DE": "Lassen Sie uns über Ihre Anmeldung sprechen", "en-GB": "Let us talk about your sign-in", "tr-TR": "Girişinizi birlikte konuşalım" },
-    "text": { "de-DE": "Erzählen Sie uns, welche Anwendungen heute noch eigene Passwörter verlangen. Wir zeigen Ihnen, wie {{PRODUCT_NAME}} sie unter einem Dach versammeln soll, und sagen Ihnen offen, wie viel davon heute schon steht.", "en-GB": "Tell us which applications still demand passwords of their own. We will show you how {{PRODUCT_NAME}} is meant to bring them under one roof, and tell you frankly how much of it stands today.", "tr-TR": "Hangi uygulamalarınız hâlâ kendi parolasını istiyor, bize anlatın. {{PRODUCT_NAME}} ürününün onları tek bir çatı altında nasıl toplayacağını gösterelim. Bugün bunun ne kadarının hazır olduğunu da açık yüreklilikle söyleyelim." } }
+  "band": {
+    "image": "home-band-office",
+    "demo": true,
+    "title": {
+      "de-DE": "Lassen Sie uns über Ihre Anmeldung sprechen",
+      "en-GB": "Let us talk about your sign-in",
+      "tr-TR": "Girişinizi birlikte konuşalım"
+    },
+    "text": {
+      "de-DE": "Erzählen Sie uns, welche Anwendungen heute noch eigene Passwörter verlangen. Wir zeigen Ihnen, wie {{PRODUCT_NAME}} sie unter einem Dach versammeln soll, und sagen Ihnen offen, wie viel davon heute schon steht.",
+      "en-GB": "Tell us which applications still demand passwords of their own. We will show you how {{PRODUCT_NAME}} is meant to bring them under one roof, and tell you frankly how much of it stands today.",
+      "tr-TR": "Hangi uygulamalarınız hâlâ kendi parolasını istiyor, bize anlatın. {{PRODUCT_NAME}} ürününün onları tek bir çatı altında nasıl toplayacağını gösterelim. Bugün bunun ne kadarının hazır olduğunu da açık yüreklilikle söyleyelim."
+    }
+  },
+  "sections": [
+    {
+      "id": "what-you-get",
+      "type": "bento",
+      "place": "before",
+      "title": {
+        "de-DE": "Was Sie bekommen",
+        "en-GB": "What you get",
+        "tr-TR": "Elinize ne geçer"
+      },
+      "lead": {
+        "de-DE": "Sechs Gedanken, auf denen {{PRODUCT_NAME}} gebaut wird. Jeder davon trägt seinen ehrlichen Stand, denn noch ist nichts in Betrieb.",
+        "en-GB": "Six ideas on which {{PRODUCT_NAME}} is being built. Each one carries its honest status, because nothing is live yet.",
+        "tr-TR": "{{PRODUCT_NAME}} altı fikrin üzerine kuruluyor. Henüz hiçbiri canlıda olmadığı için her biri dürüst durumunu taşıyor."
+      },
+      "items": [
+        {
+          "size": "wide",
+          "tone": "navy",
+          "icon": "key",
+          "title": {
+            "de-DE": "Anmeldung und Berechtigung, sauber getrennt",
+            "en-GB": "Sign-in and permission, kept apart",
+            "tr-TR": "Giriş ve yetki, birbirinden ayrı"
+          },
+          "text": {
+            "de-DE": "Keycloak klärt, wer sich anmeldet. Der Frappe-Teil entscheidet bei jeder Aktion neu, ob sie erlaubt ist. Eine Anmeldung allein öffnet noch keine einzige Tür.",
+            "en-GB": "Keycloak settles who is signing in. The Frappe part decides afresh, for every action, whether it is allowed. Signing in alone opens not a single door.",
+            "tr-TR": "Kimin giriş yaptığını Keycloak belirler. Frappe tarafı ise her işlemde o işleme izin olup olmadığına yeniden karar verir. Yalnız giriş yapmak hiçbir kapıyı açmaz."
+          }
+        },
+        {
+          "size": "normal",
+          "tone": "accent",
+          "icon": "spark",
+          "title": {
+            "de-DE": "Passkeys und Links statt Passwörtern",
+            "en-GB": "Passkeys and links instead of passwords",
+            "tr-TR": "Parola yerine passkey ve bağlantı"
+          },
+          "text": {
+            "de-DE": "Ein zweiter Schritt mit Passkey oder Code, dazu ein Anmeldelink, der nur einmal gilt. Das Passwort verliert seine Rolle als einsamer Wächter am Tor.",
+            "en-GB": "A second step with a passkey or a code, plus a sign-in link that works only once. The password is no longer the lone guard at the gate.",
+            "tr-TR": "Passkey ya da kodla atılan ikinci bir adım, üstüne yalnız bir kez geçerli bir giriş bağlantısı. Parola artık kapıdaki yalnız bekçi olmaktan çıkıyor."
+          }
+        },
+        {
+          "size": "normal",
+          "tone": "surface",
+          "icon": "code",
+          "title": {
+            "de-DE": "Anbindung per OIDC",
+            "en-GB": "Connected through OIDC",
+            "tr-TR": "OIDC ile bağlantı"
+          },
+          "text": {
+            "de-DE": "Ihre Anwendung wird ein gewöhnlicher OIDC-Client. Kein eigenes Passwortfeld, keine eigene Benutzertabelle.",
+            "en-GB": "Your application becomes an ordinary OIDC client. No password field of its own, no user table of its own.",
+            "tr-TR": "Uygulamanız sıradan bir OIDC istemcisine dönüşür. Ne kendi parola alanına ne de kendi kullanıcı tablosuna ihtiyacı kalır."
+          }
+        },
+        {
+          "size": "normal",
+          "tone": "surface",
+          "icon": "users",
+          "title": {
+            "de-DE": "Organisationen mit eigener Firmenanmeldung",
+            "en-GB": "Organisations with their own company sign-in",
+            "tr-TR": "Kendi şirket girişine sahip kuruluşlar"
+          },
+          "text": {
+            "de-DE": "Jede Kundenorganisation bleibt getrennt und kann die Anmeldung über ihren eigenen Firmenanbieter vorschreiben.",
+            "en-GB": "Every customer organisation stays separate and can require sign-in through its own company provider.",
+            "tr-TR": "Her müşteri kuruluşu ayrı kalır ve kendi şirket sağlayıcısı üzerinden girişi zorunlu kılabilir."
+          }
+        },
+        {
+          "size": "wide",
+          "tone": "surface",
+          "icon": "book",
+          "title": {
+            "de-DE": "Offener Code, unveränderter Keycloak",
+            "en-GB": "Open code, Keycloak left untouched",
+            "tr-TR": "Açık kod, el değmemiş Keycloak"
+          },
+          "text": {
+            "de-DE": "Der eigene Code steht unter der MIT-Lizenz. Keycloak und Frappe bleiben unangetastet, neue Versionen lassen sich deshalb leichter übernehmen.",
+            "en-GB": "Our own code is MIT-licensed. Keycloak and Frappe stay untouched, so new versions are easier to adopt.",
+            "tr-TR": "Kendi kodumuz MIT lisansıyla herkese açıktır. Keycloak ve Frappe koduna dokunulmaz. Bu sayede yeni sürümlere geçmek kolaylaşır."
+          }
+        },
+        {
+          "size": "normal",
+          "tone": "navy",
+          "icon": "eye",
+          "title": {
+            "de-DE": "Ein ehrlicher Stand",
+            "en-GB": "An honest status",
+            "tr-TR": "Dürüst bir durum tablosu"
+          },
+          "text": {
+            "de-DE": "Noch ist nichts davon in Betrieb. Jede Funktion trägt ihren echten Stand: verfügbar, in Entwicklung oder geplant.",
+            "en-GB": "None of it is live yet. Every feature carries its real status: available, in development or planned.",
+            "tr-TR": "Bunların hiçbiri henüz canlıda değil. Her özellik gerçek durumunu taşır: hazır, geliştiriliyor ya da planlandı."
+          }
+        }
+      ]
+    },
+    {
+      "id": "for-whom",
+      "type": "tabs",
+      "demo": true,
+      "title": {
+        "de-DE": "Für wen",
+        "en-GB": "Who it is for",
+        "tr-TR": "Kimin için"
+      },
+      "lead": {
+        "de-DE": "Vier Blickwinkel auf dieselbe Anmeldung. Wählen Sie den, der Ihrem Alltag am nächsten kommt.",
+        "en-GB": "Four angles on the same sign-in. Pick the one closest to your working day.",
+        "tr-TR": "Aynı girişe dört farklı açıdan bakın. Gününüze en yakın olanı seçin."
+      },
+      "items": [
+        {
+          "label": {
+            "de-DE": "Produktteams",
+            "en-GB": "Product teams",
+            "tr-TR": "Ürün ekipleri"
+          },
+          "title": {
+            "de-DE": "Eine Anmeldung für alle Anwendungen",
+            "en-GB": "One sign-in for every application",
+            "tr-TR": "Bütün uygulamalara tek giriş"
+          },
+          "text": {
+            "de-DE": "Ihre Produkte wachsen, und mit jedem neuen Portal wächst auch der Berg der Passwörter. {{PRODUCT_NAME}} soll sie unter einem Dach versammeln, damit Ihr Team Funktionen baut statt Anmeldemasken.",
+            "en-GB": "Your products grow, and with every new portal the pile of passwords grows too. {{PRODUCT_NAME}} is meant to bring them under one roof, so your team builds features rather than login screens.",
+            "tr-TR": "Ürünleriniz büyüdükçe her yeni portalla birlikte parola yığını da büyür. {{PRODUCT_NAME}} hepsini tek bir çatı altında toplamak üzere tasarlanıyor. Böylece ekibiniz giriş ekranı yerine yeni özellikler geliştirir."
+          },
+          "points": [
+            {
+              "de-DE": "Ein OIDC-Client pro Anwendung",
+              "en-GB": "One OIDC client per application",
+              "tr-TR": "Her uygulamaya bir OIDC istemcisi"
+            },
+            {
+              "de-DE": "Gemeinsame Anmeldeseite mit dem Produktnamen",
+              "en-GB": "A shared sign-in page showing the product name",
+              "tr-TR": "Ürün adını taşıyan ortak giriş sayfası"
+            },
+            {
+              "de-DE": "Ein klarer Stand für jede Funktion",
+              "en-GB": "A clear status for every feature",
+              "tr-TR": "Her özelliğin açık durumu"
+            }
+          ]
+        },
+        {
+          "label": {
+            "de-DE": "B2B-SaaS",
+            "en-GB": "B2B SaaS",
+            "tr-TR": "B2B SaaS"
+          },
+          "title": {
+            "de-DE": "Jede Kundenorganisation sauber getrennt",
+            "en-GB": "Every customer organisation kept apart",
+            "tr-TR": "Her müşteri kuruluşu ayrı tutulur"
+          },
+          "text": {
+            "de-DE": "Ihre Kunden bringen eigene Firmenanmeldungen, eigene Rollen und eigene Regeln mit. {{PRODUCT_NAME}} Organisations hält sie auseinander und prüft jede Aktion gegen die aktuelle Mitgliedschaft.",
+            "en-GB": "Your customers bring their own company sign-ins, roles and rules. {{PRODUCT_NAME}} Organisations keeps them apart and checks every action against the current membership.",
+            "tr-TR": "Müşterileriniz kendi şirket girişlerini, rollerini ve kurallarını beraberinde getirir. {{PRODUCT_NAME}} Organisations bunları birbirinden ayırır ve her işlemi o anki üyeliğe göre denetler."
+          },
+          "points": [
+            {
+              "de-DE": "Firmenanmeldung pro Organisation",
+              "en-GB": "Company sign-in per organisation",
+              "tr-TR": "Her kuruluşa kendi şirket girişi"
+            },
+            {
+              "de-DE": "Vier-Augen-Prinzip für Ausnahmen",
+              "en-GB": "Four-eyes principle for exceptions",
+              "tr-TR": "İstisnalarda dört göz ilkesi"
+            },
+            {
+              "de-DE": "Mitgliedschaft statt veralteter Rolle im Token",
+              "en-GB": "Membership instead of a stale role in the token",
+              "tr-TR": "Jetondaki eski rol yerine güncel üyelik"
+            }
+          ]
+        },
+        {
+          "label": {
+            "de-DE": "IT-Sicherheit",
+            "en-GB": "IT security",
+            "tr-TR": "BT güvenliği"
+          },
+          "title": {
+            "de-DE": "Strenge Regeln, die jeder nachprüfen kann",
+            "en-GB": "Strict rules anyone can verify",
+            "tr-TR": "Herkesin denetleyebileceği sıkı kurallar"
+          },
+          "text": {
+            "de-DE": "Administratoren melden sich mit Passkey oder Hardwareschlüssel an, die Rücksprungadresse muss exakt passen, und eine fehlende Regel öffnet nie eine Aktion. Der Code liegt dabei offen auf dem Tisch.",
+            "en-GB": "Administrators sign in with a passkey or a hardware key, the return address must match exactly, and a missing rule never opens an action. All the while, the code lies open on the table.",
+            "tr-TR": "Yöneticiler passkey ya da donanım anahtarıyla giriş yapar. Dönüş adresi birebir eşleşmek zorundadır. Eksik bir kural hiçbir işlemi açmaz. Kod ise bütün bu süre boyunca masada, herkesin gözü önündedir."
+          },
+          "points": [
+            {
+              "de-DE": "PKCE und exakte Rücksprungadresse",
+              "en-GB": "PKCE and an exact return address",
+              "tr-TR": "PKCE ve birebir dönüş adresi"
+            },
+            {
+              "de-DE": "Erneute Bestätigung vor heiklen Aktionen",
+              "en-GB": "Fresh confirmation before sensitive actions",
+              "tr-TR": "Hassas işlemden önce yeniden onay"
+            },
+            {
+              "de-DE": "Code unter MIT-Lizenz",
+              "en-GB": "Code under the MIT licence",
+              "tr-TR": "MIT lisanslı kod"
+            }
+          ]
+        },
+        {
+          "label": {
+            "de-DE": "Entwicklung",
+            "en-GB": "Developers",
+            "tr-TR": "Yazılımcılar"
+          },
+          "title": {
+            "de-DE": "Anbinden statt nachbauen",
+            "en-GB": "Connect rather than rebuild",
+            "tr-TR": "Yeniden yazmayın, bağlayın"
+          },
+          "text": {
+            "de-DE": "Statt eine eigene Benutzertabelle zu pflegen, fragt Ihre Anwendung per OIDC nach der Anmeldung und vor jeder Aktion nach der Erlaubnis. Die Leitfäden zeigen jeden Schritt.",
+            "en-GB": "Rather than maintaining a user table of its own, your application asks for sign-in through OIDC and, before every action, for permission. The guides walk through each step.",
+            "tr-TR": "Uygulamanız kendi kullanıcı tablosunu tutmaz. Girişi OIDC ile ister, her işlemden önce de izni sorar. Rehberler her adımı tek tek gösterir."
+          },
+          "points": [
+            {
+              "de-DE": "Leitfaden zur OIDC-Anbindung",
+              "en-GB": "A guide to connecting with OIDC",
+              "tr-TR": "OIDC bağlantı rehberi"
+            },
+            {
+              "de-DE": "Lokale Tests vor jedem Schritt",
+              "en-GB": "Local tests before every step",
+              "tr-TR": "Her adımdan önce yerel testler"
+            },
+            {
+              "de-DE": "Keine Änderungen am Keycloak-Code",
+              "en-GB": "No changes to the Keycloak code",
+              "tr-TR": "Keycloak kodunda hiçbir değişiklik yok"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "faq",
+      "type": "faq",
+      "demo": true,
+      "title": {
+        "de-DE": "Häufige Fragen",
+        "en-GB": "Frequently asked questions",
+        "tr-TR": "Sık sorulan sorular"
+      },
+      "items": [
+        {
+          "q": {
+            "de-DE": "Was ist {{PRODUCT_NAME}}?",
+            "en-GB": "What is {{PRODUCT_NAME}}?",
+            "tr-TR": "{{PRODUCT_NAME}} nedir?"
+          },
+          "a": {
+            "de-DE": "Die gemeinsame Anmeldung für Ihre Anwendungen, gebaut auf Keycloak. Das Produkt klärt getrennt, wer sich anmeldet und was diese Person danach tun darf.",
+            "en-GB": "The shared sign-in for your applications, built on Keycloak. The product settles separately who is signing in and what that person may do afterwards.",
+            "tr-TR": "Uygulamalarınız için Keycloak üzerine kurulan ortak giriştir. Ürün, kimin giriş yaptığını ve o kişinin sonra neler yapabileceğini ayrı ayrı belirler."
+          }
+        },
+        {
+          "q": {
+            "de-DE": "Ist {{PRODUCT_NAME}} schon in Betrieb?",
+            "en-GB": "Is {{PRODUCT_NAME}} live yet?",
+            "tr-TR": "{{PRODUCT_NAME}} canlıda mı?"
+          },
+          "a": {
+            "de-DE": "Nein. {{PRODUCT_NAME}} ist noch nicht in Betrieb. Jede Funktion zeigt auf dieser Website offen ihren aktuellen Stand.",
+            "en-GB": "No. {{PRODUCT_NAME}} is not live yet. Every feature shows its current status openly on this website.",
+            "tr-TR": "Hayır. {{PRODUCT_NAME}} henüz canlıda değil. Bu sitede her özellik güncel durumunu açıkça gösterir."
+          }
+        },
+        {
+          "q": {
+            "de-DE": "Was wird es kosten?",
+            "en-GB": "What will it cost?",
+            "tr-TR": "Ücreti ne kadar olacak?"
+          },
+          "a": {
+            "de-DE": "Die Produktseiten zeigen vorläufige Pläne: Starter kostenlos, Business 290 EUR pro Monat zuzüglich Umsatzsteuer, Enterprise auf Anfrage. Endgültig stehen Plan und Preis erst zum Start fest.",
+            "en-GB": "The product pages show provisional plans: Starter free of charge, Business at EUR 290 a month plus VAT, Enterprise on request. Plan and price become final only at launch.",
+            "tr-TR": "Ürün sayfaları geçici planları gösterir. Başlangıç planı ücretsizdir, İşletme planı aylık 290 EUR artı KDV olur, Kurumsal plan ise teklifle belirlenir. Plan ve fiyat ancak açılışta kesinleşir."
+          }
+        },
+        {
+          "q": {
+            "de-DE": "Wo liegen die Daten?",
+            "en-GB": "Where is the data kept?",
+            "tr-TR": "Veriler nerede tutulur?"
+          },
+          "a": {
+            "de-DE": "Die Daten der Plattform liegen auf Servern von Hetzner. Ein späterer Prüfanbieter für Ausweise hält seine Daten getrennt davon.",
+            "en-GB": "The platform’s data sits on Hetzner servers. A future provider of ID checks keeps its data separately.",
+            "tr-TR": "Platformun verileri Hetzner sunucularında durur. İleride kimlik belgelerini denetleyecek sağlayıcı kendi verilerini bunlardan ayrı tutar."
+          }
+        },
+        {
+          "q": {
+            "de-DE": "Verändern Sie Keycloak?",
+            "en-GB": "Do you modify Keycloak?",
+            "tr-TR": "Keycloak kodunu değiştiriyor musunuz?"
+          },
+          "a": {
+            "de-DE": "Nein. Keycloak und Frappe bleiben unverändert. {{PRODUCT_NAME}} dockt an den vorgesehenen Erweiterungspunkten an.",
+            "en-GB": "No. Keycloak and Frappe stay unchanged. {{PRODUCT_NAME}} plugs into their intended extension points.",
+            "tr-TR": "Hayır. Keycloak ve Frappe olduğu gibi kalır. {{PRODUCT_NAME}} yalnız öngörülen genişletme noktalarına bağlanır."
+          }
+        },
+        {
+          "q": {
+            "de-DE": "Wie fange ich an?",
+            "en-GB": "How do I get started?",
+            "tr-TR": "Nereden başlamalıyım?"
+          },
+          "a": {
+            "de-DE": "Lesen Sie den Leitfaden zur OIDC-Anbindung, oder sprechen Sie mit unserem Team. Wir zeigen Ihnen, was heute schon steht und was noch kommt.",
+            "en-GB": "Read the guide to connecting with OIDC, or talk to our team. We will show you what already stands today and what is still to come.",
+            "tr-TR": "OIDC bağlantı rehberini okuyun ya da ekibimizle konuşun. Bugün neyin hazır olduğunu ve neyin yolda olduğunu size gösterelim."
+          }
+        }
+      ]
+    },
+    {
+      "id": "cta",
+      "type": "cta",
+      "intent": "demo",
+      "demo": true,
+      "title": {
+        "de-DE": "Für die erste Vorführung vormerken",
+        "en-GB": "Join the list for the first demo",
+        "tr-TR": "İlk tanıtım için yerinizi ayırtın"
+      },
+      "lead": {
+        "de-DE": "Eine Vorführung ist möglich, sobald {{PRODUCT_NAME}} in Betrieb ist. Tragen Sie sich schon heute ein, und wir melden uns als Erste bei Ihnen.",
+        "en-GB": "A demo becomes possible once {{PRODUCT_NAME}} is live. Put your name down today, and you will be among the first we contact.",
+        "tr-TR": "{{PRODUCT_NAME}} canlıya geçtiğinde tanıtım yapılabilecek. Adınızı bugünden yazdırın, ilk haber verdiklerimiz arasında siz de olun."
+      },
+      "action": {
+        "de-DE": "Vormerken lassen",
+        "en-GB": "Join the demo list",
+        "tr-TR": "Listeye yazılın"
+      }
+    }
+  ]
 }

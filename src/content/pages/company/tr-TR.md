@@ -13,6 +13,8 @@ Hemen her uygulamanın kapısında, kendi eliyle takılmış bir kilit vardır: 
 
 {{PRODUCT_NAME}} ürününü SaaS sağlayıcıları ve birden çok uygulama işleten şirketler için geliştiriyoruz. Bu ekiplerin parolayı, giriş yöntemlerini ve kuralları her uygulamada yeniden icat etmekten daha önemli işleri var. {{PRODUCT_NAME}} henüz kullanıma açılmadı. Her özelliğin bugün nerede durduğunu [ürün sayfası](product:idp-pass) süslemeden gösterir.
 
+<div data-embed="section:mission"></div>
+
 ## Nasıl çalışırız?
 
 Günlerimize dört kural yön verir. Hiçbiri kâğıt üzerinde kalmaz.
@@ -45,6 +47,12 @@ Bugün kim olduğumuzu birkaç sayıyla anlatalım.
 {{PRODUCT_NAME}} ürününün geliştirmesi {{date:2026-11-23}} günü başladı. O günden beri her önemli adımı yazıya geçiriyoruz. Aşağıdaki liste her yeni kararla biraz daha uzuyor.
 
 <div data-embed="timeline"></div>
+
+## Yatırımcımız
+
+2026 yazından beri AtonotA şirketimizin ortağıdır. AtonotA, Avrupa'da geliştirilen açık altyapı yazılımlarına yatırım yapan bir holdingdir ve corecore'un da ortağıdır. Bize sermaye ve uzun soluklu bir destek verir. Yol haritasına, özelliklere ve fiyatlara yine biz karar veririz. {{PRODUCT_NAME}} de her uygulamaya açık, hiçbir markaya bağlı olmayan bağımsız bir ürün olarak kalır.
+
+AtonotA'nın neden yatırım yaptığını, paranın neye harcandığını ve yönetişimin nasıl düzenlendiğini [Yatırımcı ilişkileri](page:investors) sayfasında okuyabilirsiniz. Holding kendini [atonota.com](ext:atonota) adresinde tanıtır.
 
 ## {{PRODUCT_NAME}} ve corecore
 

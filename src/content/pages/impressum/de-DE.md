@@ -14,18 +14,10 @@ Musterstraße 1\
 12345 Musterstadt\
 Deutschland
 
-Vertreten durch den Geschäftsführer Max Mustermann.
-
 ## Kontakt
 
 Telefon: +49 30 1234567\
 E-Mail: info@example.com
-
-## Registereintrag und Umsatzsteuer
-
-Registergericht: Amtsgericht Musterstadt\
-Registernummer: HRB 12345\
-Umsatzsteuer-Identifikationsnummer nach § 27a Umsatzsteuergesetz: DE123456789
 
 ## Verantwortlich für den Inhalt
 

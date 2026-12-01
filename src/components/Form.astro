@@ -2,7 +2,9 @@
 // Contact, support, speak-up and application forms. While contact_channels.form_endpoint is empty the
 // form is in demo mode: it sends nothing, personal fields carry no name (so nothing lands in an
 // address), and a valid submission only opens the thank-you page. With an endpoint set, the same form
-// posts there. Validation errors are announced in a summary and next to each field.
+// posts there. Validation errors are announced in a summary and next to each field. Topic and
+// category radio groups (data-combo) become a select-only combobox with script; without script the
+// radios stay and work on their own.
 import { t } from '../i18n/index.mjs';
 import { CONTACT_CHANNELS } from '../site.config.mjs';
 import type { Locale, Site } from '../lib/content';
@@ -82,8 +84,8 @@ const autocomplete: Record<string, string> = { name: 'name', email: 'email', com
         <input type="hidden" name="product_id" value="" data-context-field="product" />
         <input type="hidden" name="service_id" value="" data-context-field="service" />
         <input type="hidden" name="solution_id" value="" data-context-field="solution" />
-        <fieldset data-required data-label={t(locale, 'contact.intentTitle')} aria-describedby={id('intent-error')}>
-          <legend>
+        <fieldset data-required data-combo data-placeholder={t(locale, 'combo.choose')} data-label={t(locale, 'contact.intentTitle')} aria-describedby={id('intent-error')}>
+          <legend id={id('intent-legend')}>
             {t(locale, 'contact.intentTitle')} <span class="field-hint">({t(locale, 'form.required')})</span>
           </legend>
           <div class="choices">
@@ -101,8 +103,8 @@ const autocomplete: Record<string, string> = { name: 'name', email: 'email', com
   }
   {
     kind === 'speak_up' && (
-      <fieldset data-required data-label={t(locale, 'form.category')} aria-describedby={id('category-error')}>
-        <legend>
+      <fieldset data-required data-combo data-placeholder={t(locale, 'combo.choose')} data-label={t(locale, 'form.category')} aria-describedby={id('category-error')}>
+        <legend id={id('category-legend')}>
           {t(locale, 'form.category')} <span class="field-hint">({t(locale, 'form.required')})</span>
         </legend>
         <div class="choices">

@@ -6,14 +6,13 @@ Sitede örnek içerik vardır. Örnek içerik gerçek değildir. Yayından önce
 
 Bu liste bir yayın engeli değildir. Liste, gerçek bilgiyle değiştirmeniz gereken içeriği gösterir.
 
-Listede 253 madde var.
+Listede 259 madde var.
 
 ## Ayarlar
 
 - [ ] Form adresi boştur. Formlar bu yüzden hiçbir şey göndermez. Adresi `src/site.config.mjs` dosyasında `CONTACT_CHANNELS.form_endpoint` alanına yazın.
 - [ ] Şirket bilgisi boştur: `COMPANY.legal_company_name`. Bu bilgiyi `src/site.config.mjs` dosyasında `COMPANY` alanına yazın.
 - [ ] Şirket bilgisi boştur: `COMPANY.registered_address`. Bu bilgiyi `src/site.config.mjs` dosyasında `COMPANY` alanına yazın.
-- [ ] Şirket bilgisi boştur: `COMPANY.registration_number`. Bu bilgiyi `src/site.config.mjs` dosyasında `COMPANY` alanına yazın.
 
 ## Görseller
 
@@ -93,21 +92,21 @@ Fotoğrafların kaynakları `GORSEL-KAYNAKLARI.md` dosyasındadır. Fotoğrafı 
 
 ### customer-stories/atlas-olcum
 
-- [ ] Kayıt verisi: `src/content/customer-stories/atlas-olcum/record.json`. İçinde 7 demo liste öğesi var. Not: Fictional customer story. The company, the people, the pilot, the dates and every figure are invented. The product rules and statuses it mentions are real.
+- [ ] Kayıt verisi: `src/content/customer-stories/atlas-olcum/record.json`. İçinde 8 demo liste öğesi var. Not: Fictional customer story. The company, the people, the pilot, the dates and every figure are invented. The product rules and statuses it mentions are real.
 - [ ] Almanca metin (yayında): `src/content/customer-stories/atlas-olcum/de-DE.md`
 - [ ] İngilizce metin (yayında): `src/content/customer-stories/atlas-olcum/en-GB.md`
 - [ ] Türkçe metin (yayında): `src/content/customer-stories/atlas-olcum/tr-TR.md`
 
 ### customer-stories/brightwell-analytics
 
-- [ ] Kayıt verisi: `src/content/customer-stories/brightwell-analytics/record.json`. İçinde 7 demo liste öğesi var. Not: Fictional customer story. The company, the people, the pilot, the dates and every figure are invented. The product rules it mentions are real.
+- [ ] Kayıt verisi: `src/content/customer-stories/brightwell-analytics/record.json`. İçinde 8 demo liste öğesi var. Not: Fictional customer story. The company, the people, the pilot, the dates and every figure are invented. The product rules it mentions are real.
 - [ ] Almanca metin (yayında): `src/content/customer-stories/brightwell-analytics/de-DE.md`
 - [ ] İngilizce metin (yayında): `src/content/customer-stories/brightwell-analytics/en-GB.md`
 - [ ] Türkçe metin (yayında): `src/content/customer-stories/brightwell-analytics/tr-TR.md`
 
 ### customer-stories/nordlicht-logistik
 
-- [ ] Kayıt verisi: `src/content/customer-stories/nordlicht-logistik/record.json`. İçinde 7 demo liste öğesi var. Not: Fictional customer story. The company, the people, the pilot, the dates and every figure are invented. The product rules it mentions are real.
+- [ ] Kayıt verisi: `src/content/customer-stories/nordlicht-logistik/record.json`. İçinde 8 demo liste öğesi var. Not: Fictional customer story. The company, the people, the pilot, the dates and every figure are invented. The product rules it mentions are real.
 - [ ] Almanca metin (yayında): `src/content/customer-stories/nordlicht-logistik/de-DE.md`
 - [ ] İngilizce metin (yayında): `src/content/customer-stories/nordlicht-logistik/en-GB.md`
 - [ ] Türkçe metin (yayında): `src/content/customer-stories/nordlicht-logistik/tr-TR.md`
@@ -142,21 +141,32 @@ Fotoğrafların kaynakları `GORSEL-KAYNAKLARI.md` dosyasındadır. Fotoğrafı 
 
 ### pages/careers
 
-- [ ] Kayıt verisi: `src/content/pages/careers/record.json`. İçinde 3 demo liste öğesi var. Not: Benefits, salary figures and the hiring steps are demo content. The way of working (tests first, open code, three languages) is real.
+- [ ] Kayıt verisi: `src/content/pages/careers/record.json`. İçinde 7 demo liste öğesi var. Not: Benefits, salary figures and the hiring steps are demo content. The way of working (tests first, open code, three languages) is real.
 - [ ] Almanca metin (yayında): `src/content/pages/careers/de-DE.md`
 - [ ] İngilizce metin (yayında): `src/content/pages/careers/en-GB.md`
 - [ ] Türkçe metin (yayında): `src/content/pages/careers/tr-TR.md`
 
 ### pages/company
 
-- [ ] Kayıt verisi: `src/content/pages/company/record.json`. İçinde 18 demo liste öğesi var. Not: Real: the way of working, the relation to corecore, the website languages and the milestones of 23, 24 and 30 Nov 2026. Demo: team, offices, the other figures and the earlier milestones.
+- [ ] Kayıt verisi: `src/content/pages/company/record.json`. İçinde 19 demo liste öğesi var. Not: Real: the way of working, the relation to corecore, AtonotA (atonota.com) as the holding of corecore and idp pass, the website languages and the milestones of 23, 24 and 30 Nov 2026. Demo: team, offices, the mission quote, the other figures, the amount and date of the AtonotA investment and the earlier milestones.
 - [ ] Almanca metin (yayında): `src/content/pages/company/de-DE.md`
 - [ ] İngilizce metin (yayında): `src/content/pages/company/en-GB.md`
 - [ ] Türkçe metin (yayında): `src/content/pages/company/tr-TR.md`
 
+### pages/contact
+
+- [ ] Kayıt verisi: `src/content/pages/contact/record.json`. İçinde 1 demo liste öğesi var.
+
+### pages/cookies
+
+- [ ] Kayıt verisi: `src/content/pages/cookies/record.json`. İçinde 3 demo liste öğesi var. Not: Draft cookie policy awaiting legal review. Real today: the site sets no cookie and loads none of the listed services; the consent choice and the theme live only in local storage (idpass-consent, idpass-theme). Demo: the vendor list (Yandex Metrica, Google Analytics 4, Meta Business Pixel, Criteo, AdRoll, Taboola), the cookie names and lifetimes as the vendors publish them (check each against the vendor's current documentation), the retention choices, the joint-controllership and transfer statements, and the controller placeholder (Musterfirma GmbH, datenschutz@example.com).
+- [ ] Almanca metin (yayında): `src/content/pages/cookies/de-DE.md`
+- [ ] İngilizce metin (yayında): `src/content/pages/cookies/en-GB.md`
+- [ ] Türkçe metin (yayında): `src/content/pages/cookies/tr-TR.md`
+
 ### pages/customers
 
-- [ ] Kayıt verisi: `src/content/pages/customers/record.json`. İçinde 3 demo liste öğesi var. Not: All customer stories, companies and figures are fictional demo content.
+- [ ] Kayıt verisi: `src/content/pages/customers/record.json`. İçinde 7 demo liste öğesi var. Not: All customer stories, companies and figures are fictional demo content.
 - [ ] Almanca metin (yayında): `src/content/pages/customers/de-DE.md`
 - [ ] İngilizce metin (yayında): `src/content/pages/customers/en-GB.md`
 - [ ] Türkçe metin (yayında): `src/content/pages/customers/tr-TR.md`
@@ -177,28 +187,32 @@ Fotoğrafların kaynakları `GORSEL-KAYNAKLARI.md` dosyasındadır. Fotoğrafı 
 
 ### pages/home
 
-- [ ] Kayıt verisi: `src/content/pages/home/record.json`. İçinde 16 demo liste öğesi var. Not: Value propositions, statuses and the four sign-in steps are real product facts. The key figures, customer wordmarks and the quote are demo content.
+- [ ] Kayıt verisi: `src/content/pages/home/record.json`. İçinde 19 demo liste öğesi var. Not: Value propositions, statuses and the four sign-in steps are real product facts. The key figures, customer wordmarks and the quote are demo content.
 - [ ] Almanca metin (yayında): `src/content/pages/home/de-DE.md`
 - [ ] İngilizce metin (yayında): `src/content/pages/home/en-GB.md`
 - [ ] Türkçe metin (yayında): `src/content/pages/home/tr-TR.md`
 
 ### pages/impressum
 
-- [ ] Kayıt verisi: `src/content/pages/impressum/record.json`. İçinde 3 demo liste öğesi var. Not: All provider data is the German placeholder convention (Musterfirma GmbH, Max Mustermann, HRB 12345, DE123456789, info@example.com, +49 30 1234567). Only de-DE is published. Replace everything with the real company data before launch.
+- [ ] Kayıt verisi: `src/content/pages/impressum/record.json`. İçinde 3 demo liste öğesi var. Not: All provider data is the German placeholder convention (Musterfirma GmbH, Musterstraße 1, 12345 Musterstadt, Max Mustermann as the person responsible for the content, info@example.com, +49 30 1234567). The register and VAT section and the representation line were removed on the owner's instruction (round 4). Only de-DE is published. Replace everything with the real company data before launch.
 - [ ] Almanca metin (yayında): `src/content/pages/impressum/de-DE.md`
 - [ ] İngilizce metin (taslak): `src/content/pages/impressum/en-GB.md`
 - [ ] Türkçe metin (taslak): `src/content/pages/impressum/tr-TR.md`
 
 ### pages/investors
 
-- [ ] Kayıt verisi: `src/content/pages/investors/record.json`. İçinde 7 demo liste öğesi var. Not: All figures, the financial calendar, the investment highlights and the investor e-mail address are demo content. Real: the product is not live, MIT licence, Keycloak and Frappe stay unchanged, corecore uses idp pass as its default sign-in.
+- [ ] Kayıt verisi: `src/content/pages/investors/record.json`. İçinde 13 demo liste öğesi var. Not: Demo: AtonotA's profile, the amount and date of its investment, the quote of its partner, the governance details (advisory board, reporting rhythm, reserved matters), all figures, the financial calendar and the investor e-mail address. Real: AtonotA (atonota.com) holds corecore and idp pass; the product is not live (phase P7, after the corecore SDK); own code MIT, Keycloak Apache-2.0; Keycloak and Frappe stay unchanged; corecore uses idp pass as its default sign-in.
 - [ ] Almanca metin (yayında): `src/content/pages/investors/de-DE.md`
 - [ ] İngilizce metin (yayında): `src/content/pages/investors/en-GB.md`
 - [ ] Türkçe metin (yayında): `src/content/pages/investors/tr-TR.md`
 
+### pages/news
+
+- [ ] Kayıt verisi: `src/content/pages/news/record.json`. İçinde 2 demo liste öğesi var.
+
 ### pages/partners
 
-- [ ] Kayıt verisi: `src/content/pages/partners/record.json`. İçinde 3 demo liste öğesi var. Not: The partner programme, its tiers, discounts and benefits are demo content. Real: the product is not live yet.
+- [ ] Kayıt verisi: `src/content/pages/partners/record.json`. İçinde 6 demo liste öğesi var. Not: The partner programme, its tiers, discounts and benefits are demo content. Real: the product is not live yet.
 - [ ] Almanca metin (yayında): `src/content/pages/partners/de-DE.md`
 - [ ] İngilizce metin (yayında): `src/content/pages/partners/en-GB.md`
 - [ ] Türkçe metin (yayında): `src/content/pages/partners/tr-TR.md`
@@ -212,10 +226,14 @@ Fotoğrafların kaynakları `GORSEL-KAYNAKLARI.md` dosyasındadır. Fotoğrafı 
 
 ### pages/products
 
-- [ ] Kayıt verisi: `src/content/pages/products/record.json`. İçinde 3 demo liste öğesi var. Not: The line-up of three modules around the real product is demo packaging. Product facts and statuses come from the idp-pass record.
+- [ ] Kayıt verisi: `src/content/pages/products/record.json`. İçinde 6 demo liste öğesi var. Not: The line-up of three modules around the real product is demo packaging. Product facts and statuses come from the idp-pass record.
 - [ ] Almanca metin (yayında): `src/content/pages/products/de-DE.md`
 - [ ] İngilizce metin (yayında): `src/content/pages/products/en-GB.md`
 - [ ] Türkçe metin (yayında): `src/content/pages/products/tr-TR.md`
+
+### pages/resources
+
+- [ ] Kayıt verisi: `src/content/pages/resources/record.json`. İçinde 2 demo liste öğesi var.
 
 ### pages/responsibility
 
@@ -226,14 +244,14 @@ Fotoğrafların kaynakları `GORSEL-KAYNAKLARI.md` dosyasındadır. Fotoğrafı 
 
 ### pages/services
 
-- [ ] Kayıt verisi: `src/content/pages/services/record.json`. İçinde 3 demo liste öğesi var. Not: The four service packages, their steps, durations and prices are demo content.
+- [ ] Kayıt verisi: `src/content/pages/services/record.json`. İçinde 7 demo liste öğesi var. Not: The four service packages, their steps, durations and prices are demo content.
 - [ ] Almanca metin (yayında): `src/content/pages/services/de-DE.md`
 - [ ] İngilizce metin (yayında): `src/content/pages/services/en-GB.md`
 - [ ] Türkçe metin (yayında): `src/content/pages/services/tr-TR.md`
 
 ### pages/solutions
 
-- [ ] Kayıt verisi: `src/content/pages/solutions/record.json`. İçinde 3 demo liste öğesi var. Not: The industry and use-case framing is marketing copy written for the template. Capability statuses on the solution pages are real.
+- [ ] Kayıt verisi: `src/content/pages/solutions/record.json`. İçinde 5 demo liste öğesi var. Not: The industry and use-case framing is marketing copy written for the template. Capability statuses on the solution pages are real.
 - [ ] Almanca metin (yayında): `src/content/pages/solutions/de-DE.md`
 - [ ] İngilizce metin (yayında): `src/content/pages/solutions/en-GB.md`
 - [ ] Türkçe metin (yayında): `src/content/pages/solutions/tr-TR.md`
@@ -261,7 +279,7 @@ Fotoğrafların kaynakları `GORSEL-KAYNAKLARI.md` dosyasındadır. Fotoğrafı 
 
 ### pages/support
 
-- [ ] Kayıt verisi: `src/content/pages/support/record.json`. İçinde 3 demo liste öğesi var. Not: Real: technical questions go to the issues of the product repository, vulnerabilities go to the trust centre. Demo: the support plans, hours and response targets.
+- [ ] Kayıt verisi: `src/content/pages/support/record.json`. İçinde 5 demo liste öğesi var. Not: Real: technical questions go to the issues of the product repository, vulnerabilities go to the trust centre. Demo: the support plans, hours and response targets.
 - [ ] Almanca metin (yayında): `src/content/pages/support/de-DE.md`
 - [ ] İngilizce metin (yayında): `src/content/pages/support/en-GB.md`
 - [ ] Türkçe metin (yayında): `src/content/pages/support/tr-TR.md`
@@ -282,7 +300,7 @@ Fotoğrafların kaynakları `GORSEL-KAYNAKLARI.md` dosyasındadır. Fotoğrafı 
 
 ### pages/trust
 
-- [ ] Kayıt verisi: `src/content/pages/trust/record.json`. İçinde 3 demo liste öğesi var. Not: Real: the security principles (guideline product page, section Güvenlik kuralları), session cookie, PKCE and exact return address, Hetzner hosting, raw document and face data kept out of the decision record, the separate verification provider, the four environments and all licences. Demo: the availability and recovery targets, the certificates, the penetration test and the offer of audit reports.
+- [ ] Kayıt verisi: `src/content/pages/trust/record.json`. İçinde 7 demo liste öğesi var. Not: Real: the security principles (guideline product page, section Güvenlik kuralları), session cookie, PKCE and exact return address, Hetzner hosting, raw document and face data kept out of the decision record, the separate verification provider, the four environments and all licences. Demo: the availability and recovery targets, the certificates, the penetration test and the offer of audit reports.
 - [ ] Almanca metin (yayında): `src/content/pages/trust/de-DE.md`
 - [ ] İngilizce metin (yayında): `src/content/pages/trust/en-GB.md`
 - [ ] Türkçe metin (yayında): `src/content/pages/trust/tr-TR.md`
@@ -324,7 +342,7 @@ Fotoğrafların kaynakları `GORSEL-KAYNAKLARI.md` dosyasındadır. Fotoğrafı 
 
 ### resources/news-funding-round
 
-- [ ] Kayıt verisi: `src/content/resources/news-funding-round/record.json`. İçinde 3 demo liste öğesi var. Not: The funding round, the investor, the amount and the quote are demo content.
+- [ ] Kayıt verisi: `src/content/resources/news-funding-round/record.json`. İçinde 3 demo liste öğesi var. Not: AtonotA (atonota.com) as the investor is real. The amount, the date, the use of funds, the quotes and the AtonotA profile are demo content.
 - [ ] Almanca metin (yayında): `src/content/resources/news-funding-round/de-DE.md`
 - [ ] İngilizce metin (yayında): `src/content/resources/news-funding-round/en-GB.md`
 - [ ] Türkçe metin (yayında): `src/content/resources/news-funding-round/tr-TR.md`
@@ -380,28 +398,28 @@ Fotoğrafların kaynakları `GORSEL-KAYNAKLARI.md` dosyasındadır. Fotoğrafı 
 
 ### solutions/company-enforced-sign-in
 
-- [ ] Kayıt verisi: `src/content/solutions/company-enforced-sign-in/record.json`. İçinde 3 demo liste öğesi var. Not: The use-case framing is marketing copy. The account-linking rule, the exception record with approval by a second person and the capability statuses are real product facts (guideline, G-160, 24 Nov 2026).
+- [ ] Kayıt verisi: `src/content/solutions/company-enforced-sign-in/record.json`. İçinde 4 demo liste öğesi var. Not: The use-case framing is marketing copy. The account-linking rule, the exception record with approval by a second person and the capability statuses are real product facts (guideline, G-160, 24 Nov 2026).
 - [ ] Almanca metin (yayında): `src/content/solutions/company-enforced-sign-in/de-DE.md`
 - [ ] İngilizce metin (yayında): `src/content/solutions/company-enforced-sign-in/en-GB.md`
 - [ ] Türkçe metin (yayında): `src/content/solutions/company-enforced-sign-in/tr-TR.md`
 
 ### solutions/financial-services
 
-- [ ] Kayıt verisi: `src/content/solutions/financial-services/record.json`. İçinde 3 demo liste öğesi var. Not: The industry framing and the recommended approach are marketing copy. The capabilities and statuses are real (guideline status tables, 24 Nov 2026). Second step and action decision are in development, recovery and identity verification are planned.
+- [ ] Kayıt verisi: `src/content/solutions/financial-services/record.json`. İçinde 4 demo liste öğesi var. Not: The industry framing and the recommended approach are marketing copy. The capabilities and statuses are real (guideline status tables, 24 Nov 2026). Second step and action decision are in development, recovery and identity verification are planned.
 - [ ] Almanca metin (yayında): `src/content/solutions/financial-services/de-DE.md`
 - [ ] İngilizce metin (yayında): `src/content/solutions/financial-services/en-GB.md`
 - [ ] Türkçe metin (yayında): `src/content/solutions/financial-services/tr-TR.md`
 
 ### solutions/passwordless-access
 
-- [ ] Kayıt verisi: `src/content/solutions/passwordless-access/record.json`. İçinde 3 demo liste öğesi var. Not: The use-case framing is marketing copy. The single-use link, the same answer for everyone, the separate confirmation and the capability statuses are real product facts (guideline, G-162, 24 Nov 2026).
+- [ ] Kayıt verisi: `src/content/solutions/passwordless-access/record.json`. İçinde 4 demo liste öğesi var. Not: The use-case framing is marketing copy. The single-use link, the same answer for everyone, the separate confirmation and the capability statuses are real product facts (guideline, G-162, 24 Nov 2026).
 - [ ] Almanca metin (yayında): `src/content/solutions/passwordless-access/de-DE.md`
 - [ ] İngilizce metin (yayında): `src/content/solutions/passwordless-access/en-GB.md`
 - [ ] Türkçe metin (yayında): `src/content/solutions/passwordless-access/tr-TR.md`
 
 ### solutions/saas-providers
 
-- [ ] Kayıt verisi: `src/content/solutions/saas-providers/record.json`. İçinde 3 demo liste öğesi var. Not: The industry framing and the recommended approach are marketing copy. The capabilities and statuses are real (guideline status tables, 24 Nov 2026). Own-domain sign-in is planned.
+- [ ] Kayıt verisi: `src/content/solutions/saas-providers/record.json`. İçinde 4 demo liste öğesi var. Not: The industry framing and the recommended approach are marketing copy. The capabilities and statuses are real (guideline status tables, 24 Nov 2026). Own-domain sign-in is planned.
 - [ ] Almanca metin (yayında): `src/content/solutions/saas-providers/de-DE.md`
 - [ ] İngilizce metin (yayında): `src/content/solutions/saas-providers/en-GB.md`
 - [ ] Türkçe metin (yayında): `src/content/solutions/saas-providers/tr-TR.md`

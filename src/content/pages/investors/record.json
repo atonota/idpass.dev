@@ -6,16 +6,407 @@
   "order": 6,
   "parent": "company",
   "demo": true,
-  "demo_note": "All figures, the financial calendar, the investment highlights and the investor e-mail address are demo content. Real: the product is not live, MIT licence, Keycloak and Frappe stay unchanged, corecore uses idp pass as its default sign-in.",
+  "demo_note": "Demo: AtonotA's profile, the amount and date of its investment, the quote of its partner, the governance details (advisory board, reporting rhythm, reserved matters), all figures, the financial calendar and the investor e-mail address. Real: AtonotA (atonota.com) holds corecore and idp pass; the product is not live (phase P7, after the corecore SDK); own code MIT, Keycloak Apache-2.0; Keycloak and Frappe stay unchanged; corecore uses idp pass as its default sign-in.",
   "stats": [
-    { "value": 4.8, "format": "decimal", "demo": true,
-      "suffix": { "de-DE": " Mio. EUR", "en-GB": " million EUR", "tr-TR": " milyon avro" },
-      "label": { "de-DE": "Finanzierungsrunde 2026", "en-GB": "Funding round 2026", "tr-TR": "2026 yatırım turu" } },
-    { "value": 24, "format": "number", "demo": true,
-      "label": { "de-DE": "Mitarbeitende", "en-GB": "Employees", "tr-TR": "Çalışan" } },
-    { "value": 0.62, "format": "percent", "demo": true,
-      "label": { "de-DE": "Anteil der Ausgaben für Entwicklung", "en-GB": "Share of spending on development", "tr-TR": "Harcamalar içinde geliştirmenin payı" } },
-    { "value": 0.71, "format": "percent", "demo": true,
-      "label": { "de-DE": "Eigenkapitalquote", "en-GB": "Equity ratio", "tr-TR": "Öz sermaye oranı" } }
+    {
+      "value": 4.8,
+      "format": "decimal",
+      "demo": true,
+      "suffix": {
+        "de-DE": " Mio. EUR",
+        "en-GB": " million EUR",
+        "tr-TR": " milyon avro"
+      },
+      "label": {
+        "de-DE": "Investition von AtonotA 2026",
+        "en-GB": "AtonotA investment 2026",
+        "tr-TR": "AtonotA yatırımı, 2026"
+      }
+    },
+    {
+      "value": 24,
+      "format": "number",
+      "demo": true,
+      "label": {
+        "de-DE": "Mitarbeitende",
+        "en-GB": "Employees",
+        "tr-TR": "Çalışan"
+      }
+    },
+    {
+      "value": 0.62,
+      "format": "percent",
+      "demo": true,
+      "label": {
+        "de-DE": "Anteil der Ausgaben für Entwicklung",
+        "en-GB": "Share of spending on development",
+        "tr-TR": "Harcamalar içinde geliştirmenin payı"
+      }
+    },
+    {
+      "value": 0.71,
+      "format": "percent",
+      "demo": true,
+      "label": {
+        "de-DE": "Eigenkapitalquote",
+        "en-GB": "Equity ratio",
+        "tr-TR": "Öz sermaye oranı"
+      }
+    }
+  ],
+  "sections": [
+    {
+      "id": "atonota",
+      "type": "bento",
+      "demo": true,
+      "title": {
+        "de-DE": "Unser Investor: AtonotA",
+        "en-GB": "Our investor: AtonotA",
+        "tr-TR": "Yatırımcımız: AtonotA"
+      },
+      "lead": {
+        "de-DE": "Hinter {{PRODUCT_NAME}} steht AtonotA, eine Holding, die nicht in schnelle Ausstiege investiert, sondern in Fundamente. Sie hält auch corecore und verbindet beide Produkte durch eine Überzeugung: Infrastruktur, auf die sich andere verlassen, muss man lesen können.",
+        "en-GB": "Behind {{PRODUCT_NAME}} stands AtonotA, a holding that invests not in quick exits but in foundations. It also holds corecore, and it binds both products together with one conviction: infrastructure that others rely on must be readable.",
+        "tr-TR": "{{PRODUCT_NAME}} ürününün arkasında AtonotA durur. AtonotA hızlı çıkışlara değil, temellere yatırım yapan bir holdingdir. corecore de AtonotA çatısı altındadır. İki ürünü tek bir inanç birbirine bağlar: başkalarının güvendiği altyapı, okunabilir olmalıdır."
+      },
+      "items": [
+        {
+          "size": "wide",
+          "tone": "navy",
+          "icon": "building",
+          "title": {
+            "de-DE": "Wer AtonotA ist",
+            "en-GB": "Who AtonotA is",
+            "tr-TR": "AtonotA kimdir?"
+          },
+          "text": {
+            "de-DE": "AtonotA ist eine Holding mit Sitz in Musterstadt. Sie beteiligt sich an Softwareunternehmen, die offene, in Europa gebaute Infrastruktur entwickeln, und begleitet sie mit geduldigem Kapital über viele Jahre statt über wenige Quartale.",
+            "en-GB": "AtonotA is a holding based in Musterstadt. It takes stakes in software companies that build open, European-made infrastructure, and it backs them with patient capital measured in years rather than quarters.",
+            "tr-TR": "AtonotA, merkezi Musterstadt şehrinde bulunan bir holdingdir. Avrupa'da geliştirilen açık altyapı yazılımlarına ortak olur. Şirketlerin yanında birkaç çeyrek değil, uzun yıllar boyunca sabırlı bir sermayeyle durur."
+          }
+        },
+        {
+          "size": "normal",
+          "tone": "accent",
+          "icon": "key",
+          "title": {
+            "de-DE": "Identität ist das Tor",
+            "en-GB": "Identity is the gate",
+            "tr-TR": "Kimlik, kapının kendisidir"
+          },
+          "text": {
+            "de-DE": "Jede Anwendung beginnt mit einer Anmeldung. Wer dieses Tor gut baut, baut an allem mit, was dahinter liegt.",
+            "en-GB": "Every application begins with a sign-in. Whoever builds that gate well helps to build everything that lies behind it.",
+            "tr-TR": "Her uygulama bir girişle başlar. O kapıyı iyi kuran, arkasındaki her şeyin kuruluşuna da katkıda bulunur."
+          }
+        },
+        {
+          "size": "normal",
+          "tone": "surface",
+          "icon": "code",
+          "title": {
+            "de-DE": "Offener Code unter MIT",
+            "en-GB": "Open code under MIT",
+            "tr-TR": "MIT lisanslı açık kod"
+          },
+          "text": {
+            "de-DE": "Der eigene Code von {{PRODUCT_NAME}} steht unter der MIT-Lizenz. Kundschaft prüft, bevor sie vertraut, und AtonotA wollte genau das.",
+            "en-GB": "The product's own code is MIT licensed. Customers check before they trust, and that is exactly what AtonotA wanted.",
+            "tr-TR": "{{PRODUCT_NAME}} ürününün kendi kodu MIT lisansı altındadır. Müşteriler güvenmeden önce inceler. AtonotA da tam olarak bunu istedi."
+          }
+        },
+        {
+          "size": "wide",
+          "tone": "surface",
+          "icon": "layers",
+          "title": {
+            "de-DE": "Bewährtes bleibt unverändert",
+            "en-GB": "Proven parts stay untouched",
+            "tr-TR": "Kanıtlanmış temel olduğu gibi kalır"
+          },
+          "text": {
+            "de-DE": "Keycloak (Apache-2.0) und Frappe werden nicht verändert, nur über ihre vorgesehenen Wege erweitert. Das macht neue Versionen planbar.",
+            "en-GB": "Keycloak (Apache-2.0) and Frappe are not modified, only extended in the ways they provide. That keeps new versions predictable.",
+            "tr-TR": "Keycloak (Apache-2.0) ve Frappe değiştirilmez, yalnızca kendi açtıkları yollardan genişletilir. Bu sayede yeni sürümler öngörülebilir kalır."
+          }
+        },
+        {
+          "size": "wide",
+          "tone": "accent",
+          "icon": "handshake",
+          "title": {
+            "de-DE": "Zwei Produkte, ein Gedanke",
+            "en-GB": "Two products, one idea",
+            "tr-TR": "İki ürün, tek bir fikir"
+          },
+          "text": {
+            "de-DE": "corecore gibt Teams ein offenes SDK für SaaS-Anwendungen auf Frappe, {{PRODUCT_NAME}} gibt ihnen die Anmeldung dazu. AtonotA hat in beide investiert, weil jede neue Anwendung auf corecore ein möglicher Anlass ist, {{PRODUCT_NAME}} zu nutzen.",
+            "en-GB": "corecore gives teams an open SDK for SaaS applications on Frappe; {{PRODUCT_NAME}} gives them the sign-in to go with it. AtonotA invested in both because every new application on corecore is a possible reason to use {{PRODUCT_NAME}}.",
+            "tr-TR": "corecore, ekiplere Frappe üzerinde SaaS uygulamaları için açık bir SDK sunar. {{PRODUCT_NAME}} ise bu uygulamalara girişi getirir. AtonotA ikisine birden yatırım yaptı, çünkü corecore üzerinde doğan her yeni uygulama {{PRODUCT_NAME}} için yeni bir kullanım fırsatıdır."
+          }
+        }
+      ]
+    },
+    {
+      "id": "quote",
+      "type": "pullquote",
+      "demo": true,
+      "items": [
+        {
+          "name": "Dr. Leonie Falkenberg",
+          "role": {
+            "de-DE": "Geschäftsführende Partnerin, AtonotA",
+            "en-GB": "Managing Partner, AtonotA",
+            "tr-TR": "Yönetici ortak, AtonotA"
+          },
+          "quote": {
+            "de-DE": "An der Anmeldung entscheidet sich, ob Menschen einer Anwendung vertrauen. Wir investieren in {{PRODUCT_NAME}}, weil hier ein Team diese Tür offen baut: mit lesbarem Code, mit ehrlichem Stand und mit der Geduld, die gute Infrastruktur nun einmal braucht.",
+            "en-GB": "The sign-in is where people decide whether to trust an application. We invest in {{PRODUCT_NAME}} because here is a team building that door in the open: with readable code, an honest status and the patience that good infrastructure simply demands.",
+            "tr-TR": "İnsanlar bir uygulamaya güvenip güvenmeyeceğine giriş ekranında karar verir. {{PRODUCT_NAME}} ürününe yatırım yapıyoruz, çünkü burada o kapıyı herkesin gözü önünde kuran bir ekip var. Okunabilir bir kodla, dürüst bir durum bilgisiyle ve iyi bir altyapının mutlaka istediği sabırla çalışıyorlar."
+          }
+        }
+      ]
+    },
+    {
+      "id": "funding",
+      "type": "icons",
+      "demo": true,
+      "title": {
+        "de-DE": "Wofür die Investition arbeitet",
+        "en-GB": "What the investment pays for",
+        "tr-TR": "Yatırım neye harcanıyor?"
+      },
+      "lead": {
+        "de-DE": "Jeder Euro hat eine Aufgabe. Der größte Teil fließt in das Produkt, der Rest in Menschen und in drei Märkte, die wir gut kennen.",
+        "en-GB": "Every euro has a job. Most of it flows into the product; the rest goes into people and into three markets we know well.",
+        "tr-TR": "Her avronun bir görevi var. Paranın büyük kısmı ürüne gidiyor. Kalanı insanlara ve iyi tanıdığımız üç pazara ayrılıyor."
+      },
+      "items": [
+        {
+          "icon": "code",
+          "title": {
+            "de-DE": "Produkt",
+            "en-GB": "Product",
+            "tr-TR": "Ürün"
+          },
+          "text": {
+            "de-DE": "Organisationen, starke Anmeldung und eigene Anmeldeseiten, gebaut mit Keycloakify, damit sie nicht nach Keycloak aussehen.",
+            "en-GB": "Organisations, strong sign-in and our own sign-in screens, built with Keycloakify so they do not look like Keycloak.",
+            "tr-TR": "Organizasyonlar, güçlü giriş ve Keycloakify ile yazılan, Keycloak'a benzemeyen kendi giriş ekranlarımız."
+          }
+        },
+        {
+          "icon": "shield",
+          "title": {
+            "de-DE": "Sicherheit",
+            "en-GB": "Security",
+            "tr-TR": "Güvenlik"
+          },
+          "text": {
+            "de-DE": "Regelmäßige Prüfungen durch unabhängige Fachleute, bevor {{PRODUCT_NAME}} in Betrieb geht, und danach in festem Rhythmus.",
+            "en-GB": "Regular reviews by independent experts before {{PRODUCT_NAME}} goes live, and on a fixed rhythm afterwards.",
+            "tr-TR": "{{PRODUCT_NAME}} kullanıma açılmadan önce ve sonrasında belirli aralıklarla bağımsız uzmanların yaptığı denetimler."
+          }
+        },
+        {
+          "icon": "users",
+          "title": {
+            "de-DE": "Team",
+            "en-GB": "Team",
+            "tr-TR": "Ekip"
+          },
+          "text": {
+            "de-DE": "Erfahrene Menschen für Identität, Betrieb und Kundenerfolg, verteilt auf drei Standorte und drei Sprachen.",
+            "en-GB": "Experienced people for identity, operations and customer success, spread across three offices and three languages.",
+            "tr-TR": "Kimlik, işletim ve müşteri başarısı için deneyimli insanlar. Ekip üç ofise ve üç dile yayılıyor."
+          }
+        },
+        {
+          "icon": "globe",
+          "title": {
+            "de-DE": "Deutschland, Österreich, Schweiz",
+            "en-GB": "Germany, Austria, Switzerland",
+            "tr-TR": "Almanya, Avusturya ve İsviçre"
+          },
+          "text": {
+            "de-DE": "Unser Heimatmarkt, in dem Datenschutz und nachvollziehbare Software keine Kür sind, sondern Pflicht.",
+            "en-GB": "Our home market, where data protection and traceable software are not an extra but a duty.",
+            "tr-TR": "Ana pazarımız. Bu pazarda veri koruma ve izlenebilir yazılım bir süs değil, bir zorunluluktur."
+          }
+        },
+        {
+          "icon": "building",
+          "title": {
+            "de-DE": "Vereinigtes Königreich",
+            "en-GB": "United Kingdom",
+            "tr-TR": "Birleşik Krallık"
+          },
+          "text": {
+            "de-DE": "Ein dichter Markt für SaaS-Anbieter, die eine verlässliche Anmeldung für Firmenkundschaft brauchen.",
+            "en-GB": "A dense market of SaaS providers that need a dependable sign-in for business customers.",
+            "tr-TR": "Kurumsal müşterileri için güvenilir bir girişe ihtiyaç duyan SaaS sağlayıcılarının yoğun olduğu bir pazar."
+          }
+        },
+        {
+          "icon": "handshake",
+          "title": {
+            "de-DE": "Türkei",
+            "en-GB": "Türkiye",
+            "tr-TR": "Türkiye"
+          },
+          "text": {
+            "de-DE": "Ein wachsender Markt, dessen Sprache unsere Projektdokumente zuerst sprechen und in dem der KVKK den Takt vorgibt.",
+            "en-GB": "A growing market whose language our project documents speak first, and where the KVKK sets the pace.",
+            "tr-TR": "Büyüyen bir pazar. Proje belgelerimiz önce bu pazarın dilinde yazılır ve burada tempoyu KVKK belirler."
+          }
+        }
+      ]
+    },
+    {
+      "id": "relation",
+      "type": "steps",
+      "demo": true,
+      "title": {
+        "de-DE": "AtonotA, corecore und {{PRODUCT_NAME}}",
+        "en-GB": "AtonotA, corecore and {{PRODUCT_NAME}}",
+        "tr-TR": "AtonotA, corecore ve {{PRODUCT_NAME}}"
+      },
+      "lead": {
+        "de-DE": "Drei Namen, eine klare Ordnung: Eigentum, Zusammenarbeit und Unabhängigkeit sind getrennt geregelt, damit niemand raten muss, wer was entscheidet.",
+        "en-GB": "Three names, one clear order: ownership, cooperation and independence are settled separately, so nobody has to guess who decides what.",
+        "tr-TR": "Üç ad, tek bir düzen. Sahiplik, iş birliği ve bağımsızlık ayrı ayrı düzenlenir. Böylece kimin neye karar verdiğini kimse tahmin etmek zorunda kalmaz."
+      },
+      "items": [
+        {
+          "title": {
+            "de-DE": "AtonotA hält beide Gesellschaften",
+            "en-GB": "AtonotA holds both companies",
+            "tr-TR": "AtonotA iki şirketin de ortağıdır"
+          },
+          "text": {
+            "de-DE": "Die Holding ist an corecore und an {{PRODUCT_NAME}} beteiligt. Sie sorgt für Kapital und Ausdauer, nicht für das Tagesgeschäft.",
+            "en-GB": "The holding has stakes in corecore and in {{PRODUCT_NAME}}. It provides capital and staying power, not day-to-day management.",
+            "tr-TR": "Holding, hem corecore hem de {{PRODUCT_NAME}} şirketinde pay sahibidir. Sermaye ve dayanıklılık sağlar, günlük işleri yönetmez."
+          }
+        },
+        {
+          "title": {
+            "de-DE": "corecore nutzt {{PRODUCT_NAME}} als Standard",
+            "en-GB": "corecore uses {{PRODUCT_NAME}} by default",
+            "tr-TR": "corecore varsayılan olarak {{PRODUCT_NAME}} kullanır"
+          },
+          "text": {
+            "de-DE": "Die Anmeldung von corecore kommt von {{PRODUCT_NAME}}. Der Anbieter bleibt austauschbar, corecore ist also nicht an uns gekettet.",
+            "en-GB": "corecore's sign-in comes from {{PRODUCT_NAME}}. The provider stays replaceable, so corecore is not chained to us.",
+            "tr-TR": "corecore girişini {{PRODUCT_NAME}} ürününden alır. Sağlayıcı değiştirilebilir kalır, yani corecore bize zincirli değildir."
+          }
+        },
+        {
+          "title": {
+            "de-DE": "{{PRODUCT_NAME}} bleibt eigenständig",
+            "en-GB": "{{PRODUCT_NAME}} stays independent",
+            "tr-TR": "{{PRODUCT_NAME}} bağımsız kalır"
+          },
+          "text": {
+            "de-DE": "{{PRODUCT_NAME}} ist markenneutral und steht jedem Unternehmen offen, ob es corecore nutzt oder nicht. Adressen und Namen kommen aus der Konfiguration.",
+            "en-GB": "{{PRODUCT_NAME}} is brand-neutral and open to every company, whether it uses corecore or not. Addresses and names come from configuration.",
+            "tr-TR": "{{PRODUCT_NAME}} hiçbir markaya bağlı değildir. corecore kullansın ya da kullanmasın, her şirkete açıktır. Adresler ve adlar ayarlardan gelir."
+          }
+        }
+      ]
+    },
+    {
+      "id": "governance",
+      "type": "faq",
+      "demo": true,
+      "title": {
+        "de-DE": "Governance: wo AtonotA mitredet und wo nicht",
+        "en-GB": "Governance: where AtonotA has a say, and where it does not",
+        "tr-TR": "Yönetişim: AtonotA nerede söz sahibi, nerede değil?"
+      },
+      "items": [
+        {
+          "q": {
+            "de-DE": "Welche Rechte hat AtonotA?",
+            "en-GB": "What rights does AtonotA have?",
+            "tr-TR": "AtonotA hangi haklara sahiptir?"
+          },
+          "a": {
+            "de-DE": "AtonotA besetzt einen von drei Sitzen in unserem Beirat und hat umfassende Informationsrechte. Dazu gehören Einsicht in Planung, Zahlen und Risiken, jederzeit und ohne Umweg.",
+            "en-GB": "AtonotA holds one of three seats on our advisory board and has full information rights. These include insight into plans, figures and risks, at any time and without detours.",
+            "tr-TR": "AtonotA, danışma kurulumuzdaki üç sandalyeden birine sahiptir. Geniş bilgi alma hakları da vardır. Planlarımızı, rakamlarımızı ve risklerimizi her zaman, dolaysız biçimde görebilir."
+          }
+        },
+        {
+          "q": {
+            "de-DE": "Wer entscheidet über das Produkt?",
+            "en-GB": "Who decides about the product?",
+            "tr-TR": "Ürün hakkında kim karar verir?"
+          },
+          "a": {
+            "de-DE": "Die Geschäftsführung. AtonotA stimmt nur bei wenigen, vorab festgelegten Fragen zu, etwa bei Kapitalmaßnahmen oder einem Verkauf von Unternehmensteilen. Fahrplan, Funktionen und Preise gehören nicht dazu.",
+            "en-GB": "The management team. AtonotA must consent only on a few matters agreed in advance, such as changes to capital or the sale of parts of the business. The roadmap, features and prices are not among them.",
+            "tr-TR": "Ürün kararlarını yönetim verir. AtonotA yalnızca önceden belirlenmiş birkaç konuda onay verir. Sermaye değişiklikleri ve şirketin bir bölümünün satışı bu konulardandır. Yol haritası, özellikler ve fiyatlar bu listede yer almaz."
+          }
+        },
+        {
+          "q": {
+            "de-DE": "Wie oft berichten wir an AtonotA?",
+            "en-GB": "How often do we report to AtonotA?",
+            "tr-TR": "AtonotA'ya ne sıklıkla rapor veririz?"
+          },
+          "a": {
+            "de-DE": "Jedes Quartal mit einem schriftlichen Bericht, einmal im Jahr mit dem Geschäftsbericht und sofort, wenn etwas Wesentliches geschieht, ob gut oder schlecht.",
+            "en-GB": "Every quarter in a written report, once a year in the annual report, and at once whenever something material happens, good or bad.",
+            "tr-TR": "Her çeyrekte yazılı bir rapor veririz. Yılda bir kez faaliyet raporunu sunarız. Önemli bir gelişme olduğunda ise iyi ya da kötü olsun, hemen haber veririz."
+          }
+        },
+        {
+          "q": {
+            "de-DE": "Was geschieht, wenn corecore und {{PRODUCT_NAME}} unterschiedliche Interessen haben?",
+            "en-GB": "What happens when corecore and {{PRODUCT_NAME}} have different interests?",
+            "tr-TR": "corecore ile {{PRODUCT_NAME}} farklı çıkarlara sahip olursa ne olur?"
+          },
+          "a": {
+            "de-DE": "Beide Gesellschaften arbeiten zu denselben Bedingungen zusammen, die auch für fremde Kundschaft gelten. Berührt eine Entscheidung beide Seiten, enthält sich das Beiratsmitglied von AtonotA, und der Vorgang wird schriftlich festgehalten.",
+            "en-GB": "The two companies work together on the same terms that apply to any outside customer. When a decision touches both sides, AtonotA's board member abstains, and the matter is recorded in writing.",
+            "tr-TR": "İki şirket, dışarıdan gelen herhangi bir müşteriye uygulanan koşullarla birlikte çalışır. Bir karar iki tarafı birden ilgilendirirse AtonotA'nın kurul üyesi oy kullanmaz. Konu yazılı olarak kayda geçer."
+          }
+        },
+        {
+          "q": {
+            "de-DE": "Gibt es einen unabhängigen Blick von außen?",
+            "en-GB": "Is there an independent view from outside?",
+            "tr-TR": "Dışarıdan bağımsız bir göz var mı?"
+          },
+          "a": {
+            "de-DE": "Ja. Einer der drei Beiratssitze gehört einer unabhängigen Fachperson für Informationssicherheit, die weder AtonotA noch uns verpflichtet ist.",
+            "en-GB": "Yes. One of the three board seats belongs to an independent information-security expert who answers neither to AtonotA nor to us.",
+            "tr-TR": "Evet. Kuruldaki üç sandalyeden biri bağımsız bir bilgi güvenliği uzmanına aittir. Bu uzman ne AtonotA'ya ne de bize bağlıdır."
+          }
+        }
+      ]
+    },
+    {
+      "id": "contact-cta",
+      "type": "cta",
+      "demo": true,
+      "intent": "general",
+      "title": {
+        "de-DE": "Fragen zur Beteiligung oder zu unseren Zahlen?",
+        "en-GB": "Questions about the investment or our figures?",
+        "tr-TR": "Yatırım ya da rakamlarımız hakkında sorunuz mu var?"
+      },
+      "lead": {
+        "de-DE": "Jonas Richter und unser Finanzteam antworten persönlich, offen und ohne Hochglanz.",
+        "en-GB": "Jonas Richter and our finance team answer in person, openly and without the gloss.",
+        "tr-TR": "Jonas Richter ve finans ekibimiz sorularınızı bizzat, açıkça ve süslemeden yanıtlar."
+      },
+      "action": {
+        "de-DE": "Finanzteam kontaktieren",
+        "en-GB": "Contact the finance team",
+        "tr-TR": "Finans ekibine yazın"
+      }
+    }
   ]
 }

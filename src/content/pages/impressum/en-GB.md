@@ -16,18 +16,10 @@ Musterstraße 1\
 12345 Musterstadt\
 Germany
 
-Represented by its managing director, Max Mustermann.
-
 ## Contact
 
 Phone: +49 30 1234567\
 E-mail: info@example.com
-
-## Register entry and VAT
-
-Register court: Amtsgericht Musterstadt (local court)\
-Registration number: HRB 12345\
-VAT identification number under § 27a of the German VAT Act: DE123456789
 
 ## Responsible for the content
 

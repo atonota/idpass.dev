@@ -2,14 +2,16 @@
 // Every registry page except the home page: head, body, and what the page id adds (record listings,
 // contact intents and form, support and speak-up forms, the human sitemap).
 import Body from '../components/Body.astro';
-import Card from '../components/Card.astro';
 import Form from '../components/Form.astro';
+import Listing from '../components/Listing.astro';
 import PageHead from '../components/PageHead.astro';
-import { collator, plural, t } from '../i18n/index.mjs';
+import Section from '../components/Section.astro';
+import SitemapGroups from '../components/SitemapGroups.astro';
+import { t } from '../i18n/index.mjs';
 import { CONTACT_CHANNELS, EXTERNAL_LINKS, PRODUCT_NAME, REPOS } from '../site.config.mjs';
 import { keyOf, type Locale, type Route, type Site, type SiteRecord } from '../lib/content';
 import { crumbsFor } from '../lib/crumbs';
-import { hrefOf } from '../lib/routes.mjs';
+import { sectionsOf } from '../lib/sections';
 
 interface Props {
   site: Site;
@@ -25,7 +27,7 @@ const tr = record.t[locale];
 const LISTS: Record<string, { type: string; filter?: (r: SiteRecord) => boolean; count?: string; groupBy?: string }> = {
   products: { type: 'product', count: 'count.products' },
   services: { type: 'service' },
-  solutions: { type: 'solution', count: 'count.solutions', groupBy: 'kind' },
+  solutions: { type: 'solution', count: 'count.solutions' },
   customers: { type: 'customer_story' },
   resources: { type: 'resource', filter: (r) => r.kind !== 'news', count: 'count.resources', groupBy: 'kind' },
   news: { type: 'resource', filter: (r) => r.kind === 'news' },
@@ -37,30 +39,13 @@ if (list) {
   items = site.published(list.type, locale).filter(list.filter ?? (() => true));
   if (record.id === 'news') items.sort((a, b) => String(b.date ?? '').localeCompare(String(a.date ?? '')));
 }
-const groups = list?.groupBy
-  ? [...new Set(items.map((r) => (r as any)[list.groupBy!]))].map((g) => ({ id: g, label: t(locale, `kind.${g}`), items: items.filter((r) => (r as any)[list.groupBy!] === g) }))
-  : [{ id: '', label: '', items }];
-
 /** Contact page: titles of records a context link may name. */
 const topics: Record<string, string> = {};
 if (record.id === 'contact') {
   for (const r of site.records) if (['product', 'service', 'solution'].includes(r.type) && site.href(keyOf(r), locale)) topics[`${r.type}:${r.id}`] = r.t[locale].title;
 }
 
-/** Human sitemap: published pages of this locale under their parents. */
-let tree: any[] = [];
-if (record.id === 'site_map') {
-  const routes = site.routes.filter((r: Route) => r.locale === locale && r.key !== 'page:thank_you');
-  const label = (r: Route) => site.byKey.get(r.key)!.t[locale].nav ?? site.byKey.get(r.key)!.t[locale].title;
-  const sort = collator(locale);
-  const build = (parentKey: string | null): any[] =>
-    routes
-      .filter((r: Route) => r.parentKey === parentKey)
-      .map((r: Route) => ({ href: hrefOf(r.path), label: label(r), children: build(r.key) }))
-      .sort((a: any, b: any) => sort.compare(a.label, b.label));
-  const home = routes.find((r: Route) => r.key === 'page:home')!;
-  tree = [{ href: hrefOf(home.path), label: label(home), children: build('page:home') }];
-}
+const sections = sectionsOf(site, record, locale);
 const isLegal = !!(record as any).legal_draft;
 ---
 
@@ -70,24 +55,9 @@ const isLegal = !!(record as any).legal_draft;
   <div class="wrap stack-page">
     <Body record={record} locale={locale} site={site} />
 
-    {
-      list && (
-        <div class="listing">
-          {list.count && <p class="muted">{plural(locale, list.count, items.length)}</p>}
-          {items.length === 0 && <p>{t(locale, 'listing.empty')}</p>}
-          {groups.map((g) => (
-            <section aria-labelledby={g.id ? `group-${g.id}` : undefined}>
-              {g.label && <h2 id={`group-${g.id}`}>{g.label}</h2>}
-              <div class="grid">
-                {g.items.map((r) => (
-                  <Card record={r} href={site.mustHref(keyOf(r), locale)} locale={locale} level={g.label ? 3 : 2} />
-                ))}
-              </div>
-            </section>
-          ))}
-        </div>
-      )
-    }
+    {sections.before.map((sec) => <Section section={sec} record={record} locale={locale} site={site} />)}
+
+    {list && <Listing site={site} page={record.id} items={items} locale={locale} count={list.count} groupBy={list.groupBy} />}
 
     {
       record.id === 'resources' && (
@@ -108,7 +78,7 @@ const isLegal = !!(record as any).legal_draft;
         <>
           <section aria-labelledby="intents-title">
             <h2 id="intents-title">{t(locale, 'contact.intentTitle')}</h2>
-            <dl class="grid intents">
+            <dl class="grid-3 intents">
               {['sales', 'demo', 'partnership', 'supplier', 'media', 'general'].map((i) => (
                 <div class="card">
                   <dt>
@@ -138,38 +108,24 @@ const isLegal = !!(record as any).legal_draft;
     {record.id === 'support' && <Form kind="support" locale={locale} site={site} />}
     {record.id === 'speak_up' && <Form kind="speak_up" locale={locale} site={site} />}
 
-    {
-      record.id === 'site_map' && (
-        <nav aria-labelledby="sitemap-title" class="sitemap">
-          <p id="sitemap-title" class="muted">
-            {t(locale, 'sitemap.intro')}
-          </p>
-          <ul class="link-list tree" role="list">
-            {tree.map(function node(n: any): any {
-              return (
-                <li>
-                  <a href={n.href}>{n.label}</a>
-                  {n.children.length > 0 && <ul class="link-list tree" role="list">{n.children.map(node)}</ul>}
-                </li>
-              );
-            })}
-          </ul>
-        </nav>
-      )
-    }
+    {record.id === 'site_map' && <SitemapGroups site={site} locale={locale} />}
+
+    {sections.after.map((sec) => <Section section={sec} record={record} locale={locale} site={site} />)}
   </div>
 </div>
+
+{
+  sections.cta && (
+    <div class="wrap cta-wrap">
+      <Section section={sections.cta} record={record} locale={locale} site={site} />
+    </div>
+  )
+}
 
 <style>
   .stack-page {
     display: grid;
     gap: var(--sp-7);
-  }
-
-  .listing,
-  .listing section {
-    display: grid;
-    gap: var(--sp-4);
   }
 
   .intents dd {
@@ -178,9 +134,5 @@ const isLegal = !!(record as any).legal_draft;
 
   .intents {
     margin-block-start: var(--sp-4);
-  }
-
-  .tree .tree {
-    padding-inline-start: var(--sp-5);
   }
 </style>

@@ -38,6 +38,14 @@
   --c-pastel-cyan: #9adde3;
   --c-pastel-blue: #a9b8f5;
   --c-pastel-magenta: #e3aeeb;
+  /* Inverse surface for attention blocks (consent banner): navy on the light theme, paper on the dark. */
+  --c-inverse: #141829;
+  --c-inverse-soft: #2a3150;
+  --c-inverse-ink: #f5f2ea;
+  --c-inverse-ink-2: #cfd2dd;
+  --c-inverse-accent: #f7e39a;
+  --c-inverse-accent-hover: #fbeeb8;
+  --c-inverse-on-accent: #141829;
 
   /* Type: Outfit for text, JetBrains Mono for code. */
   --font-sans: "Outfit Variable", "Outfit", system-ui, sans-serif;
@@ -77,6 +85,7 @@
   --r-pill: 999px;
   --sh-1: 0 1px 2px rgb(21 23 28 / 0.06);
   --sh-2: 0 6px 18px rgb(21 23 28 / 0.08);
+  --sh-3: 0 -12px 40px rgb(21 23 28 / 0.28);
 
   /* Interaction */
   --hit: 44px;
@@ -118,6 +127,14 @@
     --c-status-planned: #b8bccb;
     --sh-1: 0 1px 2px rgb(0 0 0 / 0.35);
     --sh-2: 0 6px 18px rgb(0 0 0 / 0.35);
+    --c-inverse: #f5f2ea;
+    --c-inverse-soft: #e1dccd;
+    --c-inverse-ink: #141829;
+    --c-inverse-ink-2: #3f4560;
+    --c-inverse-accent: #3346a8;
+    --c-inverse-accent-hover: #2a3b91;
+    --c-inverse-on-accent: #ffffff;
+    --sh-3: 0 -12px 40px rgb(0 0 0 / 0.5);
   }
 }
 
@@ -142,6 +159,14 @@
   --c-status-planned: #b8bccb;
   --sh-1: 0 1px 2px rgb(0 0 0 / 0.35);
   --sh-2: 0 6px 18px rgb(0 0 0 / 0.35);
+  --c-inverse: #f5f2ea;
+  --c-inverse-soft: #e1dccd;
+  --c-inverse-ink: #141829;
+  --c-inverse-ink-2: #3f4560;
+  --c-inverse-accent: #3346a8;
+  --c-inverse-accent-hover: #2a3b91;
+  --c-inverse-on-accent: #ffffff;
+  --sh-3: 0 -12px 40px rgb(0 0 0 / 0.5);
 }
 
 @media (prefers-reduced-motion: reduce) {

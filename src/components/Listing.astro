@@ -1,0 +1,145 @@
+---
+// The record listing of a listing page, with a layout that fits the page type: products as a wide
+// lead product over a three-column band, solutions as photo tiles with an outcome, customer stories as
+// editorial cards led by their result, resources with type filters (plain links, no script) and a
+// featured guide, news as a featured story over a dated timeline, careers as an open-roles table.
+// Grids show three columns on wide screens, two on tablets and one on phones (container queries).
+import { plural, t } from '../i18n/index.mjs';
+import { keyOf, type Locale, type Site, type SiteRecord } from '../lib/content';
+import Card from './Card.astro';
+import Icon from './Icon.astro';
+import Photo from './Photo.astro';
+import { formatDate } from '../i18n/index.mjs';
+
+interface Props {
+  site: Site;
+  page: string;
+  items: SiteRecord[];
+  locale: Locale;
+  count?: string;
+  groupBy?: string;
+}
+
+const { site, page, items, locale, count, groupBy } = Astro.props;
+const href = (r: SiteRecord) => site.mustHref(keyOf(r), locale);
+const groups = groupBy
+  ? [...new Set(items.map((r) => (r as any)[groupBy]))].map((g) => ({ id: g as string, label: t(locale, `kind.${g}`), items: items.filter((r) => (r as any)[groupBy] === g) }))
+  : [{ id: '', label: '', items }];
+const variant = page === 'customers' ? 'story' : page === 'solutions' ? 'tile' : 'default';
+
+// Products: the main product leads; resources: the featured guide leads; news: the latest story leads.
+let lead: SiteRecord | undefined;
+if (page === 'products') lead = items.find((r) => r.id === 'idp-pass');
+if (page === 'resources') lead = items.find((r) => (r as any).featured);
+if (page === 'news') lead = items[0];
+const rest = lead ? items.filter((r) => r !== lead) : items;
+const restGroups = groups.map((g) => ({ ...g, items: g.items.filter((r) => r !== lead) })).filter((g) => g.items.length);
+---
+
+<div class:list={['listing', `listing--${page}`]} data-listing={page}>
+  {count && <p class="listing-count muted">{plural(locale, count, items.length)}</p>}
+  {items.length === 0 && <p>{t(locale, 'listing.empty')}</p>}
+
+  {
+    page === 'resources' && groupBy && (
+      <nav class="filters" aria-label={t(locale, 'filter.label')}>
+        <ul role="list">
+          <li>
+            <a class="chip chip-link" href="#all">
+              {t(locale, 'filter.all')}
+            </a>
+          </li>
+          {restGroups.map((g) => (
+            <li>
+              <a class="chip chip-link" href={`#type-${g.id}`}>
+                {g.label}
+              </a>
+            </li>
+          ))}
+        </ul>
+      </nav>
+    )
+  }
+
+  {lead && <Card record={lead} href={href(lead)} locale={locale} level={2} variant="feature" flag={t(locale, page === 'news' ? 'card.latest' : 'card.featured')} />}
+
+  {
+    page === 'news' ? (
+      rest.length > 0 && (
+        <section class="news-line" aria-labelledby="news-all">
+          <h2 id="news-all">{t(locale, 'news.all')}</h2>
+          <ol class="timeline-list" role="list">
+            {rest.map((r) => {
+              const date = r.t[locale].date ?? r.date;
+              return (
+                <li data-record={`${r.type}:${r.id}`}>
+                  {date && <time datetime={date}>{formatDate(locale, date)}</time>}
+                  <div class="tl-card">
+                    {r.image && <Photo id={r.image} locale={locale} variant="card" decorative class="tl-photo" />}
+                    <div class="tl-text">
+                      <h3 class="card-title">
+                        <a class="card-link" href={href(r)}>
+                          <span>{r.t[locale].title}</span>
+                        </a>
+                      </h3>
+                      <p class="muted">{r.t[locale].summary}</p>
+                    </div>
+                  </div>
+                </li>
+              );
+            })}
+          </ol>
+        </section>
+      )
+    ) : page === 'careers' ? (
+      <section aria-labelledby="roles-title">
+        <h2 id="roles-title">{t(locale, 'jobs.title')}</h2>
+        <div class="table-wrap roles" tabindex="0" data-scroll-box role="region" aria-label={`${t(locale, 'jobs.title')}, ${t(locale, 'body.table')}`}>
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">{t(locale, 'jobs.role')}</th>
+                <th scope="col">{t(locale, 'jobs.location')}</th>
+                <th scope="col">{t(locale, 'jobs.employment')}</th>
+              </tr>
+            </thead>
+            <tbody>
+              {items.map((r) => (
+                <tr data-record={`${r.type}:${r.id}`}>
+                  <th scope="row">
+                    <div class="role-cell">
+                      <a class="hit-link role-link" href={href(r)}>
+                        <span>{r.t[locale].title}</span>
+                      </a>
+                      <span class="muted role-summary">{r.t[locale].summary}</span>
+                    </div>
+                  </th>
+                  <td>{r.t[locale].location}</td>
+                  <td>{r.t[locale].employment}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </section>
+    ) : (
+      <div class="listing-groups" id="all">
+        {restGroups.map((g) => (
+          <section class="listing-group" id={g.id ? `type-${g.id}` : undefined} aria-labelledby={g.id ? `group-${g.id}` : undefined}>
+            {g.label && (
+              <h2 id={`group-${g.id}`} class="group-title">
+                <Icon name={page === 'solutions' ? (g.id === 'industry' ? 'building' : 'spark') : 'book'} />
+                <span>{g.label}</span>
+              </h2>
+            )}
+            <div class="grid-3">
+              {g.items.map((r) => (
+                <Card record={r} href={href(r)} locale={locale} level={g.label ? 3 : 2} variant={variant} />
+              ))}
+            </div>
+          </section>
+        ))}
+      </div>
+    )
+  }
+</div>

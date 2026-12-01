@@ -11,6 +11,7 @@ import Offices from './embeds/Offices.astro';
 import Pricing from './embeds/Pricing.astro';
 import Requirements from './embeds/Requirements.astro';
 import Roadmap from './embeds/Roadmap.astro';
+import Section from './Section.astro';
 import SecurityReport from './embeds/SecurityReport.astro';
 import Stats from './embeds/Stats.astro';
 import Team from './embeds/Team.astro';
@@ -26,9 +27,14 @@ interface Props {
 
 const { name, record, locale, site } = Astro.props;
 const KNOWN = ['capabilities', 'environments', 'flow', 'gallery', 'logos', 'offices', 'pricing', 'requirements', 'roadmap', 'security-report', 'stats', 'team', 'testimonials', 'timeline'];
-if (!KNOWN.includes(name)) throw new Error(`${record.type} ${record.id}: unknown embed "${name}"`);
+// "section:ID" renders the entry with that id from the record's sections list.
+const sectionId = name.startsWith('section:') ? name.slice(8) : null;
+const section = sectionId ? ((record as any).sections ?? []).find((s: any) => s.id === sectionId) : null;
+if (sectionId && !section) throw new Error(`${record.type} ${record.id}: no section "${sectionId}"`);
+if (!sectionId && !KNOWN.includes(name)) throw new Error(`${record.type} ${record.id}: unknown embed "${name}"`);
 ---
 
+{section && <Section section={section} record={record} locale={locale} site={site} />}
 {name === 'capabilities' && <Capabilities record={record} locale={locale} site={site} />}
 {name === 'environments' && <Environments locale={locale} />}
 {name === 'flow' && <Flow record={record} locale={locale} />}

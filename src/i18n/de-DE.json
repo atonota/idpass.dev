@@ -38,7 +38,7 @@
     "legal": "Rechtliche Hinweise",
     "cookieSettings": "Cookie-Einstellungen",
     "notLive": "{product} ist noch nicht in Betrieb.",
-    "noCookies": "Diese Website setzt keine Cookies und misst keine Besuche.",
+    "noCookies": "Diese Website setzt keine Cookies und lädt keine Analyse- oder Werbedienste.",
     "checked": "Die Texte wurden am {date} mit der Projektdokumentation abgeglichen.",
     "copyright": "© {year} {company}"
   },
@@ -102,6 +102,10 @@
     "resources": {
       "one": "{count} Ressource",
       "other": "{count} Ressourcen"
+    },
+    "pages": {
+      "one": "{count} Seite",
+      "other": "{count} Seiten"
     }
   },
   "home": {
@@ -268,5 +272,74 @@
   "seo": {
     "rights": "Code: MIT-Lizenz. Texte und Fotos dieser Website: alle Rechte vorbehalten, nicht für das Training von KI-Modellen freigegeben. Fotos: Lizenz der jeweiligen Quelle laut Bildnachweis.",
     "defaultImageAlt": "{product}: die Farben des Logos auf dunkelblauem Grund"
+  },
+  "consent": {
+    "label": "Cookie-Einwilligung",
+    "title": "Ihre Wahl, Ihre Daten",
+    "text": "Wir möchten in Zukunft anonyme Nutzungsstatistiken und Marketingdienste einsetzen, aber nur mit Ihrer Einwilligung. Heute lädt diese Website keinen dieser Dienste. Ablehnen ist genauso einfach wie Zustimmen, und Sie können Ihre Wahl jederzeit ändern.",
+    "accept": "Alle akzeptieren",
+    "reject": "Alle ablehnen",
+    "settings": "Einstellungen",
+    "save": "Auswahl speichern",
+    "necessary": "Notwendig",
+    "necessaryText": "Speichert Ihre Design- und Cookie-Wahl auf Ihrem Gerät. Immer aktiv.",
+    "always": "Immer aktiv",
+    "analytics": "Statistik",
+    "analyticsText": "Zum Beispiel Google Analytics oder Yandex Metrica, um zu verstehen, welche Seiten helfen.",
+    "marketing": "Marketing",
+    "marketingText": "Zum Beispiel Meta Pixel, Criteo, AdRoll oder Taboola, um Werbung passender zu machen.",
+    "policy": "Cookie-Richtlinie lesen",
+    "saved": "Ihre Auswahl ist gespeichert."
+  },
+  "combo": {
+    "choose": "Bitte wählen"
+  },
+  "card": {
+    "more": "Mehr erfahren",
+    "story": "Geschichte lesen",
+    "read": "Weiterlesen",
+    "featured": "Empfohlen",
+    "latest": "Neueste Meldung"
+  },
+  "compare": {
+    "yes": "Ja",
+    "no": "Nein",
+    "feature": "Funktion"
+  },
+  "filter": {
+    "label": "Nach Art filtern",
+    "all": "Alle"
+  },
+  "jobs": {
+    "title": "Offene Stellen",
+    "role": "Stelle",
+    "location": "Ort",
+    "employment": "Anstellung",
+    "open": "Stelle ansehen"
+  },
+  "news": {
+    "all": "Alle Meldungen"
+  },
+  "sitemapGroups": {
+    "offer": {
+      "title": "Angebot",
+      "text": "Produkte, Dienstleistungen, Lösungen und Erfahrungen unserer Kundschaft."
+    },
+    "knowledge": {
+      "title": "Wissen und Neuigkeiten",
+      "text": "Anleitungen, Berichte, Veranstaltungen und Meldungen."
+    },
+    "company": {
+      "title": "Unternehmen",
+      "text": "Wer wir sind, wie wir arbeiten und wie Sie mit uns arbeiten."
+    },
+    "trust": {
+      "title": "Vertrauen und Recht",
+      "text": "Sicherheit, Datenschutz, Verträge und rechtliche Hinweise."
+    },
+    "service": {
+      "title": "Service",
+      "text": "Startseite, Kontakt, Hilfe und diese Übersicht."
+    }
   }
 }

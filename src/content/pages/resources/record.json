@@ -3,5 +3,40 @@
   "type": "page",
   "owner": "marketing",
   "image": "head-resources",
-  "order": 5.5
+  "order": 5.5,
+  "sections": [
+    {
+      "id": "faq",
+      "type": "faq",
+      "demo": true,
+      "title": { "de-DE": "Fragen zu den Ressourcen", "en-GB": "Questions about the resources", "tr-TR": "Kaynaklarla ilgili sorular" },
+      "items": [
+        {
+          "q": { "de-DE": "Wo fange ich an?", "en-GB": "Where do I start?", "tr-TR": "Nereden başlamalıyım?" },
+          "a": { "de-DE": "Mit dem Beitrag über Anmeldung und Berechtigung. Er erklärt die Grundidee, auf der alles andere aufbaut. Danach führt der Leitfaden zur OIDC-Anbindung Schritt für Schritt weiter.", "en-GB": "With the article on sign-in and permission. It explains the core idea on which everything else rests. After that, the guide to connecting with OIDC leads on step by step.", "tr-TR": "Giriş ve yetki üzerine yazılmış yazıyla başlayın. Bu yazı, geri kalan her şeyin üzerine kurulduğu temel fikri anlatır. Ardından OIDC bağlantı rehberi sizi adım adım ileri taşır." }
+        },
+        {
+          "q": { "de-DE": "Sind die Ressourcen kostenlos?", "en-GB": "Are the resources free?", "tr-TR": "Kaynaklar ücretsiz mi?" },
+          "a": { "de-DE": "Ja. Alle Leitfäden, Berichte und Aufzeichnungen sind frei zugänglich, ohne Anmeldung und ohne Formular.", "en-GB": "Yes. All guides, reports and recordings are freely available, without sign-in and without a form.", "tr-TR": "Evet. Bütün rehberler, raporlar ve kayıtlar herkese açıktır. Giriş yapmanız ya da form doldurmanız gerekmez." }
+        },
+        {
+          "q": { "de-DE": "In welchen Sprachen gibt es die Ressourcen?", "en-GB": "In which languages are the resources available?", "tr-TR": "Kaynaklar hangi dillerde?" },
+          "a": { "de-DE": "Die meisten auf Deutsch, Englisch und Türkisch. Die technischen Leitliniendokumente des Projekts liegen auf Türkisch vor.", "en-GB": "Most are in German, English and Turkish. The project’s technical guideline documents are in Turkish.", "tr-TR": "Çoğu Almanca, İngilizce ve Türkçedir. Projenin teknik yönerge belgeleri ise Türkçedir." }
+        },
+        {
+          "q": { "de-DE": "Wie aktuell sind die Angaben?", "en-GB": "How up to date is the information?", "tr-TR": "Bilgiler ne kadar güncel?" },
+          "a": { "de-DE": "Jeder Beitrag nennt sein Datum. Der Beitrag zum Entwicklungsstand wird mit jedem größeren Schritt erneuert.", "en-GB": "Every article states its date. The article on development status is renewed with every larger step.", "tr-TR": "Her yazı kendi tarihini taşır. Geliştirme durumu yazısı her büyük adımda yenilenir." }
+        }
+      ]
+    },
+    {
+      "id": "cta",
+      "type": "cta",
+      "intent": "general",
+      "demo": true,
+      "title": { "de-DE": "Eine Frage, die hier noch keiner beantwortet?", "en-GB": "A question nobody here answers yet?", "tr-TR": "Burada henüz yanıtı olmayan bir sorunuz mu var?" },
+      "lead": { "de-DE": "Schreiben Sie uns. Gute Fragen werden oft zum nächsten Leitfaden.", "en-GB": "Write to us. Good questions often become the next guide.", "tr-TR": "Bize yazın. İyi sorular çoğu zaman bir sonraki rehbere dönüşür." },
+      "action": { "de-DE": "Frage stellen", "en-GB": "Ask a question", "tr-TR": "Soru sorun" }
+    }
+  ]
 }

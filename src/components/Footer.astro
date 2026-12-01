@@ -14,7 +14,9 @@ interface Props {
 
 const { site, locale } = Astro.props;
 const model = footerModel(site, locale);
-const companyLines = [COMPANY.legal_company_name, COMPANY.registered_address, COMPANY.registration_number].filter(Boolean);
+const companyLines = [COMPANY.legal_company_name, COMPANY.registered_address].filter(Boolean);
+// Without script this link opens the cookie policy; with script it reopens the consent banner.
+const cookiePolicy = site.href('page:cookies', locale);
 const year = new Date().getUTCFullYear();
 ---
 
@@ -45,6 +47,15 @@ const year = new Date().getUTCFullYear();
             </li>
           ))
         }
+        {
+          cookiePolicy && (
+            <li>
+              <a href={cookiePolicy} data-consent-open>
+                {t(locale, 'footer.cookieSettings')}
+              </a>
+            </li>
+          )
+        }
       </ul>
     </nav>
     {
@@ -66,6 +77,7 @@ const year = new Date().getUTCFullYear();
       <p>{t(locale, 'footer.noCookies')}</p>
       <p>{t(locale, 'footer.checked', { date: formatDate(locale, CONTENT_AS_OF) })}</p>
     </div>
+    <p class="sr-only" role="status" data-consent-status data-saved={t(locale, 'consent.saved')}></p>
   </div>
 </footer>
 

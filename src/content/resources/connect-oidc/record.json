@@ -21,5 +21,6 @@
       "text": { "de-DE": "Die Anmeldeseite schickt die Person mit einem einmaligen Code zu Ihrer Anwendung zurück.", "en-GB": "The sign-in screen sends the person back to your application with a one-time code.", "tr-TR": "Giriş ekranı kişiyi tek kullanımlık bir kodla uygulamanıza geri gönderir." } },
     { "label": { "de-DE": "Frappe entscheidet", "en-GB": "Frappe decides", "tr-TR": "Frappe karar verir" },
       "text": { "de-DE": "Ihre Anwendung fragt den Frappe-Teil, ob die Person Mitglied ist und die gewünschte Aktion ausführen darf.", "en-GB": "Your application asks the Frappe part whether the person is a member and may carry out the action.", "tr-TR": "Uygulamanız kişinin üyeliğini ve işlem yetkisini Frappe tarafına sorar." } }
-  ]
+  ],
+  "featured": true
 }

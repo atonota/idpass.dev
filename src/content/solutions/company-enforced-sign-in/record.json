@@ -10,5 +10,11 @@
   "demo_note": "The use-case framing is marketing copy. The account-linking rule, the exception record with approval by a second person and the capability statuses are real product facts (guideline, G-160, 24 Nov 2026).",
   "product_ids": ["idp-pass", "organisations"],
   "service_ids": ["onboarding", "security-review"],
-  "capability_ids": ["company-sign-in", "no-email-linking", "domain-dns-check"]
+  "capability_ids": ["company-sign-in", "no-email-linking", "domain-dns-check"],
+  "industry": { "de-DE": "Logistik und Handel", "en-GB": "Logistics and retail", "tr-TR": "Lojistik ve perakende" },
+  "outcome": {
+    "value": { "de-DE": "−41 %", "en-GB": "−41%", "tr-TR": "%41 daha az" },
+    "label": { "de-DE": "Anfragen zum Zurücksetzen von Passwörtern", "en-GB": "password reset requests", "tr-TR": "parola sıfırlama talebi" },
+    "demo": true
+  }
 }

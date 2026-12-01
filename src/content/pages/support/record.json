@@ -5,5 +5,59 @@
   "image": "head-support",
   "order": 9,
   "demo": true,
-  "demo_note": "Real: technical questions go to the issues of the product repository, vulnerabilities go to the trust centre. Demo: the support plans, hours and response targets."
+  "demo_note": "Real: technical questions go to the issues of the product repository, vulnerabilities go to the trust centre. Demo: the support plans, hours and response targets.",
+  "sections": [
+    {
+      "id": "how",
+      "type": "steps",
+      "demo": true,
+      "title": { "de-DE": "So arbeitet der Support", "en-GB": "How support works", "tr-TR": "Destek nasıl çalışır" },
+      "items": [
+        {
+          "title": { "de-DE": "Anfrage senden", "en-GB": "Send a request", "tr-TR": "Talebinizi iletin" },
+          "text": { "de-DE": "Über den Kanal Ihres Plans: Issue, Formular, E-Mail oder Telefon.", "en-GB": "Through the channel of your plan: issue, form, e-mail or phone.", "tr-TR": "Planınızın kanalını kullanın. Bu kanal bir kayıt, form, e-posta ya da telefon olabilir." }
+        },
+        {
+          "title": { "de-DE": "Einordnen", "en-GB": "Classify", "tr-TR": "Önceliği belirleyin" },
+          "text": { "de-DE": "Wir bestätigen den Eingang und legen gemeinsam mit Ihnen die Priorität fest.", "en-GB": "We confirm receipt and set the priority together with you.", "tr-TR": "Talebin geldiğini doğrular, önceliği sizinle birlikte belirleriz." }
+        },
+        {
+          "title": { "de-DE": "Lösen", "en-GB": "Resolve", "tr-TR": "Çözüm" },
+          "text": { "de-DE": "Eine Fachperson arbeitet an Ihrem Fall und hält Sie auf dem Laufenden.", "en-GB": "A specialist works on your case and keeps you informed.", "tr-TR": "Bir uzman sorununuz üzerinde çalışır ve sizi gelişmelerden haberdar eder." }
+        },
+        {
+          "title": { "de-DE": "Abschließen", "en-GB": "Close", "tr-TR": "Kapanış" },
+          "text": { "de-DE": "Wir schließen die Anfrage erst, wenn Sie bestätigen, dass alles wieder läuft.", "en-GB": "We close the request only once you confirm that everything works again.", "tr-TR": "Her şeyin yeniden çalıştığını siz doğrulamadan talebi kapatmayız." }
+        }
+      ]
+    },
+    {
+      "id": "faq",
+      "type": "faq",
+      "demo": true,
+      "title": { "de-DE": "Fragen zum Support", "en-GB": "Questions about support", "tr-TR": "Destekle ilgili sorular" },
+      "items": [
+        {
+          "q": { "de-DE": "Wo stelle ich heute eine technische Frage?", "en-GB": "Where do I ask a technical question today?", "tr-TR": "Teknik bir soruyu bugün nereye sorarım?" },
+          "a": { "de-DE": "Als Issue im Repository des Produkts. Das Projektteam antwortet dort öffentlich, damit die Antwort auch anderen hilft.", "en-GB": "As an issue in the product repository. The project team answers there in public, so the answer helps others too.", "tr-TR": "Ürün deposunda bir kayıt açarak. Proje ekibi orada herkesin görebileceği biçimde yanıt verir, böylece yanıt başkalarına da yardım eder." }
+        },
+        {
+          "q": { "de-DE": "Was gehört nicht in ein Issue?", "en-GB": "What does not belong in an issue?", "tr-TR": "Bir kayda neler yazılmamalı?" },
+          "a": { "de-DE": "Passwörter, Codes, Ausweisdaten und Sicherheitslücken. Lücken melden Sie vertraulich im Trust Center.", "en-GB": "Passwords, codes, ID data and vulnerabilities. Report vulnerabilities confidentially in the trust centre.", "tr-TR": "Parolalar, kodlar, kimlik bilgileri ve güvenlik açıkları. Açıkları güven merkezinde gizlice bildirin." }
+        },
+        {
+          "q": { "de-DE": "Ab wann läuft die Reaktionszeit?", "en-GB": "When does the response time start?", "tr-TR": "Yanıt süresi ne zaman başlar?" },
+          "a": { "de-DE": "Ab dem Eingang Ihrer Anfrage. Wie schnell wir reagieren, hängt von der Priorität ab.", "en-GB": "From the moment your request arrives. How fast we respond depends on the priority.", "tr-TR": "Talebiniz bize ulaştığı anda. Ne kadar hızlı döneceğimiz önceliğe bağlıdır." }
+        },
+        {
+          "q": { "de-DE": "Wer legt die Priorität fest?", "en-GB": "Who sets the priority?", "tr-TR": "Önceliği kim belirler?" },
+          "a": { "de-DE": "Sie schlagen sie vor, unser Team bestätigt sie. Kann sich niemand anmelden, gilt immer „kritisch“.", "en-GB": "You propose it and our team confirms it. If nobody can sign in, it is always “critical”.", "tr-TR": "Siz önerirsiniz, ekibimiz onaylar. Kimse giriş yapamıyorsa öncelik her zaman “kritik” olur." }
+        },
+        {
+          "q": { "de-DE": "Gibt es Support am Wochenende?", "en-GB": "Is there support at weekends?", "tr-TR": "Hafta sonu destek var mı?" },
+          "a": { "de-DE": "Im Plan Enterprise bei kritischen Störungen rund um die Uhr. Die anderen Pläne antworten am nächsten Werktag.", "en-GB": "In the Enterprise plan, around the clock for critical incidents. The other plans reply on the next working day.", "tr-TR": "Kurumsal planda kritik arızalar için günün her saatinde. Diğer planlar bir sonraki iş günü yanıt verir." }
+        }
+      ]
+    }
+  ]
 }

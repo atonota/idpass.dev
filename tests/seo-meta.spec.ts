@@ -217,6 +217,7 @@ test('every page reserves text and data mining, links humans.txt, and carries no
   for (const page of pages) {
     expect(page).toContain('<meta name="tdm-reservation" content="1">');
     expect(page).toContain('<link rel="author" href="/humans.txt">');
-    expect(page).not.toMatch(/google-site-verification|msvalidate\.01|yandex-verification|googletagmanager|google-analytics|gtag\(|clarity\.ms|mc\.yandex/);
+    // Heading anchors on the cookie policy (id="google-analytics-4") name a service, they load nothing.
+    expect(page.replace(/ id="[^"]*"/g, '')).not.toMatch(/google-site-verification|msvalidate\.01|yandex-verification|googletagmanager|google-analytics|gtag\(|clarity\.ms|mc\.yandex/);
   }
 });

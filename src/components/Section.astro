@@ -1,0 +1,295 @@
+---
+// One content section from a record's "sections" list, rendered by its type. Each type is a reusable
+// block with its own character: icon lists, step flows, FAQ accordions, bento grids, comparison
+// tables, status boards, certificate cards, tabs, pull quotes, figure bands, logo walls, timelines and
+// a closing call to action. Texts are filled with the site placeholders; unknown types stop the build.
+import { formatDate, t } from '../i18n/index.mjs';
+import { fillText, type Locale, type Site, type SiteRecord } from '../lib/content';
+import Icon from './Icon.astro';
+import Status from './Status.astro';
+
+interface Props {
+  section: any;
+  record: SiteRecord;
+  locale: Locale;
+  site: Site;
+}
+
+const { section: s, record, locale, site } = Astro.props;
+const TYPES = ['icons', 'steps', 'faq', 'bento', 'compare', 'statusboard', 'certificates', 'tabs', 'pullquote', 'stats', 'logos', 'timeline', 'cta'];
+if (!TYPES.includes(s.type)) throw new Error(`${record.id}: unknown section type "${s.type}"`);
+const L = (v: any): string => (v == null ? '' : fillText(typeof v === 'string' ? v : v[locale] ?? ''));
+const items: any[] = s.items ?? [];
+const uid = `${record.id}-${s.id}`.replace(/[^a-z0-9-]/gi, '-');
+const titleId = `sec-${uid}`;
+const title = L(s.title);
+const lead = L(s.lead);
+const num = (s2: any) => {
+  if (s2.format === 'percent') return new Intl.NumberFormat(locale, { style: 'percent', maximumFractionDigits: 1 }).format(s2.value);
+  if (s2.format === 'decimal') return new Intl.NumberFormat(locale, { maximumFractionDigits: 2 }).format(s2.value);
+  return new Intl.NumberFormat(locale).format(s2.value);
+};
+const STATES = ['ready', 'progress', 'planned'];
+const contactHref = s.type === 'cta' ? `${site.mustHref('page:contact', locale)}${s.intent ? `?intent=${s.intent}` : ''}` : '';
+const cols: string[] = (s.columns ?? []).map(L);
+const tone = (i: number) => ['yellow', 'cyan', 'green', 'red', 'blue', 'magenta'][i % 6];
+---
+
+<section class:list={['blk', `blk-${s.type}`, { 'on-ground': s.type === 'cta' }]} aria-labelledby={title ? titleId : undefined} data-section={s.type}>
+  {
+    (title || lead) && s.type !== 'cta' && (
+      <div class="blk-head">
+        {title && <h2 id={titleId}>{title}</h2>}
+        {lead && <p class="lead">{lead}</p>}
+      </div>
+    )
+  }
+
+  {
+    s.type === 'icons' && (
+      <ul class="icon-list" role="list">
+        {items.map((it, i) => (
+          <li>
+            <span class:list={['icon-badge', tone(i)]}>
+              <Icon name={it.icon ?? 'check'} />
+            </span>
+            <h3>{L(it.title)}</h3>
+            <p class="muted">{L(it.text)}</p>
+          </li>
+        ))}
+      </ul>
+    )
+  }
+
+  {
+    s.type === 'steps' && (
+      <ol class="steps" role="list">
+        {items.map((it, i) => (
+          <li>
+            <span class="step-no" aria-hidden="true">
+              {new Intl.NumberFormat(locale).format(i + 1)}
+            </span>
+            <h3>{L(it.title)}</h3>
+            <p class="muted">{L(it.text)}</p>
+          </li>
+        ))}
+      </ol>
+    )
+  }
+
+  {
+    s.type === 'faq' && (
+      <div class="faq">
+        {items.map((it) => (
+          <details>
+            <summary>
+              <span>{L(it.q)}</span>
+            </summary>
+            <p>{L(it.a)}</p>
+          </details>
+        ))}
+      </div>
+    )
+  }
+
+  {
+    s.type === 'bento' && (
+      <ul class="bento" role="list">
+        {items.map((it, i) => (
+          <li class:list={['tile', `size-${it.size ?? 'normal'}`, `tone-${it.tone ?? 'surface'}`]} data-tone={tone(i)}>
+            {it.icon && (
+              <span class:list={['icon-badge', tone(i)]}>
+                <Icon name={it.icon} />
+              </span>
+            )}
+            <h3>{L(it.title)}</h3>
+            <p>{L(it.text)}</p>
+          </li>
+        ))}
+      </ul>
+    )
+  }
+
+  {
+    s.type === 'compare' && (
+      <div class="table-wrap compare" tabindex="0" data-scroll-box role="region" aria-label={title ? `${title}, ${t(locale, 'body.table')}` : t(locale, 'body.table')}>
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">{t(locale, 'compare.feature')}</th>
+              {cols.map((c) => (
+                <th scope="col">{c}</th>
+              ))}
+            </tr>
+          </thead>
+          <tbody>
+            {items.map((row) => (
+              <tr>
+                <th scope="row">{L(row.label)}</th>
+                {(row.values ?? []).map((v: any) => (
+                  <td>
+                    {v === true && (
+                      <span class="mark yes">
+                        <Icon name="yes" />
+                        <span>{t(locale, 'compare.yes')}</span>
+                      </span>
+                    )}
+                    {v === false && (
+                      <span class="mark no">
+                        <Icon name="no" />
+                        <span>{t(locale, 'compare.no')}</span>
+                      </span>
+                    )}
+                    {typeof v === 'string' && STATES.includes(v) && <Status status={v as any} locale={locale} />}
+                    {v && typeof v === 'object' && L(v)}
+                  </td>
+                ))}
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    )
+  }
+
+  {
+    s.type === 'statusboard' && (
+      <ul class="board" role="list">
+        {items.map((it) => (
+          <li data-state={it.state}>
+            <div class="board-label">
+              <strong>{L(it.label)}</strong>
+              <Status status={it.state} locale={locale} />
+            </div>
+            <p class="muted">{L(it.text)}</p>
+          </li>
+        ))}
+      </ul>
+    )
+  }
+
+  {
+    s.type === 'certificates' && (
+      <ul class="certs" role="list">
+        {items.map((it, i) => (
+          <li class="cert">
+            <span class:list={['icon-badge', tone(i)]}>
+              <Icon name="shield" />
+            </span>
+            <h3>{it.name}</h3>
+            <Status status={it.state} locale={locale} />
+            <p class="muted">{L(it.text)}</p>
+          </li>
+        ))}
+      </ul>
+    )
+  }
+
+  {
+    s.type === 'tabs' && (
+      <div class="tabs" data-tabs>
+        <div class="tablist" role="tablist" aria-labelledby={title ? titleId : undefined} hidden data-tablist>
+          {items.map((it, i) => (
+            <button type="button" role="tab" id={`${uid}-tab-${i}`} aria-controls={`${uid}-panel-${i}`} aria-selected={i === 0 ? 'true' : 'false'} tabindex={i === 0 ? '0' : '-1'}>
+              {L(it.label)}
+            </button>
+          ))}
+        </div>
+        {items.map((it, i) => (
+          <div class="tab-panel" id={`${uid}-panel-${i}`} data-panel>
+            <h3>{L(it.title)}</h3>
+            <p>{L(it.text)}</p>
+            {(it.points ?? []).length > 0 && (
+              <ul class="ticks" role="list">
+                {it.points.map((p: any) => (
+                  <li>
+                    <Icon name="yes" />
+                    <span>{L(p)}</span>
+                  </li>
+                ))}
+              </ul>
+            )}
+          </div>
+        ))}
+      </div>
+    )
+  }
+
+  {
+    s.type === 'pullquote' && items[0] && (
+      <figure class="pullquote">
+        <Icon name="quote" class="pq-mark" />
+        <blockquote>
+          <p>{L(items[0].quote)}</p>
+        </blockquote>
+        <figcaption>
+          <strong>{items[0].name}</strong>
+          <span class="muted">{L(items[0].role)}</span>
+        </figcaption>
+      </figure>
+    )
+  }
+
+  {
+    s.type === 'stats' && (
+      <ul class="stats stat-band" role="list">
+        {items.map((it) => (
+          <li>
+            <span class="stat-value">
+              {num(it)}
+              {it.suffix ? ` ${L(it.suffix).trim()}` : ''}
+            </span>
+            <span>{L(it.label)}</span>
+          </li>
+        ))}
+      </ul>
+    )
+  }
+
+  {
+    s.type === 'logos' && (
+      <ul class="logo-wall" role="list">
+        {items.map((it) => (
+          <li>{it.name}</li>
+        ))}
+      </ul>
+    )
+  }
+
+  {
+    s.type === 'timeline' && (
+      <ol class="timeline">
+        {[...items]
+          .sort((a, b) => a.date.localeCompare(b.date))
+          .map((it) => (
+            <li>
+              <time datetime={it.date}>{formatDate(locale, it.date)}</time>
+              <span>{L(it.text)}</span>
+            </li>
+          ))}
+      </ol>
+    )
+  }
+
+  {
+    s.type === 'cta' && (
+      <div class="cta-inner">
+        <span class="pastels" aria-hidden="true">
+          <span />
+          <span />
+          <span />
+          <span />
+          <span />
+          <span />
+        </span>
+        <h2 id={titleId}>{title}</h2>
+        {lead && <p class="lead">{lead}</p>}
+        <p>
+          <a class="btn btn-pastel" href={contactHref}>
+            {L(s.action) || t(locale, 'nav.primaryAction')}
+          </a>
+        </p>
+      </div>
+    )
+  }
+</section>

@@ -16,15 +16,9 @@ Musterstraße 1\
 12345 Musterstadt\
 Almanya
 
-Şirketi genel müdür Max Mustermann temsil eder.
-
 ## İletişim
 
 Bizi +49 30 1234567 numarasından arayabilirsiniz. Bize info@example.com adresinden yazabilirsiniz.
-
-## Sicil ve vergi bilgileri
-
-Şirket, Musterstadt mahkemesinin ticaret sicilinde kayıtlıdır. Sicil numarası HRB 12345'tir. KDV kimlik numarası DE123456789'dur.
 
 ## İçerikten sorumlu kişi
 

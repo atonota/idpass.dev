@@ -22,5 +22,11 @@
     { "demo": true, "name": "Elif Yıldırım", "portrait": "portrait-elif-yildirim", "company": "Atlas Ölçüm A.Ş.",
       "role": { "de-DE": "Direktorin Informationssicherheit", "en-GB": "Director of Information Security", "tr-TR": "Bilgi güvenliği direktörü" },
       "quote": { "de-DE": "Früher genügte eine Anmeldung vom Morgen, um am Nachmittag Geld zu bewegen. Im Pilot will das System vor jeder Freigabe erneut den Schlüssel sehen. Unsere Prüfnachweise stehen jetzt in zweieinhalb Tagen statt in neun.", "en-GB": "A sign-in from the morning used to be enough to move money in the afternoon. In the pilot, the system wants to see the key again before every approval. Our audit evidence is now ready in two and a half days rather than nine.", "tr-TR": "Eskiden sabah yapılan bir giriş, öğleden sonra para göndermeye yetiyordu. Pilot projede sistem her onaydan önce anahtarı yeniden görmek istiyor. Denetim kanıtlarımız artık dokuz gün yerine iki buçuk günde hazır." } }
-  ]
+  ],
+  "sector": { "de-DE": "Finanzierung und Kreditrisiko", "en-GB": "Finance and credit risk", "tr-TR": "Finansman ve kredi riski" },
+  "metric": {
+    "value": { "de-DE": "2,5 statt 9 Tage", "en-GB": "2.5 instead of 9 days", "tr-TR": "9 yerine 2,5 gün" },
+    "label": { "de-DE": "bis die Prüfnachweise vorliegen", "en-GB": "until the audit evidence is ready", "tr-TR": "içinde denetim kanıtları hazır" },
+    "demo": true
+  }
 }

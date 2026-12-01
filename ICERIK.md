@@ -93,6 +93,12 @@ Sitedeki bazı içerikler örnektir. Örneğin müşteri hikâyeleri, fiyatlar v
 4. Metin gerçek olunca o dosyadaki `demo: true` satırını silin.
 5. Listede satır kalmayana kadar işi sürdürün.
 
+### Yatırımcı hikâyesi
+
+AtonotA, corecore ve idp pass ürünlerine yatırım yapan şirkettir. Yatırımcı ilişkileri sayfası bu yatırımı anlatır. Şirket sayfası ve yatırım haberi de AtonotA adını taşır.
+
+Bu sayfalardaki rakamlar, tarihler ve alıntılar örnektir. Örneğin yatırım tutarı ve AtonotA ortağının sözleri örnektir. Gerçek bilgileri yazınca `demo: true` satırlarını silin. AtonotA bağlantısı `src/site.config.mjs` dosyasında `ATONOTA` alanındadır.
+
 ## Fotoğraflar
 
 Sitedeki fotoğraflar ücretsiz stok fotoğraflardır. Fotoğrafların hepsi Unsplash sitesinden indirildi. Unsplash lisansı ticari kullanıma izin verir. Lisans ödeme istemez.
@@ -136,15 +142,71 @@ Yayından önce her portreyi gerçek bir kişinin fotoğrafıyla değiştirin. B
 
 Şirket bilgileri `src/site.config.mjs` dosyasındadır. Bilgiler `COMPANY` alanında durur.
 
-Şu üç alanı doldurun: şirketin yasal adı, kayıtlı adresi ve sicil numarası. Doldurulan bilgi alt bilgide görünür. Boş alan görünmez.
+Şu iki alanı doldurun: şirketin yasal adı ve kayıtlı adresi. Doldurulan bilgi alt bilgide görünür. Boş alan görünmez.
+
+Site sahibi 1 Aralık 2026 Salı günü iki bölümün kalkmasını istedi. Sicil ve vergi bilgileri sitede yer almaz. Şirketi kimin temsil ettiği de sitede yer almaz. Bu yüzden sicil numarası alanı ayardan kaldırıldı.
 
 Sosyal medya hesaplarını `social_links` alanına yazın. Her satırda platformun adı ve hesabın adresi olsun. Örneğin `{ label: "GitHub", url: "…" }` yazın.
 
 Almanca yayın için künye zorunludur. Künye sayfası bugün örnek bilgiler taşır. Yayından önce künyeyi gerçek bilgilerle doldurun.
 
+## Sayfa bölümleri
+
+Sayfalarda hazır bölümler vardır. Örneğin sık sorulan sorular, adım adım akış ve karşılaştırma tablosu birer bölümdür. Bölümler kaydın `record.json` dosyasında `sections` listesinde durur.
+
+Her bölümün dört temel alanı vardır:
+
+- `id` bölümün adıdır. Ad sayfada tektir.
+- `type` bölümün türüdür.
+- `title` bölümün başlığıdır. Başlık üç dilde yazılır.
+- `items` bölümün maddeleridir.
+
+Bölüm türleri şunlardır:
+
+- `icons` simgeli kısa maddeleri gösterir.
+- `steps` numaralı adımları gösterir.
+- `faq` açılıp kapanan soruları gösterir.
+- `bento` farklı boyda kutulardan bir ızgara kurar.
+- `compare` karşılaştırma tablosu kurar.
+- `statusboard` durum panosunu gösterir.
+- `certificates` sertifika kartlarını gösterir.
+- `tabs` sekmeli bir alan kurar.
+- `pullquote` büyük bir alıntıyı gösterir.
+- `stats` rakam şeridini gösterir.
+- `logos` müşteri adlarını yazı logoları olarak gösterir.
+- `timeline` tarihli kilometre taşlarını gösterir.
+- `cta` sayfanın sonundaki çağrı kutusunu gösterir.
+
+Bir bölüm metnin içinde de durabilir. Bunun için Markdown dosyasına `<div data-embed="section:ID"></div>` satırını yazın. `ID` yerine bölümün `id` değerini yazın. Metinde geçmeyen bölümler sayfanın sonunda kendiliğinden görünür. Bölümde `"place": "before"` yazarsa bölüm listeden önce görünür.
+
+Örnek bölüm içeren her bölümde `"demo": true` işareti vardır. Metni gerçek metinle değiştirince bu işareti silin.
+
+## Liste sayfaları
+
+Liste sayfaları geniş ekranda üç sütun gösterir. Tablette iki sütun, telefonda bir sütun görünür. Her liste sayfasının kendi görünümü vardır:
+
+- Ürünler sayfasında ana ürün geniş bir kartta öne çıkar. Altında modüller ve bir karşılaştırma tablosu durur.
+- Çözümler sayfası lacivert kutular gösterir. Her kutuda bir sonuç rakamı vardır. Rakam kaydın `outcome` alanındadır.
+- Müşteri hikâyeleri sonuç rakamıyla başlar. Rakam kaydın `metric` alanındadır.
+- Kaynaklar sayfasında tür düğmeleri vardır. Öne çıkan kaynak kaydında `"featured": true` yazar.
+- Haberler sayfasında en yeni haber öne çıkar. Diğer haberler tarih çizgisinde durur.
+- Kariyer sayfası açık pozisyonları tabloda gösterir.
+
+## Çerez bildirimi
+
+Site ilk ziyarette ekranın altında bir çerez bildirimi gösterir. Bildirimde üç düğme vardır: “Tümünü kabul et”, “Tümünü reddet” ve “Ayarlar”. Kabul ve ret düğmeleri aynı görünür. Kurallar bunu ister.
+
+Ziyaretçinin seçimi yalnız kendi tarayıcısında kalır. Seçim `idpass-consent` adıyla saklanır. Seçim 12 ay geçerlidir. Alt bilgideki “Çerez ayarları” bağlantısı bildirimi yeniden açar.
+
+Site bugün hiçbir analiz ya da reklam hizmeti yüklemez. Seçim yalnız ileride kullanılmak için saklanır. Bir hizmet eklenecekse önce çerez politikasını güncelleyin. Hizmet, sayfadaki `window.consent` bilgisini okumalıdır. Hizmet yalnız onay varsa çalışmalıdır.
+
+Çerez politikası bir taslaktır. Politikadaki çerez adlarını ve sürelerini her hizmetin güncel belgesiyle karşılaştırın. Metni yayından önce bir hukukçuya inceletin.
+
 ## Formlar
 
 Formlar bugün hiçbir şey göndermez. Gönder düğmesi yalnız teşekkür sayfasını açar.
+
+İletişim formunda konu bir açılır listeden seçilir. Bildirim formunda da tür bir açılır listeden seçilir. JavaScript kapalıysa aynı seçenekler düğmeli liste olarak görünür.
 
 Formların gerçekten göndermesi için bir form adresi gerekir. Adresi `src/site.config.mjs` dosyasında `CONTACT_CHANNELS.form_endpoint` alanına yazın. Adres yazılınca formlar bilgileri o adrese gönderir. Gizlilik bildirimini de bu duruma göre güncelleyin.
 

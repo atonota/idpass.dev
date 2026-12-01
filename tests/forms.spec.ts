@@ -3,6 +3,12 @@ import { CONTACT_CHANNELS, SEARCH_INDEXING, SITE_BASE } from '../src/site.config
 import { robotsContent } from '../src/lib/robots.mjs';
 import { RECORDS, msg, open, pathOf } from './helpers';
 
+/** Picks an option of a topic combobox by its visible label. */
+async function choose(form: import('@playwright/test').Locator, label: string) {
+  await form.getByRole('combobox').click();
+  await form.getByRole('option', { name: label, exact: true }).click();
+}
+
 const demo = !CONTACT_CHANNELS.form_endpoint;
 
 test.describe('contact form', () => {
@@ -32,7 +38,9 @@ test.describe('contact form', () => {
     // Fields of other intents stay hidden; switching the intent shows its own field.
     await expect(form.locator('[data-intent="sales"]')).toBeVisible();
     await expect(form.locator('[data-intent="media"]')).toBeHidden();
-    await form.locator('input[name="intent"][value="media"]').check();
+    await expect(form.getByRole('combobox')).toContainText(msg('en-GB', 'contact.intent.sales'));
+    await choose(form, msg('en-GB', 'contact.intent.media'));
+    await expect(form.locator('input[name="intent"][value="media"]')).toBeChecked();
     await expect(form.locator('[data-intent="media"]')).toBeVisible();
     await expect(form.locator('[data-intent="sales"]')).toBeHidden();
   });
@@ -45,7 +53,7 @@ test.describe('contact form', () => {
     page.on('request', (r) => {
       if (r.method() !== 'GET' || /Ay(ş|%C5%9F)e|ornek(@|%40)example/i.test(r.url() + (r.postData() ?? ''))) sent.push(`${r.method()} ${r.url()}`);
     });
-    await form.locator('input[name="intent"][value="general"]').check();
+    await choose(form, msg('tr-TR', 'contact.intent.general'));
     await form.locator('#contact-name').fill('Ayşe Örnek');
     await form.locator('#contact-email').fill('ornek@example.com');
     await form.locator('#contact-message').fill('Bir sorum var.');
@@ -81,7 +89,7 @@ test.describe('other forms', () => {
       await form.locator('button[type="submit"]').click();
       await expect(form.locator('.error-summary')).toBeVisible();
       if (kind === 'speak_up') {
-        await form.locator('input[name="category"]').first().check();
+        await choose(form, msg('en-GB', 'form.categoryCorruption'));
         await form.locator('#speak_up-description').fill('Example report.');
       } else {
         await form.locator(`#${kind}-name`).fill('Sam Example');

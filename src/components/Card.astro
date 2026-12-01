@@ -1,8 +1,12 @@
 ---
-// One record as a card in listings and related lists: photo, title link, kind, status, date and
-// summary. The photo repeats what the title says, so it is decorative (empty alt text).
+// One record as a card in listings and related lists: photo, chips (kind, sector, status, date), the
+// title link, summary, an optional highlighted figure and a call to read on. Variants give each page
+// type its own character: "feature" lies wide beside its photo, "tile" sets the text on the photo
+// behind a navy veil, "story" leads with the customer's headline result. The whole card is one link
+// target through the title; the photo repeats the title, so it is decorative (empty alt text).
 import { formatDate, t } from '../i18n/index.mjs';
-import type { Locale, SiteRecord } from '../lib/content';
+import { fillText, type Locale, type SiteRecord } from '../lib/content';
+import Icon from './Icon.astro';
 import Photo from './Photo.astro';
 import Status from './Status.astro';
 
@@ -11,30 +15,58 @@ interface Props {
   href: string;
   locale: Locale;
   level?: 2 | 3 | 4;
+  variant?: 'default' | 'feature' | 'tile' | 'story';
+  /** Small label above the chips, for example "Featured". */
+  flag?: string;
 }
 
-const { record, href, locale, level = 3 } = Astro.props;
+const { record, href, locale, level = 3, variant = 'default', flag } = Astro.props;
 const tr = record.t[locale];
 const Heading = `h${level}`;
 const date = tr.date ?? record.date;
 const kindKey = record.kind ? `kind.${record.kind}` : null;
+const L = (v: any): string => (v ? fillText(typeof v === 'string' ? v : v[locale] ?? '') : '');
+const sector = L((record as any).sector ?? (record as any).industry);
+const figure = (record as any).metric ?? (record as any).outcome;
+const more = t(locale, record.type === 'customer_story' ? 'card.story' : record.type === 'resource' ? 'card.read' : 'card.more');
 ---
 
-<article class:list={['card', { 'has-photo': record.image }]} data-record={`${record.type}:${record.id}`}>
-  {record.image && <Photo id={record.image} locale={locale} variant="card" decorative class="card-photo" />}
-  <div class="meta">
-    {kindKey && <span class="kind">{t(locale, kindKey)}</span>}
-    {record.status && record.kind !== 'news' && <Status status={record.status} locale={locale} />}
-    {date && <span class="kind"><time datetime={date}>{formatDate(locale, date)}</time></span>}
+<article class:list={['card', `card--${variant}`, { 'has-photo': record.image }]} data-record={`${record.type}:${record.id}`}>
+  {record.image && <Photo id={record.image} locale={locale} variant={variant === 'feature' ? 'split' : 'card'} decorative class="card-photo" />}
+  <div class="card-body">
+    {flag && <p class="card-flag">{flag}</p>}
+    <div class="meta">
+      {kindKey && <span class="chip">{t(locale, kindKey)}</span>}
+      {sector && <span class="chip">{sector}</span>}
+      {record.status && record.kind !== 'news' && <Status status={record.status} locale={locale} />}
+      {date && <span class="kind"><time datetime={date}>{formatDate(locale, date)}</time></span>}
+    </div>
+    {
+      figure && variant === 'story' && (
+        <p class="card-figure">
+          <span class="figure-value">{L(figure.value)}</span>
+          <span class="figure-label">{L(figure.label)}</span>
+        </p>
+      )
+    }
+    <Heading class="card-title"><a class="card-link" href={href}><span>{tr.title}</span></a></Heading>
+    <p class="muted card-summary">{tr.summary}</p>
+    {
+      figure && variant !== 'story' && (
+        <p class="card-figure">
+          <span class="figure-value">{L(figure.value)}</span>
+          <span class="figure-label">{L(figure.label)}</span>
+        </p>
+      )
+    }
+    {
+      record.type === 'job' && (tr.location || tr.employment) && (
+        <div class="meta small muted">
+          {tr.location && <span>{t(locale, 'meta.location', { value: tr.location })}</span>}
+          {tr.employment && <span>{t(locale, 'meta.employment', { value: tr.employment })}</span>}
+        </div>
+      )
+    }
+    <span class="card-more" aria-hidden="true"><span>{more}</span><Icon name="arrow" /></span>
   </div>
-  <Heading class="card-title"><a class="card-link" href={href}><span>{tr.title}</span></a></Heading>
-  <p class="muted">{tr.summary}</p>
-  {
-    record.type === 'job' && (tr.location || tr.employment) && (
-      <div class="meta small muted">
-        {tr.location && <span>{t(locale, 'meta.location', { value: tr.location })}</span>}
-        {tr.employment && <span>{t(locale, 'meta.employment', { value: tr.employment })}</span>}
-      </div>
-    )
-  }
 </article>

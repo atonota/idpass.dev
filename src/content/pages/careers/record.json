@@ -7,5 +7,112 @@
   "order": 1,
   "parent": "company",
   "demo": true,
-  "demo_note": "Benefits, salary figures and the hiring steps are demo content. The way of working (tests first, open code, three languages) is real."
+  "demo_note": "Benefits, salary figures and the hiring steps are demo content. The way of working (tests first, open code, three languages) is real.",
+  "sections": [
+    {
+      "id": "values",
+      "type": "icons",
+      "place": "before",
+      "demo": true,
+      "title": { "de-DE": "Woran wir glauben", "en-GB": "What we believe in", "tr-TR": "Neye inanıyoruz" },
+      "items": [
+        {
+          "icon": "check",
+          "title": { "de-DE": "Erst der Test, dann der Code", "en-GB": "Test first, then code", "tr-TR": "Önce test, sonra kod" },
+          "text": { "de-DE": "Jede Änderung beginnt mit einem Test, der zeigt, was sie leisten soll.", "en-GB": "Every change begins with a test that shows what it should achieve.", "tr-TR": "Her değişiklik, neyi başarması gerektiğini gösteren bir testle başlar." }
+        },
+        {
+          "icon": "code",
+          "title": { "de-DE": "Offen aus Überzeugung", "en-GB": "Open by conviction", "tr-TR": "İnançla açık" },
+          "text": { "de-DE": "Unser Code steht unter der MIT-Lizenz. Wer will, kann jede Zeile prüfen.", "en-GB": "Our code is MIT-licensed. Anyone who wishes can examine every line.", "tr-TR": "Kodumuz MIT lisanslıdır. İsteyen her satırını inceleyebilir." }
+        },
+        {
+          "icon": "eye",
+          "title": { "de-DE": "Ehrlich über den Stand", "en-GB": "Honest about status", "tr-TR": "Durum konusunda dürüst" },
+          "text": { "de-DE": "Wir nennen „geplant“, was geplant ist, auch wenn „fertig“ schöner klänge.", "en-GB": "We call “planned” what is planned, even when “done” would sound nicer.", "tr-TR": "Planlanan işe “planlandı” deriz, “bitti” kulağa daha hoş gelse bile." }
+        },
+        {
+          "icon": "globe",
+          "title": { "de-DE": "Drei Sprachen, ein Team", "en-GB": "Three languages, one team", "tr-TR": "Üç dil, tek ekip" },
+          "text": { "de-DE": "Wir schreiben und sprechen Deutsch, Englisch und Türkisch, und niemand bleibt außen vor.", "en-GB": "We write and speak German, English and Turkish, and nobody is left out.", "tr-TR": "Almanca, İngilizce ve Türkçe yazıp konuşuruz. Kimse dışarıda kalmaz." }
+        }
+      ]
+    },
+    {
+      "id": "benefits",
+      "type": "icons",
+      "place": "before",
+      "demo": true,
+      "title": { "de-DE": "Was Sie erwartet", "en-GB": "What awaits you", "tr-TR": "Sizi neler bekliyor" },
+      "items": [
+        {
+          "icon": "euro",
+          "title": { "de-DE": "Faires Gehalt, offen genannt", "en-GB": "Fair pay, stated openly", "tr-TR": "Açıkça yazılan adil maaş" },
+          "text": { "de-DE": "Jahresgehälter zwischen 58.000 und 92.000 EUR, die Spanne steht in jeder Stellenanzeige.", "en-GB": "Annual salaries between EUR 58,000 and 92,000, with the range stated in every vacancy.", "tr-TR": "Yıllık maaşlar 58.000 ile 92.000 EUR arasındadır. Aralık her ilanda açıkça yazar." }
+        },
+        {
+          "icon": "globe",
+          "title": { "de-DE": "Remote im eigenen Land", "en-GB": "Remote within your country", "tr-TR": "Kendi ülkenizde uzaktan" },
+          "text": { "de-DE": "Arbeiten Sie im Büro oder von zu Hause, innerhalb Ihres Landes.", "en-GB": "Work in the office or from home, within your own country.", "tr-TR": "İster ofisten ister evden, kendi ülkeniz içinde çalışın." }
+        },
+        {
+          "icon": "book",
+          "title": { "de-DE": "2.000 EUR Lernbudget", "en-GB": "EUR 2,000 learning budget", "tr-TR": "2.000 EUR öğrenme bütçesi" },
+          "text": { "de-DE": "Jedes Jahr für Kurse, Bücher und Konferenzen.", "en-GB": "Every year, for courses, books and conferences.", "tr-TR": "Her yıl kurslar, kitaplar ve konferanslar için." }
+        },
+        {
+          "icon": "leaf",
+          "title": { "de-DE": "30 Tage Urlaub", "en-GB": "30 days of holiday", "tr-TR": "30 gün izin" },
+          "text": { "de-DE": "Dazu flexible Arbeitszeiten, die zum Leben passen.", "en-GB": "Plus flexible hours that fit around life.", "tr-TR": "Üstelik hayatın akışına uyan esnek çalışma saatleri." }
+        },
+        {
+          "icon": "code",
+          "title": { "de-DE": "Fünf Open-Source-Tage", "en-GB": "Five open-source days", "tr-TR": "Beş açık kaynak günü" },
+          "text": { "de-DE": "Fünf Arbeitstage im Jahr für eigene Beiträge zu offenen Projekten.", "en-GB": "Five working days a year for your own contributions to open projects.", "tr-TR": "Açık projelere kendi katkılarınız için yılda beş iş günü." }
+        },
+        {
+          "icon": "heart",
+          "title": { "de-DE": "Vorsorge und Mobilität", "en-GB": "Pension and travel", "tr-TR": "Emeklilik ve ulaşım" },
+          "text": { "de-DE": "Zuschuss zur betrieblichen Altersvorsorge und zum Nahverkehr.", "en-GB": "Contributions to your workplace pension and to public transport.", "tr-TR": "Emeklilik birikiminize ve toplu taşımaya katkı." }
+        }
+      ]
+    },
+    {
+      "id": "hiring",
+      "type": "steps",
+      "demo": true,
+      "title": { "de-DE": "So läuft Ihre Bewerbung ab", "en-GB": "How the hiring process works", "tr-TR": "Başvuru nasıl ilerler" },
+      "items": [
+        {
+          "title": { "de-DE": "Bewerbung senden", "en-GB": "Send your application", "tr-TR": "Başvurunuzu gönderin" },
+          "text": { "de-DE": "Sie schicken uns Ihren Lebenslauf über das Formular der Stellenanzeige. Ein Anschreiben brauchen wir nicht.", "en-GB": "Send us your CV through the form on the job advert. We do not need a cover letter.", "tr-TR": "Özgeçmişinizi ilandaki form üzerinden bize iletin. Ön yazıya gerek yok." }
+        },
+        {
+          "title": { "de-DE": "Erstes Gespräch", "en-GB": "First conversation", "tr-TR": "İlk görüşme" },
+          "text": { "de-DE": "Wir sprechen 30 Minuten per Video über Ihre Erfahrung und über Ihre Fragen an uns.", "en-GB": "We talk for 30 minutes by video about your experience and the questions you have for us.", "tr-TR": "Görüntülü bir aramada 30 dakika boyunca deneyiminizi ve bize sormak istediklerinizi konuşuruz." }
+        },
+        {
+          "title": { "de-DE": "Fachgespräch", "en-GB": "Technical conversation", "tr-TR": "Teknik görüşme" },
+          "text": { "de-DE": "Mit zwei künftigen Kolleginnen oder Kollegen gehen Sie eine echte Aufgabe aus unserem Alltag durch. Hausaufgaben gibt es bei uns nicht.", "en-GB": "With two future colleagues, you work through a real task from our day-to-day work. We do not set take-home tests.", "tr-TR": "Gelecekteki iki çalışma arkadaşınızla birlikte, günlük işimizden alınmış gerçek bir görevin üzerinden geçersiniz. Eve ödev vermeyiz." }
+        },
+        {
+          "title": { "de-DE": "Kennenlernen", "en-GB": "Getting to know each other", "tr-TR": "Tanışma" },
+          "text": { "de-DE": "Sie lernen das Team und die Geschäftsführung kennen, und beide lernen Sie kennen.", "en-GB": "You meet the team and the management, and they get to know you.", "tr-TR": "Ekiple ve yönetimle tanışırsınız. Onlar da sizi tanıma fırsatı bulur." }
+        },
+        {
+          "title": { "de-DE": "Entscheidung", "en-GB": "Decision", "tr-TR": "Karar" },
+          "text": { "de-DE": "Spätestens fünf Werktage nach dem letzten Gespräch haben Sie unsere Antwort.", "en-GB": "You will have our answer within five working days of the last conversation.", "tr-TR": "Son görüşmeden en geç beş iş günü sonra yanıtımız elinizde olur." }
+        }
+      ]
+    },
+    {
+      "id": "cta",
+      "type": "cta",
+      "intent": "general",
+      "demo": true,
+      "title": { "de-DE": "Keine passende Stelle dabei?", "en-GB": "No suitable role listed?", "tr-TR": "Size uygun bir ilan yok mu?" },
+      "lead": { "de-DE": "Schreiben Sie uns trotzdem. Gute Leute finden bei uns oft eine Aufgabe, bevor wir sie ausgeschrieben haben.", "en-GB": "Write to us anyway. Good people often find a role with us before we have even advertised it.", "tr-TR": "Yine de bize yazın. İyi insanlar bizde çoğu zaman ilan verilmeden önce kendine bir görev bulur." },
+      "action": { "de-DE": "Initiativ bewerben", "en-GB": "Apply speculatively", "tr-TR": "Açık başvuru yapın" }
+    }
+  ]
 }

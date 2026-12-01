@@ -6,7 +6,7 @@ import glossary from '../i18n/glossary.json';
 import { LOCALES } from '../i18n/locales.mjs';
 import { t } from '../i18n/index.mjs';
 import { COMPANY, CONTENT_AS_OF, PRODUCT_NAME, SITE_ROOT_URL, SITE_URL } from '../site.config.mjs';
-import { keyOf, type Locale, type Route, type Site, type SiteRecord } from './content';
+import { fillText, keyOf, type Locale, type Route, type Site, type SiteRecord } from './content';
 import { crumbsFor } from './crumbs';
 import { gravityOf, photo } from './photos';
 import { absoluteOf, hrefOf } from './routes.mjs';
@@ -37,10 +37,14 @@ export function pageDate(record: SiteRecord | undefined, locale: Locale): string
   return (record?.t[locale]?.date as string | undefined) ?? (record as any)?.date ?? CONTENT_AS_OF;
 }
 
-/** Questions and answers of the page's FAQ (<details><summary> blocks in the body). */
+/** Questions and answers of the page's FAQ: <details><summary> blocks in the body and FAQ sections. */
 export function faqOf(site: Site, record: SiteRecord, locale: Locale) {
   const html = site.body(record, locale);
-  return [...html.matchAll(/<details>\s*<summary>([\s\S]*?)<\/summary>([\s\S]*?)<\/details>/g)].map((m) => ({ question: plain(m[1]), answer: plain(m[2]) }));
+  const inBody = [...html.matchAll(/<details>\s*<summary>([\s\S]*?)<\/summary>([\s\S]*?)<\/details>/g)].map((m) => ({ question: plain(m[1]), answer: plain(m[2]) }));
+  const inSections = ((record as any).sections ?? [])
+    .filter((s: any) => s.type === 'faq')
+    .flatMap((s: any) => s.items.map((it: any) => ({ question: fillText(it.q[locale]), answer: fillText(it.a[locale]) })));
+  return [...inBody, ...inSections];
 }
 
 /** Share image of a page: its own photo cropped to 1200 x 630, or the branded default. */
@@ -57,8 +61,8 @@ const LISTING_PAGES = new Set(['products', 'services', 'solutions', 'customers',
 function pageType(record: SiteRecord | undefined, faq: unknown[]) {
   if (record?.type === 'page' && record.id === 'company') return 'AboutPage';
   if (record?.type === 'page' && record.id === 'contact') return 'ContactPage';
-  if (faq.length) return 'FAQPage';
   if (record?.type === 'page' && LISTING_PAGES.has(record.id)) return 'CollectionPage';
+  if (faq.length) return 'FAQPage';
   return 'WebPage';
 }
 
@@ -132,7 +136,7 @@ export async function pageMeta(site: Site, route: Route | null, record: SiteReco
     dateModified: dc.modified,
   };
   if (crumbs.length) webpage.breadcrumb = { '@id': `${url}#breadcrumb` };
-  if (faq.length) webpage.mainEntity = faq.map((f) => ({ '@type': 'Question', name: f.question, acceptedAnswer: { '@type': 'Answer', text: f.answer } }));
+  if (webpage['@type'] === 'FAQPage') webpage.mainEntity = faq.map((f) => ({ '@type': 'Question', name: f.question, acceptedAnswer: { '@type': 'Answer', text: f.answer } }));
   graph.push(webpage);
   if (crumbs.length) {
     graph.push({

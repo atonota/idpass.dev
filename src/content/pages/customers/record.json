@@ -5,5 +5,72 @@
   "image": "head-customers",
   "order": 5,
   "demo": true,
-  "demo_note": "All customer stories, companies and figures are fictional demo content."
+  "demo_note": "All customer stories, companies and figures are fictional demo content.",
+  "sections": [
+    {
+      "id": "logos",
+      "type": "logos",
+      "place": "before",
+      "demo": true,
+      "title": { "de-DE": "Unternehmen, die mit uns erprobt haben", "en-GB": "Companies that have piloted with us", "tr-TR": "Bizimle deneme yapan şirketler" },
+      "items": [
+        { "name": "Nordlicht Logistik" },
+        { "name": "Brightwell Analytics" },
+        { "name": "Atlas Ölçüm" },
+        { "name": "Kestrel Health" },
+        { "name": "Lindenhof Versicherung" }
+      ]
+    },
+    {
+      "id": "numbers",
+      "type": "stats",
+      "demo": true,
+      "title": { "de-DE": "Die Pilotprojekte in Zahlen", "en-GB": "The pilots in numbers", "tr-TR": "Rakamlarla pilot projeler" },
+      "items": [
+        {
+          "value": 3,
+          "format": "number",
+          "label": { "de-DE": "Pilotprojekte in drei Ländern", "en-GB": "pilots in three countries", "tr-TR": "pilot proje üç ülkede yürüdü" }
+        },
+        {
+          "value": 10450,
+          "format": "number",
+          "label": { "de-DE": "Konten und Beschäftigte in den Pilotumgebungen", "en-GB": "accounts and staff in the pilot environments", "tr-TR": "hesap ve çalışan deneme ortamlarında yer aldı" }
+        },
+        {
+          "value": 0.52,
+          "format": "percent",
+          "label": { "de-DE": "weniger Passwortanfragen im Support", "en-GB": "fewer password requests to support", "tr-TR": "daha az parola konulu destek talebi" }
+        },
+        {
+          "value": 2.5,
+          "format": "decimal",
+          "suffix": { "de-DE": " Tage", "en-GB": " days", "tr-TR": " gün" },
+          "label": { "de-DE": "bis zum Prüfnachweis statt neun", "en-GB": "to audit evidence instead of nine", "tr-TR": "içinde denetim kanıtı hazır, eskiden dokuz gündü" }
+        }
+      ]
+    },
+    {
+      "id": "quote",
+      "type": "pullquote",
+      "demo": true,
+      "title": { "de-DE": "Stimme aus dem Pilot", "en-GB": "A voice from the pilot", "tr-TR": "Pilot projeden bir ses" },
+      "items": [
+        {
+          "name": "Lena Hoffmann",
+          "role": { "de-DE": "Leiterin IT-Sicherheit, Nordlicht Logistik GmbH", "en-GB": "Head of IT Security, Nordlicht Logistik GmbH", "tr-TR": "BT güvenliği müdürü, Nordlicht Logistik GmbH" },
+          "quote": { "de-DE": "Früher hatten ehemalige Beschäftigte noch wochenlang Zugang zu unseren Portalen. Heute endet der Zugang mit der Mitgliedschaft, und zwar am selben Tag.", "en-GB": "Former staff used to keep access to our portals for weeks. Today access ends with the membership, on the very same day.", "tr-TR": "Eskiden işten ayrılan çalışanlar portallarımıza haftalarca girebiliyordu. Bugün erişim üyelikle birlikte, hem de aynı gün sona eriyor." }
+        }
+      ]
+    },
+    {
+      "id": "cta",
+      "type": "cta",
+      "intent": "sales",
+      "demo": true,
+      "title": { "de-DE": "Ihre Geschichte könnte die nächste sein", "en-GB": "Your story could be the next one", "tr-TR": "Sıradaki hikâye sizinki olabilir" },
+      "lead": { "de-DE": "Erzählen Sie uns, wo Ihre Anmeldung heute hakt. Wir sagen Ihnen ehrlich, was ein Pilot mit dem heutigen Stand leisten kann.", "en-GB": "Tell us where your sign-in snags today. We will tell you honestly what a pilot can achieve with today’s status.", "tr-TR": "Girişiniz bugün nerede takılıyor, bize anlatın. Bugünkü durumla bir pilot projenin neler başarabileceğini size dürüstçe söyleyelim." },
+      "action": { "de-DE": "Pilot besprechen", "en-GB": "Discuss a pilot", "tr-TR": "Pilot projeyi konuşalım" }
+    }
+  ]
 }

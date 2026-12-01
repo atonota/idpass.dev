@@ -5,5 +5,104 @@
   "image": "head-products",
   "order": 2,
   "demo": true,
-  "demo_note": "The line-up of three modules around the real product is demo packaging. Product facts and statuses come from the idp-pass record."
+  "demo_note": "The line-up of three modules around the real product is demo packaging. Product facts and statuses come from the idp-pass record.",
+  "sections": [
+    {
+      "id": "matrix",
+      "type": "compare",
+      "demo": true,
+      "title": { "de-DE": "Funktionen im Vergleich", "en-GB": "Feature matrix", "tr-TR": "Özellik karşılaştırması" },
+      "lead": { "de-DE": "Die erste Spalte zeigt den Stand jeder Funktion im Produkt. Die Modulspalten zeigen, welches Modul die Funktion bündelt. Noch ist nichts davon in Betrieb, die Preise sind vorläufig.", "en-GB": "The first column shows each feature’s status in the product. The module columns show which module bundles the feature. None of it is live yet, and the prices are provisional.", "tr-TR": "İlk sütun her özelliğin üründeki durumunu gösterir. Modül sütunları, özelliği hangi modülün sunduğunu gösterir. Bunların hiçbiri henüz canlıda değil. Fiyatlar da geçicidir." },
+      "columns": [
+        { "de-DE": "{{PRODUCT_NAME}}", "en-GB": "{{PRODUCT_NAME}}", "tr-TR": "{{PRODUCT_NAME}}" },
+        { "de-DE": "{{PRODUCT_NAME}} Organisations", "en-GB": "{{PRODUCT_NAME}} Organisations", "tr-TR": "{{PRODUCT_NAME}} Organisations" },
+        { "de-DE": "{{PRODUCT_NAME}} Strong Auth", "en-GB": "{{PRODUCT_NAME}} Strong Auth", "tr-TR": "{{PRODUCT_NAME}} Strong Auth" },
+        { "de-DE": "{{PRODUCT_NAME}} Verify", "en-GB": "{{PRODUCT_NAME}} Verify", "tr-TR": "{{PRODUCT_NAME}} Verify" }
+      ],
+      "items": [
+        {
+          "label": { "de-DE": "Anmeldung mit einem bekannten Konto", "en-GB": "Sign-in with an account you know", "tr-TR": "Tanıdık bir hesapla giriş" },
+          "values": ["progress", false, false, false]
+        },
+        {
+          "label": { "de-DE": "Keine Verknüpfung allein über die E-Mail-Adresse", "en-GB": "No linking by e-mail address alone", "tr-TR": "Yalnız e-posta adresiyle hesap bağlanmaz" },
+          "values": ["progress", "progress", false, false]
+        },
+        {
+          "label": { "de-DE": "Firmenanmeldung pro Organisation", "en-GB": "Company sign-in per organisation", "tr-TR": "Her kuruluşa şirket girişi" },
+          "values": ["progress", "progress", false, false]
+        },
+        {
+          "label": { "de-DE": "Entscheidung über jede einzelne Aktion", "en-GB": "A decision on every single action", "tr-TR": "Her işleme ayrı karar" },
+          "values": ["progress", "progress", false, false]
+        },
+        {
+          "label": { "de-DE": "Zweiter Schritt mit Passkey oder Code", "en-GB": "Second step with a passkey or code", "tr-TR": "Passkey ya da kodla ikinci adım" },
+          "values": ["progress", false, "progress", false]
+        },
+        {
+          "label": { "de-DE": "Anmeldung per Link ohne Passwort", "en-GB": "Passwordless sign-in by link", "tr-TR": "Parolasız, bağlantıyla giriş" },
+          "values": ["progress", false, "progress", false]
+        },
+        {
+          "label": { "de-DE": "Wiederherstellung, Geräte und Abmeldung", "en-GB": "Recovery, devices and sign-out", "tr-TR": "Kurtarma, cihazlar ve çıkış" },
+          "values": ["planned", false, "planned", false]
+        },
+        {
+          "label": { "de-DE": "Prüfung mit Ausweis und Gesichtsabgleich", "en-GB": "Check with ID document and face match", "tr-TR": "Kimlik belgesi ve yüz eşleştirmesiyle doğrulama" },
+          "values": ["planned", false, false, "planned"]
+        },
+        {
+          "label": { "de-DE": "Anmeldeseite und E-Mails mit Produktnamen", "en-GB": "Sign-in screen and e-mails with the product name", "tr-TR": "Ürün adını taşıyan giriş ekranı ve e-postalar" },
+          "values": ["ready", false, false, false]
+        },
+        {
+          "label": { "de-DE": "Einstiegspreis pro Monat (vorläufig)", "en-GB": "Entry price per month (provisional)", "tr-TR": "Aylık başlangıç fiyatı (geçici)" },
+          "values": [
+            { "de-DE": "0 EUR", "en-GB": "EUR 0", "tr-TR": "0 EUR" },
+            { "de-DE": "90 EUR", "en-GB": "EUR 90", "tr-TR": "90 EUR" },
+            { "de-DE": "60 EUR", "en-GB": "EUR 60", "tr-TR": "60 EUR" },
+            { "de-DE": "149 EUR", "en-GB": "EUR 149", "tr-TR": "149 EUR" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "faq",
+      "type": "faq",
+      "demo": true,
+      "title": { "de-DE": "Fragen zu den Produkten", "en-GB": "Questions about the products", "tr-TR": "Ürünlerle ilgili sorular" },
+      "items": [
+        {
+          "q": { "de-DE": "Brauche ich alle Module?", "en-GB": "Do I need every module?", "tr-TR": "Bütün modüllere ihtiyacım var mı?" },
+          "a": { "de-DE": "Nein. {{PRODUCT_NAME}} ist der Kern. Die Module buchen Sie nur, wenn Ihre Anwendung sie wirklich braucht.", "en-GB": "No. {{PRODUCT_NAME}} is the core. You add a module only when your application truly needs it.", "tr-TR": "Hayır. {{PRODUCT_NAME}} çekirdektir. Bir modülü yalnız uygulamanız ona gerçekten ihtiyaç duyduğunda eklersiniz." }
+        },
+        {
+          "q": { "de-DE": "Kann ich ein Modul später ergänzen?", "en-GB": "Can I add a module later?", "tr-TR": "Bir modülü sonradan ekleyebilir miyim?" },
+          "a": { "de-DE": "Ja. Jedes Modul lässt sich zu einem bestehenden Plan hinzufügen und zum Monatsende wieder kündigen.", "en-GB": "Yes. Every module can be added to an existing plan and cancelled again at the end of a month.", "tr-TR": "Evet. Her modül mevcut bir plana eklenebilir ve ay sonunda yeniden bırakılabilir." }
+        },
+        {
+          "q": { "de-DE": "Warum ist noch nichts verfügbar?", "en-GB": "Why is nothing available yet?", "tr-TR": "Neden henüz hiçbir şey hazır değil?" },
+          "a": { "de-DE": "Weil {{PRODUCT_NAME}} noch nicht in Betrieb ist. Wir zeigen lieber einen ehrlichen Stand als ein glänzendes Versprechen.", "en-GB": "Because {{PRODUCT_NAME}} is not live yet. We would rather show an honest status than a shiny promise.", "tr-TR": "Çünkü {{PRODUCT_NAME}} henüz canlıda değil. Parlak bir vaat yerine dürüst bir durum göstermeyi tercih ediyoruz." }
+        },
+        {
+          "q": { "de-DE": "In welcher Währung rechnen Sie ab?", "en-GB": "Which currency do you bill in?", "tr-TR": "Hangi para biriminde fatura kesiyorsunuz?" },
+          "a": { "de-DE": "In Euro, in jeder Sprache und in jedem Land. Alle Preise verstehen sich pro Monat zuzüglich Umsatzsteuer.", "en-GB": "In euros, in every language and every country. All prices are per month plus VAT.", "tr-TR": "Her dilde ve her ülkede avro ile. Bütün fiyatlar aylıktır, KDV ayrıca eklenir." }
+        },
+        {
+          "q": { "de-DE": "Gibt es eine Testumgebung?", "en-GB": "Is there a test environment?", "tr-TR": "Bir deneme ortamı var mı?" },
+          "a": { "de-DE": "Sobald Testumgebungen bereitstehen, öffnen wir sie zuerst für Pilotkunden und Partner. Schreiben Sie uns, wenn Sie dabei sein möchten.", "en-GB": "As soon as test environments are ready, we open them first to pilot customers and partners. Write to us if you would like to take part.", "tr-TR": "Deneme ortamları hazır olduğunda onları önce pilot müşterilere ve iş ortaklarına açacağız. Aralarında olmak isterseniz bize yazın." }
+        }
+      ]
+    },
+    {
+      "id": "cta",
+      "type": "cta",
+      "intent": "sales",
+      "demo": true,
+      "title": { "de-DE": "Welcher Zuschnitt passt zu Ihnen?", "en-GB": "Which set-up suits you?", "tr-TR": "Size hangi düzen uyar?" },
+      "lead": { "de-DE": "Erzählen Sie uns, welche Anwendungen Sie anbinden wollen. Wir schlagen Ihnen den schlanksten Zuschnitt vor, nicht den teuersten.", "en-GB": "Tell us which applications you want to connect. We will suggest the leanest set-up, not the most expensive one.", "tr-TR": "Hangi uygulamaları bağlamak istediğinizi anlatın. Size en pahalı düzeni değil, en yalın olanı önerelim." },
+      "action": { "de-DE": "Beratung anfragen", "en-GB": "Ask for advice", "tr-TR": "Danışmanlık isteyin" }
+    }
+  ]
 }

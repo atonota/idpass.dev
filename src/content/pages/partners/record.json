@@ -6,5 +6,78 @@
   "order": 2,
   "parent": "company",
   "demo": true,
-  "demo_note": "The partner programme, its tiers, discounts and benefits are demo content. Real: the product is not live yet."
+  "demo_note": "The partner programme, its tiers, discounts and benefits are demo content. Real: the product is not live yet.",
+  "sections": [
+    {
+      "id": "benefits",
+      "type": "icons",
+      "demo": true,
+      "title": { "de-DE": "Ihre Vorteile als Partner", "en-GB": "Your benefits as a partner", "tr-TR": "İş ortağı olarak kazançlarınız" },
+      "items": [
+        {
+          "icon": "book",
+          "title": { "de-DE": "Schulung und Zertifizierung", "en-GB": "Training and certification", "tr-TR": "Eğitim ve sertifika" },
+          "text": { "de-DE": "Kostenlos für Ihr ganzes Team.", "en-GB": "Free of charge for your whole team.", "tr-TR": "Bütün ekibiniz için ücretsiz." }
+        },
+        {
+          "icon": "layers",
+          "title": { "de-DE": "Eigene Testumgebung", "en-GB": "Your own test environment", "tr-TR": "Size ait deneme ortamı" },
+          "text": { "de-DE": "Für Vorführungen bei Ihrer Kundschaft, sobald Testumgebungen bereitstehen.", "en-GB": "For demonstrations to your customers, once test environments are ready.", "tr-TR": "Deneme ortamları hazır olduğunda müşterilerinize tanıtım yapmanız için." }
+        },
+        {
+          "icon": "users",
+          "title": { "de-DE": "Feste Ansprechperson", "en-GB": "A named contact", "tr-TR": "Sabit bir muhatap" },
+          "text": { "de-DE": "Ab der Stufe „Zertifiziert“ kennt eine Person Ihr Geschäft.", "en-GB": "From the Certified tier upwards, one person knows your business.", "tr-TR": "“Sertifikalı” düzeyden itibaren işinizi tek bir kişi tanır." }
+        },
+        {
+          "icon": "handshake",
+          "title": { "de-DE": "Gemeinsamer Vertrieb", "en-GB": "Joint selling", "tr-TR": "Ortak satış" },
+          "text": { "de-DE": "Gemeinsame Kundentermine und gemeinsames Marketing.", "en-GB": "Joint customer meetings and joint marketing.", "tr-TR": "Ortak müşteri görüşmeleri ve ortak tanıtım çalışmaları." }
+        },
+        {
+          "icon": "rocket",
+          "title": { "de-DE": "Früher Einblick", "en-GB": "Early insight", "tr-TR": "Erken bakış" },
+          "text": { "de-DE": "Ein Blick in den Fahrplan und ein direkter Draht zum Produktteam.", "en-GB": "A look at the roadmap and a direct line to the product team.", "tr-TR": "Yol haritasına bir bakış ve ürün ekibine doğrudan bir hat." }
+        },
+        {
+          "icon": "globe",
+          "title": { "de-DE": "Sichtbarkeit", "en-GB": "Visibility", "tr-TR": "Görünürlük" },
+          "text": { "de-DE": "Ein Eintrag im Partnerverzeichnis auf dieser Website.", "en-GB": "A listing in the partner directory on this website.", "tr-TR": "Bu sitedeki iş ortakları dizininde bir yer." }
+        }
+      ]
+    },
+    {
+      "id": "join",
+      "type": "steps",
+      "demo": true,
+      "title": { "de-DE": "So werden Sie Partner", "en-GB": "How to become a partner", "tr-TR": "Nasıl iş ortağı olursunuz" },
+      "items": [
+        {
+          "title": { "de-DE": "Anfrage senden", "en-GB": "Send an enquiry", "tr-TR": "Mesajınızı gönderin" },
+          "text": { "de-DE": "Sie senden uns eine kurze Anfrage über das Kontaktformular für Partner.", "en-GB": "Send us a short enquiry through the partner contact form.", "tr-TR": "İş ortaklığı formuyla bize kısa bir mesaj gönderin." }
+        },
+        {
+          "title": { "de-DE": "Gespräch vereinbaren", "en-GB": "Arrange a call", "tr-TR": "Görüşme ayarlayın" },
+          "text": { "de-DE": "Wir melden uns innerhalb von fünf Werktagen und vereinbaren ein Gespräch.", "en-GB": "We reply within five working days and arrange a call.", "tr-TR": "Beş iş günü içinde size döner ve bir görüşme ayarlarız." }
+        },
+        {
+          "title": { "de-DE": "Stufe klären", "en-GB": "Agree the tier", "tr-TR": "Düzeyi belirleyin" },
+          "text": { "de-DE": "Im Gespräch klären wir Ihre Kundschaft, Ihre Erfahrung und die passende Stufe.", "en-GB": "In the call, we discuss your customers, your experience and the right tier.", "tr-TR": "Görüşmede müşterilerinizi, deneyiminizi ve size uygun düzeyi konuşuruz." }
+        },
+        {
+          "title": { "de-DE": "Starten", "en-GB": "Get started", "tr-TR": "Başlayın" },
+          "text": { "de-DE": "Sie unterzeichnen den Partnervertrag und beginnen mit der Schulung.", "en-GB": "You sign the partner agreement and start the training.", "tr-TR": "İş ortaklığı sözleşmesini imzalar ve eğitime başlarsınız." }
+        }
+      ]
+    },
+    {
+      "id": "cta",
+      "type": "cta",
+      "intent": "partnership",
+      "demo": true,
+      "title": { "de-DE": "Werden Sie früher Partner", "en-GB": "Become an early partner", "tr-TR": "Erken iş ortağımız olun" },
+      "lead": { "de-DE": "Frühe Partner sitzen von Anfang an mit am Tisch und erhalten Testumgebungen, sobald sie bereitstehen.", "en-GB": "Early partners have a seat at the table from the start and receive test environments as soon as they are ready.", "tr-TR": "Erken iş ortakları en baştan masada yer alır. Deneme ortamları hazır olur olmaz onlara açılır." },
+      "action": { "de-DE": "Partner werden", "en-GB": "Become a partner", "tr-TR": "İş ortağı olun" }
+    }
+  ]
 }

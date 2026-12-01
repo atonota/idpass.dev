@@ -2,6 +2,9 @@
 // access to boxes that scroll sideways, and form checks. Each part works on its own; a missing
 // element just skips that part.
 import { THEME_STORAGE_KEY } from '../site.config.mjs';
+import { setupComboboxes } from './combobox';
+import { setupConsent } from './consent';
+import { setupTabs } from './tabs';
 
 type Theme = 'auto' | 'light' | 'dark';
 
@@ -164,7 +167,10 @@ function setupForms() {
         const checked = group.querySelector('input:checked');
         const message = checked ? '' : fill(data.errorChoice ?? '', { field: group.dataset.label ?? '' });
         setError(group, message);
-        if (message) errors.push({ target: group.querySelector('input') as HTMLElement, message });
+        // A radio group shown as a combobox takes the focus and the invalid state there.
+        const combo = group.querySelector<HTMLElement>('[role="combobox"]');
+        combo?.setAttribute('aria-invalid', message ? 'true' : 'false');
+        if (message) errors.push({ target: combo ?? (group.querySelector('input') as HTMLElement), message });
       }
       for (const field of form.querySelectorAll<HTMLInputElement | HTMLTextAreaElement>('input[data-label], textarea[data-label]')) {
         if (field.closest<HTMLElement>('[data-intent]')?.hidden) continue;
@@ -212,3 +218,6 @@ setupTheme();
 setupMenus();
 setupScrollBoxes();
 setupForms();
+setupComboboxes();
+setupTabs();
+setupConsent();

@@ -20,7 +20,8 @@ Veri sorumlusu, verilerinizi işleyen ve bundan sorumlu olan şirkettir. Bu site
 - Bu site çerez kullanmaz.
 - Site ziyaretleri ölçen bir araç kullanmaz.
 - Site başka şirketlerden içerik yüklemez. Yazı tipleri de sitenin kendi sunucusundan gelir.
-- Açık ya da koyu tema seçiminiz yalnız tarayıcınızda kalır.
+- Açık ya da koyu tema seçiminiz yalnız tarayıcınızda kalır. Çerez bildirimindeki kararınız da orada saklanır.
+- Çerezleri nasıl ele aldığımızı ve hangi hizmetlerin ancak onayınızla çalışabileceğini [çerez politikası](page:cookies) anlatır.
 
 ## {{HOSTING_NAME}} ile yayın
 
@@ -31,6 +32,14 @@ Bu işlemin hukuki dayanağı meşru menfaatimizdir. Meşru menfaat, hukukun kab
 ## Tarayıcınızdaki kayıt
 
 Siteyi açık ya da koyu temayla görebilirsiniz. Sistem temasını da seçebilirsiniz. Açık ya da koyu temayı seçerseniz site seçiminizi kaydeder. Kayıt tarayıcınızın yerel deposunda durur. Yerel depo, tarayıcının sitelere ayırdığı küçük bir saklama alanıdır. Sistem temasını seçerseniz site bu kaydı siler. Kayıt cihazınızdan hiç çıkmaz. Kaydı tarayıcı ayarlarından istediğiniz zaman silebilirsiniz. Ayrıntılar [çerez politikasında](page:cookies) yazılıdır.
+
+## Çerezler ve onayınız
+
+Siteyi ilk kez açtığınızda ekranın alt kenarından bir çerez bildirimi süzülerek belirir. Ziyaret ölçümü ve pazarlama hizmetlerinin ileride çalışıp çalışmayacağına orada siz karar verirsiniz. Bunun için “Tümünü kabul et” ya da “Tümünü reddet” düğmesine basabilirsiniz. Dilerseniz “Ayarlar” altında her türü ayrı ayrı seçebilirsiniz. Reddetmek, kabul etmek kadar kolaydır.
+
+Site kararınızı tarihiyle birlikte yalnız tarayıcınızın yerel deposunda, `idpass-consent` adıyla saklar. Bu sırada hiçbir çerez oluşmaz ve kayıt cihazınızdan hiç çıkmaz. Kararınız ne olursa olsun, site bugün hiçbir ölçüm ya da reklam hizmeti yüklemez.
+
+Sayfanın altındaki “Çerez ayarları” bağlantısı bildirimi istediğiniz an yeniden açar. Böylece seçiminizi değiştirebilir ya da onayınızı geri alabilirsiniz. Hangi hizmetlerin söz konusu olabileceğini, bu hizmetlerin hangi çerezleri ne kadar süreyle bırakacağını [çerez politikası](page:cookies) tek tek anlatır.
 
 ## Formlar
 

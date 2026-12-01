@@ -1,11 +1,24 @@
 import { defineConfig, devices } from '@playwright/test';
-import { SITE_BASE } from './src/site.config.mjs';
+import { CONSENT_STORAGE_KEY, SITE_BASE } from './src/site.config.mjs';
 
 // Tests run against the production build (astro build, then astro preview). PW_PORT picks another
 // port when 4331 is taken. Firefox is not part of this project's matrix (owner's rule).
 const PORT = process.env.PW_PORT ? Number(process.env.PW_PORT) : 4331;
 if (!Number.isInteger(PORT) || PORT < 1 || PORT > 65535) throw new Error(`Invalid PW_PORT: ${process.env.PW_PORT}`);
 export const BASE_URL = `http://127.0.0.1:${PORT}${SITE_BASE}/`;
+/**
+ * Every test starts with a stored cookie choice, so the consent banner stays closed and does not cover
+ * the page. The consent tests clear it (test.use({ storageState: NO_CONSENT })).
+ */
+export const CONSENT_GIVEN = {
+  cookies: [],
+  origins: [
+    {
+      origin: `http://127.0.0.1:${PORT}`,
+      localStorage: [{ name: CONSENT_STORAGE_KEY, value: JSON.stringify({ v: 1, date: new Date().toISOString(), analytics: false, marketing: false }) }],
+    },
+  ],
+};
 
 export default defineConfig({
   testDir: './tests',
@@ -21,6 +34,7 @@ export default defineConfig({
   expect: { timeout: 10_000 },
   use: {
     baseURL: BASE_URL,
+    storageState: CONSENT_GIVEN,
     trace: 'retain-on-failure',
     screenshot: 'only-on-failure',
   },

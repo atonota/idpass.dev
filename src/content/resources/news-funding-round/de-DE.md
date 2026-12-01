@@ -1,27 +1,31 @@
 ---
-title: "Finanzierungsrunde abgeschlossen: 4,8 Mio. EUR für Entwicklung, Sicherheit und Team"
-summary: "Wir haben eine Finanzierungsrunde über 4,8 Mio. EUR abgeschlossen, angeführt von Musterkapital Ventures. Das Geld fließt in Entwicklung, unabhängige Sicherheitsprüfungen und ein größeres Team."
+title: "AtonotA investiert 4,8 Mio. EUR in {{PRODUCT_NAME}}"
+summary: "Die Holding AtonotA, die auch corecore hält, beteiligt sich mit 4,8 Mio. EUR an {{PRODUCT_NAME}}. Das Kapital fließt in das Produkt, unabhängige Sicherheitsprüfungen, ein größeres Team und drei Märkte."
 slug: "finanzierungsrunde-abgeschlossen"
 status: "published"
 demo: true
 date: "2026-07-14"
 ---
 
-Musterstadt, {{date:2026-07-14}}. Wir haben eine Finanzierungsrunde über 4,8 Mio. EUR abgeschlossen. Angeführt wird sie von der Musterkapital Ventures GmbH, und auch die bisherigen Gesellschafter ziehen mit.
+Musterstadt, {{date:2026-07-14}}. Die Holding AtonotA beteiligt sich mit 4,8 Mio. EUR an {{PRODUCT_NAME}}. Sie ist damit an beiden Produkten beteiligt, die gemeinsam eine Lücke schließen sollen: corecore als offenes SDK für SaaS-Anwendungen auf Frappe und {{PRODUCT_NAME}} als Anmeldung, die jede dieser Anwendungen und jede andere nutzen kann.
 
-## Wofür wir das Geld einsetzen
+## Wofür wir das Kapital einsetzen
 
-- Unser Team wächst auf 24 Personen.
-- Wir eröffnen ein weiteres Büro in Örnekkent in der Türkei.
-- Unabhängige Fachleute prüfen unsere Software künftig regelmäßig auf Sicherheit.
-- Wir investieren in Barrierefreiheit und in sorgfältige Texte auf Deutsch, Englisch und Türkisch.
+- **Produkt:** Organisationen, starke Anmeldung und eigene Anmeldeseiten, gebaut mit Keycloakify.
+- **Sicherheit:** Unabhängige Fachleute prüfen unsere Software regelmäßig, vor dem Start und danach.
+- **Team:** Wir wachsen auf 24 Personen und eröffnen ein weiteres Büro in Örnekkent in der Türkei.
+- **Märkte:** Deutschland, Österreich und die Schweiz, das Vereinigte Königreich und die Türkei, mit sorgfältigen Texten in drei Sprachen.
 
-## Stimmen zur Finanzierung
+## Was sich ändert und was nicht
 
-„Jede Anwendung braucht eine sichere Anmeldung, aber kaum ein Team will sie selbst bauen“, sagt Dr. Katharina Brandt, Geschäftsführerin. „Diese Runde gibt uns die Zeit, sorgfältig und offen zu entwickeln.“
+AtonotA erhält einen Sitz in unserem dreiköpfigen Beirat und umfassende Informationsrechte. Über Fahrplan, Funktionen und Preise entscheidet weiterhin unsere Geschäftsführung. {{PRODUCT_NAME}} bleibt markenneutral und offen für jede Anwendung, auch für solche, die nichts mit corecore zu tun haben. Der eigene Code steht weiter unter der MIT-Lizenz, Keycloak und Frappe bleiben unverändert. Und eines bleibt ebenfalls, wie es ist: {{PRODUCT_NAME}} ist noch nicht in Betrieb.
 
-„Uns haben zwei Dinge überzeugt: offener Code und eine klare Trennung von Anmeldung und Berechtigung“, sagt Felix Hartmann, Partner bei Musterkapital Ventures.
+## Stimmen zur Beteiligung
 
-## Über Musterkapital Ventures
+„Jede Anwendung braucht eine sichere Anmeldung, aber kaum ein Team will sie selbst bauen“, sagt Dr. Katharina Brandt, Geschäftsführerin. „Mit AtonotA haben wir einen Partner gewonnen, der in Jahren denkt und nicht in Quartalen.“
 
-Musterkapital Ventures investiert in europäische Softwareunternehmen, die ihren Code offen entwickeln. Der Fonds begleitet sie von der ersten Finanzierung bis in die Wachstumsphase.
+„An der Anmeldung entscheidet sich, ob Menschen einer Anwendung vertrauen“, sagt Dr. Leonie Falkenberg, geschäftsführende Partnerin bei AtonotA. „Uns haben offener Code und die klare Trennung von Anmeldung und Berechtigung überzeugt.“
+
+## Über AtonotA
+
+AtonotA ist eine Holding mit Sitz in Musterstadt. Sie beteiligt sich an Softwareunternehmen, die offene, in Europa gebaute Infrastruktur entwickeln, und begleitet sie mit geduldigem Kapital. Zum Portfolio gehören corecore und {{PRODUCT_NAME}}. Mehr unter [atonota.com](ext:atonota) und auf unserer Seite [Investor Relations](page:investors).
