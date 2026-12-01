@@ -36,8 +36,10 @@ export function setupScrim() {
     active.forEach((o) => o.layer()?.classList.add('scrim-raised'));
     scrim.classList.add('is-on');
   };
+  // An overlay opens or closes when its control changes aria-expanded, and it also closes when its layer
+  // is hidden around a control that stays "expanded" (the consent banner hides after a choice).
   const observer = new MutationObserver(sync);
-  overlays.forEach((o) => observer.observe(o.control, { attributes: true, attributeFilter: ['aria-expanded'] }));
+  observer.observe(document.body, { subtree: true, attributes: true, attributeFilter: ['aria-expanded', 'hidden'] });
   // The menu toggle is hidden on wide screens, where an "open" state means nothing.
   window.addEventListener('resize', sync, { passive: true });
   scrim.addEventListener('click', () => open().forEach((o) => o.close()));

@@ -5,7 +5,8 @@ async function openEverything(page: Page) {
   const toggle = page.locator('button.menu-toggle');
   if (await toggle.isVisible()) await toggle.click();
   for (const trigger of await page.locator('.nav-trigger').all()) if (await trigger.isVisible()) await trigger.click();
-  for (const summary of await page.locator('main details > summary').all()) await summary.click();
+  // The open menu puts the scrim over the page, so the answers open through their element.
+  await page.locator('main details').evaluateAll((els) => els.forEach((el) => ((el as HTMLDetailsElement).open = true)));
 }
 
 async function expectHitAreas(page: Page, coarse: boolean, where: string) {

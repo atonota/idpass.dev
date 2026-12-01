@@ -96,3 +96,16 @@ test.describe('consent settings', () => {
     expect(await zOf(page, '[data-consent-banner]')).toBeGreaterThan((await scrimStyle(page)).z);
   });
 });
+
+test.describe('consent banner closing with its settings open', () => {
+  test.use({ storageState: { cookies: [], origins: [] } });
+  test('the scrim leaves with the banner, so the page is usable again', async ({ page }) => {
+    await page.setViewportSize({ width: 1366, height: 900 });
+    await open(page, pathOf('page:products', 'de-DE'));
+    await page.locator('[data-consent-toggle]').click();
+    await expect(scrim(page)).toHaveClass(/is-on/);
+    await page.locator('[data-consent-banner] [data-consent-action="save"]').click();
+    await expect(page.locator('[data-consent-banner]')).toBeHidden();
+    await expect(scrim(page)).not.toHaveClass(/is-on/);
+  });
+});

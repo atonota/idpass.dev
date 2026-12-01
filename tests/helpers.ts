@@ -97,7 +97,8 @@ export async function overflowingBoxes(page: Page) {
       const style = getComputedStyle(el);
       if (style.display === 'inline' || style.display === 'none' || style.display === 'contents') continue;
       if (['auto', 'scroll'].includes(style.overflowX)) continue;
-      if (el.closest('svg, .sr-only, [data-scroll-box], .table-wrap, pre, object, noscript')) continue;
+      // picture.photo is a photo mask: the picture is scaled a little inside it on purpose (parallax).
+      if (el.closest('svg, .sr-only, [data-scroll-box], .table-wrap, pre, object, noscript, picture.photo')) continue;
       if (el.getClientRects().length === 0) continue;
       if (el.scrollWidth > el.clientWidth + 1 && el.clientWidth > 0) {
         out.push(`${el.tagName.toLowerCase()}.${String(el.className).split(' ')[0]} ${el.scrollWidth}>${el.clientWidth} "${(el.textContent || '').trim().slice(0, 30)}"`);
