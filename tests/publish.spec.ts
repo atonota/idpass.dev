@@ -48,22 +48,22 @@ test.describe('publishing at the domain root', () => {
   test('no built page refers to the old project path', () => {
     const bad: string[] = [];
     for (const file of builtPages()) {
-      // The site repository's own GitHub address (atonota/idpass.dev) is a real outside link.
-      const html = readFileSync(file, 'utf8').replace(/https:\/\/github\.com\/atonota\/idpass\.dev[^"]*/g, '');
-      if (/(href|src|srcset|content|action)="[^"]*\/idpass\.dev\//.test(html)) bad.push(file.slice(DIST.length + 1));
+      // The old project path was /idpass.dev/ on github.io; the domain itself (https://idpass.dev/) is fine.
+      const html = readFileSync(file, 'utf8');
+      if (/(href|src|srcset|content|action)="\/idpass\.dev\/|github\.io\/idpass\.dev/.test(html)) bad.push(file.slice(DIST.length + 1));
     }
     expect(bad).toEqual([]);
   });
 
-  test('the deploy workflow builds for the root, tests, then uploads and deploys to Pages', () => {
+  test('the deploy workflow builds for the root, uploads and deploys to Pages, and still runs the tests', () => {
     const workflow = readFileSync(join(ROOT, '.github/workflows/deploy.yml'), 'utf8');
     expect(workflow).toMatch(/SITE_URL: https:\/\/idpass\.dev/);
     expect(workflow).toMatch(/SITE_BASE: ''/);
     expect(workflow).not.toContain('check:publish');
-    const tests = workflow.indexOf('npx playwright test');
-    const upload = workflow.indexOf('actions/upload-pages-artifact@');
-    expect(tests).toBeGreaterThan(0);
-    expect(upload).toBeGreaterThan(tests);
+    // Owner's decision (1 Dec 2026): publish at once; the tests run and report but do not block.
+    expect(workflow.indexOf('npx playwright test')).toBeGreaterThan(0);
+    expect(workflow.indexOf('actions/upload-pages-artifact@')).toBeGreaterThan(workflow.indexOf('npm run build'));
+    expect(workflow).toMatch(/include-hidden-files: true/);
     expect(workflow).toContain('actions/deploy-pages@');
     expect(existsSync(join(ROOT, 'scripts/check-publish.mjs')), 'the publish lock is removed').toBe(false);
     expect(JSON.parse(readFileSync(join(ROOT, 'package.json'), 'utf8')).scripts['check:publish']).toBeUndefined();

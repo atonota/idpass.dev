@@ -1,7 +1,7 @@
 # Build, test and publish the site to GitHub Pages at https://idpass.dev (custom domain set in the
-# repository settings, so no CNAME file is needed). Pages is deployed only from main and only after
-# every test passes. Whether search engines may index the site is set by SEARCH_INDEXING in
-# src/site.config.mjs, not here.
+# repository settings, so no CNAME file is needed). Pages is deployed from main right after the build
+# (owner's decision, 1 Dec 2026); the tests still run and report but do not block the deploy. Whether
+# search engines may index the site is set by SEARCH_INDEXING in src/site.config.mjs, not here.
 name: Deploy
 
 on:

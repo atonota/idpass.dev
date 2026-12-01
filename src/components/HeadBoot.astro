@@ -24,6 +24,17 @@ import { THEME_STORAGE_KEY } from '../site.config.mjs';
     },
     true,
   );
+  // Hyphenation check: browsers without a German hyphenation dictionary (WebKit on Linux) neither
+  // hyphenate long compounds nor apply overflow-wrap while hyphens is auto, so long words would stick
+  // out at large text sizes. There, hyphens turns manual and the last-resort break of the text applies.
+  const probe = document.createElement('div');
+  probe.lang = 'de';
+  probe.setAttribute('aria-hidden', 'true');
+  probe.style.cssText = 'position:absolute;visibility:hidden;inline-size:6em;font:16px/1 sans-serif;hyphens:auto;-webkit-hyphens:auto;white-space:normal';
+  probe.textContent = 'Projektdokumentation';
+  root.append(probe);
+  if (probe.scrollWidth > probe.clientWidth + 1) root.classList.add('no-hyphenation');
+  probe.remove();
   const off = () => root.removeAttribute('data-kbd');
   addEventListener('pointerdown', off, true);
   addEventListener('touchstart', off, { capture: true, passive: true });

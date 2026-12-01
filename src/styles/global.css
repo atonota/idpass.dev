@@ -65,6 +65,12 @@ body {
   -webkit-hyphenate-limit-after: 5;
 }
 
+/* Without a hyphenation dictionary (see HeadBoot), long words break as the last resort instead. */
+:root.no-hyphenation body {
+  hyphens: manual;
+  -webkit-hyphens: manual;
+}
+
 /* Headings are large, so long compounds ("Nutzungsbedingungen") must split earlier. WebKit ignores
    overflow-wrap while hyphens is auto, so hyphenation is the only way these words fit. The minimum
    stays at 11 letters, so a word of 10 letters or fewer is never hyphenated. */
