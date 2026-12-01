@@ -7,7 +7,7 @@ import { COMPANY, CONTACT_CHANNELS } from '../../src/site.config.mjs';
 import { readPhotos } from './photos.mjs';
 import { demoItems, readRecords } from './records.mjs';
 
-const ROOT = fileURLToPath(new URL('../..', import.meta.url));
+export const ROOT = fileURLToPath(new URL('../..', import.meta.url));
 export const rel = (p) => relative(ROOT, p);
 
 /**

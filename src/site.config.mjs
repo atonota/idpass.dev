@@ -35,12 +35,14 @@ export const API_HOST = identityHost('api');
 export const REALM = 'platform';
 
 /**
- * Where this site is served. Override with SITE_URL and SITE_BASE at build time.
+ * Where this site is served. Production runs at the root of its own domain (owner's decision,
+ * 1 Dec 2026): https://idpass.dev with no base path. Override with SITE_URL and SITE_BASE at build
+ * time (for example SITE_BASE=/idpass.dev for a project-path preview).
  * SITE_BASE has no trailing slash ('' at a domain root); page addresses never end in a slash.
  */
-export const SITE_URL = trim(env.SITE_URL || 'https://atonota.github.io');
+export const SITE_URL = trim(env.SITE_URL || `https://${IDENTITY_DOMAIN}`);
 export const SITE_BASE = (() => {
-  const raw = (env.SITE_BASE ?? '/idpass.dev').replace(/^\/+|\/+$/g, '');
+  const raw = (env.SITE_BASE ?? '').replace(/^\/+|\/+$/g, '');
   return raw ? `/${raw}` : '';
 })();
 
@@ -88,8 +90,8 @@ export const requirementUrl = (id) => `${GUIDELINE.requirements}#req-${id}`;
 /** Sibling sites of the corecore SDK. */
 export const CORECORE = {
   name: 'corecore',
-  dev: { label: 'corecore.dev', url: 'https://atonota.github.io/corecore.dev' },
-  app: { label: 'corecore.app', url: 'https://atonota.github.io/corecore.app' },
+  dev: { label: 'corecore.dev', url: 'https://corecore.dev' },
+  app: { label: 'corecore.app', url: 'https://corecore.app' },
 };
 
 /**

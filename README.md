@@ -12,7 +12,9 @@ Site üç dilde yayımlanır. Sıra şöyledir: Almanca, İngilizce, Türkçe. V
 2. `npm run build`
 3. `npm run preview`
 
-Sonra tarayıcıda `http://localhost:4321/idpass.dev/` adresini açın. Bu adres Almanca ana sayfaya gider.
+Sonra tarayıcıda `http://localhost:4321/` adresini açın. Bu adres Almanca ana sayfaya gider.
+
+Canlı site `https://idpass.dev` adresindedir. Site alan adının kökünde durur. Başka bir yolda denemek isterseniz derlemeden önce `SITE_BASE` değerini verin. Örneğin `SITE_BASE=/idpass.dev npm run build` komutunu çalıştırın.
 
 ## Testler
 
@@ -20,6 +22,7 @@ Sonra tarayıcıda `http://localhost:4321/idpass.dev/` adresini açın. Bu adres
 - `npm run build:pseudo && npm run test:pseudo` uzun metin testini çalıştırır.
 - `npm run test:turkce` Türkçe sayfaları yalın dil kurallarına göre tarar. Site sahibi 1 Aralık 2026 Salı günü sayfa metinleri için zengin dili seçti. Bu yüzden komut yalnız rapor verir. Hata sayısını görmek için komutu çalıştırın. Komutun hata verip durması için `--strict` ekleyin.
 - `npm run check:publish` yayın kilidini denetler.
+- `npm run check:publish -- --demo-public` örnek içerik kipindeki yayını denetler. Ayrıntılar `ICERIK.md` dosyasındadır.
 
 ## Fotoğraflar
 
@@ -63,6 +66,8 @@ Sitede örnek içerik vardır. Örnek içeriğin listesi `DEMO-ICERIK-LISTESI.md
 ## Adresler
 
 Adreslerin sonunda eğik çizgi olmaz. Kök adres Almanca ana sayfaya gider.
+
+Site GitHub Pages üzerinde yayımlanır. Alan adı depo ayarlarında tanımlıdır. Bu yüzden derleme `CNAME` dosyası yazmaz.
 
 GitHub Pages kalıcı yönlendirme yanıtı veremez. Bu yüzden kök sayfa tarayıcıyı yenileme etiketiyle yönlendirir. Gerçek bir 301 yanıtı için alan adı sunucusu ya da bir vekil sunucu gerekir.
 

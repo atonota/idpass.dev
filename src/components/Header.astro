@@ -23,6 +23,13 @@ const isCurrent = (key: string) => key === routeKey;
 ---
 
 <header class="site-header">
+  {
+    site.demo && (
+      <p class="demo-bar" data-demo-notice>
+        <span class="wrap">{t(locale, 'demo.notice')}</span>
+      </p>
+    )
+  }
   <div class="wrap header-inner">
     <div class="bar">
       <a class="wordmark" href={model.home?.href} aria-label={t(locale, 'header.logoName', { product: PRODUCT_NAME })}><Wordmark /></a>

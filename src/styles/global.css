@@ -1443,3 +1443,19 @@ main:has(> .band:last-child) + footer.site-footer {
   margin-block-start: 0;
 }
 
+
+/* ---------- Public demo notice ---------- */
+/* A slim bar at the very top of every page while sample content remains. Server-rendered, so it never
+   shifts the layout; navy text on the soft yellow keeps far above WCAG AA contrast in both themes. */
+.demo-bar {
+  margin: 0;
+  padding-block: var(--sp-2);
+  background: var(--c-pastel-yellow);
+  color: var(--c-logo-ground);
+  font-size: var(--fs-small);
+  font-weight: var(--fw-medium);
+}
+
+.demo-bar .wrap {
+  display: block;
+}

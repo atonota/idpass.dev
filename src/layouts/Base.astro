@@ -45,7 +45,9 @@ const icon =
     <title>{pageTitle}</title>
     <meta name="description" content={description} />
     <meta name="color-scheme" content="light dark" />
-    {indexable && own ? <link rel="canonical" href={absoluteOf(own.path)} /> : <meta name="robots" content="noindex" />}
+    {indexable && own && <link rel="canonical" href={absoluteOf(own.path)} />}
+    {/* Public demo mode: no page is indexed while sample content remains (see site.demo). */}
+    {(!indexable || !own || site.demo) && <meta name="robots" content="noindex" />}
     {alternates.map((r: any) => <link rel="alternate" hreflang={r.locale} href={absoluteOf(r.path)} />)}
     {xDefault && <link rel="alternate" hreflang="x-default" href={absoluteOf(xDefault.path)} />}
     <meta property="og:type" content="website" />

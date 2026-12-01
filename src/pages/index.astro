@@ -38,6 +38,7 @@ const locale = DEFAULT_LOCALE as Locale;
   </head>
   <body>
     <main>
+      {site.demo && <p data-demo-notice>{t(locale, 'demo.notice')}</p>}
       <h1>{t(locale, 'redirect.title')}</h1>
       <p>{t(locale, 'redirect.text')}</p>
       <ul>

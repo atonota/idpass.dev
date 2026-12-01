@@ -4,6 +4,7 @@ import { getCollection, type CollectionEntry } from 'astro:content';
 import { LOCALES } from '../i18n/locales.mjs';
 import { formatDate, t } from '../i18n/index.mjs';
 import { EXTERNAL_LINKS, PLACEHOLDERS } from '../site.config.mjs';
+import photoManifest from '../data/photos.json';
 import { buildRoutes, hrefOf, routeIndex } from './routes.mjs';
 
 export type Locale = 'de-DE' | 'en-GB' | 'tr-TR';
@@ -100,7 +101,18 @@ async function makeSite() {
     return html;
   };
 
-  return { records, routes, index, byKey, href, mustHref, published, body };
+  /**
+   * Public demo mode (orchestrator's decision, 1 Dec 2026): while any record, translation, list item
+   * or photo is still marked demo, every page shows the "under construction" notice and asks search
+   * engines not to index it. When the owner has replaced all demo content, both go away by themselves.
+   */
+  const flagged = (value: unknown): boolean =>
+    Array.isArray(value) ? value.some(flagged) : !!value && typeof value === 'object' && ((value as any).demo === true || Object.values(value).some(flagged));
+  const demo =
+    records.some((r) => flagged(Object.fromEntries(Object.entries(r).filter(([k]) => k !== 'entries'))) || LOCALES.some(({ code }) => r.t[code as Locale].demo === true)) ||
+    (photoManifest.photos as Array<{ demo?: boolean }>).some((p) => p.demo === true);
+
+  return { records, routes, index, byKey, href, mustHref, published, body, demo };
 }
 
 export function loadSite() {

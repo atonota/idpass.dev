@@ -148,6 +148,24 @@ Formlar bugün hiçbir şey göndermez. Gönder düğmesi yalnız teşekkür say
 
 Formların gerçekten göndermesi için bir form adresi gerekir. Adresi `src/site.config.mjs` dosyasında `CONTACT_CHANNELS.form_endpoint` alanına yazın. Adres yazılınca formlar bilgileri o adrese gönderir. Gizlilik bildirimini de bu duruma göre güncelleyin.
 
+## Örnek içerikle yayın
+
+Site 1 Aralık 2026 Salı günü yayına açıldı. Adres `https://idpass.dev` adresidir. Sitede hâlâ örnek içerik var. Bu yüzden site örnek içerik kipinde çalışır.
+
+Örnek içerik kipinde üç şey olur:
+
+- Her sayfanın en üstünde ince bir not şeridi görünür. Not şeridi sitenin yapım aşamasında olduğunu söyler. Not şeridi müşteri hikâyelerinin, kişilerin, fiyatların ve haberlerin örnek olduğunu da söyler.
+- Her sayfa arama motorlarına “bu sayfayı dizine ekleme” der. Bu işarete `noindex` denir.
+- `robots.txt` dosyası arama motorlarının siteyi taramasını engeller.
+
+Formlar bu kipte de hiçbir veri göndermez.
+
+Bu üç şeyi elle kapatmanız gerekmez. Son örnek öğeyi değiştirip `demo: true` satırını sildiğinizde site kendiliğinden normal kipe geçer. O zaman not şeridi kalkar. Sayfalar dizine eklenebilir. `robots.txt` taramaya izin verir.
+
+Yayın akışı bu kipte `npm run check:publish -- --demo-public` komutunu çalıştırır. Bu komut örnek içeriğe izin verir. Ama yalnız şu koşullarda izin verir: Her sayfada not şeridi ve `noindex` olmalıdır. `robots.txt` taramayı kapatmalıdır. Form adresi boş olmalıdır.
+
+Örnek içerik bitince sıradan yayın kilidi geçerli olur.
+
 ## Yayın kilidi
 
 Yayından önce `npm run check:publish` komutunu çalıştırın.

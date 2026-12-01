@@ -54,7 +54,7 @@ test('status badges use the three labels of the page language, and "ready" only 
 });
 
 test('outside links point only to known hosts; e-mail links only to example domains', async ({ page }) => {
-  const allowed = new Set(['github.com', 'docs.github.com', 'karacaismail.github.io', 'atonota.github.io']);
+  const allowed = new Set(['github.com', 'docs.github.com', 'karacaismail.github.io', 'corecore.dev', 'corecore.app']);
   for (const route of ROUTES) {
     await open(page, route.path);
     const hrefs = await page.locator('a[href]').evaluateAll((els) => els.map((a) => (a as HTMLAnchorElement).href));
