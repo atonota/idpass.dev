@@ -14,7 +14,7 @@ const dark = args.includes('--dark');
 const PORT = 4391;
 mkdirSync(out, { recursive: true });
 
-const server = spawn('npx', ['astro', 'preview', '--host', '127.0.0.1', '--port', String(PORT)], { stdio: 'ignore' });
+const server = spawn('npx', ['astro', 'preview', '--ignore-lock', '--host', '127.0.0.1', '--port', String(PORT)], { stdio: 'ignore' });
 const base = `http://127.0.0.1:${PORT}`;
 for (let i = 0; i < 240; i += 1) {
   try {

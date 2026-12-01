@@ -27,6 +27,15 @@
   --c-status-progress: #7a5a00;
   --c-status-planned: #3f4560;
   --c-logo-ground: #141829;
+  /* Form fields: their own surface, one step darker than page and card (never a hole in the card), a
+     border of at least 3:1 against field, card and page, and one token per state. */
+  --c-field: #e9e5d8;
+  --c-field-hover: #e2ddcd;
+  --c-field-focus: #f3f0e6;
+  --c-field-filled: #efebe0;
+  --c-field-disabled: #f2f0ea;
+  --c-field-line: #7a7466;
+  --c-field-invalid: var(--c-status-progress);
   /* Navy veil over a photo behind text. At 82 % opacity even a white photo leaves the navy dark enough
      for light text at well above WCAG AA (about 10:1). Same value in both themes. */
   --c-scrim: rgb(20 24 41 / 0.82);
@@ -121,6 +130,12 @@
   --ease: cubic-bezier(0.65, 0, 0.35, 1);
   --dur-fast: 160ms;
   --dur: 240ms;
+  /* Named exception (HAREKET.md): scroll-linked progress maps to the scroll position, not to time, so
+     parallax moves linearly with the scroll. Nothing else may use it. */
+  --ease-scroll: linear;
+  /* Parallax: the photo is scaled a little inside its mask and travels this far up and down. */
+  --parallax-scale: 1.12;
+  --parallax-shift: 5%;
 }
 
 @media (any-pointer: coarse) {
@@ -153,6 +168,12 @@
     --c-status-planned: #b8bccb;
     --sh-1: 0 1px 2px rgb(0 0 0 / 0.35);
     --sh-2: 0 6px 18px rgb(0 0 0 / 0.35);
+    --c-field: #1e2338;
+    --c-field-hover: #262c45;
+    --c-field-focus: #2a3150;
+    --c-field-filled: #222740;
+    --c-field-disabled: #171b2e;
+    --c-field-line: #7d84a3;
     --c-inverse: #f5f2ea;
     --c-inverse-soft: #e1dccd;
     --c-inverse-ink: #141829;
@@ -185,6 +206,12 @@
   --c-status-planned: #b8bccb;
   --sh-1: 0 1px 2px rgb(0 0 0 / 0.35);
   --sh-2: 0 6px 18px rgb(0 0 0 / 0.35);
+  --c-field: #1e2338;
+  --c-field-hover: #262c45;
+  --c-field-focus: #2a3150;
+  --c-field-filled: #222740;
+  --c-field-disabled: #171b2e;
+  --c-field-line: #7d84a3;
   --c-inverse: #f5f2ea;
   --c-inverse-soft: #e1dccd;
   --c-inverse-ink: #141829;

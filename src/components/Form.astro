@@ -134,12 +134,13 @@ const autocomplete: Record<string, string> = { name: 'name', email: 'email', com
           {f.label} <span class="field-hint">({t(locale, f.required ? 'form.required' : 'form.optional')})</span>
         </label>
         {f.type === 'textarea' ? (
-          <textarea id={id(f.name)} name={nameAttr(f.name)} required={f.required} data-label={f.label} aria-describedby={id(`${f.name}-error`)} rows="5" />
+          <textarea id={id(f.name)} name={nameAttr(f.name)} placeholder=" " required={f.required} data-label={f.label} aria-describedby={id(`${f.name}-error`)} rows="5" />
         ) : (
           <input
             id={id(f.name)}
             type={f.type}
             name={nameAttr(f.name)}
+            placeholder=" "
             required={f.required}
             data-label={f.label}
             autocomplete={autocomplete[f.name]}

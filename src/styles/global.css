@@ -1180,14 +1180,36 @@ thead th {
 .field input[type='email'],
 .field input[type='url'],
 .field input[type='tel'],
+.field input[type='search'],
 .field textarea {
   inline-size: 100%;
   min-block-size: var(--hit);
   padding: var(--sp-2) var(--sp-3);
-  border: 1px solid var(--c-line);
+  border: 1px solid var(--c-field-line);
   border-radius: var(--r-md);
-  background: var(--c-bg);
+  background: var(--c-field);
   color: var(--c-ink);
+  transition: background-color var(--dur-fast) var(--ease);
+}
+
+/* Field states, each from its own token. Focus shows the bottom bar (no enclosing ring). */
+@media (hover: hover) {
+  .field :is(input, textarea):not(:disabled, :focus):hover {
+    background: var(--c-field-hover);
+  }
+}
+
+.field :is(input, textarea):not(:placeholder-shown) {
+  background: var(--c-field-filled);
+}
+
+.field :is(input, textarea):focus {
+  background: var(--c-field-focus);
+}
+
+.field :is(input, textarea):disabled {
+  background: var(--c-field-disabled);
+  color: var(--c-ink-2);
 }
 
 .field textarea {
@@ -1196,7 +1218,7 @@ thead th {
 }
 
 .field [aria-invalid='true'] {
-  border-color: var(--c-status-progress);
+  border-color: var(--c-field-invalid);
 }
 
 .field-error {
@@ -1241,11 +1263,11 @@ thead th {
   min-block-size: var(--hit);
   padding: var(--sp-3);
   border-radius: var(--r-md);
-  background: var(--c-bg);
+  background: var(--c-field);
   cursor: pointer;
   --control-on: var(--c-accent);
   --control-mark: var(--c-on-accent);
-  --control-line: var(--c-ink-2);
+  --control-line: var(--c-field-line);
   --control-ground: var(--c-surface);
 }
 
@@ -1530,6 +1552,30 @@ thead th {
 
 .band-photo img {
   block-size: 100%;
+}
+
+/* Parallax: while the band passes through the view, its photo moves more slowly than the page. Only the
+   photo layer moves (translate inside the band's mask, scaled so no edge shows); with reduced motion or
+   without scroll-driven animations it stays still. Scroll-linked, so it uses the --ease-scroll exception. */
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .band-photo img {
+      scale: var(--parallax-scale);
+      animation: band-parallax var(--ease-scroll) both;
+      animation-timeline: view();
+      animation-range: cover;
+    }
+  }
+}
+
+@keyframes band-parallax {
+  from {
+    translate: 0 calc(-1 * var(--parallax-shift));
+  }
+
+  to {
+    translate: 0 var(--parallax-shift);
+  }
 }
 
 .band::before {

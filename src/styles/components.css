@@ -1073,11 +1073,27 @@
   gap: var(--sp-3);
   min-block-size: var(--hit);
   padding: var(--sp-2) var(--sp-3);
-  border: 1px solid var(--c-line);
+  border: 1px solid var(--c-field-line);
   border-radius: var(--r-md);
-  background: var(--c-bg);
+  background: var(--c-field);
   color: var(--c-ink);
   cursor: pointer;
+  transition: background-color var(--dur-fast) var(--ease);
+}
+
+@media (hover: hover) {
+  .combo-input:hover {
+    background: var(--c-field-hover);
+  }
+}
+
+.combo-input:focus,
+.combo-input[aria-expanded='true'] {
+  background: var(--c-field-focus);
+}
+
+.combo-input:has(.combo-value:not(.is-placeholder)) {
+  background: var(--c-field-filled);
 }
 
 .combo-input svg {
@@ -1092,7 +1108,7 @@
 }
 
 .combo-input[aria-invalid='true'] {
-  border-color: var(--c-status-progress);
+  border-color: var(--c-field-invalid);
 }
 
 .combo-value.is-placeholder {
