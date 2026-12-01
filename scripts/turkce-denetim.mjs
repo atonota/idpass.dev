@@ -1,7 +1,7 @@
 // Plain Turkish audit of the built Turkish pages. Extracts the main text of every page under dist/tr
 // into .tmp/turkce/*.md and runs the shared audit script on each file. Usage: npm run test:turkce
 // (after npm run build). Exit code 1 when the audit script reports a writing error.
-import { mkdirSync, readFileSync, readdirSync, statSync, writeFileSync, rmSync } from 'node:fs';
+import { existsSync, mkdirSync, readFileSync, readdirSync, statSync, writeFileSync, rmSync } from 'node:fs';
 import { join, relative } from 'node:path';
 import { spawnSync } from 'node:child_process';
 import { homedir } from 'node:os';
@@ -17,7 +17,8 @@ const walk = (dir) => {
   for (const name of readdirSync(dir)) {
     const p = join(dir, name);
     if (statSync(p).isDirectory()) walk(p);
-    else if (p.endsWith('.html')) files.push(p);
+    // Folder copies (X/index.html next to X.html) repeat a page; they are not audited twice.
+    else if (p.endsWith('.html') && !(name === 'index.html' && existsSync(`${dir}.html`))) files.push(p);
   }
 };
 walk(join(DIST, 'tr'));
