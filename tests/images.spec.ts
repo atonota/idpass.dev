@@ -55,7 +55,7 @@ test('every manifest entry names an allowed source, its author, licence, date an
     expect(['scene', 'portrait'], `${where}: kind`).toContain(p.kind);
     expect(p.focus, `${where}: focal point`).toMatch(/^\d{1,3}% \d{1,3}%$/);
     for (const l of LOCALES) expect(String(p.alt?.[l.code] ?? '').trim().length, `${where}: ${l.code} alt text`).toBeGreaterThan(5);
-    expect(p.demo === true || p.approved === true, `${where}: demo until the owner approves it`).toBe(true);
+    expect([true, undefined], `${where}: demo: true until the owner approves it, then no flag`).toContain(p.demo);
   }
 });
 
@@ -93,7 +93,7 @@ test('the publish lock and the demo list count every photo until the owner appro
   } catch (error: any) {
     lock = String(error.stderr);
   }
-  const demoPhotos = PHOTOS.filter((p: any) => p.demo === true && p.approved !== true).map((p: any) => p.file).sort();
+  const demoPhotos = PHOTOS.filter((p: any) => p.demo === true).map((p: any) => p.file).sort();
   expect(demoPhotos.length).toBeGreaterThan(0);
   const lockPhotos = lock.split('\n').filter((l) => l.startsWith('- demo görsel: ')).map((l) => l.slice('- demo görsel: '.length).trim()).sort();
   expect(lockPhotos).toEqual(demoPhotos);

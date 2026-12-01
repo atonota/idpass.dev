@@ -6,7 +6,7 @@ Sitede örnek içerik vardır. Örnek içerik gerçek değildir. Yayından önce
 
 Yayın kilidi aynı maddeleri sayar. Kilidi `npm run check:publish` komutu denetler.
 
-Listede 184 madde var.
+Listede 253 madde var.
 
 ## Ayarlar
 
@@ -14,6 +14,80 @@ Listede 184 madde var.
 - [ ] Şirket bilgisi boştur: `COMPANY.legal_company_name`. Bu bilgiyi `src/site.config.mjs` dosyasında `COMPANY` alanına yazın.
 - [ ] Şirket bilgisi boştur: `COMPANY.registered_address`. Bu bilgiyi `src/site.config.mjs` dosyasında `COMPANY` alanına yazın.
 - [ ] Şirket bilgisi boştur: `COMPANY.registration_number`. Bu bilgiyi `src/site.config.mjs` dosyasında `COMPANY` alanına yazın.
+
+## Görseller
+
+Fotoğrafların kaynakları `GORSEL-KAYNAKLARI.md` dosyasındadır. Fotoğrafı nasıl değiştireceğiniz `ICERIK.md` dosyasında yazar.
+
+- [ ] Örnek görsel: `src/assets/images/gallery-focus-work.jpg`.
+- [ ] Örnek görsel: `src/assets/images/gallery-team-cheer.jpg`.
+- [ ] Örnek görsel: `src/assets/images/head-careers.jpg`.
+- [ ] Örnek görsel: `src/assets/images/head-company.jpg`.
+- [ ] Örnek görsel: `src/assets/images/head-contact.jpg`.
+- [ ] Örnek görsel: `src/assets/images/head-customers.jpg`.
+- [ ] Örnek görsel: `src/assets/images/head-governance.jpg`.
+- [ ] Örnek görsel: `src/assets/images/head-investors.jpg`.
+- [ ] Örnek görsel: `src/assets/images/head-news.jpg`.
+- [ ] Örnek görsel: `src/assets/images/head-partners.jpg`.
+- [ ] Örnek görsel: `src/assets/images/head-products.jpg`.
+- [ ] Örnek görsel: `src/assets/images/head-resources.jpg`.
+- [ ] Örnek görsel: `src/assets/images/head-responsibility.jpg`.
+- [ ] Örnek görsel: `src/assets/images/head-services.jpg`.
+- [ ] Örnek görsel: `src/assets/images/head-solutions.jpg`.
+- [ ] Örnek görsel: `src/assets/images/head-speak-up.jpg`.
+- [ ] Örnek görsel: `src/assets/images/head-suppliers.jpg`.
+- [ ] Örnek görsel: `src/assets/images/head-support.jpg`.
+- [ ] Örnek görsel: `src/assets/images/head-trust.jpg`.
+- [ ] Örnek görsel: `src/assets/images/home-audience-business.jpg`.
+- [ ] Örnek görsel: `src/assets/images/home-audience-developers.jpg`.
+- [ ] Örnek görsel: `src/assets/images/home-band-office.jpg`.
+- [ ] Örnek görsel: `src/assets/images/home-developer-screens.jpg`.
+- [ ] Örnek görsel: `src/assets/images/home-sign-in-cafe.jpg`.
+- [ ] Örnek görsel: `src/assets/images/home-team-table.jpg`.
+- [ ] Örnek görsel: `src/assets/images/news-brand-decisions.jpg`.
+- [ ] Örnek görsel: `src/assets/images/news-funding-round.jpg`.
+- [ ] Örnek görsel: `src/assets/images/news-identity-days.jpg`.
+- [ ] Örnek görsel: `src/assets/images/news-new-office.jpg`.
+- [ ] Örnek görsel: `src/assets/images/office-germany.jpg`.
+- [ ] Örnek görsel: `src/assets/images/office-turkiye.jpg`.
+- [ ] Örnek görsel: `src/assets/images/office-united-kingdom.jpg`.
+- [ ] Örnek görsel: `src/assets/images/portrait-alistair-penrose.jpg`. Bu bir portredir. Portreyi izin veren gerçek bir kişinin fotoğrafıyla değiştirin.
+- [ ] Örnek görsel: `src/assets/images/portrait-daniel-okafor.jpg`. Bu bir portredir. Portreyi izin veren gerçek bir kişinin fotoğrafıyla değiştirin.
+- [ ] Örnek görsel: `src/assets/images/portrait-elif-aksoy.jpg`. Bu bir portredir. Portreyi izin veren gerçek bir kişinin fotoğrafıyla değiştirin.
+- [ ] Örnek görsel: `src/assets/images/portrait-elif-demirtas.jpg`. Bu bir portredir. Portreyi izin veren gerçek bir kişinin fotoğrafıyla değiştirin.
+- [ ] Örnek görsel: `src/assets/images/portrait-elif-yildirim.jpg`. Bu bir portredir. Portreyi izin veren gerçek bir kişinin fotoğrafıyla değiştirin.
+- [ ] Örnek görsel: `src/assets/images/portrait-emre-yildiz.jpg`. Bu bir portredir. Portreyi izin veren gerçek bir kişinin fotoğrafıyla değiştirin.
+- [ ] Örnek görsel: `src/assets/images/portrait-henrike-albers.jpg`. Bu bir portredir. Portreyi izin veren gerçek bir kişinin fotoğrafıyla değiştirin.
+- [ ] Örnek görsel: `src/assets/images/portrait-james-whitfield.jpg`. Bu bir portredir. Portreyi izin veren gerçek bir kişinin fotoğrafıyla değiştirin.
+- [ ] Örnek görsel: `src/assets/images/portrait-jonas-richter.jpg`. Bu bir portredir. Portreyi izin veren gerçek bir kişinin fotoğrafıyla değiştirin.
+- [ ] Örnek görsel: `src/assets/images/portrait-katharina-brandt.jpg`. Bu bir portredir. Portreyi izin veren gerçek bir kişinin fotoğrafıyla değiştirin.
+- [ ] Örnek görsel: `src/assets/images/portrait-lena-hoffmann.jpg`. Bu bir portredir. Portreyi izin veren gerçek bir kişinin fotoğrafıyla değiştirin.
+- [ ] Örnek görsel: `src/assets/images/portrait-maren-sorensen.jpg`. Bu bir portredir. Portreyi izin veren gerçek bir kişinin fotoğrafıyla değiştirin.
+- [ ] Örnek görsel: `src/assets/images/portrait-oliver-bennett.jpg`. Bu bir portredir. Portreyi izin veren gerçek bir kişinin fotoğrafıyla değiştirin.
+- [ ] Örnek görsel: `src/assets/images/portrait-priya-raman.jpg`. Bu bir portredir. Portreyi izin veren gerçek bir kişinin fotoğrafıyla değiştirin.
+- [ ] Örnek görsel: `src/assets/images/portrait-sophie-wagner.jpg`. Bu bir portredir. Portreyi izin veren gerçek bir kişinin fotoğrafıyla değiştirin.
+- [ ] Örnek görsel: `src/assets/images/portrait-zeynep-korkmaz.jpg`. Bu bir portredir. Portreyi izin veren gerçek bir kişinin fotoğrafıyla değiştirin.
+- [ ] Örnek görsel: `src/assets/images/product-idp-pass.jpg`.
+- [ ] Örnek görsel: `src/assets/images/product-organisations.jpg`.
+- [ ] Örnek görsel: `src/assets/images/product-strong-auth.jpg`.
+- [ ] Örnek görsel: `src/assets/images/product-verify.jpg`.
+- [ ] Örnek görsel: `src/assets/images/resource-checklist.jpg`.
+- [ ] Örnek görsel: `src/assets/images/resource-connect-oidc.jpg`.
+- [ ] Örnek görsel: `src/assets/images/resource-development-status.jpg`.
+- [ ] Örnek görsel: `src/assets/images/resource-email-linking.jpg`.
+- [ ] Örnek görsel: `src/assets/images/resource-not-permission.jpg`.
+- [ ] Örnek görsel: `src/assets/images/resource-passkeys-webinar.jpg`.
+- [ ] Örnek görsel: `src/assets/images/service-managed-operations.jpg`.
+- [ ] Örnek görsel: `src/assets/images/service-migration.jpg`.
+- [ ] Örnek görsel: `src/assets/images/service-onboarding.jpg`.
+- [ ] Örnek görsel: `src/assets/images/service-security-review.jpg`.
+- [ ] Örnek görsel: `src/assets/images/solution-company-sign-in.jpg`.
+- [ ] Örnek görsel: `src/assets/images/solution-financial-services.jpg`.
+- [ ] Örnek görsel: `src/assets/images/solution-passwordless.jpg`.
+- [ ] Örnek görsel: `src/assets/images/solution-saas-providers.jpg`.
+- [ ] Örnek görsel: `src/assets/images/story-atlas.jpg`.
+- [ ] Örnek görsel: `src/assets/images/story-brightwell.jpg`.
+- [ ] Örnek görsel: `src/assets/images/story-nordlicht.jpg`.
 
 ## Kayıtlar
 

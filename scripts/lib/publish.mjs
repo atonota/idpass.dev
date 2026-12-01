@@ -4,15 +4,17 @@ import { relative } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { LOCALES } from '../../src/i18n/locales.mjs';
 import { COMPANY, CONTACT_CHANNELS } from '../../src/site.config.mjs';
+import { readPhotos } from './photos.mjs';
 import { demoItems, readRecords } from './records.mjs';
 
 const ROOT = fileURLToPath(new URL('../..', import.meta.url));
 export const rel = (p) => relative(ROOT, p);
 
 /**
- * Blocking items: { kind: 'record' | 'text' | 'setting', record?, locale?, file?, items?, status?, key? }.
+ * Blocking items: { kind: 'record' | 'text' | 'image' | 'setting', record?, locale?, file?, items?, status?, key? }.
  * A record file counts once when it is marked demo or holds demo list items. Every translation file
- * marked demo counts once, drafts included. Every empty required setting counts once.
+ * marked demo counts once, drafts included. Every photograph counts once until the owner approves it
+ * (it keeps demo: true in src/data/photos.json until then). Every empty required setting counts once.
  */
 export function publishProblems() {
   const problems = [];
@@ -23,6 +25,9 @@ export function publishProblems() {
     for (const { code } of LOCALES) {
       if (r.t[code].demo) problems.push({ kind: 'text', record: r, locale: code, file: r.files[code], status: r.t[code].status });
     }
+  }
+  for (const photo of readPhotos().slice().sort((a, b) => a.file.localeCompare(b.file))) {
+    if (photo.demo === true) problems.push({ kind: 'image', file: photo.file, id: photo.id, portrait: photo.kind === 'portrait' });
   }
   if (!CONTACT_CHANNELS.form_endpoint) problems.push({ kind: 'setting', key: 'CONTACT_CHANNELS.form_endpoint' });
   for (const key of ['legal_company_name', 'registered_address', 'registration_number']) {

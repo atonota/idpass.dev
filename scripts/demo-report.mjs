@@ -7,8 +7,9 @@ import { publishProblems, rel } from './lib/publish.mjs';
 const LANG = { 'de-DE': 'Almanca', 'en-GB': 'İngilizce', 'tr-TR': 'Türkçe' };
 const problems = publishProblems();
 const settings = problems.filter((p) => p.kind === 'setting');
+const images = problems.filter((p) => p.kind === 'image');
 const byRecord = new Map();
-for (const p of problems.filter((x) => x.kind !== 'setting')) {
+for (const p of problems.filter((x) => x.kind !== 'setting' && x.kind !== 'image')) {
   const key = `${p.record.folder}/${p.record.id}`;
   if (!byRecord.has(key)) byRecord.set(key, []);
   byRecord.get(key).push(p);
@@ -26,6 +27,9 @@ const itemLine = (p) => {
   return `- [ ] ${LANG[p.locale]} metin (${p.status === 'published' ? 'yayında' : 'taslak'}): \`${rel(p.file)}\``;
 };
 
+const imageLine = (p) =>
+  `- [ ] Örnek görsel: \`${p.file}\`.${p.portrait ? ' Bu bir portredir. Portreyi izin veren gerçek bir kişinin fotoğrafıyla değiştirin.' : ''}`;
+
 const text = [
   '# Demo içerik listesi',
   '',
@@ -40,6 +44,12 @@ const text = [
   '## Ayarlar',
   '',
   ...(settings.length ? settings.map(settingLine) : ['Ayarlarda eksik yok.']),
+  '',
+  '## Görseller',
+  '',
+  'Fotoğrafların kaynakları `GORSEL-KAYNAKLARI.md` dosyasındadır. Fotoğrafı nasıl değiştireceğiniz `ICERIK.md` dosyasında yazar.',
+  '',
+  ...(images.length ? images.map(imageLine) : ['Onay bekleyen görsel yok.']),
   '',
   '## Kayıtlar',
   '',

@@ -7,6 +7,7 @@ if (problems.length) {
   console.error(`Yayın kilidi kapalı. ${problems.length} sorun var:`);
   for (const p of problems) {
     if (p.kind === 'record') console.error(`- demo kayıt verisi: ${rel(p.file)}`);
+    else if (p.kind === 'image') console.error(`- demo görsel: ${p.file}`);
     else if (p.kind === 'text') console.error(`- demo metin (${p.status === 'published' ? 'yayında' : 'taslak'}): ${rel(p.file)}`);
     else if (p.key === 'CONTACT_CHANNELS.form_endpoint') console.error(`- form adresi boş: ${p.key}`);
     else console.error(`- şirket bilgisi boş: ${p.key}`);

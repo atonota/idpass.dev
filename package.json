@@ -17,6 +17,7 @@
     "test:pseudo": "playwright test -c playwright.pseudo.config.ts",
     "test:turkce": "node scripts/turkce-denetim.mjs",
     "demo:report": "node scripts/demo-report.mjs",
+    "images:credits": "node scripts/image-credits.mjs",
     "check:publish": "node scripts/check-publish.mjs"
   },
   "dependencies": {

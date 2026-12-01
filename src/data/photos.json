@@ -1,0 +1,1316 @@
+{
+  "about": "Every photograph of the site. Each entry names its file, source page, author, licence and download date, the focal point that stays in frame when the photo is cropped, and alt texts in the three languages. demo: true means the owner has not approved the photo yet; the publish lock counts it. npm run images:credits writes GORSEL-KAYNAKLARI.md from this file.",
+  "photos": [
+    {
+      "id": "gallery-focus-work",
+      "file": "src/assets/images/gallery-focus-work.jpg",
+      "kind": "scene",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/photos/woman-sitting-in-front-of-a-laptop-computer-gACD8MrDVe8",
+      "author": "AllGo - An App For Plus Size People",
+      "author_url": "https://unsplash.com/@canweallgo",
+      "licence": "Unsplash License",
+      "licence_url": "https://unsplash.com/license",
+      "downloaded": "2026-12-01",
+      "focus": "50% 50%",
+      "alt": {
+        "de-DE": "Eine Frau arbeitet konzentriert am Laptop in einem ruhigen Bereich des Büros.",
+        "en-GB": "A woman works with focus on her laptop in a quiet corner of the office.",
+        "tr-TR": "Bir kadın ofisin sakin bir köşesinde dizüstü bilgisayarında çalışıyor."
+      },
+      "demo": true
+    },
+    {
+      "id": "gallery-team-cheer",
+      "file": "src/assets/images/gallery-team-cheer.jpg",
+      "kind": "scene",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/photos/diverse-team-celebrating-success-at-office-desk-jPLvaZ06uy0",
+      "author": "Vitaly Gariev",
+      "author_url": "https://unsplash.com/@silverkblack",
+      "licence": "Unsplash License",
+      "licence_url": "https://unsplash.com/license",
+      "downloaded": "2026-12-01",
+      "focus": "50% 45%",
+      "alt": {
+        "de-DE": "Ein Team jubelt gemeinsam vor einem Laptop.",
+        "en-GB": "A team cheers together in front of a laptop.",
+        "tr-TR": "Bir ekip dizüstü bilgisayarın önünde birlikte seviniyor."
+      },
+      "demo": true
+    },
+    {
+      "id": "head-careers",
+      "file": "src/assets/images/head-careers.jpg",
+      "kind": "scene",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/photos/people-in-colorful-office-workspace-MGsC1rK4MDg",
+      "author": "Vitaly Gariev",
+      "author_url": "https://unsplash.com/@silverkblack",
+      "licence": "Unsplash License",
+      "licence_url": "https://unsplash.com/license",
+      "downloaded": "2026-12-01",
+      "focus": "50% 50%",
+      "alt": {
+        "de-DE": "Drei Kolleginnen und Kollegen freuen sich an einem Schreibtisch in einem farbenfrohen Büro.",
+        "en-GB": "Three colleagues celebrate at a desk in a colourful office.",
+        "tr-TR": "Üç iş arkadaşı renkli bir ofiste masanın başında seviniyor."
+      },
+      "demo": true
+    },
+    {
+      "id": "head-company",
+      "file": "src/assets/images/head-company.jpg",
+      "kind": "scene",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/photos/men-and-women-sitting-infront-of-table-qdv9UcjtYWM",
+      "author": "AllGo - An App For Plus Size People",
+      "author_url": "https://unsplash.com/@canweallgo",
+      "licence": "Unsplash License",
+      "licence_url": "https://unsplash.com/license",
+      "downloaded": "2026-12-01",
+      "focus": "50% 60%",
+      "alt": {
+        "de-DE": "Ein Team arbeitet an runden Tischen in einem großen, hellen Büro.",
+        "en-GB": "A team works at round tables in a large, bright office.",
+        "tr-TR": "Bir ekip büyük ve aydınlık bir ofiste yuvarlak masalarda çalışıyor."
+      },
+      "demo": true
+    },
+    {
+      "id": "head-contact",
+      "file": "src/assets/images/head-contact.jpg",
+      "kind": "scene",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/photos/man-in-blue-and-white-plaid-dress-shirt-using-macbook-pro-6ie6OjshvWg",
+      "author": "LinkedIn Sales Solutions",
+      "author_url": "https://unsplash.com/@linkedinsalesnavigator",
+      "licence": "Unsplash License",
+      "licence_url": "https://unsplash.com/license",
+      "downloaded": "2026-12-01",
+      "focus": "55% 50%",
+      "alt": {
+        "de-DE": "Ein Mann spricht in einem Videotelefonat mit einer Kollegin.",
+        "en-GB": "A man talks to a colleague on a video call.",
+        "tr-TR": "Bir adam görüntülü görüşmede bir iş arkadaşıyla konuşuyor."
+      },
+      "demo": true
+    },
+    {
+      "id": "head-customers",
+      "file": "src/assets/images/head-customers.jpg",
+      "kind": "scene",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/photos/two-smiling-woman-inside-room---tCTIja3_4",
+      "author": "AllGo - An App For Plus Size People",
+      "author_url": "https://unsplash.com/@canweallgo",
+      "licence": "Unsplash License",
+      "licence_url": "https://unsplash.com/license",
+      "downloaded": "2026-12-01",
+      "focus": "55% 45%",
+      "alt": {
+        "de-DE": "Zwei Kolleginnen unterhalten sich lachend in einem hellen Büro.",
+        "en-GB": "Two colleagues share a laugh in a bright office.",
+        "tr-TR": "İki kadın aydınlık bir ofiste gülerek konuşuyor."
+      },
+      "demo": true
+    },
+    {
+      "id": "head-governance",
+      "file": "src/assets/images/head-governance.jpg",
+      "kind": "scene",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/photos/beige-wooden-conference-table-_-KLkj7on_c",
+      "author": "Dane Deaner",
+      "author_url": "https://unsplash.com/@danedeaner",
+      "licence": "Unsplash License",
+      "licence_url": "https://unsplash.com/license",
+      "downloaded": "2026-12-01",
+      "focus": "55% 55%",
+      "alt": {
+        "de-DE": "Ein leerer Besprechungsraum mit Holztisch und weitem Blick über die Stadt.",
+        "en-GB": "An empty meeting room with a wooden table and a wide view over the city.",
+        "tr-TR": "Boş bir toplantı odası. Ahşap bir masa var ve şehir manzarası görünüyor."
+      },
+      "demo": true
+    },
+    {
+      "id": "head-investors",
+      "file": "src/assets/images/head-investors.jpg",
+      "kind": "scene",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/photos/business-meeting-with-people-around-a-conference-table-3tCLyPBSQ5k",
+      "author": "Beatriz Cattel",
+      "author_url": "https://unsplash.com/@bicattel",
+      "licence": "Unsplash License",
+      "licence_url": "https://unsplash.com/license",
+      "downloaded": "2026-12-01",
+      "focus": "50% 50%",
+      "alt": {
+        "de-DE": "Ein Team bespricht an einem langen Konferenztisch Zahlen auf einem Bildschirm.",
+        "en-GB": "A team discusses figures on a screen at a long conference table.",
+        "tr-TR": "Bir ekip uzun bir toplantı masasında ekrandaki rakamları konuşuyor."
+      },
+      "demo": true
+    },
+    {
+      "id": "head-news",
+      "file": "src/assets/images/head-news.jpg",
+      "kind": "scene",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/photos/men-and-women-sitting-on-chairs-inside-room-_wDZkpybAfY",
+      "author": "Claudio Schwarz",
+      "author_url": "https://unsplash.com/@purzlbaum",
+      "licence": "Unsplash License",
+      "licence_url": "https://unsplash.com/license",
+      "downloaded": "2026-12-01",
+      "focus": "50% 55%",
+      "alt": {
+        "de-DE": "Publikum in einem hellen Konferenzsaal vor einer Bühne.",
+        "en-GB": "An audience in a bright conference hall, facing the stage.",
+        "tr-TR": "Aydınlık bir konferans salonunda dinleyiciler sahneye bakıyor."
+      },
+      "demo": true
+    },
+    {
+      "id": "head-partners",
+      "file": "src/assets/images/head-partners.jpg",
+      "kind": "scene",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/photos/man-and-woman-working-at-cafe-i1MXZuHqD2k",
+      "author": "LinkedIn Sales Solutions",
+      "author_url": "https://unsplash.com/@linkedinsalesnavigator",
+      "licence": "Unsplash License",
+      "licence_url": "https://unsplash.com/license",
+      "downloaded": "2026-12-01",
+      "focus": "60% 55%",
+      "alt": {
+        "de-DE": "Ein Mann und eine Frau arbeiten in einem hellen Café gemeinsam an einem Laptop.",
+        "en-GB": "A man and a woman work together on a laptop in a bright café.",
+        "tr-TR": "Bir adam ve bir kadın aydınlık bir kafede birlikte çalışıyor."
+      },
+      "demo": true
+    },
+    {
+      "id": "head-products",
+      "file": "src/assets/images/head-products.jpg",
+      "kind": "scene",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/photos/woman-is-working-on-a-laptop-at-a-table-VzDWL6A2uYw",
+      "author": "Aleksei Zhivilov",
+      "author_url": "https://unsplash.com/@bb009x",
+      "licence": "Unsplash License",
+      "licence_url": "https://unsplash.com/license",
+      "downloaded": "2026-12-01",
+      "focus": "35% 50%",
+      "alt": {
+        "de-DE": "Eine Frau mit Brille arbeitet lächelnd an ihrem Laptop in einem lichtdurchfluteten Raum.",
+        "en-GB": "A woman in glasses works at her laptop, smiling, in a sunlit room.",
+        "tr-TR": "Gözlüklü bir kadın güneşli bir odada dizüstü bilgisayarında çalışıyor."
+      },
+      "demo": true
+    },
+    {
+      "id": "head-resources",
+      "file": "src/assets/images/head-resources.jpg",
+      "kind": "scene",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/photos/macbook-pro-beside-green-plant-on-table-qVnyj4NYLZs",
+      "author": "Mikey Harris",
+      "author_url": "https://unsplash.com/@mikeyharris",
+      "licence": "Unsplash License",
+      "licence_url": "https://unsplash.com/license",
+      "downloaded": "2026-12-01",
+      "focus": "50% 55%",
+      "alt": {
+        "de-DE": "Ein aufgeklappter Laptop, ein Notizbuch und eine Pflanze auf einem Schreibtisch am Fenster.",
+        "en-GB": "An open laptop, a notebook and a plant on a desk by the window.",
+        "tr-TR": "Pencere önündeki masada açık bir dizüstü bilgisayar, bir defter ve bir bitki var."
+      },
+      "demo": true
+    },
+    {
+      "id": "head-responsibility",
+      "file": "src/assets/images/head-responsibility.jpg",
+      "kind": "scene",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/photos/volunteers-cleaning-a-park-with-blue-trash-bags-U20gjfPjtuI",
+      "author": "Vitaly Gariev",
+      "author_url": "https://unsplash.com/@silverkblack",
+      "licence": "Unsplash License",
+      "licence_url": "https://unsplash.com/license",
+      "downloaded": "2026-12-01",
+      "focus": "60% 55%",
+      "alt": {
+        "de-DE": "Freiwillige in blauen T-Shirts sammeln Müll in einem Wald.",
+        "en-GB": "Volunteers in blue T-shirts collect litter in a wood.",
+        "tr-TR": "Mavi tişörtlü gönüllüler ormanda çöp topluyor."
+      },
+      "demo": true
+    },
+    {
+      "id": "head-services",
+      "file": "src/assets/images/head-services.jpg",
+      "kind": "scene",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/photos/a-group-of-people-sitting-around-a-conference-room-LJ8vdm37J7Y",
+      "author": "Walls.io",
+      "author_url": "https://unsplash.com/@walls_io",
+      "licence": "Unsplash License",
+      "licence_url": "https://unsplash.com/license",
+      "downloaded": "2026-12-01",
+      "focus": "50% 55%",
+      "alt": {
+        "de-DE": "Eine Beraterin erklärt einem Team an einer Wand mit Haftnotizen den nächsten Schritt.",
+        "en-GB": "A consultant walks a team through the next step at a wall of sticky notes.",
+        "tr-TR": "Bir danışman yapışkan notların önünde ekibe sonraki adımı anlatıyor."
+      },
+      "demo": true
+    },
+    {
+      "id": "head-solutions",
+      "file": "src/assets/images/head-solutions.jpg",
+      "kind": "scene",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/photos/man-in-gray-shirt-facing-sticky-notes-UIpFY1Umamw",
+      "author": "Sebastien Bonneval",
+      "author_url": "https://unsplash.com/@sebastien_bonneval",
+      "licence": "Unsplash License",
+      "licence_url": "https://unsplash.com/license",
+      "downloaded": "2026-12-01",
+      "focus": "55% 40%",
+      "alt": {
+        "de-DE": "Zwei Männer planen an einer Wand voller Haftnotizen.",
+        "en-GB": "Two men plan at a wall covered in sticky notes.",
+        "tr-TR": "İki adam yapışkan notlarla dolu bir duvarın önünde plan yapıyor."
+      },
+      "demo": true
+    },
+    {
+      "id": "head-speak-up",
+      "file": "src/assets/images/head-speak-up.jpg",
+      "kind": "scene",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/photos/a-pen-and-glasses-on-a-notebook-mj8SvAb2pAc",
+      "author": "Shiona Das",
+      "author_url": "https://unsplash.com/@shionadas",
+      "licence": "Unsplash License",
+      "licence_url": "https://unsplash.com/license",
+      "downloaded": "2026-12-01",
+      "focus": "50% 55%",
+      "alt": {
+        "de-DE": "Ein Notizblock mit Stift und Brille auf einem ruhigen Schreibtisch.",
+        "en-GB": "A notepad with a pen and glasses on a quiet desk.",
+        "tr-TR": "Sakin bir masada not defteri, kalem ve gözlük duruyor."
+      },
+      "demo": true
+    },
+    {
+      "id": "head-suppliers",
+      "file": "src/assets/images/head-suppliers.jpg",
+      "kind": "scene",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/photos/woman-signing-on-white-printer-paper-beside-woman-about-to-touch-the-documents-HJckKnwCXxQ",
+      "author": "Gabrielle Henderson",
+      "author_url": "https://unsplash.com/@gabriellefaithhenderson",
+      "licence": "Unsplash License",
+      "licence_url": "https://unsplash.com/license",
+      "downloaded": "2026-12-01",
+      "focus": "50% 50%",
+      "alt": {
+        "de-DE": "Zwei Frauen prüfen und unterschreiben Unterlagen an einem Tisch.",
+        "en-GB": "Two women review and sign documents at a table.",
+        "tr-TR": "İki kadın masada belgeleri inceliyor ve imzalıyor."
+      },
+      "demo": true
+    },
+    {
+      "id": "head-support",
+      "file": "src/assets/images/head-support.jpg",
+      "kind": "scene",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/photos/a-smiling-woman-wearing-a-headset-at-a-computer-wnpf3Q5pkXA",
+      "author": "BaljkanN4 📸",
+      "author_url": "https://unsplash.com/@baljkann4",
+      "licence": "Unsplash License",
+      "licence_url": "https://unsplash.com/license",
+      "downloaded": "2026-12-01",
+      "focus": "75% 45%",
+      "alt": {
+        "de-DE": "Eine Mitarbeiterin mit Headset lächelt an ihrem Arbeitsplatz im Kundenservice.",
+        "en-GB": "A support agent with a headset smiles at her desk.",
+        "tr-TR": "Kulaklıklı bir destek çalışanı masasında gülümsüyor."
+      },
+      "demo": true
+    },
+    {
+      "id": "head-trust",
+      "file": "src/assets/images/head-trust.jpg",
+      "kind": "scene",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/photos/padlock-and-keys-resting-on-a-computer-keyboard-cX8kNl8X0Ys",
+      "author": "Sasun Bughdaryan",
+      "author_url": "https://unsplash.com/@sasun1990",
+      "licence": "Unsplash License",
+      "licence_url": "https://unsplash.com/license",
+      "downloaded": "2026-12-01",
+      "focus": "55% 45%",
+      "alt": {
+        "de-DE": "Ein Zahlenschloss mit Schlüsseln liegt auf einer Computertastatur.",
+        "en-GB": "A combination padlock and keys rest on a computer keyboard.",
+        "tr-TR": "Bir şifreli asma kilit ve anahtarlar klavyenin üstünde duruyor."
+      },
+      "demo": true
+    },
+    {
+      "id": "home-audience-business",
+      "file": "src/assets/images/home-audience-business.jpg",
+      "kind": "scene",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/photos/women-talking-around-table-pEzO4fhq6ho",
+      "author": "AllGo - An App For Plus Size People",
+      "author_url": "https://unsplash.com/@canweallgo",
+      "licence": "Unsplash License",
+      "licence_url": "https://unsplash.com/license",
+      "downloaded": "2026-12-01",
+      "focus": "50% 60%",
+      "alt": {
+        "de-DE": "Zwei Frauen arbeiten an einem Tisch mit Laptop in einem offenen Büro.",
+        "en-GB": "Two women work at a table with a laptop in an open-plan office.",
+        "tr-TR": "İki kadın açık bir ofiste masada çalışıyor. Önlerinde dizüstü bilgisayar var."
+      },
+      "demo": true
+    },
+    {
+      "id": "home-audience-developers",
+      "file": "src/assets/images/home-audience-developers.jpg",
+      "kind": "scene",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/photos/man-sitting-on-chair-wearing-gray-crew-neck-long-sleeved-shirt-using-apple-magic-keyboard-CPs2X8JYmS8",
+      "author": "Tim van der Kuip",
+      "author_url": "https://unsplash.com/@timmykp",
+      "licence": "Unsplash License",
+      "licence_url": "https://unsplash.com/license",
+      "downloaded": "2026-12-01",
+      "focus": "60% 50%",
+      "alt": {
+        "de-DE": "Zwei Entwickler arbeiten konzentriert an ihren Bildschirmen in einem hellen Büro.",
+        "en-GB": "Two developers work with focus at their screens in a bright office.",
+        "tr-TR": "İki yazılımcı aydınlık bir ofiste ekranlarında çalışıyor."
+      },
+      "demo": true
+    },
+    {
+      "id": "home-band-office",
+      "file": "src/assets/images/home-band-office.jpg",
+      "kind": "scene",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/photos/people-around-table-in-cafeteria-Jqi1ysSj60M",
+      "author": "AllGo - An App For Plus Size People",
+      "author_url": "https://unsplash.com/@canweallgo",
+      "licence": "Unsplash License",
+      "licence_url": "https://unsplash.com/license",
+      "downloaded": "2026-12-01",
+      "focus": "50% 55%",
+      "alt": {
+        "de-DE": "Ein helles, offenes Büro mit Menschen an kleinen runden Tischen.",
+        "en-GB": "A bright open-plan office with people at small round tables.",
+        "tr-TR": "Aydınlık ve geniş bir ofis. İnsanlar küçük yuvarlak masalarda oturuyor."
+      },
+      "demo": true
+    },
+    {
+      "id": "home-developer-screens",
+      "file": "src/assets/images/home-developer-screens.jpg",
+      "kind": "scene",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/photos/woman-using-macbook-pro-with-person-in-white-top-bPVM4nOy0Rg",
+      "author": "Christina @ wocintechchat.com M",
+      "author_url": "https://unsplash.com/@wocintechchat",
+      "licence": "Unsplash License",
+      "licence_url": "https://unsplash.com/license",
+      "downloaded": "2026-12-01",
+      "focus": "50% 50%",
+      "alt": {
+        "de-DE": "Zwei Entwicklerinnen sehen sich gemeinsam Programmcode auf einem Laptop an.",
+        "en-GB": "Two developers look at program code together on a laptop.",
+        "tr-TR": "İki yazılımcı kadın dizüstü bilgisayarda birlikte koda bakıyor."
+      },
+      "demo": true
+    },
+    {
+      "id": "home-sign-in-cafe",
+      "file": "src/assets/images/home-sign-in-cafe.jpg",
+      "kind": "scene",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/photos/a-woman-sitting-at-a-table-looking-at-her-cell-phone-eL4xIEuHzzk",
+      "author": "Brooke Cagle",
+      "author_url": "https://unsplash.com/@brookecagle",
+      "licence": "Unsplash License",
+      "licence_url": "https://unsplash.com/license",
+      "downloaded": "2026-12-01",
+      "focus": "45% 45%",
+      "alt": {
+        "de-DE": "Eine Frau sitzt an einem Holztisch am Fenster und schaut lächelnd auf ihr Smartphone.",
+        "en-GB": "A woman sits at a wooden table by the window, smiling at her phone.",
+        "tr-TR": "Bir kadın pencere kenarında oturuyor. Telefonuna gülümseyerek bakıyor."
+      },
+      "demo": true
+    },
+    {
+      "id": "home-team-table",
+      "file": "src/assets/images/home-team-table.jpg",
+      "kind": "scene",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/photos/three-women-gathered-around-a-table-GCenSQVDFyw",
+      "author": "AllGo - An App For Plus Size People",
+      "author_url": "https://unsplash.com/@canweallgo",
+      "licence": "Unsplash License",
+      "licence_url": "https://unsplash.com/license",
+      "downloaded": "2026-12-01",
+      "focus": "50% 50%",
+      "alt": {
+        "de-DE": "Drei Kolleginnen besprechen sich an einem runden Tisch mit Laptops in einem hellen Büro.",
+        "en-GB": "Three colleagues talk at a round table with laptops in a bright office.",
+        "tr-TR": "Üç iş arkadaşı aydınlık bir ofiste konuşuyor. Masada dizüstü bilgisayarlar var."
+      },
+      "demo": true
+    },
+    {
+      "id": "news-brand-decisions",
+      "file": "src/assets/images/news-brand-decisions.jpg",
+      "kind": "scene",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/photos/two-women-collaborating-at-a-desk-with-fabric-swatches-ITlbzevlInQ",
+      "author": "Rodrigo Rodrigues | WOLF Λ R T",
+      "author_url": "https://unsplash.com/@wolfart32",
+      "licence": "Unsplash License",
+      "licence_url": "https://unsplash.com/license",
+      "downloaded": "2026-12-01",
+      "focus": "50% 45%",
+      "alt": {
+        "de-DE": "Zwei Designerinnen wählen an einem Tisch Farben und Stoffmuster aus.",
+        "en-GB": "Two designers choose colours and fabric swatches at a table.",
+        "tr-TR": "İki tasarımcı masada renk ve kumaş örnekleri seçiyor."
+      },
+      "demo": true
+    },
+    {
+      "id": "news-funding-round",
+      "file": "src/assets/images/news-funding-round.jpg",
+      "kind": "scene",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/photos/diverse-team-celebrates-success-with-a-huddle-eXe186bFR5Q",
+      "author": "Vitaly Gariev",
+      "author_url": "https://unsplash.com/@silverkblack",
+      "licence": "Unsplash License",
+      "licence_url": "https://unsplash.com/license",
+      "downloaded": "2026-12-01",
+      "focus": "50% 45%",
+      "alt": {
+        "de-DE": "Ein Team legt die Hände aufeinander und feiert einen Erfolg.",
+        "en-GB": "A team stacks hands to celebrate a success.",
+        "tr-TR": "Bir ekip ellerini üst üste koyup başarıyı kutluyor."
+      },
+      "demo": true
+    },
+    {
+      "id": "news-identity-days",
+      "file": "src/assets/images/news-identity-days.jpg",
+      "kind": "scene",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/photos/a-woman-standing-in-front-of-a-crowd-holding-a-microphone-NK02ShlfWDM",
+      "author": "Dámaris Azócar",
+      "author_url": "https://unsplash.com/@az_damariss",
+      "licence": "Unsplash License",
+      "licence_url": "https://unsplash.com/license",
+      "downloaded": "2026-12-01",
+      "focus": "50% 45%",
+      "alt": {
+        "de-DE": "Eine Rednerin spricht mit Mikrofon vor vollem Saal.",
+        "en-GB": "A speaker talks into a microphone in front of a full hall.",
+        "tr-TR": "Bir konuşmacı kalabalık bir salonda mikrofonla konuşuyor."
+      },
+      "demo": true
+    },
+    {
+      "id": "news-new-office",
+      "file": "src/assets/images/news-new-office.jpg",
+      "kind": "scene",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/photos/modern-dining-area-with-long-tables-and-chairs-BrlIqTYR190",
+      "author": "Tim Schmidbauer",
+      "author_url": "https://unsplash.com/@timschmidbauer",
+      "licence": "Unsplash License",
+      "licence_url": "https://unsplash.com/license",
+      "downloaded": "2026-12-01",
+      "focus": "50% 55%",
+      "alt": {
+        "de-DE": "Ein neuer Gemeinschaftsraum mit langen Tischen und vielen Stühlen.",
+        "en-GB": "A new shared space with long tables and plenty of chairs.",
+        "tr-TR": "Uzun masaları ve çok sandalyesi olan yeni bir ortak alan."
+      },
+      "demo": true
+    },
+    {
+      "id": "office-germany",
+      "file": "src/assets/images/office-germany.jpg",
+      "kind": "scene",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/photos/a-modern-office-space-with-stylish-decor-cFJcDGUWnes",
+      "author": "Deliberate Directions",
+      "author_url": "https://unsplash.com/@deliberatedirections",
+      "licence": "Unsplash License",
+      "licence_url": "https://unsplash.com/license",
+      "downloaded": "2026-12-01",
+      "focus": "50% 55%",
+      "alt": {
+        "de-DE": "Ein heller Empfangsbereich mit Pflanzen und Glaswänden.",
+        "en-GB": "A bright reception area with plants and glass walls.",
+        "tr-TR": "Bitkileri ve cam duvarları olan aydınlık bir karşılama alanı."
+      },
+      "demo": true
+    },
+    {
+      "id": "office-turkiye",
+      "file": "src/assets/images/office-turkiye.jpg",
+      "kind": "scene",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/photos/green-potted-plant-on-white-ceramic-floor-tiles-HuWm7malJ18",
+      "author": "Petr",
+      "author_url": "https://unsplash.com/@mpetrucho",
+      "licence": "Unsplash License",
+      "licence_url": "https://unsplash.com/license",
+      "downloaded": "2026-12-01",
+      "focus": "50% 55%",
+      "alt": {
+        "de-DE": "Ein lichtdurchfluteter Flur mit einer Palme und grünen Sesseln.",
+        "en-GB": "A light-filled hallway with a palm and green armchairs.",
+        "tr-TR": "Aydınlık bir koridor. Bir palmiye ve yeşil koltuklar var."
+      },
+      "demo": true
+    },
+    {
+      "id": "office-united-kingdom",
+      "file": "src/assets/images/office-united-kingdom.jpg",
+      "kind": "scene",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/photos/black-and-brown-wooden-table-and-chairs-iIYGy97Fib8",
+      "author": "Petr",
+      "author_url": "https://unsplash.com/@mpetrucho",
+      "licence": "Unsplash License",
+      "licence_url": "https://unsplash.com/license",
+      "downloaded": "2026-12-01",
+      "focus": "50% 55%",
+      "alt": {
+        "de-DE": "Eine moderne Büroküche mit Holztisch und großen Fenstern.",
+        "en-GB": "A modern office kitchen with a wooden table and large windows.",
+        "tr-TR": "Ahşap masalı ve büyük pencereli modern bir ofis mutfağı."
+      },
+      "demo": true
+    },
+    {
+      "id": "portrait-alistair-penrose",
+      "file": "src/assets/images/portrait-alistair-penrose.jpg",
+      "kind": "portrait",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/photos/a-man-sitting-in-a-chair-with-his-hand-on-his-chin-JsGZQvd_jkQ",
+      "author": "Humberto Chávez",
+      "author_url": "https://unsplash.com/@betoframe",
+      "licence": "Unsplash License",
+      "licence_url": "https://unsplash.com/license",
+      "downloaded": "2026-12-01",
+      "focus": "48% 30%",
+      "alt": {
+        "de-DE": "Porträt eines grauhaarigen Mannes im Anzug mit der Hand am Kinn.",
+        "en-GB": "Portrait of a grey-haired man in a suit with his hand on his chin.",
+        "tr-TR": "Takım elbiseli ve gri saçlı bir adamın portresi. Eli çenesinde duruyor."
+      },
+      "demo": true
+    },
+    {
+      "id": "portrait-daniel-okafor",
+      "file": "src/assets/images/portrait-daniel-okafor.jpg",
+      "kind": "portrait",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/photos/man-in-black-suit-jacket-0OczC2-oFsA",
+      "author": "tekimax",
+      "author_url": "https://unsplash.com/@tekimax",
+      "licence": "Unsplash License",
+      "licence_url": "https://unsplash.com/license",
+      "downloaded": "2026-12-01",
+      "focus": "50% 30%",
+      "alt": {
+        "de-DE": "Porträt eines lächelnden Mannes im dunklen Sakko vor einer Backsteinwand.",
+        "en-GB": "Portrait of a smiling man in a dark jacket against a brick wall.",
+        "tr-TR": "Tuğla duvarın önünde koyu ceketli ve gülümseyen bir adamın portresi."
+      },
+      "demo": true
+    },
+    {
+      "id": "portrait-elif-aksoy",
+      "file": "src/assets/images/portrait-elif-aksoy.jpg",
+      "kind": "portrait",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/photos/a-woman-wearing-glasses-and-a-black-shirt-QuDxxWypu9U",
+      "author": "amirreza momennia",
+      "author_url": "https://unsplash.com/@amirreza_momennia",
+      "licence": "Unsplash License",
+      "licence_url": "https://unsplash.com/license",
+      "downloaded": "2026-12-01",
+      "focus": "50% 35%",
+      "alt": {
+        "de-DE": "Porträt einer Frau mit Brille und langem dunklem Haar.",
+        "en-GB": "Portrait of a woman with glasses and long dark hair.",
+        "tr-TR": "Gözlüklü ve uzun koyu saçlı bir kadının portresi."
+      },
+      "demo": true
+    },
+    {
+      "id": "portrait-elif-demirtas",
+      "file": "src/assets/images/portrait-elif-demirtas.jpg",
+      "kind": "portrait",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/photos/a-woman-standing-in-front-of-a-sculpture-O3D-teBz0Bg",
+      "author": "Philip White",
+      "author_url": "https://unsplash.com/@philipwhite",
+      "licence": "Unsplash License",
+      "licence_url": "https://unsplash.com/license",
+      "downloaded": "2026-12-01",
+      "focus": "50% 25%",
+      "alt": {
+        "de-DE": "Porträt einer lächelnden Frau im schwarzen Blazer im Freien.",
+        "en-GB": "Portrait of a smiling woman in a black blazer outdoors.",
+        "tr-TR": "Dışarıda çekilmiş, siyah ceketli ve gülümseyen bir kadının portresi."
+      },
+      "demo": true
+    },
+    {
+      "id": "portrait-elif-yildirim",
+      "file": "src/assets/images/portrait-elif-yildirim.jpg",
+      "kind": "portrait",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/photos/woman-in-gray-and-black-scarf-pq9npYMirk8",
+      "author": "Andre Styles",
+      "author_url": "https://unsplash.com/@lovedisorder",
+      "licence": "Unsplash License",
+      "licence_url": "https://unsplash.com/license",
+      "downloaded": "2026-12-01",
+      "focus": "50% 30%",
+      "alt": {
+        "de-DE": "Porträt einer Frau mit langem dunklem Haar und grauem Blazer.",
+        "en-GB": "Portrait of a woman with long dark hair and a grey blazer.",
+        "tr-TR": "Uzun koyu saçlı ve gri ceketli bir kadının portresi."
+      },
+      "demo": true
+    },
+    {
+      "id": "portrait-emre-yildiz",
+      "file": "src/assets/images/portrait-emre-yildiz.jpg",
+      "kind": "portrait",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/photos/smiling-man-in-light-blue-shirt-RtKn1I85Nhw",
+      "author": "Ernest Flowers",
+      "author_url": "https://unsplash.com/@ernestflowerss",
+      "licence": "Unsplash License",
+      "licence_url": "https://unsplash.com/license",
+      "downloaded": "2026-12-01",
+      "focus": "50% 30%",
+      "alt": {
+        "de-DE": "Porträt eines lächelnden Mannes mit Bart im hellblauen Hemd.",
+        "en-GB": "Portrait of a smiling bearded man in a light blue shirt.",
+        "tr-TR": "Açık mavi gömlekli, sakallı ve gülümseyen bir adamın portresi."
+      },
+      "demo": true
+    },
+    {
+      "id": "portrait-henrike-albers",
+      "file": "src/assets/images/portrait-henrike-albers.jpg",
+      "kind": "portrait",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/photos/smiling-woman-in-orange-shirt-gTs2kKNCkBw",
+      "author": "Vitaly Gariev",
+      "author_url": "https://unsplash.com/@silverkblack",
+      "licence": "Unsplash License",
+      "licence_url": "https://unsplash.com/license",
+      "downloaded": "2026-12-01",
+      "focus": "50% 35%",
+      "alt": {
+        "de-DE": "Porträt einer lächelnden Frau mit blondem Haar und orangefarbener Bluse.",
+        "en-GB": "Portrait of a smiling woman with blonde hair and an orange blouse.",
+        "tr-TR": "Sarı saçlı, turuncu bluzlu ve gülümseyen bir kadının portresi."
+      },
+      "demo": true
+    },
+    {
+      "id": "portrait-james-whitfield",
+      "file": "src/assets/images/portrait-james-whitfield.jpg",
+      "kind": "portrait",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/photos/man-wearing-henley-top-portrait-7YVZYZeITc8",
+      "author": "Jurica Koletić",
+      "author_url": "https://unsplash.com/@juricakoletic",
+      "licence": "Unsplash License",
+      "licence_url": "https://unsplash.com/license",
+      "downloaded": "2026-12-01",
+      "focus": "50% 30%",
+      "alt": {
+        "de-DE": "Porträt eines Mannes mit dunklem Haar im grauen Pullover.",
+        "en-GB": "Portrait of a man with dark hair in a grey jumper.",
+        "tr-TR": "Koyu saçlı ve gri kazaklı bir adamın portresi."
+      },
+      "demo": true
+    },
+    {
+      "id": "portrait-jonas-richter",
+      "file": "src/assets/images/portrait-jonas-richter.jpg",
+      "kind": "portrait",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/photos/smiling-man-in-suit-sitting-in-a-wicker-chair-gsxSEDbyzsE",
+      "author": "Md Ishak Rahman",
+      "author_url": "https://unsplash.com/@mdishakrahman",
+      "licence": "Unsplash License",
+      "licence_url": "https://unsplash.com/license",
+      "downloaded": "2026-12-01",
+      "focus": "50% 30%",
+      "alt": {
+        "de-DE": "Porträt eines lächelnden Mannes im grauen Sakko auf einem Korbstuhl.",
+        "en-GB": "Portrait of a smiling man in a grey jacket on a wicker chair.",
+        "tr-TR": "Hasır sandalyede oturan, gri ceketli ve gülümseyen bir adamın portresi."
+      },
+      "demo": true
+    },
+    {
+      "id": "portrait-katharina-brandt",
+      "file": "src/assets/images/portrait-katharina-brandt.jpg",
+      "kind": "portrait",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/photos/a-woman-in-a-suit-and-glasses-posing-for-a-picture-U12B9AzPuqg",
+      "author": "Abigail Boone",
+      "author_url": "https://unsplash.com/@aboonefilm",
+      "licence": "Unsplash License",
+      "licence_url": "https://unsplash.com/license",
+      "downloaded": "2026-12-01",
+      "focus": "50% 30%",
+      "alt": {
+        "de-DE": "Porträt einer Frau mit Brille und kariertem Blazer.",
+        "en-GB": "Portrait of a woman with glasses and a checked blazer.",
+        "tr-TR": "Gözlüklü ve kareli ceketli bir kadının portresi."
+      },
+      "demo": true
+    },
+    {
+      "id": "portrait-lena-hoffmann",
+      "file": "src/assets/images/portrait-lena-hoffmann.jpg",
+      "kind": "portrait",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/photos/a-woman-with-her-arms-crossed-standing-in-front-of-a-building-KmRM8RkL2ZI",
+      "author": "DarceyStone Photography",
+      "author_url": "https://unsplash.com/@darceystone",
+      "licence": "Unsplash License",
+      "licence_url": "https://unsplash.com/license",
+      "downloaded": "2026-12-01",
+      "focus": "50% 22%",
+      "alt": {
+        "de-DE": "Porträt einer Frau im dunkelblauen Blazer mit verschränkten Armen.",
+        "en-GB": "Portrait of a woman in a navy blazer with her arms folded.",
+        "tr-TR": "Lacivert ceketli ve kollarını kavuşturmuş bir kadının portresi."
+      },
+      "demo": true
+    },
+    {
+      "id": "portrait-maren-sorensen",
+      "file": "src/assets/images/portrait-maren-sorensen.jpg",
+      "kind": "portrait",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/photos/woman-on-focus-photography-SJvDxw0azqw",
+      "author": "Christina @ wocintechchat.com M",
+      "author_url": "https://unsplash.com/@wocintechchat",
+      "licence": "Unsplash License",
+      "licence_url": "https://unsplash.com/license",
+      "downloaded": "2026-12-01",
+      "focus": "50% 30%",
+      "alt": {
+        "de-DE": "Porträt einer lächelnden Frau mit lockigem Haar und gestreifter Jacke.",
+        "en-GB": "Portrait of a smiling woman with curly hair and a striped jacket.",
+        "tr-TR": "Kıvırcık saçlı, çizgili ceketli ve gülümseyen bir kadının portresi."
+      },
+      "demo": true
+    },
+    {
+      "id": "portrait-oliver-bennett",
+      "file": "src/assets/images/portrait-oliver-bennett.jpg",
+      "kind": "portrait",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/photos/a-man-in-a-suit-and-tie-posing-for-a-picture-aChQUTPMhkI",
+      "author": "David Mumma",
+      "author_url": "https://unsplash.com/@dmumma",
+      "licence": "Unsplash License",
+      "licence_url": "https://unsplash.com/license",
+      "downloaded": "2026-12-01",
+      "focus": "50% 30%",
+      "alt": {
+        "de-DE": "Porträt eines Mannes mit Brille, Anzug und gelber Krawatte.",
+        "en-GB": "Portrait of a man in glasses, a suit and a yellow tie.",
+        "tr-TR": "Gözlüklü, takım elbiseli ve sarı kravatlı bir adamın portresi."
+      },
+      "demo": true
+    },
+    {
+      "id": "portrait-priya-raman",
+      "file": "src/assets/images/portrait-priya-raman.jpg",
+      "kind": "portrait",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/photos/a-young-woman-with-dark-wavy-hair-smiles-brightly-smiling-HVbaH3p9B8k",
+      "author": "IMANA",
+      "author_url": "https://unsplash.com/@imanaindia",
+      "licence": "Unsplash License",
+      "licence_url": "https://unsplash.com/license",
+      "downloaded": "2026-12-01",
+      "focus": "50% 30%",
+      "alt": {
+        "de-DE": "Porträt einer lächelnden Frau mit dunklem, welligem Haar.",
+        "en-GB": "Portrait of a smiling woman with dark wavy hair.",
+        "tr-TR": "Koyu dalgalı saçlı ve gülümseyen bir kadının portresi."
+      },
+      "demo": true
+    },
+    {
+      "id": "portrait-sophie-wagner",
+      "file": "src/assets/images/portrait-sophie-wagner.jpg",
+      "kind": "portrait",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/photos/a-young-woman-with-blonde-hair-smiles-ij6JGuYzCd4",
+      "author": "Devin Santiago",
+      "author_url": "https://unsplash.com/@ydcphotography",
+      "licence": "Unsplash License",
+      "licence_url": "https://unsplash.com/license",
+      "downloaded": "2026-12-01",
+      "focus": "50% 25%",
+      "alt": {
+        "de-DE": "Porträt einer lächelnden jungen Frau mit langem blondem Haar.",
+        "en-GB": "Portrait of a smiling young woman with long blonde hair.",
+        "tr-TR": "Uzun sarı saçlı ve gülümseyen genç bir kadının portresi."
+      },
+      "demo": true
+    },
+    {
+      "id": "portrait-zeynep-korkmaz",
+      "file": "src/assets/images/portrait-zeynep-korkmaz.jpg",
+      "kind": "portrait",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/photos/woman-in-black-and-gray-collared-shirt-smiling-Jwk1DvqL44Y",
+      "author": "Milad Shams",
+      "author_url": "https://unsplash.com/@mmiladshams",
+      "licence": "Unsplash License",
+      "licence_url": "https://unsplash.com/license",
+      "downloaded": "2026-12-01",
+      "focus": "50% 30%",
+      "alt": {
+        "de-DE": "Porträt einer lächelnden Frau mit dunklem Kopftuch.",
+        "en-GB": "Portrait of a smiling woman wearing a dark headscarf.",
+        "tr-TR": "Koyu başörtülü ve gülümseyen bir kadının portresi."
+      },
+      "demo": true
+    },
+    {
+      "id": "product-idp-pass",
+      "file": "src/assets/images/product-idp-pass.jpg",
+      "kind": "scene",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/photos/woman-in-yellow-long-sleeve-shirt-sitting-on-chair-P0yIujACX8s",
+      "author": "TheStandingDesk",
+      "author_url": "https://unsplash.com/@thestandingdesk",
+      "licence": "Unsplash License",
+      "licence_url": "https://unsplash.com/license",
+      "downloaded": "2026-12-01",
+      "focus": "50% 45%",
+      "alt": {
+        "de-DE": "Eine Frau arbeitet an einem Stehpult am Fenster an ihrem Laptop.",
+        "en-GB": "A woman works on her laptop at a standing desk by the window.",
+        "tr-TR": "Bir kadın pencere önündeki çalışma masasında ayakta bilgisayar kullanıyor."
+      },
+      "demo": true
+    },
+    {
+      "id": "product-organisations",
+      "file": "src/assets/images/product-organisations.jpg",
+      "kind": "scene",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/photos/several-people-in-room-cnbSXFbVK2E",
+      "author": "AllGo - An App For Plus Size People",
+      "author_url": "https://unsplash.com/@canweallgo",
+      "licence": "Unsplash License",
+      "licence_url": "https://unsplash.com/license",
+      "downloaded": "2026-12-01",
+      "focus": "50% 50%",
+      "alt": {
+        "de-DE": "Kolleginnen und Kollegen arbeiten in einem gemeinsamen Büro an Laptops.",
+        "en-GB": "Colleagues work on laptops in a shared office.",
+        "tr-TR": "İş arkadaşları ortak bir ofiste dizüstü bilgisayarlarla çalışıyor."
+      },
+      "demo": true
+    },
+    {
+      "id": "product-strong-auth",
+      "file": "src/assets/images/product-strong-auth.jpg",
+      "kind": "scene",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/photos/a-person-holding-a-phone-Uw_8vSroCSc",
+      "author": "Onur Binay",
+      "author_url": "https://unsplash.com/@onurbinay",
+      "licence": "Unsplash License",
+      "licence_url": "https://unsplash.com/license",
+      "downloaded": "2026-12-01",
+      "focus": "45% 55%",
+      "alt": {
+        "de-DE": "Eine Hand hält ein Smartphone, das zur Bestätigung per Fingerabdruck auffordert.",
+        "en-GB": "A hand holds a phone that asks for a fingerprint.",
+        "tr-TR": "Bir el telefonu tutuyor. Telefon parmak izi istiyor."
+      },
+      "demo": true
+    },
+    {
+      "id": "product-verify",
+      "file": "src/assets/images/product-verify.jpg",
+      "kind": "scene",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/photos/a-person-holding-a-cell-phone-with-a-camera-on-it-HKiDcbC_gM4",
+      "author": "Andrey Matveev",
+      "author_url": "https://unsplash.com/@zelebb",
+      "licence": "Unsplash License",
+      "licence_url": "https://unsplash.com/license",
+      "downloaded": "2026-12-01",
+      "focus": "50% 45%",
+      "alt": {
+        "de-DE": "Eine Hand hält ein Smartphone mit dem Bild eines Tresors auf dem Bildschirm.",
+        "en-GB": "A hand holds a phone showing a safe on its screen.",
+        "tr-TR": "Bir el telefonu tutuyor. Ekranda bir kasa resmi var."
+      },
+      "demo": true
+    },
+    {
+      "id": "resource-checklist",
+      "file": "src/assets/images/resource-checklist.jpg",
+      "kind": "scene",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/photos/an-open-planner-with-a-pen-on-a-wooden-desk-7ja5zM7PBu8",
+      "author": "Cabri Caldwell",
+      "author_url": "https://unsplash.com/@minimizethenorganize",
+      "licence": "Unsplash License",
+      "licence_url": "https://unsplash.com/license",
+      "downloaded": "2026-12-01",
+      "focus": "45% 55%",
+      "alt": {
+        "de-DE": "Ein aufgeschlagener Planer mit Stift auf einem Holztisch.",
+        "en-GB": "An open planner with a pen on a wooden desk.",
+        "tr-TR": "Ahşap masada açık bir ajanda ve kalem duruyor."
+      },
+      "demo": true
+    },
+    {
+      "id": "resource-connect-oidc",
+      "file": "src/assets/images/resource-connect-oidc.jpg",
+      "kind": "scene",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/photos/shallow-focus-photo-of-person-using-macbook-6Dv3pe-JnSg",
+      "author": "Christina @ wocintechchat.com M",
+      "author_url": "https://unsplash.com/@wocintechchat",
+      "licence": "Unsplash License",
+      "licence_url": "https://unsplash.com/license",
+      "downloaded": "2026-12-01",
+      "focus": "55% 50%",
+      "alt": {
+        "de-DE": "Hände tippen Programmcode auf einem Laptop vor zwei Bildschirmen.",
+        "en-GB": "Hands type code on a laptop in front of two monitors.",
+        "tr-TR": "İki ekranın önünde eller dizüstü bilgisayarda kod yazıyor."
+      },
+      "demo": true
+    },
+    {
+      "id": "resource-development-status",
+      "file": "src/assets/images/resource-development-status.jpg",
+      "kind": "scene",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/photos/two-women-standing-in-front-of-a-whiteboard-with-sticky-notes-on-it-8SRtwsh1vpI",
+      "author": "Walls.io",
+      "author_url": "https://unsplash.com/@walls_io",
+      "licence": "Unsplash License",
+      "licence_url": "https://unsplash.com/license",
+      "downloaded": "2026-12-01",
+      "focus": "50% 45%",
+      "alt": {
+        "de-DE": "Zwei Frauen besprechen einen Wochenplan auf einem Whiteboard.",
+        "en-GB": "Two women discuss a weekly plan on a whiteboard.",
+        "tr-TR": "İki kadın beyaz tahtadaki haftalık planı konuşuyor."
+      },
+      "demo": true
+    },
+    {
+      "id": "resource-email-linking",
+      "file": "src/assets/images/resource-email-linking.jpg",
+      "kind": "scene",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/photos/person-typing-on-a-laptop-at-a-wooden-desk-tnikNZcsQjk",
+      "author": "Vitaly Gariev",
+      "author_url": "https://unsplash.com/@silverkblack",
+      "licence": "Unsplash License",
+      "licence_url": "https://unsplash.com/license",
+      "downloaded": "2026-12-01",
+      "focus": "55% 50%",
+      "alt": {
+        "de-DE": "Hände tippen auf einem Laptop an einem hellen Holztisch.",
+        "en-GB": "Hands type on a laptop at a light wooden table.",
+        "tr-TR": "Eller açık renkli ahşap masada dizüstü bilgisayarda yazıyor."
+      },
+      "demo": true
+    },
+    {
+      "id": "resource-not-permission",
+      "file": "src/assets/images/resource-not-permission.jpg",
+      "kind": "scene",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/photos/keys-on-hand-jJnZg7vBfMs",
+      "author": "Maria Ziegler",
+      "author_url": "https://unsplash.com/@schluesseldienstvergleich_eu",
+      "licence": "Unsplash License",
+      "licence_url": "https://unsplash.com/license",
+      "downloaded": "2026-12-01",
+      "focus": "45% 50%",
+      "alt": {
+        "de-DE": "Eine offene Hand hält Schlüssel vor einer Wohnungstür.",
+        "en-GB": "An open hand holds keys in front of a front door.",
+        "tr-TR": "Açık bir el kapının önünde anahtarları tutuyor."
+      },
+      "demo": true
+    },
+    {
+      "id": "resource-passkeys-webinar",
+      "file": "src/assets/images/resource-passkeys-webinar.jpg",
+      "kind": "scene",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/photos/woman-in-black-long-sleeve-shirt-holding-white-ceramic-mug-_SzvRwdFo6o",
+      "author": "Helena Lopes",
+      "author_url": "https://unsplash.com/@helenalopesph",
+      "licence": "Unsplash License",
+      "licence_url": "https://unsplash.com/license",
+      "downloaded": "2026-12-01",
+      "focus": "50% 40%",
+      "alt": {
+        "de-DE": "Eine Frau mit Tasse spricht lachend in einem Videotelefonat.",
+        "en-GB": "A woman with a mug laughs as she talks on a video call.",
+        "tr-TR": "Elinde fincan olan bir kadın görüntülü görüşmede gülerek konuşuyor."
+      },
+      "demo": true
+    },
+    {
+      "id": "service-managed-operations",
+      "file": "src/assets/images/service-managed-operations.jpg",
+      "kind": "scene",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/photos/woman-using-macbook-FVgECvTjlBQ",
+      "author": "Christina @ wocintechchat.com M",
+      "author_url": "https://unsplash.com/@wocintechchat",
+      "licence": "Unsplash License",
+      "licence_url": "https://unsplash.com/license",
+      "downloaded": "2026-12-01",
+      "focus": "50% 45%",
+      "alt": {
+        "de-DE": "Eine Person schreibt Programmcode auf einem Laptop.",
+        "en-GB": "A person writes code on a laptop.",
+        "tr-TR": "Bir kişi dizüstü bilgisayarda kod yazıyor."
+      },
+      "demo": true
+    },
+    {
+      "id": "service-migration",
+      "file": "src/assets/images/service-migration.jpg",
+      "kind": "scene",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/photos/people-collaborating-on-project-plan-v89zhr0iBFY",
+      "author": "airfocus",
+      "author_url": "https://unsplash.com/@airfocus",
+      "licence": "Unsplash License",
+      "licence_url": "https://unsplash.com/license",
+      "downloaded": "2026-12-01",
+      "focus": "50% 45%",
+      "alt": {
+        "de-DE": "Zwei Kollegen ordnen Haftnotizen an einer Glaswand zu einem Projektplan.",
+        "en-GB": "Two colleagues arrange sticky notes into a project plan on a glass wall.",
+        "tr-TR": "İki iş arkadaşı cam duvarda yapışkan notlarla proje planı yapıyor."
+      },
+      "demo": true
+    },
+    {
+      "id": "service-onboarding",
+      "file": "src/assets/images/service-onboarding.jpg",
+      "kind": "scene",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/photos/two-men-using-laptop-KhmfoQEindg",
+      "author": "Alvaro Reyes",
+      "author_url": "https://unsplash.com/@alvarordesign",
+      "licence": "Unsplash License",
+      "licence_url": "https://unsplash.com/license",
+      "downloaded": "2026-12-01",
+      "focus": "50% 45%",
+      "alt": {
+        "de-DE": "Zwei Entwickler arbeiten nebeneinander an Laptops und Bildschirmen.",
+        "en-GB": "Two developers work side by side at laptops and screens.",
+        "tr-TR": "İki yazılımcı yan yana bilgisayarlarda çalışıyor."
+      },
+      "demo": true
+    },
+    {
+      "id": "service-security-review",
+      "file": "src/assets/images/service-security-review.jpg",
+      "kind": "scene",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/photos/man-in-gray-crew-neck-t-shirt-wearing-black-framed-eyeglasses-using-computer-7K2i9iaBp80",
+      "author": "Blackcreek Corporate",
+      "author_url": "https://unsplash.com/@blackcreek",
+      "licence": "Unsplash License",
+      "licence_url": "https://unsplash.com/license",
+      "downloaded": "2026-12-01",
+      "focus": "45% 50%",
+      "alt": {
+        "de-DE": "Ein Kollege schaut einem Entwickler über die Schulter auf den Bildschirm.",
+        "en-GB": "A colleague looks over a developer's shoulder at the screen.",
+        "tr-TR": "Bir çalışan yazılımcının ekranına omzunun üstünden bakıyor."
+      },
+      "demo": true
+    },
+    {
+      "id": "solution-company-sign-in",
+      "file": "src/assets/images/solution-company-sign-in.jpg",
+      "kind": "scene",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/photos/man-using-laptop-on-desk-HZb58QCj8go",
+      "author": "AllGo - An App For Plus Size People",
+      "author_url": "https://unsplash.com/@canweallgo",
+      "licence": "Unsplash License",
+      "licence_url": "https://unsplash.com/license",
+      "downloaded": "2026-12-01",
+      "focus": "60% 50%",
+      "alt": {
+        "de-DE": "Zwei Kollegen besprechen etwas an einem Laptop im Büro.",
+        "en-GB": "Two colleagues discuss something on a laptop in the office.",
+        "tr-TR": "İki iş arkadaşı ofiste bir dizüstü bilgisayarın başında konuşuyor."
+      },
+      "demo": true
+    },
+    {
+      "id": "solution-financial-services",
+      "file": "src/assets/images/solution-financial-services.jpg",
+      "kind": "scene",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/photos/woman-working-on-laptop-at-office-desk-with-city-view-nwQbGL5-Yd0",
+      "author": "Gorilla ROI Data Connector",
+      "author_url": "https://unsplash.com/@gorillaroi",
+      "licence": "Unsplash License",
+      "licence_url": "https://unsplash.com/license",
+      "downloaded": "2026-12-01",
+      "focus": "50% 50%",
+      "alt": {
+        "de-DE": "Eine Frau arbeitet an einem Schreibtisch hoch über einer Großstadt.",
+        "en-GB": "A woman works at a desk high above a big city.",
+        "tr-TR": "Bir kadın büyük bir şehre bakan yüksek bir ofiste çalışıyor."
+      },
+      "demo": true
+    },
+    {
+      "id": "solution-passwordless",
+      "file": "src/assets/images/solution-passwordless.jpg",
+      "kind": "scene",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/photos/woman-smiling-while-looking-at-her-smartphone-NtFfR3xULbQ",
+      "author": "Vitaly Gariev",
+      "author_url": "https://unsplash.com/@silverkblack",
+      "licence": "Unsplash License",
+      "licence_url": "https://unsplash.com/license",
+      "downloaded": "2026-12-01",
+      "focus": "40% 45%",
+      "alt": {
+        "de-DE": "Eine Frau mit Brille lächelt und blickt auf ihr Smartphone.",
+        "en-GB": "A woman in glasses smiles as she looks at her phone.",
+        "tr-TR": "Gözlüklü bir kadın telefonuna bakıp gülümsüyor."
+      },
+      "demo": true
+    },
+    {
+      "id": "solution-saas-providers",
+      "file": "src/assets/images/solution-saas-providers.jpg",
+      "kind": "scene",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/photos/men-and-women-inside-a-room-Q3l3VVARmOE",
+      "author": "AllGo - An App For Plus Size People",
+      "author_url": "https://unsplash.com/@canweallgo",
+      "licence": "Unsplash License",
+      "licence_url": "https://unsplash.com/license",
+      "downloaded": "2026-12-01",
+      "focus": "55% 55%",
+      "alt": {
+        "de-DE": "Ein kleines Team arbeitet in einem hellen, offenen Büro.",
+        "en-GB": "A small team works in a bright open-plan office.",
+        "tr-TR": "Küçük bir ekip aydınlık ve geniş bir ofiste çalışıyor."
+      },
+      "demo": true
+    },
+    {
+      "id": "story-atlas",
+      "file": "src/assets/images/story-atlas.jpg",
+      "kind": "scene",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/photos/a-person-working-on-an-electronic-device-with-wires-KEYknVPNM_Q",
+      "author": "Lightsaber Collection",
+      "author_url": "https://unsplash.com/@lightsabercollection",
+      "licence": "Unsplash License",
+      "licence_url": "https://unsplash.com/license",
+      "downloaded": "2026-12-01",
+      "focus": "50% 50%",
+      "alt": {
+        "de-DE": "Eine Person prüft eine Glasfaserverbindung an einem Messgerät.",
+        "en-GB": "A person tests a fibre connection on a measuring instrument.",
+        "tr-TR": "Bir kişi ölçüm cihazında bir fiber bağlantıyı deniyor."
+      },
+      "demo": true
+    },
+    {
+      "id": "story-brightwell",
+      "file": "src/assets/images/story-brightwell.jpg",
+      "kind": "scene",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/photos/colleagues-reviewing-data-charts-in-workspace-FPXnt5DsW5s",
+      "author": "Vitaly Gariev",
+      "author_url": "https://unsplash.com/@silverkblack",
+      "licence": "Unsplash License",
+      "licence_url": "https://unsplash.com/license",
+      "downloaded": "2026-12-01",
+      "focus": "40% 45%",
+      "alt": {
+        "de-DE": "Ein Mann zeigt zwei Kollegen Diagramme auf einem hochkant gestellten Bildschirm.",
+        "en-GB": "A man shows two colleagues charts on an upright monitor.",
+        "tr-TR": "Bir adam iki iş arkadaşına dik duran ekranda grafikleri gösteriyor."
+      },
+      "demo": true
+    },
+    {
+      "id": "story-nordlicht",
+      "file": "src/assets/images/story-nordlicht.jpg",
+      "kind": "scene",
+      "source": "Unsplash",
+      "source_url": "https://unsplash.com/photos/women-walking-through-warehouse-aisle-ZlOlRnWk8zU",
+      "author": "Centre for Ageing Better",
+      "author_url": "https://unsplash.com/@ageing_better",
+      "licence": "Unsplash License",
+      "licence_url": "https://unsplash.com/license",
+      "downloaded": "2026-12-01",
+      "focus": "55% 55%",
+      "alt": {
+        "de-DE": "Zwei Frauen gehen mit Klemmbrett und Scanner durch einen Lagergang.",
+        "en-GB": "Two women walk down a warehouse aisle with a clipboard and a scanner.",
+        "tr-TR": "İki kadın elinde dosya ve okuyucuyla depo koridorunda yürüyor."
+      },
+      "demo": true
+    }
+  ]
+}
