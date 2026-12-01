@@ -23,9 +23,9 @@
     "primaryAction": "Ekibimizle görüşün"
   },
   "theme": {
-    "toLight": "Açık temaya geç",
-    "toDark": "Koyu temaya geç",
-    "toAuto": "Sistem temasına geç"
+    "toLight": "Açık temayı kullan",
+    "toDark": "Koyu temayı kullan",
+    "toAuto": "Sistem temasını kullan"
   },
   "footer": {
     "label": "Alt bilgi",
@@ -130,7 +130,7 @@
     "groupPlatform": "Ekranlar, adresler ve lisanslar"
   },
   "report": {
-    "ready": "Bitti",
+    "ready": "Hazır",
     "progress": "Sürüyor",
     "planned": "Başlamadı",
     "evidence": "Kanıt dosyası: {file}",

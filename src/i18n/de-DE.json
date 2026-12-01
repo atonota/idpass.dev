@@ -130,7 +130,7 @@
     "groupPlatform": "Oberfläche, Adressen und Lizenzen"
   },
   "report": {
-    "ready": "Fertig",
+    "ready": "Verfügbar",
     "progress": "In Arbeit",
     "planned": "Noch nicht begonnen",
     "evidence": "Nachweis: {file}",

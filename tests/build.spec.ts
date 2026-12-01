@@ -82,6 +82,29 @@ test('the demo list counts exactly what the publish lock reports', () => {
   expect(reportItems).toBe(lockCount);
 });
 
+test('no built file name contains ".." (some proxies and CDNs reject it)', () => {
+  const bad: string[] = [];
+  const walk = (dir: string) => {
+    for (const name of readdirSync(dir)) {
+      const full = join(dir, name);
+      if (name.includes('..')) bad.push(full.slice(DIST.length + 1));
+      if (statSync(full).isDirectory()) walk(full);
+    }
+  };
+  walk(DIST);
+  expect(bad).toEqual([]);
+});
+
+test('the development report uses the decided status words, not the old ones', () => {
+  const messages = (code: string) => JSON.parse(readFileSync(join(ROOT, `src/i18n/${code}.json`), 'utf8'));
+  expect(['de-DE', 'en-GB', 'tr-TR'].map((c) => messages(c).report.ready)).toEqual(['Verfügbar', 'Available', 'Hazır']);
+  const OLD: Record<string, RegExp> = { 'de-DE': /\bfertig\b/i, 'en-GB': /\b(Finished|Ready|ready)\b/, 'tr-TR': /\bBitti\b/ };
+  for (const [code, pattern] of Object.entries(OLD)) {
+    const text = readFileSync(join(ROOT, `src/content/resources/development-status/${code}.md`), 'utf8');
+    expect(pattern.exec(text)?.[0] ?? '', `old status word in development-status/${code}.md`).toBe('');
+  }
+});
+
 test('product texts do not claim the sign-in address is live (G-158 is planned)', () => {
   const root = join(ROOT, 'src/content/products');
   const hits: string[] = [];

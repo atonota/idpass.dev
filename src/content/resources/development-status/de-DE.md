@@ -1,13 +1,13 @@
 ---
 title: "Entwicklungsstand von {{PRODUCT_NAME}}"
-summary: "Was fertig ist, was in Entwicklung ist und was noch geplant ist. Die Reihenfolge folgt nur den Abhängigkeiten, ohne Termine und ohne Dauer."
+summary: "Was verfügbar ist, was in Entwicklung ist und was noch geplant ist. Die Reihenfolge folgt nur den Abhängigkeiten, ohne Termine und ohne Dauer."
 slug: "entwicklungsstand"
 status: "published"
 ---
 
 ## Wo {{PRODUCT_NAME}} heute steht
 
-{{PRODUCT_NAME}} ist noch nicht in Betrieb. Keine Funktion wurde bisher auf einem Live-Server geprüft. Dieser Bericht zeigt für jede Anforderung, was fertig ist, was läuft und was noch fehlt.
+{{PRODUCT_NAME}} ist noch nicht in Betrieb. Keine Funktion wurde bisher auf einem Live-Server geprüft. Dieser Bericht zeigt für jede Anforderung, was verfügbar ist, was läuft und was noch fehlt.
 
 Der Bericht nennt keine Termine und keine Dauer. Die Reihenfolge ergibt sich nur aus Abhängigkeiten.
 
@@ -17,15 +17,15 @@ Das Produkt gehört zur Phase P7 der Plattform. P7 beginnt, wenn P1 und P2 abges
 
 Die Entwicklung hat bereits begonnen. Das Produkt bleibt trotzdem in Phase P7.
 
-## Fertig, in Entwicklung, geplant
+## Verfügbar, in Entwicklung, geplant
 
-Eine Funktion ist „Fertig“, wenn Code und Test vorhanden sind und der Test lokal bestanden hat. Eine Funktion ist „In Entwicklung“, wenn der Code geschrieben und lokal getestet ist, aber noch eine Aufgabe offen ist. Eine Funktion ist „Geplant“, wenn das Produkt sie heute nicht bietet.
+Eine Funktion ist „Verfügbar“, wenn Code und Test vorhanden sind und der Test lokal bestanden hat. Eine Funktion ist „In Entwicklung“, wenn der Code geschrieben und lokal getestet ist, aber noch eine Aufgabe offen ist. Eine Funktion ist „Geplant“, wenn das Produkt sie heute nicht bietet.
 
 <div data-embed="roadmap"></div>
 
 ## Anforderungen G-157 bis G-167
 
-Die Anforderungen des Produkts tragen die Kennungen G-157 bis G-167. Nur G-157 ist fertig. Alle anderen Anforderungen sind in Entwicklung.
+Die Anforderungen des Produkts tragen die Kennungen G-157 bis G-167. Nur G-157 ist verfügbar. Alle anderen Anforderungen sind in Entwicklung.
 
 <div data-embed="requirements"></div>
 

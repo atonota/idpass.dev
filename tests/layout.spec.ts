@@ -49,9 +49,9 @@ test.describe('landmarks and order', () => {
   });
 });
 
-test.describe('every German page at 200 % root text on 320 px', () => {
-  // German has the longest words, so every German page is checked in both engines.
-  for (const route of ROUTES.filter((r) => r.locale === 'de-DE')) {
+test.describe('every page at 200 % root text on 320 px', () => {
+  // Every published page in every language, in both engines.
+  for (const route of ROUTES) {
     test(`"${route.path}" keeps reflow`, async ({ page }) => {
       await page.setViewportSize({ width: 320, height: 568 });
       await open(page, route.path);

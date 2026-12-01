@@ -130,7 +130,7 @@
     "groupPlatform": "Screens, addresses and licences"
   },
   "report": {
-    "ready": "Finished",
+    "ready": "Available",
     "progress": "In progress",
     "planned": "Not started",
     "evidence": "Evidence: {file}",

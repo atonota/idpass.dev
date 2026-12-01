@@ -37,6 +37,14 @@ const folderIndexCopies = {
   },
 };
 
+// Built asset names never contain "..": the catch-all page [...route].astro would otherwise give its
+// stylesheet a name such as "_..5aP-tOmt.css", which some proxies and CDNs reject.
+const safeName = (name) =>
+  String(name || 'asset')
+    .replace(/\.[^./]+$/, '')
+    .replace(/[^A-Za-z0-9_-]+/g, '-')
+    .replace(/^[-_]+|[-_]+$/g, '') || 'asset';
+
 export default defineConfig({
   site: SITE_URL,
   base: SITE_BASE || '/',
@@ -50,4 +58,13 @@ export default defineConfig({
   integrations: [folderIndexCopies],
   // Code blocks keep the site's tokens; no inline colours from a highlighter.
   markdown: { syntaxHighlight: false },
+  vite: {
+    build: {
+      rollupOptions: {
+        output: {
+          assetFileNames: (info) => `_astro/${safeName(info.names?.[0] ?? info.name)}.[hash][extname]`,
+        },
+      },
+    },
+  },
 });

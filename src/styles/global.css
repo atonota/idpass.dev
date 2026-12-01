@@ -932,6 +932,11 @@ thead th {
   gap: var(--sp-3);
 }
 
+/* Team cards keep the initials beside the name; only the quote caption may wrap. */
+.card.person {
+  flex-wrap: nowrap;
+}
+
 .avatar {
   flex: none;
   display: inline-grid;

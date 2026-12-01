@@ -39,6 +39,19 @@ test('the ready status uses the owner\'s words', () => {
   expect([ready['de-DE'], ready['en-GB'], ready['tr-TR']]).toEqual(['Verfügbar', 'Available', 'Hazır']);
 });
 
+test('the theme button uses the same wording as corecore.dev', () => {
+  // Copied from corecore.dev's message files on 1 Dec 2026 (round 2 of the QA fixes).
+  const expected: Record<string, string[]> = {
+    'de-DE': ['Helles Design verwenden', 'Dunkles Design verwenden', 'Design des Systems verwenden'],
+    'en-GB': ['Use the light theme', 'Use the dark theme', 'Use the system theme'],
+    'tr-TR': ['Açık temayı kullan', 'Koyu temayı kullan', 'Sistem temasını kullan'],
+  };
+  for (const [code, words] of Object.entries(expected)) {
+    const theme = MESSAGES[code].theme;
+    expect([theme.toLight, theme.toDark, theme.toAuto], code).toEqual(words);
+  }
+});
+
 test('the glossary names every term in all three languages', () => {
   const glossary = JSON.parse(readFileSync(new URL('../src/i18n/glossary.json', import.meta.url), 'utf8'));
   expect(glossary.terms.length).toBeGreaterThan(10);
