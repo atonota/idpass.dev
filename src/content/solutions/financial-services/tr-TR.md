@@ -26,4 +26,4 @@ Bankalar, ödeme kuruluşları ve finansman şirketleri para hareket ettiren iş
 
 ## Sonraki adımınız
 
-Sonunda her onay sabahki girişe değil, taze bir doğrulamaya dayanmalı. Kimlik doğrulama ve hesap kurtarma ise henüz planlama aşamasında. Bu yüzden ikinci adımla ve işlem kararıyla başlamanızı öneririz. [Ayar ve güvenlik incelemesi](service:security-review) canlıya geçmeden önce kurallarınızı gözden geçirir. Ardından [İşletim ve izleme](service:managed-operations) hizmeti günlük denetimleri üstlenir.
+Varılacak yer belli: Her onay sabahki girişe değil, taze bir doğrulamaya dayanmalı. Kimlik doğrulama ve hesap kurtarma ise henüz planlama aşamasında. Bu yüzden ikinci adımla ve işlem kararıyla başlamanızı öneririz. [Ayar ve güvenlik incelemesi](service:security-review) canlıya geçmeden önce kurallarınızı gözden geçirir. Ardından [İşletim ve izleme](service:managed-operations) hizmeti günlük denetimleri üstlenir.

@@ -371,7 +371,7 @@
     },
     "product": {
       "title": "{product} kennenlernen",
-      "text": "Eine Anmeldung für alle Ihre Anwendungen, gebaut auf Keycloak. Die Produktseite zeigt, welche Funktionen geplant sind und wie weit jede einzelne schon ist.",
+      "text": "Auf Keycloak gebaut, soll {product} eine Anmeldung für alle Ihre Anwendungen bieten. Die Produktseite zeigt, welche Funktionen geplant sind und wie weit jede einzelne schon ist.",
       "action": "Zum Produkt"
     },
     "careers": {

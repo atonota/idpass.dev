@@ -23,6 +23,6 @@ Girişini tek çatı altında toplamak isteyen bir şirket, nadiren tek bir soru
 
 İndirim, müşterilerinize sattığınız bütün planlarda geçerlidir. Bütün tutarları avro üzerinden faturalandırırız.
 
-## Kimlerle çalışmak isteriz?
+## Kimlerle çalışmak istiyorsunuz?
 
 Kimliği ve güvenliği bizim kadar ciddiye alan iş ortakları arıyoruz. İyi bir iş ortağı OIDC, Keycloak ya da Frappe bilir. OIDC, uygulamaların bir girişi doğrulamak için kullandığı açık standarttır. İş ortaklarımız birden çok uygulama işleten şirketlere eşlik eder. Bu şirketler örneğin lojistikte, sigortacılıkta ya da sağlık alanında çalışır. Orada kilitlenen her hesap gerçek bir iş saatine mal olur. Gereğinden cömert her yetki de gerçek bir riske dönüşür.

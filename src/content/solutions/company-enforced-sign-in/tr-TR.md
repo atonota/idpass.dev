@@ -31,7 +31,7 @@ E-postaya gelen bir bağlantı da hesapları bağlamaz. Adresinizi bilmek kimsen
 
 ### İstisnayı yalnızca ikinci bir kişi onaylar
 
-Şirketin kimlik sağlayıcısı, e-posta adresinin doğrulandığını bildirmek zorundadır. Sağlayıcı bunu bildirmiyorsa Frappe'de bir istisna kaydı gerekir. Kaydı bir kişi ister, başka bir kişi onaylar. Onaylandıktan sonra kayda dokunulmaz: ne değiştirilir ne de silinir. Her değişiklik yeni bir kayıt açar, böylece geçmiş okunaklı kalır. Sosyal platformlar hiçbir zaman istisna alamaz. Kayıttaki alan adı kuruluşa ait olmalıdır.
+Şirketin kimlik sağlayıcısı, e-posta adresinin doğrulandığını bildirmek zorundadır. Sağlayıcı bunu bildirmiyorsa Frappe'de bir istisna kaydı gerekir. Bu kaydı bir kişi ister, başka bir kişi onaylar. Onaydan sonra kayıt mühürlenir, artık ne değiştirilebilir ne de silinebilir. Her değişiklik yeni bir kayıt açar ve geçmiş böylece okunaklı kalır. Kayıttaki alan adı kuruluşa ait olmalıdır. Sosyal platformlar ise hiçbir zaman istisna alamaz.
 
 ## Bu çözümün kullandığı özellikler
 

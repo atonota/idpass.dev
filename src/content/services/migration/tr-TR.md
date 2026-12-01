@@ -25,7 +25,7 @@ Giriş sistemini taşımak, aile hâlâ içinde otururken ev taşımaya benzer. 
 
 ## E-posta ile hesap bağlama yok
 
-{{PRODUCT_NAME}} dış bir hesabı, platformun adına ve o platformdaki değişmeyen kullanıcı numarasına bakarak bağlar. E-posta adresi tek başına hiçbir zaman hesap bağlamaz. Böylece iyi bilinen bir tuzak kapalı kalır: kimse başkasının e-posta adresiyle önceden hesap açıp o hesabı sonradan ele geçiremez. Geçişte bunun anlamı açık: herkes kendi hesap bağlamasını kendisi onaylar. Arka planı [E-posta adresi tek başına hesap bağlamaz](resource:email-linking) yazısında okuyabilirsiniz.
+{{PRODUCT_NAME}} dış bir hesabı, platformun adına ve o platformdaki değişmeyen kullanıcı numarasına bakarak bağlar. E-posta adresi tek başına hiçbir zaman hesap bağlamaz. Böylece iyi bilinen bir tuzak kapalı kalır: kimse başkasının e-posta adresiyle önceden hesap açıp o hesabı sonradan ele geçiremez. Geçişte bunun anlamı açık: Herkes hesap bağlamasını kendisi onaylar. Arka planı [E-posta adresi tek başına hesap bağlamaz](resource:email-linking) yazısında okuyabilirsiniz.
 
 ## Süre ve fiyat
 

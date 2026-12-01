@@ -13,7 +13,7 @@ Nordlicht Logistik GmbH, Kuzey Almanya ve İskandinavya'daki perakendeciler içi
 
 ## Sorun
 
-Yıllar içinde her portal küçük bir adaya dönüşmüştü: kendi hesapları, kendi parolaları, kendi rolleri. Birçok çalışan kişisel Google hesabıyla giriş yapıyordu. Biri şirketten ayrıldığında portallara erişimi çoğu zaman olduğu gibi kalıyordu. Son denetimde ise kimsenin yanıtlayamadığı soru geldi: hangi işlemi kim onaylayabiliyordu? Bilgi işlem ekibi bunu kanıtlayamadı.
+Yıllar içinde her portal küçük bir adaya dönüşmüştü: kendi hesapları, kendi parolaları, kendi rolleri. Birçok çalışan kişisel Google hesabıyla giriş yapıyordu. Biri şirketten ayrıldığında portallara erişimi çoğu zaman olduğu gibi kalıyordu. Son denetimde ise kimsenin yanıtlayamadığı o soru geldi: Hangi işlemi kim onaylayabiliyordu? Bilgi işlem ekibi bunu kanıtlayamadı.
 
 ## İzlenen yol
 

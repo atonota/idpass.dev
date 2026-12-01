@@ -36,7 +36,7 @@ Holdingin bakış açısını ve öteki ortaklıklarını [atonota.com](ext:aton
 
 ## Fırsatlar ve riskler
 
-Riskleri açıkça konuşuruz. Ürün henüz kullanıma açılmadığı için {{PRODUCT_NAME}} şimdilik gelir elde etmiyor. Ürünü Keycloak ve Frappe üzerine kuruyoruz ve iki projeyi de yakından izliyoruz, çünkü onların gidişatı bizimkini de biçimlendirir. Giriş pazarında rekabet çetindir ve büyük sağlayıcılar meydanı çoktan doldurmuştur. Biz bu kalabalığın karşısına açık kodla ve girişi yetkiden net biçimde ayıran yapımızla çıkıyoruz.
+Riskleri açıkça konuşuruz. Henüz kullanıma açılmadığı için {{PRODUCT_NAME}} şimdilik gelir elde etmiyor. Ürünü Keycloak ve Frappe üzerine kuruyoruz ve iki projeyi de yakından izliyoruz, çünkü onların gidişatı bizimkini de biçimlendirir. Giriş pazarında rekabet çetindir ve büyük sağlayıcılar meydanı çoktan doldurmuştur. Biz bu kalabalığın karşısına açık kodla ve girişi yetkiden net biçimde ayıran yapımızla çıkıyoruz.
 
 corecore ile yakınlığımızın da iki yüzü var. Bir yandan bu yakınlık ürünümüze kullanıcı kazandırır. Öte yandan {{PRODUCT_NAME}} ürününün yalnızca corecore'un bir parçası olduğu izlenimini de uyandırabilir. Bu yüzden ürünümüz hiçbir markaya bağlanmaz, değiştirilebilir kalır ve her uygulamaya açıktır. Bugün tek yatırımcımız AtonotA olduğu için finansmanımız da tek bir ele bağlıdır. Yukarıda anlattığımız yönetişim kuralları, bu elin yön vermeden destek olmasını güvenceye alır.
 

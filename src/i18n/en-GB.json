@@ -371,7 +371,7 @@
     },
     "product": {
       "title": "Get to know {product}",
-      "text": "One sign-in for all your applications, built on Keycloak. The product page shows which features are planned and how far each one has come.",
+      "text": "Built on Keycloak, {product} is to give you one sign-in for all your applications. The product page shows which features are planned and how far each one has come.",
       "action": "View the product"
     },
     "careers": {
