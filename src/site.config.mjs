@@ -46,6 +46,13 @@ export const SITE_BASE = (() => {
   return raw ? `/${raw}` : '';
 })();
 
+/**
+ * Search engine indexing (owner's decision, 1 Dec 2026). While false, every page carries
+ * <meta name="robots" content="noindex, nofollow"> and the same for googlebot; robots.txt still allows
+ * crawling so crawlers can read that tag. Set it to true when the owner says the site may be indexed.
+ */
+export const SEARCH_INDEXING = false;
+
 /** Public address of the site root, with its trailing slash (the only address that has one). */
 export const SITE_ROOT_URL = `${SITE_URL}${SITE_BASE}/`;
 

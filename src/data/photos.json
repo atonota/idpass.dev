@@ -1,5 +1,5 @@
 {
-  "about": "Every photograph of the site. Each entry names its file, source page, author, licence and download date, the focal point that stays in frame when the photo is cropped, and alt texts in the three languages. demo: true means the owner has not approved the photo yet; the publish lock counts it. npm run images:credits writes GORSEL-KAYNAKLARI.md from this file.",
+  "about": "Every photograph of the site. Each entry names its file, source page, author, licence and download date, the focal point that stays in frame when the photo is cropped, and alt texts in the three languages. demo: true means the owner has not approved the photo yet; the demo list (DEMO-ICERIK-LISTESI.md) lists it. npm run images:credits writes GORSEL-KAYNAKLARI.md from this file.",
   "photos": [
     {
       "id": "gallery-focus-work",

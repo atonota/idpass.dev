@@ -21,8 +21,6 @@ Canlı site `https://idpass.dev` adresindedir. Site alan adının kökünde duru
 - `npm run build && npm run test:e2e` bütün tarayıcı testlerini çalıştırır. Testler Chromium ve WebKit kullanır.
 - `npm run build:pseudo && npm run test:pseudo` uzun metin testini çalıştırır.
 - `npm run test:turkce` Türkçe sayfaları yalın dil kurallarına göre tarar. Site sahibi 1 Aralık 2026 Salı günü sayfa metinleri için zengin dili seçti. Bu yüzden komut yalnız rapor verir. Hata sayısını görmek için komutu çalıştırın. Komutun hata verip durması için `--strict` ekleyin.
-- `npm run check:publish` yayın kilidini denetler.
-- `npm run check:publish -- --demo-public` örnek içerik kipindeki yayını denetler. Ayrıntılar `ICERIK.md` dosyasındadır.
 
 ## Fotoğraflar
 
@@ -61,7 +59,9 @@ Sınırlar şunlardır:
 
 İçerik `src/content` klasöründedir. İçeriği nasıl düzenleyeceğiniz `ICERIK.md` dosyasında yazar.
 
-Sitede örnek içerik vardır. Örnek içeriğin listesi `DEMO-ICERIK-LISTESI.md` dosyasındadır. Örnek içerik kalırsa site yayımlanmaz.
+Sitede örnek içerik vardır. Örnek içeriğin listesi `DEMO-ICERIK-LISTESI.md` dosyasındadır. Liste bir yayın engeli değildir.
+
+Arama motorları siteyi şimdilik dizine eklemez. Bunu `src/site.config.mjs` dosyasındaki `SEARCH_INDEXING` ayarı yönetir. Ayrıntılar `ICERIK.md` dosyasındadır.
 
 ## Adresler
 

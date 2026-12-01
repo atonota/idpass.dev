@@ -1,5 +1,6 @@
-// One list of everything that blocks publishing. The publish lock (check-publish.mjs) and the
-// owner's work list (demo-report.mjs) both use it, so their counts are always equal.
+// The owner's editing checklist: every item that still holds sample (demo) content, and every empty
+// company setting. It is data for DEMO-ICERIK-LISTESI.md, not a publishing lock (the owner removed the
+// lock on 1 Dec 2026). The demo report and the tests read the same list.
 import { relative } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { LOCALES } from '../../src/i18n/locales.mjs';
@@ -11,12 +12,12 @@ export const ROOT = fileURLToPath(new URL('../..', import.meta.url));
 export const rel = (p) => relative(ROOT, p);
 
 /**
- * Blocking items: { kind: 'record' | 'text' | 'image' | 'setting', record?, locale?, file?, items?, status?, key? }.
+ * Checklist items: { kind: 'record' | 'text' | 'image' | 'setting', record?, locale?, file?, items?, status?, key? }.
  * A record file counts once when it is marked demo or holds demo list items. Every translation file
  * marked demo counts once, drafts included. Every photograph counts once until the owner approves it
  * (it keeps demo: true in src/data/photos.json until then). Every empty required setting counts once.
  */
-export function publishProblems() {
+export function ownerChecklist() {
   const problems = [];
   const records = readRecords().sort((a, b) => `${a.folder}/${a.id}`.localeCompare(`${b.folder}/${b.id}`));
   for (const r of records) {

@@ -1,14 +1,13 @@
-import { execFileSync } from 'node:child_process';
 import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 import { expect, test } from '@playwright/test';
-import { LOCALES } from '../src/i18n/locales.mjs';
-import { SITE_BASE, SITE_ROOT_URL, SITE_URL } from '../src/site.config.mjs';
-import { ROUTES, SAMPLE_KEYS, msg, open, routeOf } from './helpers';
+import { robotsContent, robotsTxt } from '../src/lib/robots.mjs';
+import { SEARCH_INDEXING, SITE_BASE, SITE_ROOT_URL, SITE_URL } from '../src/site.config.mjs';
+import { ROUTES } from './helpers';
 
-// Publishing at https://idpass.dev (owner's decision, 1 Dec 2026) in public demo mode
-// (orchestrator's decision): the site lives at the domain root, and while sample content remains every
-// page says so, asks not to be indexed, and robots.txt closes the site to crawlers.
+// Publishing at https://idpass.dev (owner's decisions, 1 Dec 2026): the site lives at the domain root,
+// every page says "noindex, nofollow" while SEARCH_INDEXING is false, and robots.txt still allows
+// crawling so crawlers can read that tag.
 const ROOT = new URL('..', import.meta.url).pathname;
 const DIST = join(ROOT, 'dist');
 
@@ -25,7 +24,7 @@ function builtPages() {
   return out;
 }
 
-test.describe('static output', () => {
+test.describe('publishing at the domain root', () => {
   test.beforeEach(({}, info) => {
     test.skip(info.project.name !== 'chromium', 'Static check.');
   });
@@ -41,85 +40,70 @@ test.describe('static output', () => {
     expect(security).toContain('Canonical: https://idpass.dev/.well-known/security.txt');
     expect(security).toMatch(/^Policy: https:\/\/idpass\.dev\/de\/trust-center#report$/m);
     const sitemap = readFileSync(join(DIST, 'sitemap.xml'), 'utf8');
-    for (const loc of [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1])) expect(loc).toMatch(/^https:\/\/idpass\.dev\/(de|en-gb|tr)(\/|$)/);
+    const locs = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
+    expect(locs.length).toBeGreaterThan(100);
+    for (const loc of locs) expect(loc).toMatch(/^https:\/\/idpass\.dev\/(de|en-gb|tr)(\/|$)/);
   });
 
   test('no built page refers to the old project path', () => {
     const bad: string[] = [];
     for (const file of builtPages()) {
-      const html = readFileSync(file, 'utf8');
-      if (/(href|src|srcset|content|action)="[^"]*\/idpass\.dev\//.test(html.replace(/https:\/\/github\.com\/atonota\/idpass\.dev[^"]*/g, ''))) bad.push(file.slice(DIST.length + 1));
+      // The site repository's own GitHub address (atonota/idpass.dev) is a real outside link.
+      const html = readFileSync(file, 'utf8').replace(/https:\/\/github\.com\/atonota\/idpass\.dev[^"]*/g, '');
+      if (/(href|src|srcset|content|action)="[^"]*\/idpass\.dev\//.test(html)) bad.push(file.slice(DIST.length + 1));
     }
     expect(bad).toEqual([]);
   });
 
-  test('public demo mode: every page shows the notice and noindex, and robots.txt closes the site', () => {
+  test('the deploy workflow builds for the root, tests, then uploads and deploys to Pages', () => {
+    const workflow = readFileSync(join(ROOT, '.github/workflows/deploy.yml'), 'utf8');
+    expect(workflow).toMatch(/SITE_URL: https:\/\/idpass\.dev/);
+    expect(workflow).toMatch(/SITE_BASE: ''/);
+    expect(workflow).not.toContain('check:publish');
+    const tests = workflow.indexOf('npx playwright test');
+    const upload = workflow.indexOf('actions/upload-pages-artifact@');
+    expect(tests).toBeGreaterThan(0);
+    expect(upload).toBeGreaterThan(tests);
+    expect(workflow).toContain('actions/deploy-pages@');
+    expect(existsSync(join(ROOT, 'scripts/check-publish.mjs')), 'the publish lock is removed').toBe(false);
+    expect(JSON.parse(readFileSync(join(ROOT, 'package.json'), 'utf8')).scripts['check:publish']).toBeUndefined();
+    expect(existsSync(join(DIST, 'CNAME')), 'no CNAME file: the domain is set in the repository settings').toBe(false);
+  });
+});
+
+test.describe('search indexing switch', () => {
+  test.beforeEach(({}, info) => {
+    test.skip(info.project.name !== 'chromium', 'Static check.');
+  });
+
+  test('both states of the switch give the right robots directives', () => {
+    // Switch off (today): every page is "noindex, nofollow".
+    expect(robotsContent({ indexable: true, searchIndexing: false })).toBe('noindex, nofollow');
+    expect(robotsContent({ indexable: false, searchIndexing: false })).toBe('noindex, nofollow');
+    // Switch on: normal pages carry no robots tag; thank you, 404 and the redirect stay noindex.
+    expect(robotsContent({ indexable: true, searchIndexing: true })).toBeNull();
+    expect(robotsContent({ indexable: false, searchIndexing: true })).toBe('noindex');
+    // robots.txt always allows crawling and names the sitemap.
+    const txt = robotsTxt({ sitemapUrl: 'https://idpass.dev/sitemap.xml' });
+    expect(txt).toBe('User-agent: *\nAllow: /\nSitemap: https://idpass.dev/sitemap.xml\n');
+  });
+
+  test('while the switch is off, every built page says noindex, nofollow to robots and googlebot', () => {
+    expect(SEARCH_INDEXING, 'the owner has not allowed indexing yet').toBe(false);
     const pages = builtPages();
     expect(pages.length).toBeGreaterThan(150);
     for (const file of pages) {
       const html = readFileSync(file, 'utf8');
       const where = file.slice(DIST.length + 1);
-      expect(html, `${where}: notice`).toContain('data-demo-notice');
-      expect((html.match(/<meta name="robots" content="noindex">/g) ?? []).length, `${where}: one noindex`).toBe(1);
+      expect(html.match(/<meta name="robots" content="[^"]*">/g) ?? [], `${where}: robots`).toEqual(['<meta name="robots" content="noindex, nofollow">']);
+      expect(html.match(/<meta name="googlebot" content="[^"]*">/g) ?? [], `${where}: googlebot`).toEqual(['<meta name="googlebot" content="noindex, nofollow">']);
+      expect(html, `${where}: no notice bar`).not.toContain('data-demo-notice');
     }
     const robots = readFileSync(join(DIST, 'robots.txt'), 'utf8');
-    expect(robots).toMatch(/^User-agent: \*$/m);
-    expect(robots).toMatch(/^Disallow: \/$/m);
-    expect(robots).not.toMatch(/^Allow:/m);
-  });
-
-  test('the publish lock stays strict, and its demo-public mode passes only on this built output', () => {
-    let strict = 0;
-    try {
-      execFileSync('node', ['scripts/check-publish.mjs'], { cwd: ROOT, stdio: 'pipe' });
-    } catch (error: any) {
-      strict = error.status;
-    }
-    expect(strict, 'strict lock fails while sample content remains').toBe(1);
-    const output = execFileSync('node', ['scripts/check-publish.mjs', '--demo-public'], { cwd: ROOT, stdio: 'pipe' }).toString();
-    expect(output).toContain('Örnek içerik kipinde yayın kilidi açık');
-  });
-
-  test('the deploy workflow builds for the root and runs the demo-public lock before the Pages upload', () => {
-    const workflow = readFileSync(join(ROOT, '.github/workflows/deploy.yml'), 'utf8');
-    expect(workflow).toMatch(/SITE_URL: https:\/\/idpass\.dev/);
-    expect(workflow).toMatch(/SITE_BASE: ''/);
-    const lock = workflow.indexOf('check:publish -- --demo-public');
-    const upload = workflow.indexOf('actions/upload-pages-artifact@');
-    const tests = workflow.indexOf('npx playwright test');
-    expect(lock).toBeGreaterThan(tests);
-    expect(upload).toBeGreaterThan(lock);
-    expect(workflow).toContain('actions/deploy-pages@');
-    expect(existsSync(join(DIST, 'CNAME')), 'no CNAME file: the domain is set in the repository settings').toBe(false);
-  });
-});
-
-test.describe('the notice in the browser', () => {
-  for (const l of LOCALES) {
-    test(`${l.code}: the notice is the first thing on the page, in the page language`, async ({ page }) => {
-      await page.setViewportSize({ width: 320, height: 568 });
-      for (const key of SAMPLE_KEYS) {
-        const route = routeOf(key, l.code);
-        if (!route) continue;
-        await open(page, route.path);
-        const bar = page.locator('header.site-header [data-demo-notice]');
-        await expect(bar, route.path).toHaveText(msg(l.code, 'demo.notice'));
-        await expect(bar).toBeVisible();
-        const top = await bar.evaluate((el) => el.getBoundingClientRect().top + scrollY);
-        expect(top, `${route.path}: notice at the top`).toBeLessThanOrEqual(1);
-      }
-    });
-  }
-
-  test('the 404 page shows the notice in the language of its address', async ({ page }) => {
-    for (const l of LOCALES) {
-      await page.goto(`${l.prefix}/gibt-es-nicht`);
-      await expect(page.locator('[data-demo-notice]')).toHaveText(msg(l.code, 'demo.notice'));
-    }
+    expect(robots).toBe('User-agent: *\nAllow: /\nSitemap: https://idpass.dev/sitemap.xml\n');
   });
 
   test('every route answers at the root address', async ({ request }) => {
-    test.skip(test.info().project.name !== 'chromium', 'One engine is enough.');
     for (const r of ROUTES.filter((x) => x.locale === 'de-DE')) expect((await request.get(`/${r.path}`)).status(), r.path).toBe(200);
   });
 });

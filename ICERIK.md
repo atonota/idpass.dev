@@ -103,7 +103,7 @@ Fotoğraflarla ilgili üç yer vardır:
 - Her fotoğrafın bilgisi `src/data/photos.json` dosyasındadır.
 - Fotoğrafların kaynak listesi `GORSEL-KAYNAKLARI.md` dosyasındadır.
 
-Her fotoğraf örnek içeriktir. Yayın kilidi her fotoğrafı ayrı sayar.
+Her fotoğraf örnek içeriktir. `DEMO-ICERIK-LISTESI.md` dosyası her fotoğrafı ayrı listeler.
 
 ### Bir fotoğrafı değiştirmek
 
@@ -148,33 +148,19 @@ Formlar bugün hiçbir şey göndermez. Gönder düğmesi yalnız teşekkür say
 
 Formların gerçekten göndermesi için bir form adresi gerekir. Adresi `src/site.config.mjs` dosyasında `CONTACT_CHANNELS.form_endpoint` alanına yazın. Adres yazılınca formlar bilgileri o adrese gönderir. Gizlilik bildirimini de bu duruma göre güncelleyin.
 
-## Örnek içerikle yayın
+## Arama motorları
 
-Site 1 Aralık 2026 Salı günü yayına açıldı. Adres `https://idpass.dev` adresidir. Sitede hâlâ örnek içerik var. Bu yüzden site örnek içerik kipinde çalışır.
+Site 1 Aralık 2026 Salı günü `https://idpass.dev` adresinde yayına açıldı. Arama motorları siteyi şimdilik dizine eklemez.
 
-Örnek içerik kipinde üç şey olur:
+Bunu tek bir ayar yönetir. Ayar `src/site.config.mjs` dosyasında `SEARCH_INDEXING` alanıdır. Bugün değeri `false` olur.
 
-- Her sayfanın en üstünde ince bir not şeridi görünür. Not şeridi sitenin yapım aşamasında olduğunu söyler. Not şeridi müşteri hikâyelerinin, kişilerin, fiyatların ve haberlerin örnek olduğunu da söyler.
-- Her sayfa arama motorlarına “bu sayfayı dizine ekleme” der. Bu işarete `noindex` denir.
-- `robots.txt` dosyası arama motorlarının siteyi taramasını engeller.
+Değer `false` iken her sayfa arama motorlarına “bu sayfayı dizine ekleme ve bağlantılarını izleme” der. Bu işaretin adı `noindex, nofollow` olur. Arama motorları siteyi yine de okuyabilir. Bu yüzden `robots.txt` dosyası taramaya izin verir.
 
-Formlar bu kipte de hiçbir veri göndermez.
+Siteyi arama motorlarına açmak için şu adımları izleyin:
 
-Bu üç şeyi elle kapatmanız gerekmez. Son örnek öğeyi değiştirip `demo: true` satırını sildiğinizde site kendiliğinden normal kipe geçer. O zaman not şeridi kalkar. Sayfalar dizine eklenebilir. `robots.txt` taramaya izin verir.
+1. `src/site.config.mjs` dosyasını açın.
+2. `SEARCH_INDEXING = false` satırını bulun.
+3. `false` yerine `true` yazın.
+4. `npm run build` komutunu çalıştırın.
 
-Yayın akışı bu kipte `npm run check:publish -- --demo-public` komutunu çalıştırır. Bu komut örnek içeriğe izin verir. Ama yalnız şu koşullarda izin verir: Her sayfada not şeridi ve `noindex` olmalıdır. `robots.txt` taramayı kapatmalıdır. Form adresi boş olmalıdır.
-
-Örnek içerik bitince sıradan yayın kilidi geçerli olur.
-
-## Yayın kilidi
-
-Yayından önce `npm run check:publish` komutunu çalıştırın.
-
-Komut şu durumlarda hata verir:
-
-- Bir dosyada `demo: true` işareti kalmışsa.
-- Onaylanmamış bir fotoğraf kalmışsa.
-- Form adresi boşsa.
-- Şirket bilgisi boşsa.
-
-Komut hata verirse site yayımlanmaz. Yayın akışı bu komutu her yayından önce çalıştırır.
+Bundan sonra sayfalardaki `noindex, nofollow` işareti kalkar. Teşekkür sayfası ve bulunamadı sayfası yine dizine eklenmez.

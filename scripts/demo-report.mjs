@@ -1,11 +1,11 @@
-// Writes DEMO-ICERIK-LISTESI.md: one checklist line for every item that blocks publishing, drafts
-// included. It reads the same list as the publish lock, so both always count the same items.
+// Writes DEMO-ICERIK-LISTESI.md: one checklist line for every item that still holds sample content,
+// drafts included, and for every empty company setting. It is the owner's editing list, not a lock.
 // Usage: npm run demo:report
 import { writeFileSync } from 'node:fs';
-import { publishProblems, rel } from './lib/publish.mjs';
+import { ownerChecklist, rel } from './lib/checklist.mjs';
 
 const LANG = { 'de-DE': 'Almanca', 'en-GB': 'İngilizce', 'tr-TR': 'Türkçe' };
-const problems = publishProblems();
+const problems = ownerChecklist();
 const settings = problems.filter((p) => p.kind === 'setting');
 const images = problems.filter((p) => p.kind === 'image');
 const byRecord = new Map();
@@ -37,7 +37,7 @@ const text = [
   '',
   'Sitede örnek içerik vardır. Örnek içerik gerçek değildir. Yayından önce her maddedeki içeriği gerçek içerikle değiştirin. Sonra o dosyadaki `demo: true` satırını silin.',
   '',
-  'Yayın kilidi aynı maddeleri sayar. Kilidi `npm run check:publish` komutu denetler.',
+  'Bu liste bir yayın engeli değildir. Liste, gerçek bilgiyle değiştirmeniz gereken içeriği gösterir.',
   '',
   `Listede ${problems.length} madde var.`,
   '',

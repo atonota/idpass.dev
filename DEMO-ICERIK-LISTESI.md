@@ -4,7 +4,7 @@ Bu dosyayı `npm run demo:report` komutu üretir. Dosyayı elle düzenlemeyin.
 
 Sitede örnek içerik vardır. Örnek içerik gerçek değildir. Yayından önce her maddedeki içeriği gerçek içerikle değiştirin. Sonra o dosyadaki `demo: true` satırını silin.
 
-Yayın kilidi aynı maddeleri sayar. Kilidi `npm run check:publish` komutu denetler.
+Bu liste bir yayın engeli değildir. Liste, gerçek bilgiyle değiştirmeniz gereken içeriği gösterir.
 
 Listede 253 madde var.
 

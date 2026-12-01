@@ -10,7 +10,8 @@ import HeadBoot from '../components/HeadBoot.astro';
 import Header from '../components/Header.astro';
 import { DEFAULT_LOCALE } from '../i18n/locales.mjs';
 import { t } from '../i18n/index.mjs';
-import { PRODUCT_NAME } from '../site.config.mjs';
+import { PRODUCT_NAME, SEARCH_INDEXING } from '../site.config.mjs';
+import { robotsContent } from '../lib/robots.mjs';
 import { loadSite, type Locale } from '../lib/content';
 import { absoluteOf } from '../lib/routes.mjs';
 
@@ -32,6 +33,7 @@ const own = routeKey ? site.index.get(routeKey, locale) : null;
 const alternates = indexable && routeKey ? site.index.alternates(routeKey) : [];
 const xDefault = alternates.find((r: any) => r.locale === DEFAULT_LOCALE);
 const pageTitle = fullTitle ? title : `${title} | ${PRODUCT_NAME}`;
+const robots = robotsContent({ indexable: indexable && !!own, searchIndexing: SEARCH_INDEXING });
 // A tiny data URI icon avoids a request (and a 404 on hosts without a root favicon).
 const icon =
   "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23141829'/%3E%3Crect x='7' y='7' width='8' height='8' rx='2' fill='%23f7a8a2'/%3E%3Crect x='17' y='7' width='8' height='8' rx='2' fill='%23aee5a0'/%3E%3Crect x='7' y='17' width='8' height='8' rx='2' fill='%239adde3'/%3E%3Crect x='17' y='17' width='8' height='8' rx='2' fill='%23e3aeeb'/%3E%3C/svg%3E";
@@ -46,8 +48,8 @@ const icon =
     <meta name="description" content={description} />
     <meta name="color-scheme" content="light dark" />
     {indexable && own && <link rel="canonical" href={absoluteOf(own.path)} />}
-    {/* Public demo mode: no page is indexed while sample content remains (see site.demo). */}
-    {(!indexable || !own || site.demo) && <meta name="robots" content="noindex" />}
+    {robots && <meta name="robots" content={robots} />}
+    {robots && <meta name="googlebot" content={robots} />}
     {alternates.map((r: any) => <link rel="alternate" hreflang={r.locale} href={absoluteOf(r.path)} />)}
     {xDefault && <link rel="alternate" hreflang="x-default" href={absoluteOf(xDefault.path)} />}
     <meta property="og:type" content="website" />

@@ -7,7 +7,7 @@ import { LOCALES } from '../src/i18n/locales.mjs';
 import { RECORDS, ROUTES } from './helpers';
 
 // Photographs (owner's decision, 1 Dec 2026): real stock photos from free sources, self-hosted,
-// credited in GORSEL-KAYNAKLARI.md, counted by the publish lock and delivered as AVIF, WebP and JPEG.
+// credited in GORSEL-KAYNAKLARI.md, listed in the demo list and delivered as AVIF, WebP and JPEG.
 // These checks read files and the built HTML only, so one engine is enough.
 test.beforeEach(({}, info) => {
   test.skip(info.project.name !== 'chromium', 'Static check.');
@@ -88,20 +88,13 @@ test('records use only known photos, and every photo is used', () => {
   expect(PHOTOS.filter((p: any) => !used.has(p.id)).map((p: any) => p.id), 'unused photos').toEqual([]);
 });
 
-test('the publish lock and the demo list count every photo until the owner approves it', () => {
+test('the demo list names every photo until the owner approves it', () => {
   execFileSync('node', ['scripts/demo-report.mjs'], { cwd: ROOT });
-  let lock = '';
-  try {
-    execFileSync('node', ['scripts/check-publish.mjs'], { cwd: ROOT, stdio: 'pipe' });
-  } catch (error: any) {
-    lock = String(error.stderr);
-  }
   const demoPhotos = PHOTOS.filter((p: any) => p.demo === true).map((p: any) => p.file).sort();
   expect(demoPhotos.length).toBeGreaterThan(0);
-  const lockPhotos = lock.split('\n').filter((l) => l.startsWith('- demo görsel: ')).map((l) => l.slice('- demo görsel: '.length).trim()).sort();
-  expect(lockPhotos).toEqual(demoPhotos);
   const report = readFileSync(join(ROOT, 'DEMO-ICERIK-LISTESI.md'), 'utf8');
-  for (const file of demoPhotos) expect(report, file).toContain(`- [ ] Örnek görsel: \`${file}\``);
+  const listed = report.split('\n').filter((l) => l.startsWith('- [ ] Örnek görsel: ')).map((l) => /`([^`]+)`/.exec(l)![1]).sort();
+  expect(listed).toEqual(demoPhotos);
 });
 
 /** Built HTML pages, without the folder copies (X/index.html next to X.html repeats a page). */

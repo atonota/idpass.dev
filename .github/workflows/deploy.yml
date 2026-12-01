@@ -1,8 +1,7 @@
 # Build, test and publish the site to GitHub Pages at https://idpass.dev (custom domain set in the
 # repository settings, so no CNAME file is needed). Pages is deployed only from main and only after
-# every test and the publish lock pass. While sample content remains, the lock runs in public demo mode
-# (orchestrator's decision, 1 Dec 2026): the built pages must show the "under construction" notice and
-# noindex, and robots.txt must disallow crawling. Once no sample content is left, the strict lock applies.
+# every test passes. Whether search engines may index the site is set by SEARCH_INDEXING in
+# src/site.config.mjs, not here.
 name: Deploy
 
 on:
@@ -42,8 +41,6 @@ jobs:
           PW_WORKERS: 2
       - name: Pseudo-localisation
         run: npm run build:pseudo && npm run test:pseudo
-      - name: Publish lock (strict, or public demo mode while sample content remains)
-        run: npm run check:publish -- --demo-public
       - if: always()
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:

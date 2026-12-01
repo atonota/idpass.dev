@@ -1,7 +1,8 @@
 import { expect, test } from '@playwright/test';
 import { FOOTER, HEADER, NAV_PAGE_IDS } from '../src/data/navigation.mjs';
 import { DEFAULT_LOCALE, LOCALES } from '../src/i18n/locales.mjs';
-import { SECURITY_REPORT_URL, SITE_BASE, SITE_ROOT_URL, SITE_URL } from '../src/site.config.mjs';
+import { SEARCH_INDEXING, SECURITY_REPORT_URL, SITE_BASE, SITE_ROOT_URL, SITE_URL } from '../src/site.config.mjs';
+import { robotsContent } from '../src/lib/robots.mjs';
 import { INDEXABLE, RECORDS, ROUTES, msg, open, pathOf, routeOf } from './helpers';
 
 // Search engine and navigation rules. The markup is the same in every engine; Chromium runs them.
@@ -27,14 +28,14 @@ test('canonical is self-referencing; hreflang is absolute, reciprocal and comple
 test('pages that must not be indexed say so and carry no hreflang', async ({ page }) => {
   for (const path of [pathOf('page:thank_you', 'de-DE'), 'de/gibt-es-nicht']) {
     await page.goto(path);
-    await expect(page.locator('meta[name="robots"]')).toHaveAttribute('content', 'noindex');
+    await expect(page.locator('meta[name="robots"]')).toHaveAttribute('content', robotsContent({ indexable: false, searchIndexing: SEARCH_INDEXING })!);
     await expect(page.locator('link[rel="alternate"][hreflang]')).toHaveCount(0);
   }
 });
 
 test('the root sends visitors to the German home page without guessing their language', async ({ page, request }) => {
   const html = await (await request.get('')).text();
-  expect(html).toContain('<meta name="robots" content="noindex">');
+  expect(html).toContain(`<meta name="robots" content="${robotsContent({ indexable: false, searchIndexing: SEARCH_INDEXING })}">`);
   expect(html).toMatch(new RegExp(`http-equiv="refresh" content="0; url=${SITE_BASE}/de"`));
   expect(html).toContain(`<link rel="canonical" href="${abs('de')}">`);
   await page.goto('');

@@ -1,12 +1,10 @@
-// robots.txt. While sample content remains (public demo mode), no crawler may index the site; after
-// that, everything may be crawled and the generated sitemap lists the published pages.
+// robots.txt: crawling is allowed, so crawlers can read each page's robots meta tag (noindex while
+// SEARCH_INDEXING is off); the generated sitemap lists the published pages.
 import { SITE_ROOT_URL } from '../site.config.mjs';
-import { loadSite } from '../lib/content';
+import { robotsTxt } from '../lib/robots.mjs';
 
-export async function GET() {
-  const site = await loadSite();
-  const rules = site.demo ? ['User-agent: *', 'Disallow: /'] : ['User-agent: *', 'Allow: /'];
-  return new Response([...rules, `Sitemap: ${SITE_ROOT_URL}sitemap.xml`, ''].join('\n'), {
+export function GET() {
+  return new Response(robotsTxt({ sitemapUrl: `${SITE_ROOT_URL}sitemap.xml` }), {
     headers: { 'Content-Type': 'text/plain; charset=utf-8' },
   });
 }

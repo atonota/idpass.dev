@@ -1,5 +1,5 @@
 // Photographs: one manifest (src/data/photos.json), the files in src/assets/images and where the
-// records use them. The credits writer, the publish lock, the demo report and the tests read the same
+// records use them. The credits writer, the demo report and the tests read the same
 // functions, so their counts always agree.
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';

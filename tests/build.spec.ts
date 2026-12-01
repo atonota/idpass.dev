@@ -63,23 +63,17 @@ test('the folder copies stay out of sitemap.xml', () => {
   expect(locs.filter((l) => /\/index(\.html)?$|\.html$|\/$/.test(l))).toEqual([]);
 });
 
-test('the demo list counts exactly what the publish lock reports', () => {
+test('the demo list names every item of the owner\'s checklist exactly once', async () => {
   execFileSync('node', ['scripts/demo-report.mjs'], { cwd: ROOT });
-  let lockOutput = '';
-  try {
-    execFileSync('node', ['scripts/check-publish.mjs'], { cwd: ROOT, stdio: 'pipe' });
-  } catch (error: any) {
-    lockOutput = String(error.stderr);
-  }
-  const lockCount = Number(/(\d+) sorun var/.exec(lockOutput)?.[1] ?? 0);
-  const lockItems = lockOutput.split('\n').filter((l) => l.startsWith('- ')).length;
+  const { ownerChecklist } = await import('../scripts/lib/checklist.mjs');
+  const items = ownerChecklist();
   const report = readFileSync(join(ROOT, 'DEMO-ICERIK-LISTESI.md'), 'utf8');
   const reportCount = Number(/Listede (\d+) madde var/.exec(report)?.[1] ?? -1);
   const reportItems = report.split('\n').filter((l) => /^- \[ \] /.test(l)).length;
-  expect(lockCount, 'the lock finds demo content today').toBeGreaterThan(0);
-  expect(lockItems).toBe(lockCount);
-  expect(reportCount).toBe(lockCount);
-  expect(reportItems).toBe(lockCount);
+  expect(items.length, 'sample content remains today').toBeGreaterThan(0);
+  expect(reportCount).toBe(items.length);
+  expect(reportItems).toBe(items.length);
+  expect(report, 'the list is no lock any more').not.toContain('check:publish');
 });
 
 test('no built file name contains ".." (some proxies and CDNs reject it)', () => {

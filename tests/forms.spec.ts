@@ -1,5 +1,6 @@
 import { expect, test } from '@playwright/test';
-import { CONTACT_CHANNELS, SITE_BASE } from '../src/site.config.mjs';
+import { CONTACT_CHANNELS, SEARCH_INDEXING, SITE_BASE } from '../src/site.config.mjs';
+import { robotsContent } from '../src/lib/robots.mjs';
 import { RECORDS, msg, open, pathOf } from './helpers';
 
 const demo = !CONTACT_CHANNELS.form_endpoint;
@@ -52,7 +53,7 @@ test.describe('contact form', () => {
     await form.locator('button[type="submit"]').click();
     await page.waitForURL(new RegExp(`${SITE_BASE}/${pathOf('page:thank_you', 'tr-TR')}$`));
     expect(sent).toEqual([]);
-    await expect(page.locator('meta[name="robots"]')).toHaveAttribute('content', 'noindex');
+    await expect(page.locator('meta[name="robots"]')).toHaveAttribute('content', robotsContent({ indexable: false, searchIndexing: SEARCH_INDEXING })!);
   });
 
   test('in demo mode personal fields carry no name, so nothing reaches an address', async ({ page }) => {

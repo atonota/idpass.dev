@@ -11,7 +11,8 @@ import HeadBoot from '../components/HeadBoot.astro';
 import Wordmark from '../components/Wordmark.astro';
 import { DEFAULT_LOCALE, LOCALES } from '../i18n/locales.mjs';
 import { t } from '../i18n/index.mjs';
-import { PRODUCT_NAME, SITE_BASE } from '../site.config.mjs';
+import { PRODUCT_NAME, SEARCH_INDEXING, SITE_BASE } from '../site.config.mjs';
+import { robotsContent } from '../lib/robots.mjs';
 import { loadSite } from '../lib/content';
 import { hrefOf } from '../lib/routes.mjs';
 
@@ -27,7 +28,6 @@ const blocks = LOCALES.map((l) => ({
   skip: t(l.code, 'skip'),
   logo: t(l.code, 'header.logoName', { product: PRODUCT_NAME }),
   languages: t(l.code, 'header.language'),
-  demo: t(l.code, 'demo.notice'),
 }));
 const first = blocks.find((b) => b.code === DEFAULT_LOCALE)!;
 const icon =
@@ -40,7 +40,8 @@ const icon =
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <title>{`${first.title} | ${PRODUCT_NAME}`}</title>
-    <meta name="robots" content="noindex" />
+    <meta name="robots" content={robotsContent({ indexable: false, searchIndexing: SEARCH_INDEXING })} />
+    <meta name="googlebot" content={robotsContent({ indexable: false, searchIndexing: SEARCH_INDEXING })} />
     <meta name="color-scheme" content="light dark" />
     <link rel="icon" href={icon} />
     <link rel="preload" href={outfitLatin} as="font" type="font/woff2" crossorigin />
@@ -49,13 +50,6 @@ const icon =
   <body>
     <a class="skip-link" href="#main" data-nf="skip">{first.skip}</a>
     <header class="site-header">
-      {
-        site.demo && (
-          <p class="demo-bar" data-demo-notice>
-            <span class="wrap" data-nf="demo">{first.demo}</span>
-          </p>
-        )
-      }
       <div class="wrap nf-bar">
         <a class="wordmark" href={first.home} aria-label={first.logo} data-nf="logo"><Wordmark /></a>
         <nav aria-label={first.languages} data-nf="languages">
@@ -123,7 +117,6 @@ const icon =
         document.title = `${b.title} | ${product}`;
         set('title', (el) => (el.textContent = b.title));
         set('skip', (el) => (el.textContent = b.skip));
-        set('demo', (el) => (el.textContent = b.demo));
         set('languages', (el) => el.setAttribute('aria-label', b.languages));
         set('logo', (el) => {
           el.setAttribute('href', b.home);

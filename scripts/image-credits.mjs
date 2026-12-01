@@ -57,7 +57,7 @@ const text = [
   '',
   'Fotoğraflar ücretsiz kaynaklardan indirildi. Bu kaynakların lisansı ticari kullanıma izin verir. Lisans ödeme istemez.',
   '',
-  'Fotoğrafların hepsi örnek içeriktir. Yayın kilidi her fotoğrafı sayar. Bu yüzden site bu fotoğraflarla yayımlanmaz.',
+  'Fotoğrafların hepsi örnek içeriktir. `DEMO-ICERIK-LISTESI.md` dosyası her fotoğrafı ayrı listeler. Her fotoğrafı değiştirin ya da onaylayın.',
   '',
   'Portreler gerçek kişilerin fotoğraflarıdır. Fotoğraftaki kişiler sitedeki örnek isimleri tanımaz. Bu kişiler ürünü önermiş de değildir. Yayından önce her portreyi izin veren gerçek bir kişinin fotoğrafıyla değiştirin.',
   '',
