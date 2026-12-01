@@ -342,3 +342,7 @@ Bu düzen şu sayfalarda vardır:
 - erişilebilirlik, yönetim, sorumluluk ve güven merkezi sayfaları.
 
 Telefonda içerik listesi metnin üstünde durur ve kaymaz. Ekran kısa olduğunda da liste kaymaz.
+
+Ürün sayfalarında ürün özeti ve tanıtım düğmesi metnin yanında durur. Özet, uzun özellik ve plan listeleri kayarken ekranda kalır.
+
+Üst bilgi de sayfa kayarken ekranın üstünde kalır. Üst bilgi ekranın yüzde 30'undan fazlasını kaplayacaksa yapışmaz. Örneğin yüzde 200 yazı boyutunda ya da yan tutulan telefonda yapışmaz.
