@@ -2,6 +2,7 @@
   "id": "guideline-documents",
   "type": "resource",
   "owner": "product",
+  "image": "head-resources",
   "order": 5,
   "kind": "guide",
   "status": "progress",

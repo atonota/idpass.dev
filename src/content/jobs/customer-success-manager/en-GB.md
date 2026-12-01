@@ -1,6 +1,6 @@
 ---
 title: "Customer Success Manager"
-summary: "You guide the first companies that introduce {{PRODUCT_NAME}}, from planning to daily use."
+summary: "You guide the first companies that introduce {{PRODUCT_NAME}}, from the first conversation to the day nobody notices their sign-in any more."
 slug: "customer-success-manager"
 status: "published"
 demo: true
@@ -11,23 +11,23 @@ employment: "Full time"
 
 ## About the role
 
-{{PRODUCT_NAME}} is not live yet. Once it is, the first companies will need a dedicated guide. You will be that guide. You help customers connect their applications and make sure they see the benefit quickly. Until then, you prepare everything for this start together with the product team.
+{{PRODUCT_NAME}} is not live yet. Once it is, the first companies will need someone who knows the way and does not leave them to find it alone. That someone is you. You help customers connect their applications and make sure they feel the benefit quickly. Until launch, you work with the product team to prepare everything that will make those first weeks easy.
 
 ## Your tasks
 
 - You plan the introduction with new companies, from the first conversation to the first sign-in.
-- You run workshops on sign-in methods, roles and permissions.
+- You run workshops on sign-in methods, roles and permissions, and show why signing in is not yet permission to act.
 - You collect feedback and pass it on to the product team in a structured way.
-- You write guides in clear and simple language.
+- You write guides in clear, simple language.
 - You work closely with our [partners](page:partners).
 
 ## Your profile
 
 - At least three years of experience in customer success for B2B SaaS
 - Basic knowledge of sign-in and identity, for example single sign-on or OIDC
-- Enjoyment of explaining technology in an understandable way
-- Confidence in workshops, including with technical teams
-- Very good English and German. Turkish is a plus.
+- A knack for explaining technology so that people understand it
+- Confidence in workshops, including in front of technical teams
+- Very good English and German; Turkish is a plus
 
 ## What we offer
 

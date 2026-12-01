@@ -1,6 +1,6 @@
 ---
 title: "Senior Backend Engineer (m/w/d) Frappe und Python"
-summary: "Sie bauen den Frappe-Teil von {{PRODUCT_NAME}}: Mitgliedschaften, Entscheidungen über Aktionen und sichere Schnittstellen."
+summary: "Sie bauen den Frappe-Teil von {{PRODUCT_NAME}}, der entscheidet, was angemeldete Menschen tun dürfen: Mitgliedschaften, Entscheidungen über Aktionen und sichere Schnittstellen."
 slug: "senior-backend-engineer-frappe-python"
 status: "published"
 demo: true
@@ -11,7 +11,7 @@ employment: "Vollzeit"
 
 ## Über die Rolle
 
-{{PRODUCT_NAME}} trennt die Anmeldung von der Berechtigung. Keycloak prüft, wer eine Person ist. Der Frappe-Teil entscheidet, was diese Person tun darf. In dieser Rolle verantworten Sie diesen Frappe-Teil. Sie arbeiten eng mit dem Identitätsteam und mit dem Team von corecore zusammen.
+{{PRODUCT_NAME}} trennt die Anmeldung von der Berechtigung. Keycloak prüft, wer eine Person ist. Der Frappe-Teil entscheidet, was diese Person tun darf, und zwar bei jeder Aktion aufs Neue. Fehlt eine Regel, bleibt die Tür zu. In dieser Rolle verantworten Sie diesen Frappe-Teil und setzen genau dieses Prinzip im Code um. Sie arbeiten eng mit dem Identitätsteam und mit dem Team von corecore zusammen.
 
 ## Ihre Aufgaben
 
@@ -26,8 +26,8 @@ employment: "Vollzeit"
 - Mindestens fünf Jahre Erfahrung mit Python im Backend
 - Gute Kenntnisse in Frappe oder einem vergleichbaren Framework
 - Erfahrung mit Datenbanken, Schnittstellen und automatisierten Tests
-- Ein gutes Gespür für Sicherheit, Rollen und Berechtigungen
-- Sehr gutes Englisch. Türkisch oder Deutsch ist ein Plus.
+- Ein feines Gespür für Sicherheit, Rollen und Berechtigungen
+- Sehr gutes Englisch, Türkisch oder Deutsch ist ein Plus
 
 ## Was wir bieten
 

@@ -1,6 +1,6 @@
 ---
 title: "{{PRODUCT_NAME}} Strong Auth"
-summary: "Zweiter Schritt, Passkeys und Hardwareschlüssel für Administratoren. Dazu eine Anmeldung ohne Passwort und eine sichere Wiederherstellung von Konten."
+summary: "Ein zweiter Schritt, Passkeys und Hardwareschlüssel für Administratoren. Dazu eine Anmeldung ohne Passwort und eine Kontowiederherstellung mit eigener Prüfung."
 slug: "strong-auth"
 status: "published"
 demo: true
@@ -8,25 +8,27 @@ demo: true
 
 ## Mehr Schutz, wo er zählt
 
-Ein Passwort allein schützt ein Konto schlecht. {{PRODUCT_NAME}} Strong Auth ergänzt die Anmeldung um einen zweiten Schritt. Personen bestätigen die Anmeldung mit einem Passkey oder einem Code auf dem Telefon. Ein Passkey ist ein Schlüssel, der sicher auf Ihrem Gerät liegt und ein Passwort ersetzt.
+Ein Passwort ist schnell verraten: abgefischt mit einer gefälschten E-Mail, wiederverwendet aus einem alten Datenleck, notiert auf einem Zettel unter der Tastatur. Wer nur das Passwort kennt, sollte trotzdem draußen bleiben.
 
-Administratoren nutzen einen Passkey oder einen Hardwareschlüssel. Vor einer sensiblen Aktion fragt das System erneut nach dem zweiten Schritt.
+{{PRODUCT_NAME}} Strong Auth ergänzt die Anmeldung deshalb um einen zweiten Schritt. Personen bestätigen ihre Anmeldung mit einem Passkey oder einem Code auf dem Telefon. Ein Passkey ist ein digitaler Schlüssel, der sicher auf Ihrem Gerät liegt und ein Passwort ersetzt.
+
+Für Administratoren gelten strengere Regeln: Sie nutzen einen Passkey oder einen Hardwareschlüssel. Vor einer sensiblen Aktion fragt das System erneut nach dem zweiten Schritt, genau in dem Moment, in dem es darauf ankommt.
 
 <div data-embed="capabilities"></div>
 
 ## Anmeldung ohne Passwort
 
-Wer kein Passwort möchte, erhält einen Anmeldelink per E-Mail. Der Link gilt nur einmal. Geplant ist außerdem eine gleiche Antwort für alle: „Prüfen Sie Ihr E-Mail-Postfach.“ So verrät das System nicht, ob ein Konto besteht. Mehr dazu in der Lösung [Anmeldung ohne Passwort](solution:passwordless-access).
+Wer kein Passwort möchte, erhält einen Anmeldelink per E-Mail. Der Link gilt nur einmal. Geplant ist außerdem eine gleiche Antwort für alle: „Prüfen Sie Ihr E-Mail-Postfach.“ So verrät das System nicht, ob zu einer Adresse ein Konto besteht. Mehr dazu in der Lösung [Anmeldung ohne Passwort](solution:passwordless-access).
 
 ## Wiederherstellung und Geräte
 
-Die Kontowiederherstellung wird eine eigene Prüfung. Der Zugriff auf das E-Mail-Postfach allein stellt kein Konto wieder her. Auch ein Gesichtsabgleich allein reicht nicht.
+Die Kontowiederherstellung wird eine eigene Prüfung. Der Zugriff auf das E-Mail-Postfach allein stellt kein Konto wieder her, ein Gesichtsabgleich allein ebenso wenig. Wer ein Konto zurückholen will, muss mehr vorweisen als einen einzigen Beleg.
 
-Ein gespeichertes Gerät ist kein Identitätsnachweis. Wenn Sie ein Gerät vergessen, enden alle Sitzungen dieses Geräts. Bei der Abmeldung wählen Sie den Umfang: diese Sitzung, eine andere Sitzung oder alle Geräte. Diese Abläufe sind noch geplant.
+Ein gespeichertes Gerät ist kein Identitätsnachweis. Vergessen Sie ein Gerät, enden alle Sitzungen dieses Geräts. Bei der Abmeldung wählen Sie den Umfang: diese Sitzung, eine andere Sitzung oder alle Geräte. Diese Abläufe sind noch geplant.
 
 ## Preise
 
-Strong Auth ergänzt einen Plan von {{PRODUCT_NAME}}. Zweiter Schritt und Passkeys sind bereits im Plan Business enthalten. Das Modul fügt Hardwareschlüssel, Wiederherstellung und Geräteverwaltung hinzu. Alle Preise verstehen sich pro Monat in Euro zuzüglich Umsatzsteuer.
+Strong Auth ergänzt einen Plan von {{PRODUCT_NAME}}. Zweiter Schritt und Passkeys sind bereits im Plan Business enthalten. Das Modul legt Hardwareschlüssel, Wiederherstellung und Geräteverwaltung obendrauf. Alle Preise verstehen sich pro Monat in Euro zuzüglich Umsatzsteuer.
 
 <div data-embed="pricing"></div>
 
@@ -56,13 +58,13 @@ Dann beginnt eine eigene Prüfung zur Wiederherstellung. Der Zugriff auf Ihr E-M
 <details>
 <summary>Ist der Anmeldelink per E-Mail sicher?</summary>
 
-Der Link gilt nur einmal. Geplant ist eine eigene Bestätigung auf dem Bildschirm, nachdem Sie den Link geöffnet haben. Ein Link verknüpft außerdem nie zwei Konten.
+Der Link gilt nur einmal. Geplant ist eine eigene Bestätigung auf dem Bildschirm, nachdem Sie den Link geöffnet haben. Und ein Link verknüpft nie zwei Konten.
 
 </details>
 
 <details>
 <summary>Wie ist der Anmeldeablauf geschützt?</summary>
 
-Der Ablauf nutzt PKCE. PKCE schützt den Anmeldecode davor, unterwegs gestohlen zu werden. Das Sitzungscookie ist für Skripte gesperrt und wird nur über verschlüsselte Verbindungen gesendet. Die Rücksprungadresse muss genau einer erlaubten Adresse entsprechen.
+Der Ablauf nutzt PKCE. PKCE schützt den Anmeldecode davor, unterwegs abgefangen zu werden. Das Sitzungscookie bleibt für Skripte gesperrt und reist nur über verschlüsselte Verbindungen. Die Rücksprungadresse muss genau einer erlaubten Adresse entsprechen, Zeichen für Zeichen.
 
 </details>

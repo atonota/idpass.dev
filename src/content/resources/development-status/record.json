@@ -2,6 +2,7 @@
   "id": "development-status",
   "type": "resource",
   "owner": "product",
+  "image": "resource-development-status",
   "order": 4,
   "kind": "report",
   "status": "progress",

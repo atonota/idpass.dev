@@ -3,6 +3,7 @@
   "type": "resource",
   "kind": "news",
   "owner": "marketing",
+  "image": "news-identity-days",
   "order": 2,
   "status": "progress",
   "product_ids": ["idp-pass"],

@@ -1,12 +1,14 @@
 ---
 title: "Anmeldung ohne Passwort"
-summary: "Ihre Nutzer melden sich mit einem Link per E-Mail an, der nur einmal gilt. Das System verrät dabei nicht, ob ein Konto besteht."
+summary: "Ihre Nutzer melden sich mit einem Link per E-Mail an, der nur einmal gilt. Und das System soll dabei nie verraten, ob zu einer Adresse ein Konto besteht."
 slug: "anmeldung-ohne-passwort"
 status: "published"
 demo: true
 ---
 
-## Für wen und welches Problem
+## Wenn das Passwort zur Hürde wird
+
+Einmal im Quartal öffnet jemand das Kundenportal, um eine Rechnung herunterzuladen. Das Passwort? Längst vergessen. Es folgen drei Fehlversuche, ein gesperrtes Konto und eine Anfrage beim Support, die niemandem Freude macht.
 
 Passwörter werden vergessen, wiederverwendet und gestohlen. Bei Anwendungen, die Menschen nur gelegentlich nutzen, ist das Passwort oft die größte Hürde. Jedes vergessene Passwort erzeugt eine Anfrage beim Support.
 
@@ -26,4 +28,4 @@ Gleichzeitig darf eine Anmeldung ohne Passwort keine neue Lücke öffnen. Sie da
 
 ## Ehrlicher Stand und nächster Schritt
 
-Der Link gilt schon heute nur einmal. Die gleiche Antwort für alle und die eigene Bestätigung sind noch nicht erprobt. Haben Ihre Nutzer heute Passwörter, plant die [Migration](service:migration) den Umstieg. Für eine neue Anwendung beginnen Sie mit dem [Integrations-Onboarding](service:onboarding).
+Das Ziel: ein Zugang, bei dem kein Passwort mehr vergessen werden kann und keine neue Lücke entsteht. Der Link gilt schon heute nur einmal. Die gleiche Antwort für alle und die eigene Bestätigung sind noch nicht erprobt. Haben Ihre Nutzer heute Passwörter, plant die [Migration](service:migration) den Umstieg. Für eine neue Anwendung beginnen Sie mit dem [Integrations-Onboarding](service:onboarding).

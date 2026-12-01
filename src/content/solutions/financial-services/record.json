@@ -2,6 +2,7 @@
   "id": "financial-services",
   "type": "solution",
   "owner": "marketing",
+  "image": "solution-financial-services",
   "order": 2,
   "kind": "industry",
   "status": "progress",

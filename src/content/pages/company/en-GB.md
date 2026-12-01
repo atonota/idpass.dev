@@ -1,7 +1,7 @@
 ---
 title: "About us"
 nav: "About us"
-summary: "We build {{PRODUCT_NAME}}, one shared sign-in for applications. We work in the open, check every change with tests and build on proven open-source software."
+summary: "We are building {{PRODUCT_NAME}}: one shared sign-in for many applications. Open code, a test before every new feature, and foundations of proven open-source software."
 path: "/company"
 status: "published"
 demo: true
@@ -9,46 +9,48 @@ demo: true
 
 ## Who we are
 
-We are a software company for identity and access. Our product {{PRODUCT_NAME}} gives applications one shared and secure sign-in. It is built on Keycloak and keeps sign-in apart from permission.
+Almost every application has its own home-made lock on the door: its own password field, its own rules, its own weak spots. We are a software company for identity and access, and we want to replace all those locks with one that anyone can inspect. Our product {{PRODUCT_NAME}} gives applications one shared, secure sign-in. It is built on Keycloak and keeps apart two questions that are often blurred: who are you, and what may you do? Signing in is not yet permission to act.
 
-We are building {{PRODUCT_NAME}} for SaaS providers and for companies that run several applications. These teams do not want to rebuild passwords, sign-in methods and rules in every application. {{PRODUCT_NAME}} is not live yet. The [product page](product:idp-pass) shows the current status of every capability.
+We are building {{PRODUCT_NAME}} for SaaS providers and for companies that run several applications. Those teams have better things to do than reinvent passwords, sign-in methods and rules in every application. {{PRODUCT_NAME}} is not live yet. The [product page](product:idp-pass) shows, without varnish, how far each capability has come.
 
 ## How we work
 
-- **Open code:** the product's own code is MIT licensed. Anyone can read it, check it and reuse it.
-- **Test first, then code:** every new feature starts with a test that fails at first. Only then do we write the code.
-- **Documents in Turkish first:** we write requirements, decisions and the roadmap in Turkish first. They are public in the [project guideline](ext:guideline).
-- **Keycloak and Frappe stay unchanged:** we neither copy nor change their code. We extend both only in the ways these projects provide themselves.
+Four rules shape our days, and none of them exists only on paper.
+
+- **Open code:** the product's own code is MIT licensed. Anyone may read it, check it and reuse it without asking us first.
+- **Test first, then code:** every new feature begins with a test that fails. The test spells out what the feature must do. Only then do we write the code that makes it pass.
+- **Documents in Turkish first:** requirements, decisions and the roadmap are written in Turkish first. They are public in the [project guideline](ext:guideline) for anyone to read.
+- **Keycloak and Frappe stay unchanged:** we neither copy their code nor tamper with it. We extend both only in the ways these projects provide themselves, so new versions can be adopted without unpicking changes of our own.
 
 ## Our team
 
-A small leadership team is responsible for product, engineering and operations. In total, 24 people from nine countries work on {{PRODUCT_NAME}}. We work together in German, English and Turkish.
+A small leadership team is responsible for product, engineering and operations. In all, 24 people from nine countries work on {{PRODUCT_NAME}}. In conversation we move between German, English and Turkish; in the code, everyone speaks the same language.
 
 <div data-embed="team"></div>
 
 ## Offices and regions
 
-We work from three offices in Germany, the United Kingdom and Türkiye. Many colleagues also work from home. Platform data is kept on Hetzner servers.
+We work from three offices: in Germany, the United Kingdom and Türkiye. Many colleagues also work from home, because where someone sits says little about how well they work. Platform data is kept on Hetzner servers.
 
 <div data-embed="offices"></div>
 
 ## Key figures
 
-The following figures describe our company today.
+A few numbers that show who we are today.
 
 <div data-embed="stats"></div>
 
 ## Milestones
 
-Development of {{PRODUCT_NAME}} began on {{date:2026-11-23}}. Since then we have recorded every important step in writing.
+Development of {{PRODUCT_NAME}} began on {{date:2026-11-23}}. Since that day we have recorded every important step in writing, and the list below grows with each decision.
 
 <div data-embed="timeline"></div>
 
 ## {{PRODUCT_NAME}} and corecore
 
-corecore is an open-source SDK for SaaS applications on Frappe. An SDK is a toolkit that developers use to build their own software. The two products depend on each other by design:
+corecore is an open-source SDK for SaaS applications on Frappe. An SDK is a toolkit that developers use to build their own software. The two products interlock by design:
 
-- corecore takes its sign-in from {{PRODUCT_NAME}}. The provider can be replaced.
-- The Frappe part of {{PRODUCT_NAME}} is built with the corecore SDK.
+- corecore takes its sign-in from {{PRODUCT_NAME}}. The provider can be replaced, so corecore is not tied to us.
+- The Frappe part of {{PRODUCT_NAME}} is being built with the corecore SDK. We work with the very toolkit we recommend to others.
 
 Read more about the SDK on [corecore.dev](ext:corecoreDev). [corecore.app](ext:corecoreApp) shows what corecore does for businesses.

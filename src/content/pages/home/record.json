@@ -18,7 +18,7 @@
     { "name": "Lindenhof Versicherung", "demo": true }
   ],
   "testimonials": [
-    { "demo": true, "name": "Priya Raman", "company": "Brightwell Analytics Ltd.",
+    { "demo": true, "name": "Priya Raman", "portrait": "portrait-priya-raman", "company": "Brightwell Analytics Ltd.",
       "role": { "de-DE": "Produktleiterin", "en-GB": "Head of Product", "tr-TR": "Ürün yöneticisi" },
       "quote": { "de-DE": "Unsere Kundschaft meldet sich jetzt per Link an und vergisst keine Passwörter mehr. Wichtiger noch: Wir wissen bei jeder Aktion, warum sie erlaubt ist.", "en-GB": "Our customers now sign in with a link and no longer forget passwords. More importantly, we know for every action why it is allowed.", "tr-TR": "Müşterilerimiz artık bağlantıyla giriş yapıyor. Parola unutma sorunu bitti. Daha önemlisi, her işlemin neden izinli olduğunu biliyoruz." } }
   ]

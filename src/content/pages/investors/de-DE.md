@@ -1,7 +1,7 @@
 ---
 title: "Investor Relations"
 nav: "Investor Relations"
-summary: "Kennzahlen, Termine und Ansprechpersonen für Investorinnen und Investoren. Wir berichten offen über Fortschritt und Risiken."
+summary: "Kennzahlen, Termine und Ansprechpersonen für Investorinnen und Investoren. Wir berichten über Fortschritt und Risiken gleichermaßen offen, auch wenn eine Nachricht unbequem ist."
 path: "/unternehmen/investor-relations"
 status: "published"
 demo: true
@@ -9,20 +9,20 @@ demo: true
 
 ## Auf einen Blick
 
-Wir bauen {{PRODUCT_NAME}} als SaaS-Produkt. Andere Unternehmen sollen es gegen eine monatliche Gebühr für ihre eigenen Anwendungen nutzen. Das Produkt ist noch nicht in Betrieb. Den Stand jeder Funktion zeigt die [Produktseite](product:idp-pass).
+Wir bauen {{PRODUCT_NAME}} als SaaS-Produkt. Andere Unternehmen sollen es gegen eine monatliche Gebühr für ihre eigenen Anwendungen nutzen. Noch ist das Produkt nicht in Betrieb. Den Stand jeder Funktion zeigt die [Produktseite](product:idp-pass), Zeile für Zeile.
 
 <div data-embed="stats"></div>
 
 ## Warum {{PRODUCT_NAME}}?
 
-- **Ein wachsender Bedarf:** Jede Anwendung braucht eine Anmeldung. Immer mehr Unternehmen wollen sie nicht selbst bauen und betreiben.
-- **Offener Code schafft Vertrauen:** Der eigene Code steht unter der MIT-Lizenz. Kundschaft kann ihn prüfen, bevor sie sich entscheidet.
+- **Ein wachsender Bedarf:** Jede Anwendung braucht eine Anmeldung. Immer mehr Unternehmen wollen sie nicht mehr selbst bauen und betreiben, weil jede selbst gebaute Anmeldung eine Dauerbaustelle bleibt.
+- **Offener Code schafft Vertrauen:** Der eigene Code steht unter der MIT-Lizenz. Kundschaft kann ihn prüfen, bevor sie sich entscheidet, statt sich auf ein Versprechen verlassen zu müssen.
 - **Eine bewährte Grundlage:** Keycloak und Frappe sind etablierte Open-Source-Projekte. Wir verändern ihren Code nicht und können neue Versionen deshalb leichter übernehmen.
-- **Zwei Produkte, die sich stärken:** corecore nutzt {{PRODUCT_NAME}} als Standard für die Anmeldung. Jede Anwendung auf corecore kann so zu neuer Nutzung führen.
+- **Zwei Produkte, die sich stärken:** corecore nutzt {{PRODUCT_NAME}} als Standard für die Anmeldung. So kann jede Anwendung auf corecore zu neuer Nutzung führen.
 
 ## Chancen und Risiken
 
-Wir sprechen offen über Risiken. Das Produkt ist noch nicht in Betrieb. Deshalb erzielt {{PRODUCT_NAME}} noch keine Umsätze. Wir bauen auf Keycloak und Frappe auf und verfolgen beide Projekte deshalb genau. Der Markt für Anmeldung ist hart umkämpft. Wir setzen dagegen auf offenen Code und auf die klare Trennung von Anmeldung und Berechtigung.
+Wir sprechen offen über Risiken. Das Produkt ist noch nicht in Betrieb, deshalb erzielt {{PRODUCT_NAME}} noch keine Umsätze. Wir bauen auf Keycloak und Frappe auf und verfolgen beide Projekte genau, denn ihre Entwicklung prägt auch unsere. Der Markt für Anmeldung ist hart umkämpft und von großen Anbietern besetzt. Wir halten mit offenem Code dagegen und mit der klaren Trennung von Anmeldung und Berechtigung.
 
 ## Finanzkalender
 
@@ -31,11 +31,11 @@ Wir sprechen offen über Risiken. Das Produkt ist noch nicht in Betrieb. Deshalb
 - {{date:2027-08-26}}: Halbjahresbericht 2027
 - {{date:2027-11-18}}: Investorentag in Musterstadt
 
-Termine können sich ändern. Wir aktualisieren diese Liste bei jeder Änderung.
+Termine können sich verschieben. Ändert sich einer, aktualisieren wir diese Liste.
 
 ## Berichte und Unterlagen
 
-Geschäftsberichte, Präsentationen und Mitteilungen senden wir Ihnen auf Anfrage zu. Unsere Meldungen finden Sie außerdem unter [Neuigkeiten](page:news).
+Geschäftsberichte, Präsentationen und Mitteilungen senden wir Ihnen auf Anfrage gern zu. Unsere Meldungen finden Sie außerdem unter [Neuigkeiten](page:news).
 
 ## Kontakt für Investoren
 

@@ -1,23 +1,23 @@
 ---
-title: "New office opens in Örnekkent"
-summary: "Our third office is in Örnekkent, Türkiye. It is home to teams from development and quality assurance."
+title: "New in Örnekkent: our third office"
+summary: "Our third office has opened in Örnekkent, Türkiye. Eight people from development and quality assurance have moved in, and there is room for twenty."
 slug: "new-office-in-ornekkent"
 status: "published"
 demo: true
 date: "2026-09-08"
 ---
 
-Örnekkent, {{date:2026-09-08}}. We have opened our third office. It is in Örnekkent, Türkiye. At the start, eight people from development and quality assurance work here.
+Örnekkent, {{date:2026-09-08}}. We have opened our third office, in Örnekkent, Türkiye. At the start, eight people from development and quality assurance work here.
 
 ## Why Örnekkent?
 
-Many of our colleagues already live in the region. The city has strong universities and a lively open-source community. We also write our project documents in Turkish first. The new office brings us closer to the people who write and maintain these documents.
+Many of our colleagues already live in the region. The city has strong universities and a lively open-source community. And there is a very practical reason: our project documents are written in Turkish first. The new office brings us closer to the people who write and maintain them.
 
 ## The office
 
 The office has room for 20 people. It offers quiet desks, two meeting rooms and step-free access. You will find us at Örnek Sokak No. 5, 34000 Örnekkent.
 
-“For us, an office is a place for working together. For the rest of the day, many of us keep working from home,” says Emre Yıldız, Chief Technology Officer.
+“For us, an office is the place where we work together. For everything else, many of us stay at our own desks at home,” says Emre Yıldız, Chief Technology Officer.
 
 ## We are hiring
 

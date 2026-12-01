@@ -9,7 +9,7 @@ demo: true
 
 ## Our standard
 
-People use sign-in every day, often several times. So it must be secure, easy to understand and accessible to everyone. We set ourselves concrete goals and report openly on where we stand.
+A sign-in is the door handle people press every day, often several times and often in a hurry. If it sticks, it frays nerves. If it is unsafe, it puts others at risk. So it must be secure, easy to understand and accessible to everyone. We set ourselves concrete goals and report openly on where we stand.
 
 <div data-embed="stats"></div>
 
@@ -18,11 +18,11 @@ People use sign-in every day, often several times. So it must be secure, easy to
 - All our offices use electricity from renewable sources.
 - For journeys under six hours we take the train instead of a plane.
 - This website loads no trackers and no fonts from other servers. That saves data and energy on every device.
-- We refurbish used laptops and pass them on to charities.
+- Our used laptops are refurbished and passed on to charities.
 
 ## People
 
-- We pay according to open salary bands. Everyone knows the band for their role.
+- We pay according to open salary bands. Everyone knows the band for their role, so pay never turns into a game of poker.
 - Everyone receives a learning budget of EUR 2,000 a year.
 - We support women in technical roles, for example with mentoring and internships.
 - Anyone who notices a breach can report it safely through [Speak up](page:speak_up).
@@ -31,10 +31,10 @@ People use sign-in every day, often several times. So it must be secure, easy to
 
 The product's own code is MIT licensed. Anyone can read it, check it and reuse it. The product has its own public [repository](ext:productRepo).
 
-We build on Keycloak (Apache-2.0) and Frappe (MIT). We neither copy nor change their code. When we find a fault in these projects, we report it there. Everyone in the team has five working days a year for their own contributions to open-source projects.
+We build on Keycloak (Apache-2.0) and Frappe (MIT). We neither copy nor change their code. When we find a fault in these projects, we report it there, where it can be fixed for everyone. Anyone who lives off open software should give something back: everyone in the team has five working days a year for their own contributions to open-source projects.
 
 ## Accessibility
 
-Our websites aim to meet WCAG 2.2 at level AA. WCAG are the international rules for accessible web content. We design for narrow phone screens first and check every page with the keyboard. We write our texts in plain language.
+Our websites aim to meet WCAG 2.2 at level AA. WCAG are the international rules for accessible web content. We design for narrow phone screens first and check every page with the keyboard. We write our texts in plain language, because a sign-in that people cannot understand is a locked door too.
 
 Read more in our [accessibility statement](page:accessibility).

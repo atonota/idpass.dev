@@ -2,6 +2,7 @@
   "id": "services",
   "type": "page",
   "owner": "marketing",
+  "image": "head-services",
   "order": 3,
   "demo": true,
   "demo_note": "The four service packages, their steps, durations and prices are demo content."

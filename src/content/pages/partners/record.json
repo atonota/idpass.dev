@@ -2,6 +2,7 @@
   "id": "partners",
   "type": "page",
   "owner": "sales",
+  "image": "head-partners",
   "order": 2,
   "parent": "company",
   "demo": true,

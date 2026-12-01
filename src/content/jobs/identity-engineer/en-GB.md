@@ -1,6 +1,6 @@
 ---
 title: "Identity Engineer (Keycloak)"
-summary: "You run and extend Keycloak as the core of {{PRODUCT_NAME}}: sign-in methods, sessions and the connection over OIDC."
+summary: "You run and extend Keycloak as the core of {{PRODUCT_NAME}}: sign-in methods, sessions and the connection over OIDC, without ever touching Keycloak's own code."
 slug: "identity-engineer-keycloak"
 status: "published"
 demo: true
@@ -11,14 +11,14 @@ employment: "Full time"
 
 ## About the role
 
-Keycloak is the heart of {{PRODUCT_NAME}}. It handles sign-in, sign-in methods and sessions. You make sure that this core stays secure, stable and easy to extend. One rule always applies: we do not change Keycloak's code. We extend Keycloak only in the ways it provides.
+Keycloak is the heart of {{PRODUCT_NAME}}. It handles sign-in, sign-in methods and sessions. You make sure that this heart beats steadily and securely and stays easy to extend. One rule has no exceptions: we do not change Keycloak's code. We extend Keycloak only in the ways it provides. That is sometimes the longer road, but it is the one that keeps every new version from becoming a nail-biter.
 
 ## Your tasks
 
 - You set up sign-in flows, for example with Google, Apple and LinkedIn.
-- You extend methods such as the e-mail link and the second step with a passkey.
+- You drive forward methods that are still in development: the e-mail link and the second step with a passkey.
 - You write extensions for Keycloak without changing Keycloak's code.
-- You work with the front-end team on the sign-in screens built with Keycloakify.
+- You work with the front-end team on the sign-in screens that are to be built with Keycloakify.
 - You check every change with tests and take part in security reviews.
 
 ## Your profile

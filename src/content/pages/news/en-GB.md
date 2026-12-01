@@ -1,15 +1,15 @@
 ---
 title: "News"
 nav: "News"
-summary: "Announcements, decisions and events about {{PRODUCT_NAME}} and our company."
+summary: "What is moving at {{PRODUCT_NAME}} and in our company: announcements on product decisions, offices and events, the latest first."
 path: "/news"
 status: "published"
 ---
 
-Here you will find our announcements, the latest first. We report on product decisions, new offices, events and our company.
+Here you can read what is moving at our end, the latest announcement first. We report on product decisions, new offices, events and our company.
 
-Each announcement describes the situation on its date. The [product page](product:idp-pass) always shows the current status of every capability.
+Each announcement records the situation on its date. How far a capability has come today is always shown on the [product page](product:idp-pass).
 
 ## Press
 
-For press enquiries, please use the [media contact form](page:contact?intent=media). We will reply as soon as we can.
+For press enquiries, please use the [media contact form](page:contact?intent=media). We will get back to you as soon as we can.

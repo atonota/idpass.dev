@@ -1,7 +1,7 @@
 ---
 title: "Customer stories"
 nav: "Customer stories"
-summary: "How companies are trying out {{PRODUCT_NAME}} in pilot projects. With the starting point, the approach and measurable results."
+summary: "How companies are putting {{PRODUCT_NAME}} to the test in pilot projects: three stories with the starting point, the turning point and measurable results."
 path: "/customer-stories"
 status: "published"
 demo: true
@@ -9,7 +9,7 @@ demo: true
 
 ## Lessons from pilot projects
 
-{{PRODUCT_NAME}} is not live yet. So our first customers are trying out the product in pilot projects in a test environment. The stories below show what they achieved and learnt along the way.
+{{PRODUCT_NAME}} is not live yet. So our first customers are trying out the product in pilot projects in a test environment. The stories below tell what worked, where things still catch and what the teams learnt along the way.
 
 ## Three companies, three tasks
 
@@ -19,4 +19,4 @@ demo: true
 
 ## Always the same structure
 
-Each story describes the company, the problem, the approach and the results in figures. At the end, a person responsible for the project speaks for themselves.
+Each story follows the same arc: the company, the problem, the approach and the results in figures. At the end, a person responsible for the project has the last word.

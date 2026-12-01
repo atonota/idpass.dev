@@ -1,37 +1,37 @@
 ---
 title: "Verpflichtende Firmenanmeldung"
-summary: "Ihre Beschäftigten melden sich nur über die Firmenanmeldung an, nicht mit privaten Konten. Ausnahmen gibt es nur mit Freigabe durch eine zweite Person."
+summary: "Ihre Beschäftigten melden sich nur über die Firmenanmeldung an, nie mit privaten Konten. Ausnahmen gibt es nur, wenn eine zweite Person sie freigibt."
 slug: "verpflichtende-firmenanmeldung"
 status: "published"
 demo: true
 ---
 
-## Für wen und welches Problem
+## Ausgeschieden, aber nicht ausgesperrt
 
-Ein Unternehmen möchte steuern, wie sich seine Beschäftigten anmelden. Verlässt eine Person das Unternehmen, sperrt die IT ihr Firmenkonto. Hat sich die Person aber mit einem privaten Google-Konto angemeldet, bleibt ihr Zugang bestehen.
+Freitag ist ihr letzter Arbeitstag. Die IT sperrt das Firmenkonto, der Laptop geht zurück, der Hausausweis liegt am Empfang. Am Montag meldet sie sich trotzdem wieder an: mit dem privaten Google-Konto, über das sie sich vor Monaten registriert hat. An dieses Konto kommt die IT nicht heran.
 
-Ein zweites Risiko ist die Übernahme vorab angelegter Konten. Jemand legt mit Ihrer E-Mail-Adresse ein Konto an, bevor Sie es tun. Verknüpft ein System Konten allein über die E-Mail-Adresse, übernimmt diese Person später Ihr Konto.
+Diese Lücke kennt jedes Unternehmen, das steuern will, wie sich seine Beschäftigten anmelden. Dazu kommt ein leiseres Risiko: die Übernahme vorab angelegter Konten. Jemand legt mit Ihrer E-Mail-Adresse ein Konto an, bevor Sie es tun. Verknüpft ein System Konten allein über die E-Mail-Adresse, sitzt diese Person später in Ihrem Konto.
 
 ## Unser empfohlener Ansatz
 
 ### Firmenanmeldung vorschreiben
 
-Ihre Organisation schreibt in {{PRODUCT_NAME}} die eigene Firmenanmeldung vor. Dann ist die Anmeldung mit einem privaten Social-Media-Konto für Ihre Beschäftigten gesperrt. Die Regel hängt an einer Rolle. Der Code, der diese Rolle aus der Mitgliedschaft vergibt, fehlt noch.
+Ihre Organisation schreibt in {{PRODUCT_NAME}} die eigene Firmenanmeldung vor. Damit ist die Anmeldung mit einem privaten Social-Media-Konto für Ihre Beschäftigten gesperrt. Sperrt die IT ein Firmenkonto, soll damit auch der letzte Weg hinein verschlossen sein. Die Regel hängt an einer Rolle. Der Code, der diese Rolle aus der Mitgliedschaft vergibt, fehlt noch.
 
 ### Konten nie über die E-Mail-Adresse verknüpfen
 
-{{PRODUCT_NAME}} verknüpft ein externes Konto über den Namen der Plattform und ihre unveränderliche Nutzernummer. Die Regel arbeitet so:
+{{PRODUCT_NAME}} verknüpft ein externes Konto über den Namen der Plattform und ihre unveränderliche Nutzernummer, nicht über die E-Mail-Adresse. Die Regel arbeitet in vier Schritten:
 
 1. Meldet die Plattform keine bestätigte E-Mail-Adresse, lehnt das System die Anmeldung ab.
-2. Gibt es kein Konto mit dieser E-Mail-Adresse, entsteht ein neues Konto. Die Person kann die Adresse nicht selbst eintippen.
+2. Gibt es noch kein Konto mit dieser E-Mail-Adresse, entsteht ein neues. Die Person kann die Adresse dabei nicht selbst eintippen.
 3. Gibt es schon ein Konto, fragt Keycloak nach. Die Person bestätigt die Verknüpfung.
 4. Danach meldet sie sich mit dem Passwort des bestehenden Kontos erneut an.
 
-Auch ein Link per E-Mail verknüpft keine Konten.
+Auch ein Link per E-Mail verknüpft keine Konten. Wer nur Ihre Adresse kennt, hat damit noch keinen Schlüssel in der Hand.
 
 ### Ausnahmen nur mit zweiter Person
 
-Der Firmenanbieter muss bestätigte E-Mail-Adressen melden. Fehlt diese Regel, braucht er einen Ausnahmeeintrag in Frappe. Eine Person beantragt den Eintrag, eine zweite Person gibt ihn frei. Ein freigegebener Eintrag wird weder geändert noch gelöscht. Für eine Änderung entsteht ein neuer Eintrag. Social-Media-Plattformen erhalten nie eine Ausnahme. Die Domain im Eintrag muss der Organisation gehören.
+Der Firmenanbieter muss bestätigte E-Mail-Adressen melden. Fehlt diese Regel, braucht er einen Ausnahmeeintrag in Frappe. Eine Person beantragt den Eintrag, eine zweite gibt ihn frei. Ein freigegebener Eintrag wird weder geändert noch gelöscht: Jede Änderung erzeugt einen neuen Eintrag, und die Geschichte bleibt lesbar. Social-Media-Plattformen erhalten nie eine Ausnahme. Die Domain im Eintrag muss der Organisation gehören.
 
 ## Welche Funktionen diese Lösung nutzt
 
@@ -39,4 +39,4 @@ Der Firmenanbieter muss bestätigte E-Mail-Adressen melden. Fehlt diese Regel, b
 
 ## Was noch fehlt
 
-Die DNS-Prüfung der Domain ist noch geplant. Bis dahin verlangt ein Ausnahmeeintrag einen Nachweis. Die Hintergründe zur Verknüpfung lesen Sie im Beitrag [Warum eine E-Mail-Adresse keine Konten verknüpft](resource:email-linking).
+Das Ziel ist klar: Wer das Unternehmen verlässt, verlässt auch Ihre Anwendungen. Bis dahin ist noch Arbeit zu tun. Die DNS-Prüfung der Domain ist noch geplant. Bis sie steht, verlangt ein Ausnahmeeintrag einen Nachweis. Die Hintergründe zur Verknüpfung lesen Sie im Beitrag [Warum eine E-Mail-Adresse keine Konten verknüpft](resource:email-linking).

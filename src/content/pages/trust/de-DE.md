@@ -1,42 +1,42 @@
 ---
 title: "Trust Center"
 nav: "Trust Center"
-summary: "So gehen wir bei {{PRODUCT_NAME}} mit Sicherheit, Datenschutz und Betrieb um. Hier melden Sie auch eine Sicherheitslücke."
+summary: "Wie wir bei {{PRODUCT_NAME}} mit Sicherheit, Datenschutz und Betrieb umgehen, offen dargelegt und nachprüfbar. Hier melden Sie auch eine Sicherheitslücke."
 path: "/trust-center"
 status: "published"
 demo: true
 ---
 
-Vertrauen entsteht durch Regeln, die man nachprüfen kann. Diese Seite zeigt, nach welchen Grundsätzen wir {{PRODUCT_NAME}} bauen und betreiben. {{PRODUCT_NAME}} ist noch nicht in Betrieb. Die Regeln unten sind daher Anforderungen an das Produkt. Sie beschreiben noch keinen laufenden Dienst.
+Vertrauen lässt sich nicht behaupten. Es wächst aus Regeln, die jeder nachprüfen kann. Diese Seite legt offen, nach welchen Grundsätzen wir {{PRODUCT_NAME}} bauen und betreiben. Noch ist {{PRODUCT_NAME}} nicht in Betrieb. Die Regeln unten sind daher Anforderungen an das Produkt, keine Beschreibung eines laufenden Dienstes.
 
 ## Unser Ansatz für Informationssicherheit
 
-Die Sicherheitsregeln stammen aus der Produktanalyse im [Leitfaden](ext:guidelineProduct). Den aktuellen Stand jeder Funktion zeigt die [Produktseite](product:idp-pass).
+Die Sicherheitsregeln stammen aus der Produktanalyse im [Leitfaden](ext:guidelineProduct). Welchen Stand jede Funktion heute hat, zeigt die [Produktseite](product:idp-pass).
 
-- **Der Link per E-Mail verrät kein Konto.** Das System gibt allen dieselbe Antwort: „Prüfen Sie Ihr E-Mail-Postfach.“ So erfährt niemand, ob ein Konto besteht.
-- **Administratoren melden sich stark an.** Sie brauchen einen Passkey oder einen Hardware-Schlüssel. Heikle Aktionen verlangen eine erneute Bestätigung der Identität.
-- **Die Wiederherstellung ist eine eigene Prüfung.** Der Zugang zum E-Mail-Postfach allein stellt kein Konto wieder her. Auch ein Gesichtsabgleich allein reicht nicht aus.
-- **Ein registriertes Gerät ist kein Identitätsnachweis.** Wer ein Gerät vergisst, beendet alle Sitzungen auf diesem Gerät.
-- **Ein Kontowechsel führt keine Identitäten zusammen.** Ein offener Tab kann nicht mit den Rechten des vorherigen Kontos handeln.
-- **Der Support kann keine Pflichtbedingung überspringen.** Fehlt eine Bedingung, kann auch der Support den Status „bereit“ nicht vergeben.
+- **Der Link per E-Mail verrät kein Konto.** Wer einen Link anfordert, liest immer denselben Satz: „Prüfen Sie Ihr E-Mail-Postfach.“ Ob hinter der Adresse ein Konto steht, erfährt so niemand.
+- **Administratoren melden sich stark an.** Sie brauchen einen Passkey oder einen Hardware-Schlüssel. Vor heiklen Aktionen bestätigen sie ihre Identität erneut.
+- **Die Wiederherstellung ist eine eigene Prüfung.** Der Zugang zum E-Mail-Postfach allein stellt kein Konto wieder her. Auch ein Gesichtsabgleich allein genügt nicht.
+- **Ein registriertes Gerät ist kein Identitätsnachweis.** Wer ein Gerät vergisst, beendet damit alle Sitzungen auf diesem Gerät.
+- **Ein Kontowechsel führt keine Identitäten zusammen.** Ein offener Tab kann nicht mit den Rechten des vorherigen Kontos weiterarbeiten.
+- **Der Support kann keine Pflichtbedingung überspringen.** Fehlt eine Bedingung, kann auch der Support den Status „bereit“ nicht vergeben, ganz gleich, wie dringend die Anfrage klingt.
 
-Dazu kommen technische Grundregeln. Das Sitzungscookie ist für Skripte gesperrt und wird nur über verschlüsselte Verbindungen gesendet. Die Anmeldung nutzt PKCE. PKCE schützt den Anmeldecode davor, unterwegs abgefangen zu werden. Die Rücksprungadresse muss genau mit einer erlaubten Adresse übereinstimmen.
+Darunter liegt ein Fundament aus technischen Grundregeln. Das Sitzungscookie ist für Skripte gesperrt und reist nur über verschlüsselte Verbindungen. Die Anmeldung nutzt PKCE, das den Anmeldecode davor schützt, unterwegs abgefangen zu werden. Und die Rücksprungadresse muss genau mit einer erlaubten Adresse übereinstimmen, statt ihr nur zu ähneln.
 
 <h2 id="report">Sicherheitslücke melden</h2>
 
-Sie haben eine Schwachstelle gefunden? Bitte melden Sie sie vertraulich und nicht als öffentliches Issue. So können wir die Lücke schließen, bevor andere davon erfahren.
+Sie sind auf eine Schwachstelle gestoßen? Dann melden Sie sie bitte vertraulich und nicht als öffentliches Issue. So können wir die Lücke schließen, bevor andere davon erfahren. Für jeden Hinweis sind wir dankbar.
 
 <div data-embed="security-report"></div>
 
 ## Datenschutz
 
-Die Daten der Plattform liegen auf Servern von Hetzner. Rohdaten aus Ausweisdokumenten und Gesichtsaufnahmen werden nie in den Entscheidungsdatensatz kopiert. Ein externer Prüfanbieter hält seine Daten getrennt. Ihre Region steht fest, sobald ein Anbieter gewählt ist.
+Die Daten der Plattform liegen auf Servern von Hetzner. Rohdaten aus Ausweisdokumenten und Gesichtsaufnahmen gelangen nie in den Entscheidungsdatensatz. Ein externer Prüfanbieter hält seine Daten getrennt. In welcher Region er sie speichert, steht fest, sobald ein Anbieter gewählt ist.
 
-Wie wir Daten im Auftrag unserer Kunden verarbeiten, fasst der [Auftragsverarbeitungsvertrag](page:data_processing) zusammen. Welche Dienstleister daran mitwirken, zeigt die Liste der [Unterauftragsverarbeiter](page:subprocessors).
+Wie wir Daten im Auftrag unserer Kunden verarbeiten, fasst der [Auftragsverarbeitungsvertrag](page:data_processing) zusammen. Welche Dienstleister daran mitwirken, nennt die Liste der [Unterauftragsverarbeiter](page:subprocessors).
 
 ## Betrieb und Support
 
-Änderungen durchlaufen vier Umgebungen: alpha, beta, rc und Produktion. Nach dem Start gelten für den Betrieb diese Zielwerte:
+Jede Änderung durchläuft vier Umgebungen, Stufe für Stufe: alpha, beta, rc und schließlich Produktion. Nach dem Start gelten für den Betrieb diese Zielwerte:
 
 | Zielwert | Business | Enterprise |
 |---|---|---|
@@ -55,7 +55,7 @@ Unabhängige Stellen prüfen unser Sicherheitsmanagement regelmäßig.
 - **ISO/IEC 27701 (Demo):** Managementsystem für Datenschutz
 - **Penetrationstest (Demo):** einmal im Jahr durch einen externen Prüfer
 
-Kunden erhalten Prüfberichte auf Anfrage unter einer Vertraulichkeitsvereinbarung.
+Kunden erhalten Prüfberichte auf Anfrage, geschützt durch eine Vertraulichkeitsvereinbarung.
 
 <h2 id="licences">Lizenzen</h2>
 
@@ -66,4 +66,4 @@ Kunden erhalten Prüfberichte auf Anfrage unter einer Vertraulichkeitsvereinbaru
 | Forks anderer Projekte | Lizenz des jeweiligen Projekts |
 | Schriften Outfit und JetBrains Mono | SIL Open Font License 1.1 |
 
-Der Code von Keycloak wird weder kopiert noch verändert. {{PRODUCT_NAME}} nutzt die Erweiterungspunkte von Keycloak. Ein Fork ist eine eigenständige Weiterentwicklung eines anderen Projekts. Er behält immer seine eigene Lizenz. Ein Beispiel ist eine Erweiterung für Ereignisse, die als Fork unter Apache-2.0 steht. Diese Website nutzt die Schriften Outfit und JetBrains Mono.
+Der Code von Keycloak wird weder kopiert noch verändert. {{PRODUCT_NAME}} dockt an den Erweiterungspunkten von Keycloak an. Ein Fork ist eine eigenständige Weiterentwicklung eines anderen Projekts, und er behält immer seine eigene Lizenz. Ein Beispiel ist eine Erweiterung für Ereignisse, die als Fork unter Apache-2.0 steht. Diese Website nutzt die Schriften Outfit und JetBrains Mono.

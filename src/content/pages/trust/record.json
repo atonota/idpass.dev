@@ -2,6 +2,7 @@
   "id": "trust",
   "type": "page",
   "owner": "security",
+  "image": "head-trust",
   "order": 8,
   "demo": true,
   "demo_note": "Real: the security principles (guideline product page, section Güvenlik kuralları), session cookie, PKCE and exact return address, Hetzner hosting, raw document and face data kept out of the decision record, the separate verification provider, the four environments and all licences. Demo: the availability and recovery targets, the certificates, the penetration test and the offer of audit reports."

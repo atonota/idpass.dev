@@ -1,15 +1,15 @@
 ---
 title: "Neuigkeiten"
 nav: "Neuigkeiten"
-summary: "Meldungen, Entscheidungen und Termine rund um {{PRODUCT_NAME}} und unser Unternehmen."
+summary: "Was sich bei {{PRODUCT_NAME}} und in unserem Unternehmen bewegt: Meldungen zu Produktentscheidungen, Standorten und Veranstaltungen, die neueste zuerst."
 path: "/neuigkeiten"
 status: "published"
 ---
 
-Hier finden Sie unsere Meldungen, die neueste zuerst. Wir berichten über Produktentscheidungen, neue Standorte, Veranstaltungen und unser Unternehmen.
+Hier lesen Sie, was sich bei uns bewegt, die neueste Meldung zuerst. Wir berichten über Produktentscheidungen, neue Standorte, Veranstaltungen und unser Unternehmen.
 
-Jede Meldung beschreibt den Stand an ihrem Datum. Den aktuellen Stand jeder Funktion zeigt immer die [Produktseite](product:idp-pass).
+Jede Meldung hält den Stand an ihrem Datum fest. Wie weit eine Funktion heute ist, zeigt immer die [Produktseite](product:idp-pass).
 
 ## Presse
 
-Für Presseanfragen nutzen Sie bitte das [Kontaktformular für Medien](page:contact?intent=media). Wir antworten Ihnen so schnell wie möglich.
+Für Presseanfragen nutzen Sie bitte das [Kontaktformular für Medien](page:contact?intent=media). Wir melden uns so schnell wie möglich bei Ihnen.

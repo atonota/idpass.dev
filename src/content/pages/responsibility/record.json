@@ -2,6 +2,7 @@
   "id": "responsibility",
   "type": "page",
   "owner": "marketing",
+  "image": "head-responsibility",
   "order": 4,
   "parent": "company",
   "demo": true,

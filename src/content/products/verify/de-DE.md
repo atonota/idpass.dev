@@ -1,6 +1,6 @@
 ---
 title: "{{PRODUCT_NAME}} Verify"
-summary: "Identitätsprüfung mit Ausweisdokument und Gesichtsabgleich, bevor eine sensible Aktion startet. Das Ergebnis fließt direkt in die Entscheidung über die Aktion ein."
+summary: "Geplant: eine Identitätsprüfung mit Ausweisdokument und Gesichtsabgleich, bevor eine sensible Aktion startet. Das Ergebnis wird direkt in die Entscheidung über die Aktion einfließen."
 slug: "verify"
 status: "published"
 demo: true
@@ -8,25 +8,27 @@ demo: true
 
 ## Wissen, wer wirklich handelt
 
-Manche Aktionen brauchen mehr als eine Anmeldung. Ein neuer Kunde eröffnet ein Konto. Eine Person ändert eine Bankverbindung. Ein Händler beantragt ein höheres Limit. In solchen Fällen wollen Sie wissen, wer wirklich vor dem Bildschirm sitzt.
+Freitagnachmittag, kurz vor Feierabend. Ein Konto verlangt eine neue Bankverbindung, und die Anmeldung dazu war einwandfrei. Doch sitzt am anderen Ende wirklich die Kontoinhaberin? Oder jemand, der bloß ihr Passwort kennt?
 
-{{PRODUCT_NAME}} Verify wird diese Prüfung übernehmen. Ein externer Anbieter prüft das Ausweisdokument und gleicht das Gesicht ab. Der Frappe-Teil von {{PRODUCT_NAME}} bewertet das Ergebnis mit seinen eigenen Regeln. Erst dann gibt er die Aktion frei.
+Manche Aktionen brauchen mehr als eine Anmeldung. Ein neuer Kunde eröffnet ein Konto. Eine Person ändert eine Bankverbindung. Ein Händler beantragt ein höheres Limit. In solchen Momenten wollen Sie wissen, wer wirklich vor dem Bildschirm sitzt.
+
+{{PRODUCT_NAME}} Verify wird diese Prüfung übernehmen. Ein externer Anbieter prüft dann das Ausweisdokument und gleicht das Gesicht ab. Der Frappe-Teil von {{PRODUCT_NAME}} bewertet das Ergebnis mit seinen eigenen Regeln. Erst dann gibt er die Aktion frei.
 
 <div data-embed="capabilities"></div>
 
 ## So wird eine Prüfung ablaufen
 
 1. Ihre Anwendung verlangt für eine Aktion eine Identitätsprüfung.
-2. Die Person zeigt ihren Ausweis und ihr Gesicht vor der Kamera.
+2. Die Person hält ihren Ausweis in die Kamera und zeigt ihr Gesicht.
 3. Der Prüfanbieter sendet sein Ergebnis als signierte Meldung.
-4. {{PRODUCT_NAME}} prüft die Signatur und verarbeitet jede Meldung nur einmal.
+4. {{PRODUCT_NAME}} prüft die Signatur und verarbeitet jede Meldung nur ein einziges Mal.
 5. Die Entscheidung über die Aktion nutzt das Ergebnis als Nachweis.
 
-Startet die Kamera nicht, kann die Person auf ihr Telefon wechseln. Sie kann auch einen anderen erlaubten Weg wählen.
+Startet die Kamera nicht, wechselt die Person auf ihr Telefon oder wählt einen anderen erlaubten Weg. Niemand bleibt vor einer schwarzen Kameravorschau hängen.
 
 ## Datenschutz von Anfang an
 
-Rohdaten von Dokument und Gesicht werden nie in den Entscheidungseintrag kopiert. Die Daten der Plattform liegen auf Servern von Hetzner. Die Daten des Prüfanbieters bleiben davon getrennt. Ihre Region steht fest, sobald ein Anbieter gewählt ist.
+Rohdaten von Dokument und Gesicht landen nie im Entscheidungseintrag. Dort stehen nur das Ergebnis und sein Nachweis. Die Daten der Plattform liegen auf Servern von Hetzner. Die Daten des Prüfanbieters bleiben davon getrennt. Deren Region steht fest, sobald ein Anbieter gewählt ist.
 
 ## Preise
 
@@ -39,14 +41,14 @@ Verify ergänzt einen Plan von {{PRODUCT_NAME}}. Alle Preise verstehen sich pro 
 <details>
 <summary>Kann ich Verify heute schon nutzen?</summary>
 
-Nein. Verify ist geplant. Ein Prüfanbieter ist noch nicht gewählt. Der Code, der eine Prüfung startet, fehlt noch.
+Nein. Verify ist geplant. Ein Prüfanbieter ist noch nicht gewählt, und der Code, der eine Prüfung startet, fehlt noch.
 
 </details>
 
 <details>
 <summary>Was ist heute schon gebaut?</summary>
 
-Der Empfang für Prüfmeldungen ist in Frappe vorhanden. Er weist eine Meldung mit ungültiger Signatur ab. Dieselbe Meldung verarbeitet er nie zweimal. Bis ein Anbieter gewählt ist, weist er jede Meldung ab.
+Der Empfang für Prüfmeldungen steht bereits in Frappe. Er weist jede Meldung mit ungültiger Signatur ab und verarbeitet dieselbe Meldung nie zweimal. Solange kein Anbieter gewählt ist, weist er jede Meldung ab.
 
 </details>
 

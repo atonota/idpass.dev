@@ -2,6 +2,7 @@
   "id": "solutions",
   "type": "page",
   "owner": "marketing",
+  "image": "head-solutions",
   "order": 4,
   "demo": true,
   "demo_note": "The industry and use-case framing is marketing copy written for the template. Capability statuses on the solution pages are real."

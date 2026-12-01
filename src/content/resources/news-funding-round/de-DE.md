@@ -1,27 +1,27 @@
 ---
-title: "Finanzierungsrunde über 4,8 Mio. EUR abgeschlossen"
-summary: "Wir haben eine Finanzierungsrunde über 4,8 Mio. EUR abgeschlossen. Das Geld fließt in Entwicklung, Sicherheit und den Ausbau des Teams."
+title: "Finanzierungsrunde abgeschlossen: 4,8 Mio. EUR für Entwicklung, Sicherheit und Team"
+summary: "Wir haben eine Finanzierungsrunde über 4,8 Mio. EUR abgeschlossen, angeführt von Musterkapital Ventures. Das Geld fließt in Entwicklung, unabhängige Sicherheitsprüfungen und ein größeres Team."
 slug: "finanzierungsrunde-abgeschlossen"
 status: "published"
 demo: true
 date: "2026-07-14"
 ---
 
-Musterstadt, {{date:2026-07-14}}. Wir haben eine Finanzierungsrunde über 4,8 Mio. EUR abgeschlossen. Die Musterkapital Ventures GmbH führt die Runde an. Die bisherigen Gesellschafter beteiligen sich ebenfalls.
+Musterstadt, {{date:2026-07-14}}. Wir haben eine Finanzierungsrunde über 4,8 Mio. EUR abgeschlossen. Angeführt wird sie von der Musterkapital Ventures GmbH, und auch die bisherigen Gesellschafter ziehen mit.
 
 ## Wofür wir das Geld einsetzen
 
-- Wir vergrößern das Team auf 24 Personen.
+- Unser Team wächst auf 24 Personen.
 - Wir eröffnen ein weiteres Büro in Örnekkent in der Türkei.
-- Wir lassen unsere Software regelmäßig von unabhängigen Fachleuten auf Sicherheit prüfen.
-- Wir investieren in Barrierefreiheit und in Texte auf Deutsch, Englisch und Türkisch.
+- Unabhängige Fachleute prüfen unsere Software künftig regelmäßig auf Sicherheit.
+- Wir investieren in Barrierefreiheit und in sorgfältige Texte auf Deutsch, Englisch und Türkisch.
 
 ## Stimmen zur Finanzierung
 
-„Jede Anwendung braucht eine sichere Anmeldung. Kaum ein Team will sie selbst bauen“, sagt Dr. Katharina Brandt, Geschäftsführerin. „Mit dieser Runde können wir sorgfältig und offen entwickeln.“
+„Jede Anwendung braucht eine sichere Anmeldung, aber kaum ein Team will sie selbst bauen“, sagt Dr. Katharina Brandt, Geschäftsführerin. „Diese Runde gibt uns die Zeit, sorgfältig und offen zu entwickeln.“
 
-„Offener Code und eine klare Trennung von Anmeldung und Berechtigung haben uns überzeugt“, sagt Felix Hartmann, Partner bei Musterkapital Ventures.
+„Uns haben zwei Dinge überzeugt: offener Code und eine klare Trennung von Anmeldung und Berechtigung“, sagt Felix Hartmann, Partner bei Musterkapital Ventures.
 
 ## Über Musterkapital Ventures
 
-Musterkapital Ventures investiert in europäische Softwareunternehmen, die ihren Code offen entwickeln. Der Fonds begleitet Unternehmen von der ersten Finanzierung bis zum Wachstum.
+Musterkapital Ventures investiert in europäische Softwareunternehmen, die ihren Code offen entwickeln. Der Fonds begleitet sie von der ersten Finanzierung bis in die Wachstumsphase.

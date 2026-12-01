@@ -2,6 +2,7 @@
   "id": "migration",
   "type": "service",
   "owner": "marketing",
+  "image": "service-migration",
   "order": 2,
   "demo": true,
   "demo_note": "The service package, its steps, duration and price are demo content. The account-linking rule it describes is a real product fact.",

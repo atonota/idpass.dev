@@ -2,6 +2,7 @@
   "id": "speak_up",
   "type": "page",
   "owner": "legal",
+  "image": "head-speak-up",
   "order": 7,
   "parent": "company",
   "demo": true,

@@ -2,6 +2,7 @@
   "id": "support",
   "type": "page",
   "owner": "product",
+  "image": "head-support",
   "order": 9,
   "demo": true,
   "demo_note": "Real: technical questions go to the issues of the product repository, vulnerabilities go to the trust centre. Demo: the support plans, hours and response targets."

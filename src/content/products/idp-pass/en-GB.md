@@ -1,6 +1,6 @@
 ---
 title: "{{PRODUCT_NAME}}"
-summary: "One shared sign-in for your applications, built on Keycloak. {{PRODUCT_NAME}} decides separately who signs in and what that person may do."
+summary: "One sign-in for all your applications, built on Keycloak. {{PRODUCT_NAME}} settles separately who is signing in and what that person may do next."
 slug: "idp-pass"
 status: "published"
 demo: true
@@ -8,27 +8,27 @@ demo: true
 
 ## What problem does {{PRODUCT_NAME}} solve?
 
-Many applications build their own sign-in. Each application then stores its own passwords and its own rules. This costs time and opens security gaps.
+The customer portal has its own password field. The dealer portal has a second, the back office a third. Each application keeps its own passwords, follows its own rules and has its own blind spots. What began as a small chore grows with every new application: more work, a wider attack surface, more doors than anyone can watch at once.
 
-{{PRODUCT_NAME}} is one shared sign-in for applications. A person signs in once and then uses several applications. We run the product as SaaS. Other companies will be able to use it for their own applications for a fee.
+{{PRODUCT_NAME}} replaces this patchwork with one shared sign-in. A person signs in once and then works across several applications. We run the product as SaaS. Other companies will be able to use it for their own applications for a fee.
 
-The product separates two questions. Keycloak checks who a person is. The product's Frappe part checks whether that person may carry out a given action.
+The real trick is a clean separation. Keycloak settles who a person is. The product's Frappe part decides whether that person may carry out a given action. A successful sign-in therefore opens no door by itself: every action gets its own answer.
 
 <div data-embed="capabilities"></div>
 
 ## Integration and compatibility
 
 - **OIDC:** your application connects to {{PRODUCT_NAME}} as an ordinary OIDC client. OIDC is the open standard that applications use to verify a sign-in.
-- **Keycloak:** Keycloak handles sign-in, sign-in methods and sessions. Keycloak's code stays unchanged.
-- **Frappe:** the Frappe part manages memberships and decisions about actions. It will be completed with the corecore SDK.
-- **corecore:** corecore uses {{PRODUCT_NAME}} as its default sign-in. The provider can be replaced. Read more on [corecore.dev](ext:corecoreDev).
+- **Keycloak:** Keycloak handles sign-in, sign-in methods and sessions. Its code stays unchanged.
+- **Frappe:** the Frappe part manages memberships and decides on actions. It will be completed with the corecore SDK.
+- **corecore:** corecore uses {{PRODUCT_NAME}} as its default sign-in. The provider remains replaceable. Read more on [corecore.dev](ext:corecoreDev).
 - **Addresses:** the sign-in screen will run at `{{LOGIN_HOST}}` and the programme gateway at `{{API_HOST}}`. Both addresses come from configuration. The DNS record does not exist yet.
 
-Read the details in the guide [Connect an application over OIDC](resource:connect-oidc).
+The guide [Connect an application over OIDC](resource:connect-oidc) walks you through the connection step by step.
 
 ## Pricing
 
-All prices are in euros, excluding VAT. Billing is monthly.
+The plans grow with your applications: from the first connection to a platform with rules of its own. All prices are in euros, excluding VAT. Billing is monthly.
 
 <div data-embed="pricing"></div>
 
@@ -39,21 +39,21 @@ All prices are in euros, excluding VAT. Billing is monthly.
 <details>
 <summary>Can I use {{PRODUCT_NAME}} today?</summary>
 
-Not yet. The product is not live. Every capability on this page shows its current status.
+Not yet. The product is not live. That is why every capability on this page carries its current status, so you always know where things stand.
 
 </details>
 
 <details>
 <summary>Which accounts can I sign in with?</summary>
 
-First with Google, Apple and LinkedIn. Facebook and X stay switched off until an extra check is finished. These two platforms do not report whether the e-mail address is confirmed.
+Google, Apple and LinkedIn come first. Facebook and X stay switched off for now, until an extra check has been built. The reason: these two platforms do not report whether the e-mail address is confirmed.
 
 </details>
 
 <details>
 <summary>May everyone who has signed in do everything?</summary>
 
-No. Signing in is not permission. Without a membership in an organisation, a person cannot place an order there, for example.
+No. Signing in is not permission. Without a membership in an organisation, a person cannot place an order there, for example, not even after a successful sign-in.
 
 </details>
 
@@ -74,14 +74,14 @@ Platform data is kept on Hetzner servers. Data held by an external verification 
 <details>
 <summary>Is the code open?</summary>
 
-Yes. The product's own code is MIT licensed. Keycloak is Apache-2.0 licensed.
+Yes. The product's own code is MIT licensed. Keycloak is licensed under Apache-2.0.
 
 </details>
 
 <details>
 <summary>How is {{PRODUCT_NAME}} related to corecore?</summary>
 
-corecore takes its sign-in from {{PRODUCT_NAME}}. The Frappe part of {{PRODUCT_NAME}} is built with the corecore SDK. The two products depend on each other by design.
+The connection runs both ways. corecore takes its sign-in from {{PRODUCT_NAME}}. The Frappe part of {{PRODUCT_NAME}}, in turn, is built with the corecore SDK. The two products depend on each other by design.
 
 </details>
 

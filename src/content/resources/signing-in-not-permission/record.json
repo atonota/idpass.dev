@@ -2,6 +2,7 @@
   "id": "signing-in-not-permission",
   "type": "resource",
   "owner": "product",
+  "image": "resource-not-permission",
   "order": 3,
   "kind": "guide",
   "status": "progress",

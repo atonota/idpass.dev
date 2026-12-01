@@ -2,6 +2,7 @@
   "id": "nordlicht-logistik",
   "type": "customer_story",
   "owner": "marketing",
+  "image": "story-nordlicht",
   "order": 1,
   "demo": true,
   "demo_note": "Fictional customer story. The company, the people, the pilot, the dates and every figure are invented. The product rules it mentions are real.",
@@ -18,8 +19,8 @@
       "label": { "de-DE": "weniger Anfragen zum Zurücksetzen von Passwörtern in der Pilotgruppe", "en-GB": "fewer password reset requests in the pilot group", "tr-TR": "deneme grubunda daha az parola sıfırlama isteği" } }
   ],
   "testimonials": [
-    { "demo": true, "name": "Lena Hoffmann", "company": "Nordlicht Logistik GmbH",
+    { "demo": true, "name": "Lena Hoffmann", "portrait": "portrait-lena-hoffmann", "company": "Nordlicht Logistik GmbH",
       "role": { "de-DE": "Leiterin IT-Sicherheit", "en-GB": "Head of IT Security", "tr-TR": "Bilgi güvenliği yöneticisi" },
-      "quote": { "de-DE": "Früher hatte jedes Portal eigene Konten und eigene Regeln. Im Pilot schreibt unsere Organisation die Firmenanmeldung vor. Genau diese klare Linie wollte unser Prüfer sehen.", "en-GB": "Each portal used to have its own accounts and its own rules. In the pilot, our organisation requires company sign-in. That clear line is exactly what our auditor wanted to see.", "tr-TR": "Eskiden her portalın kendi hesapları ve kuralları vardı. Deneme projesinde şirketimiz kendi girişini zorunlu kıldı. Denetçimiz tam olarak bu açık kuralı görmek istedi." } }
+      "quote": { "de-DE": "Früher war jedes Portal ein kleines Reich mit eigenen Konten und eigenen Regeln. Im Pilot schreibt unsere Organisation die Firmenanmeldung vor. Genau diese klare Linie wollte unser Prüfer sehen.", "en-GB": "Each portal used to be a little kingdom with its own accounts and its own rules. In the pilot, our organisation requires company sign-in. That clear line is exactly what our auditor wanted to see.", "tr-TR": "Eskiden her portalın kendi hesapları ve kuralları vardı. Deneme projesinde şirketimiz kendi girişini zorunlu kıldı. Denetçimiz tam olarak bu açık kuralı görmek istedi." } }
   ]
 }

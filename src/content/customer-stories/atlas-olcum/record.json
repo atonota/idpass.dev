@@ -2,6 +2,7 @@
   "id": "atlas-olcum",
   "type": "customer_story",
   "owner": "marketing",
+  "image": "story-atlas",
   "order": 3,
   "demo": true,
   "demo_note": "Fictional customer story. The company, the people, the pilot, the dates and every figure are invented. The product rules and statuses it mentions are real.",
@@ -18,8 +19,8 @@
       "label": { "de-DE": "Tage für die Prüfnachweise statt bisher neun", "en-GB": "days to prepare audit evidence instead of nine", "tr-TR": "günde hazırlanan denetim kanıtları (önceden dokuz gün)" } }
   ],
   "testimonials": [
-    { "demo": true, "name": "Elif Yıldırım", "company": "Atlas Ölçüm A.Ş.",
+    { "demo": true, "name": "Elif Yıldırım", "portrait": "portrait-elif-yildirim", "company": "Atlas Ölçüm A.Ş.",
       "role": { "de-DE": "Direktorin Informationssicherheit", "en-GB": "Director of Information Security", "tr-TR": "Bilgi güvenliği direktörü" },
-      "quote": { "de-DE": "Eine Auszahlung hängt nicht mehr an einer Anmeldung von heute Morgen. Vor jeder Freigabe fragt das System erneut nach dem Schlüssel. Unsere Prüfnachweise stellen wir jetzt in zweieinhalb Tagen zusammen.", "en-GB": "A payout no longer rests on a sign-in from this morning. Before every approval the system asks for the key again. We now put together our audit evidence in two and a half days.", "tr-TR": "Bir ödeme artık sabah yapılan bir girişe dayanmıyor. Sistem her onaydan önce anahtarı yeniden istiyor. Denetim kanıtlarımızı artık iki buçuk günde hazırlıyoruz." } }
+      "quote": { "de-DE": "Früher genügte eine Anmeldung vom Morgen, um am Nachmittag Geld zu bewegen. Im Pilot will das System vor jeder Freigabe erneut den Schlüssel sehen. Unsere Prüfnachweise stehen jetzt in zweieinhalb Tagen statt in neun.", "en-GB": "A sign-in from the morning used to be enough to move money in the afternoon. In the pilot, the system wants to see the key again before every approval. Our audit evidence is now ready in two and a half days rather than nine.", "tr-TR": "Bir ödeme artık sabah yapılan bir girişe dayanmıyor. Sistem her onaydan önce anahtarı yeniden istiyor. Denetim kanıtlarımızı artık iki buçuk günde hazırlıyoruz." } }
   ]
 }

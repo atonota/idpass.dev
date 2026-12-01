@@ -2,6 +2,7 @@
   "id": "email-linking",
   "type": "resource",
   "owner": "product",
+  "image": "resource-email-linking",
   "order": 2,
   "kind": "guide",
   "status": "progress",

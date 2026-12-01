@@ -2,5 +2,6 @@
   "id": "contact",
   "type": "page",
   "owner": "marketing",
+  "image": "head-contact",
   "order": 10
 }

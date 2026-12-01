@@ -1,18 +1,18 @@
 ---
 title: "Accessibility statement"
 nav: "Accessibility"
-summary: "This website should work well for everyone. This statement explains how we test it and where limits remain."
+summary: "This website should work well for everyone. This statement explains how we test it, where limits remain and how you can report a barrier to us."
 path: "/accessibility"
 status: "published"
 ---
 
 ## Our goal
 
-Everyone should be able to use this website without barriers. Our benchmark is the Web Content Accessibility Guidelines (WCAG) 2.2 at level AA. This is the international standard for accessible websites.
+Everyone should be able to use this website without barriers. Our benchmark is the Web Content Accessibility Guidelines (WCAG) 2.2 at level AA, the international standard for accessible websites.
 
 ## How we test the website
 
-We test the website in these ways:
+We test the website in several ways:
 
 - automated axe checks on every page, in the light and the dark theme
 - use with the keyboard alone
@@ -21,17 +21,19 @@ We test the website in these ways:
 - reduced motion when your system asks for it
 - the browser engines Chromium and WebKit
 
-Automated checks do not find every barrier.
+Automated checks are like a net: some barriers slip through the mesh.
 
 ## Known limitations
 
-- We have not yet tested the website on real devices. Tests with screen readers are also still missing.
+These are the limits we know of today:
+
+- We have not yet tested the website on real devices. Tests with screen readers are also still outstanding.
 - The logo on the home page moves. You can pause the movement with a button. If your system asks for reduced motion, the logo stays still.
 - The technical documentation in the [guideline](ext:guideline) is available in Turkish only.
 
 ## Report a barrier
 
-Have you come across a barrier? Please report it as an issue in the [{{PRODUCT_REPO}}](ext:productIssues) repository. You need a GitHub account to do so. Describe the page, your device and what did not work. We review every report and reply in the issue.
+Have you come across a barrier? Then we would like to hear about it. Please report it as an issue in the [{{PRODUCT_REPO}}](ext:productIssues) repository. You need a GitHub account to do so. Describe the page, your device and what did not work. We review every report and reply in the issue.
 
 ## About this statement
 

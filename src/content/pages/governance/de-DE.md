@@ -1,7 +1,7 @@
 ---
 title: "Unternehmensführung"
 nav: "Unternehmensführung"
-summary: "Klare Zuständigkeiten, schriftliche Regeln und unabhängige Kontrolle. So führen wir ein Unternehmen, dem andere ihre Anmeldung anvertrauen."
+summary: "Klare Zuständigkeiten, schriftliche Regeln und eine Kontrolle, die nicht von uns selbst abhängt. So führen wir ein Unternehmen, dem andere ihre Anmeldung anvertrauen."
 path: "/unternehmen/unternehmensfuehrung"
 status: "published"
 demo: true
@@ -9,11 +9,11 @@ demo: true
 
 ## Unsere Grundsätze
 
-Wer eine Anmeldung betreibt, trägt Verantwortung für viele Menschen. Deshalb führen wir unser Unternehmen nach klaren und schriftlichen Regeln. Jede wichtige Entscheidung hat eine verantwortliche Person. Jede Regel ist für alle Beschäftigten einsehbar.
+Wer eine Anmeldung betreibt, hält die Schlüssel zu vielen Häusern in der Hand. Das verlangt mehr als guten Willen. Deshalb führen wir unser Unternehmen nach klaren, schriftlichen Regeln. Jede wichtige Entscheidung hat eine verantwortliche Person, und jede Regel ist für alle Beschäftigten einsehbar.
 
 ## Führungsstruktur
 
-Die Geschäftsführung leitet das Unternehmen. Ein Beirat aus drei unabhängigen Mitgliedern berät sie und überwacht wichtige Entscheidungen. Der Beirat tagt viermal im Jahr. Ein Prüfungsausschuss des Beirats begleitet den Jahresabschluss und das Risikomanagement.
+Die Geschäftsführung leitet das Unternehmen. Ein Beirat aus drei unabhängigen Mitgliedern berät sie und überwacht wichtige Entscheidungen. Er tagt viermal im Jahr. Ein Prüfungsausschuss des Beirats begleitet den Jahresabschluss und das Risikomanagement.
 
 <div data-embed="team"></div>
 
@@ -26,22 +26,22 @@ Die Geschäftsführung leitet das Unternehmen. Ein Beirat aus drei unabhängigen
 
 ## Richtlinien
 
-- **Verhaltenskodex:** Er gilt für alle Beschäftigten und für die Geschäftsführung.
+- **Verhaltenskodex:** Er gilt für alle Beschäftigten und ebenso für die Geschäftsführung.
 - **Informationssicherheit:** Unser Managementsystem folgt ISO/IEC 27001 (Demo).
 - **Datenschutz:** Wir verarbeiten personenbezogene Daten nach der DSGVO und für die Türkei nach dem KVKK.
-- **Korruption und Interessenkonflikte:** Wir lehnen Bestechung ab. Interessenkonflikte legen wir offen.
+- **Korruption und Interessenkonflikte:** Wir lehnen Bestechung ab und legen Interessenkonflikte offen.
 - **Lieferanten:** Unsere Anforderungen an Lieferanten stehen auf der Seite [Lieferanten](page:suppliers).
 - **Sicherheitslücken:** Wie Sie eine Lücke melden, lesen Sie im [Trust Center](page:trust#report).
 
 ## Risiko und Compliance
 
-Die Geschäftsführung bewertet die wichtigsten Risiken jedes Quartal. Dazu gehören Sicherheit, Datenschutz, die Abhängigkeit von Lieferanten und die Finanzierung. Für jedes Risiko gibt es eine verantwortliche Person und eine Maßnahme. Der Beirat erhält den Bericht.
+Risiken verschwinden nicht, wenn man wegsieht. Deshalb bewertet die Geschäftsführung jedes Quartal die wichtigsten von ihnen: Sicherheit, Datenschutz, die Abhängigkeit von Lieferanten und die Finanzierung. Für jedes Risiko gibt es eine verantwortliche Person und eine Maßnahme. Der Beirat erhält den Bericht.
 
 Eine unabhängige Wirtschaftsprüfungsgesellschaft prüft jedes Jahr den Jahresabschluss. Die Compliance-Beauftragte schult alle Beschäftigten einmal im Jahr zu unseren Richtlinien.
 
 ## Transparenz
 
-Wichtige Produktentscheidungen halten wir schriftlich fest. Sie stehen öffentlich in den [Entscheidungen des Leitfadens](ext:guidelineDecisions). So kann jede Person nachlesen, was wir entschieden haben und warum.
+Wichtige Produktentscheidungen halten wir schriftlich fest. Sie stehen öffentlich in den [Entscheidungen des Leitfadens](ext:guidelineDecisions). So kann jede Person nachlesen, was wir entschieden haben und warum, auch Jahre später noch.
 
 ## Hinweise auf Verstöße
 

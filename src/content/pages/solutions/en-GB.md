@@ -1,7 +1,7 @@
 ---
 title: "Solutions"
 nav: "Solutions"
-summary: "Solutions for industries and use cases. Each solution shows which {{PRODUCT_NAME}} capabilities it uses and how far along they are."
+summary: "Solutions for industries and use cases. Each solution shows which {{PRODUCT_NAME}} capabilities it uses and how far along they already are."
 path: "/solutions"
 status: "published"
 demo: true
@@ -9,9 +9,9 @@ demo: true
 
 ## From the problem to the right sign-in
 
-Every industry asks different questions of a sign-in. A SaaS provider needs separate organisations for its customers. A financial services firm needs an extra check before money moves.
+A bank and a software house ask very different things of a sign-in, and every industry has questions of its own. A financial services firm needs an extra check before money moves: a second look before every approval. A SaaS provider needs separate organisations for its customers, one for each of them.
 
-So our solutions start with your problem. Each solution describes a recommended approach. It shows which capabilities, modules and services we combine for it.
+That is why our solutions start with your problem, not with our product. Each solution describes a recommended approach. It shows which capabilities, modules and services we combine for it.
 
 ## Industries and use cases
 
@@ -20,4 +20,4 @@ So our solutions start with your problem. Each solution describes a recommended 
 
 ## The real status in every solution
 
-{{PRODUCT_NAME}} is not live yet. So every solution shows the real status of the capabilities it uses. You can see up front what has already been written in code and what is still planned.
+{{PRODUCT_NAME}} is not live yet. So every solution shows the real status of the capabilities it uses. You can see up front what has already been written in code and what is still planned, with no small print.

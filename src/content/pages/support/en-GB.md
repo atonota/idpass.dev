@@ -1,7 +1,7 @@
 ---
 title: "Support"
 nav: "Support"
-summary: "Where to get help with {{PRODUCT_NAME}} today, and which support plans apply once it is live."
+summary: "Where to get help with {{PRODUCT_NAME}} today, which support plans apply once it is live and how quickly we respond when something in sign-in goes wrong."
 path: "/support"
 status: "published"
 demo: true
@@ -9,7 +9,7 @@ demo: true
 
 ## Help available today
 
-{{PRODUCT_NAME}} is not live yet. Today, ask technical questions as an issue in the [{{PRODUCT_REPO}}](ext:productIssues) repository. An issue is a public entry on GitHub. The project team answers there for everyone to see. So the answers help others too.
+{{PRODUCT_NAME}} is not live yet, but your questions are welcome already. Ask technical ones as an issue in the [{{PRODUCT_REPO}}](ext:productIssues) repository. An issue is a public entry on GitHub. The project team answers there for everyone to see. So every answer also helps the next person who runs into the same question.
 
 Please never report a vulnerability as a public issue. Use the confidential route in the [trust centre](page:trust#report) instead.
 
@@ -23,11 +23,11 @@ Once the product is live, every plan comes with matching support.
 | Business | Support form and e-mail | Monday to Friday, 8:00 to 18:00 |
 | Enterprise | Named contact and phone | Around the clock for critical incidents |
 
-All times are German time.
+All times refer to German time.
 
 ## Response targets
 
-The response time starts when your request arrives. It depends on how serious the problem is.
+The clock starts when your request arrives. How quickly we respond depends on how serious the problem is.
 
 | Priority | Example | Business | Enterprise |
 |---|---|---|---|
@@ -38,8 +38,10 @@ The response time starts when your request arrives. It depends on how serious th
 
 ## How to get a faster answer
 
+A good report saves everyone a round of follow-up questions:
+
 - Name the application and the organisation concerned.
-- Describe what you expected and what happened.
+- Describe what you expected and what happened instead.
 - Never send passwords, codes or ID data.
 
 ## Frequently asked questions
@@ -61,6 +63,6 @@ Yes. Support is part of every plan. On the Enterprise plan, we also agree named 
 <details>
 <summary>What do I do if something breaks outside office hours?</summary>
 
-On the Enterprise plan, you can reach us by phone around the clock for critical incidents. On the other plans, we handle your request on the next working day.
+On the Enterprise plan, you can reach us by phone around the clock for critical incidents. On the other plans, we pick up your request on the next working day.
 
 </details>

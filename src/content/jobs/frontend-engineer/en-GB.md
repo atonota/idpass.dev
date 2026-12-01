@@ -1,6 +1,6 @@
 ---
 title: "Frontend Engineer (React)"
-summary: "You shape the sign-in screens of {{PRODUCT_NAME}} with React and Keycloakify: clear, fast and accessible."
+summary: "You shape the sign-in screens of {{PRODUCT_NAME}} with React and Keycloakify: clear, fast and accessible, even on a screen just 320 pixels wide."
 slug: "frontend-engineer-react"
 status: "published"
 demo: true
@@ -11,23 +11,23 @@ employment: "Full time"
 
 ## About the role
 
-The sign-in screen is the first thing people see of {{PRODUCT_NAME}}. We write these screens in React with Keycloakify. So they do not look like Keycloak. Keycloak still serves them and keeps the security flows. You make sure that these screens are clear, fast and usable by everyone.
+The sign-in screen is the first thing people see of {{PRODUCT_NAME}}, and the thing they remember when something goes wrong. We plan to build these screens in React with Keycloakify. That way they will not look like Keycloak, even though Keycloak serves them and stays in charge of the security flows. You make sure that these screens are clear, fast and usable by everyone.
 
 ## Your tasks
 
 - You build the sign-in screens with React, TypeScript and Keycloakify.
-- You design for screens 320 pixels wide first, then for larger ones.
+- You design for screens 320 pixels wide first, and only then for larger ones.
 - You make sure that every screen meets WCAG 2.2 at level AA.
 - You test every screen automatically in Chromium and WebKit, with mouse, touch and keyboard.
-- You prepare all texts for German, English and Turkish, including very long German words.
+- You prepare all texts for German, English and Turkish, including German compounds two dozen letters long.
 
 ## Your profile
 
 - At least three years of experience with React and TypeScript
 - Solid knowledge of accessible interfaces
 - Experience with automated browser tests, for example with Playwright
-- Enjoyment of clean CSS and of design systems
-- Very good English. German or Turkish is a plus.
+- A love of clean CSS and of design systems
+- Very good English; German or Turkish is a plus
 
 ## What we offer
 

@@ -2,6 +2,7 @@
   "id": "passwordless-access",
   "type": "solution",
   "owner": "marketing",
+  "image": "solution-passwordless",
   "order": 4,
   "kind": "use_case",
   "status": "progress",

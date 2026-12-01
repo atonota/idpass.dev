@@ -1,25 +1,25 @@
 ---
 title: "Development status of {{PRODUCT_NAME}}"
-summary: "What is available, what is in development and what is still planned. The order follows only the dependencies, with no dates and no durations."
+summary: "What is available, what is being worked on and what is still only planned. The order follows dependencies alone, with no dates and no durations."
 slug: "development-status"
 status: "published"
 ---
 
 ## Where {{PRODUCT_NAME}} stands today
 
-{{PRODUCT_NAME}} is not live yet. No feature has been tried on a live server so far. This report shows for every requirement what is available, what is under way and what is still missing.
+{{PRODUCT_NAME}} is not live yet, and no feature has been tried on a live server so far. This report is therefore a stocktake. For every requirement it shows what is available, what is under way and what is still missing.
 
-The report gives no dates and no durations. The order comes only from dependencies.
+You will look in vain for dates or durations here, and that is deliberate. The order comes from dependencies alone.
 
 ## What the order depends on
 
-The product belongs to phase P7 of the platform. P7 opens when P1 and P2 are finished. P1 brings the platform's Keycloak sign-in, which {{PRODUCT_NAME}} builds on. P2 brings billing, because the product is paid for. The product's Frappe part will be completed with the corecore SDK.
+The product belongs to phase P7 of the platform. P7 opens only once P1 and P2 are complete. P1 lays the foundation: the platform's Keycloak sign-in, on which {{PRODUCT_NAME}} builds. P2 brings billing, because the product is paid for. The product's Frappe part will be completed with the corecore SDK.
 
-Development has already started. The product still stays in phase P7.
+Development has already started. The early start does not move the product, though: it stays in phase P7.
 
 ## Available, in development, planned
 
-A feature is “Available” when code and a test exist and the test has passed locally. A feature is “In development” when the code is written and tested locally but one task is still open. A feature is “Planned” when the product does not offer it today.
+Three states, each with a clear condition. A feature is “Available” when code and a test exist and the test has passed locally. It is “In development” when the code is written and tested locally but one task is still open. It is “Planned” when the product does not offer it today.
 
 <div data-embed="roadmap"></div>
 
@@ -29,4 +29,4 @@ The product's requirements carry the IDs G-157 to G-167. Only G-157 is available
 
 <div data-embed="requirements"></div>
 
-You will find the full text of every requirement on the [guideline site](ext:guidelineRequirements). The [roadmap](ext:guidelineRoadmap) shows the phases and their dependencies.
+You will find the full text of every requirement on the [guideline site](ext:guidelineRequirements). The [roadmap](ext:guidelineRoadmap) shows how the phases build on and depend on one another.

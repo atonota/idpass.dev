@@ -1,26 +1,30 @@
 ---
 title: "Managed operations and monitoring"
-summary: "We monitor your sign-in around the clock, apply updates and respond to incidents. With fixed response times and a monthly report."
+summary: "We keep watch over your sign-in day and night, roll out updates once you have agreed them and step in on incidents within fixed response times. Every month brings a report."
 slug: "managed-operations"
 status: "published"
 demo: true
 ---
 
+Sign-in rarely fails during office hours. It falls over on a Sunday evening because a certificate has expired, or at month end when everyone tries to get in at once. With this package, someone is keeping watch, so you do not first hear about an incident from your support desk.
+
 ## What you get
 
-- Monitoring of sign-ins, error rates and certificates on 365 days a year.
-- Updates of Keycloak and the {{PRODUCT_NAME}} extensions, agreed with you in advance.
+- Monitoring of sign-ins, error rates and certificates 365 days a year.
+- Updates to Keycloak and the {{PRODUCT_NAME}} extensions, each one agreed with you beforehand.
 - Help with incidents within fixed response times.
-- A monthly report with key figures, incidents and recommendations.
+- A monthly report with key figures, incidents and concrete recommendations.
 
 ## How it runs
 
-1. Together we decide which flows and key figures we monitor.
-2. We set up alerts and test them with you.
-3. We take over day-to-day operations and document every change we make.
-4. We meet every month to go through the report.
+1. Together we decide which flows and key figures we keep an eye on.
+2. We set up alerts and trigger them with you as a test.
+3. We then take over day-to-day operations and log every change we make.
+4. Once a month we sit down together and go through the report.
 
 ## Response times
+
+How quickly we respond depends on how many people an incident affects.
 
 | Severity | Example | Response |
 | --- | --- | --- |
@@ -30,7 +34,7 @@ demo: true
 
 ## Duration and price
 
-The contract runs for twelve months and then renews every year. The price is EUR 1,450 per month. Set-up costs a one-off EUR 2,900. All prices exclude VAT.
+The contract runs for twelve months and then renews year by year. The price is EUR 1,450 per month, with a one-off set-up fee of EUR 2,900. All prices exclude VAT.
 
 ## Frequently asked questions
 
@@ -44,13 +48,13 @@ The platform runs on Hetzner servers. An external verification provider keeps it
 <details>
 <summary>Who may make changes?</summary>
 
-Every planned change needs your team's approval. In a critical incident we act at once. We then inform you within 30 minutes.
+Every planned change needs your team's approval. Only in a critical incident do we act straight away. We then let you know within 30 minutes.
 
 </details>
 
 <details>
 <summary>Can I book the service before go-live?</summary>
 
-{{PRODUCT_NAME}} is not live yet. Until it is, we monitor pilot projects in a test environment.
+{{PRODUCT_NAME}} is not live yet. Until it is, we monitor pilot projects in a test environment. That way your team and ours learn the routines before real accounts depend on them.
 
 </details>

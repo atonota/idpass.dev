@@ -2,5 +2,6 @@
   "id": "news",
   "type": "page",
   "owner": "marketing",
+  "image": "head-news",
   "order": 6
 }

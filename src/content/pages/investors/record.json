@@ -2,6 +2,7 @@
   "id": "investors",
   "type": "page",
   "owner": "finance",
+  "image": "head-investors",
   "order": 6,
   "parent": "company",
   "demo": true,

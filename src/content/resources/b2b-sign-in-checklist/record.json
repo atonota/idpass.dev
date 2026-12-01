@@ -2,6 +2,7 @@
   "id": "b2b-sign-in-checklist",
   "type": "resource",
   "owner": "marketing",
+  "image": "resource-checklist",
   "order": 6,
   "kind": "article",
   "status": "progress",

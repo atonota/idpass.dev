@@ -1,12 +1,14 @@
 ---
 title: "Passwordless access"
-summary: "Your users sign in with an e-mail link that works only once. The system never reveals whether an account exists."
+summary: "Your users sign in with an e-mail link that works only once. And the system is meant never to reveal whether an account exists for an address."
 slug: "passwordless-access"
 status: "published"
 demo: true
 ---
 
-## Who it is for and the problem
+## When the password becomes the hurdle
+
+Once a quarter, someone opens the customer portal to download an invoice. The password? Long forgotten. Three failed attempts follow, then a locked account and a support request that nobody enjoys.
 
 Passwords are forgotten, reused and stolen. For applications that people use only now and then, the password is often the biggest hurdle. Every forgotten password creates a support request.
 
@@ -26,4 +28,4 @@ At the same time, sign-in without a password must not open a new gap. It must no
 
 ## Honest status and next step
 
-The link already works only once. The same answer for everyone and the separate confirmation have not been tried yet. If your users have passwords today, [Migration](service:migration) plans the switch. For a new application, start with [Integration onboarding](service:onboarding).
+The goal is a way in with no password to forget and no new gap to exploit. The link already works only once. The same answer for everyone and the separate confirmation have not been tried yet. If your users have passwords today, [Migration](service:migration) plans the switch. For a new application, start with [Integration onboarding](service:onboarding).

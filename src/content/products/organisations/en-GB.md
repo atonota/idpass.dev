@@ -1,6 +1,6 @@
 ---
 title: "{{PRODUCT_NAME}} Organisations"
-summary: "Memberships, roles and company sign-in for every customer organisation. After sign-in, the module decides on every single action."
+summary: "Memberships, roles and company sign-in for every customer organisation. After sign-in, the module decides on every single action, afresh each time."
 slug: "organisations"
 status: "published"
 demo: true
@@ -8,27 +8,29 @@ demo: true
 
 ## Signing in is not permission
 
-A person has signed in. May they now place an order, invite someone or approve an invoice? Many applications read the answer from a role in the sign-in token. That role may have gone stale long ago.
+Tuesday, just after nine. An employee has signed in, the dashboard is open, the coffee is still steaming. May she now place an order? Invite a colleague? Approve an invoice that runs to five figures?
 
-{{PRODUCT_NAME}} Organisations answers the question afresh for every action. The product's Frappe part knows a person's membership in each organisation and their role there. Without a membership, the action stays closed.
+Many applications read the answer from a role in the sign-in token. The catch: that role was issued at sign-in and may have gone stale long ago, perhaps because the person moved to another department yesterday.
+
+{{PRODUCT_NAME}} Organisations asks the question afresh for every action. The product's Frappe part knows a person's membership in each organisation and their role there. Without a membership, the action stays closed. What counts is not an old stamp in a token but the state of things at the moment of the action.
 
 <div data-embed="capabilities"></div>
 
 ## How the module decides
 
-For every action the module asks three questions:
+Before every action the module asks three questions, always in the same order:
 
 1. Does this check apply to this action?
 2. If it does, is it mandatory?
 3. What does the current evidence say?
 
-The server collects the evidence from its own records. It does not read roles or evidence sent by the browser. Evidence without an expiry time does not count. If a rule is still empty, the result is “configuration required”. Frappe then opens a task for the “System Manager” role.
+The server gathers the evidence from its own records. Roles and evidence sent along by the browser are never even read. Evidence without an expiry time does not count. If a rule is still empty, the result is “configuration required”. Frappe then opens a task for the “System Manager” role. A gap in the rules thus becomes a task on someone's desk rather than an open door.
 
 The article [Signing in is not permission](resource:signing-in-not-permission) explains the idea behind it.
 
 ## Company sign-in per organisation
 
-Your customers can require their own company sign-in for their organisation. Their staff then cannot sign in with a personal account. The company provider must confirm that an e-mail address has been verified. Without that rule it needs an approved exception record. One person requests the record and a second person approves it. Read more in the solution [Company-enforced sign-in](solution:company-enforced-sign-in).
+Your customers can require their own company sign-in for their organisation. Their staff then no longer sign in with a personal account. The company provider must confirm that an e-mail address has been verified. Without that rule it needs an approved exception record, and the four-eyes principle applies: one person requests the record, a second person approves it. Read more in the solution [Company-enforced sign-in](solution:company-enforced-sign-in).
 
 ## Pricing
 
@@ -41,28 +43,28 @@ Organisations adds to a {{PRODUCT_NAME}} plan. All prices are per month in euros
 <details>
 <summary>Can I use Organisations today?</summary>
 
-Not yet. {{PRODUCT_NAME}} is not live. The action decision is connected to Frappe and passed the local tests. It has not been tried on a live server.
+Not yet. {{PRODUCT_NAME}} is not live. The action decision is already connected to Frappe and has passed the local tests. It has not yet had to prove itself on a live server.
 
 </details>
 
 <details>
 <summary>What happens while a membership is still missing?</summary>
 
-The module keeps this state apart. For example, company sign-in is complete but the membership has not arrived yet. The result is then “waiting for service result”. Until then the action stays closed.
+The module records this in-between state separately. For example, company sign-in is complete but the membership has not arrived yet. The result is then “waiting for service result”. Until the membership arrives, the action stays closed.
 
 </details>
 
 <details>
 <summary>Can a limited right be used twice?</summary>
 
-No. A limited right is used up only once. For example, two requests at the same time cannot both take the last free licence seat.
+No. A limited right is used up exactly once. If two requests arrive at the same time, only one of them can take the last free licence seat, for example.
 
 </details>
 
 <details>
 <summary>What happens if a rule changes during an action?</summary>
 
-An earlier “ready” result then becomes invalid. The module checks the action again with the new rule.
+An earlier “ready” result then loses its validity. The module checks the action again against the new rule.
 
 </details>
 

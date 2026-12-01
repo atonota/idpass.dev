@@ -1,14 +1,16 @@
 ---
 title: "SaaS providers"
-summary: "Sign-in for B2B SaaS: every customer organisation kept apart, connection over OIDC and permission checked separately from sign-in."
+summary: "Sign-in for B2B SaaS: every customer organisation kept cleanly apart, connection over OIDC and permission checked independently of sign-in."
 slug: "saas-providers"
 status: "published"
 demo: true
 ---
 
-## Who it is for and the problem
+## Every customer brings rules of their own
 
-You run a SaaS application for business customers. Each customer brings its own organisation with its own roles. Some customers want to use their own company sign-in. Others sign in with Google, Apple or LinkedIn.
+A major new customer signs the contract on Thursday. On Friday the first request arrives: their own company sign-in must be mandatory, and the warehouse needs different roles from purchasing. Your team looks at the home-built sign-in system and starts counting in weeks.
+
+You run a SaaS application for business customers. Each customer brings its own organisation with its own roles. Some customers want to use their own company sign-in, others sign in with Google, Apple or LinkedIn.
 
 Many teams build their own sign-in for this. They store passwords, keep roles in the sign-in token and hope that every role stays current. Every new customer requirement then costs weeks.
 
@@ -28,4 +30,4 @@ The article [Signing in is not permission](resource:signing-in-not-permission) e
 
 ## Your next step
 
-To get started, we recommend [Integration onboarding](service:onboarding). If you already run your own sign-in today, [Migration](service:migration) plans the move of your accounts. The technical details are in the guide [Connect an application over OIDC](resource:connect-oidc).
+The goal: a new customer with rules of their own should be a matter of configuration, not a new project. To get started, we recommend [Integration onboarding](service:onboarding). If you already run your own sign-in today, [Migration](service:migration) plans the move of your accounts. The technical details are in the guide [Connect an application over OIDC](resource:connect-oidc).

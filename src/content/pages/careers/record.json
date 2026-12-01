@@ -2,6 +2,8 @@
   "id": "careers",
   "type": "page",
   "owner": "people",
+  "image": "head-careers",
+  "gallery": ["gallery-team-cheer", "gallery-focus-work", "service-migration"],
   "order": 1,
   "parent": "company",
   "demo": true,

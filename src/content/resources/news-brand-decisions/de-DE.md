@@ -1,29 +1,29 @@
 ---
 title: "Die Marke steht: Name, Domain, Logo und drei Sprachen"
-summary: "Das Produkt heißt {{PRODUCT_NAME}}. Es bekommt die Domain {{IDENTITY_DOMAIN}}, ein bewegtes Logo und eine Website auf Deutsch, Englisch und Türkisch."
+summary: "Das Produkt heißt {{PRODUCT_NAME}}. Es bekommt die Domain {{IDENTITY_DOMAIN}}, ein bewegtes Logo und eine Website auf Deutsch, Englisch und Türkisch. Ein Überblick über die Entscheidungen."
 slug: "markenentscheidungen"
 status: "published"
 date: "2026-11-30"
 ---
 
-Am {{date:2026-11-30}} haben wir die wichtigsten Entscheidungen zur Marke getroffen. Sie gelten ab sofort für das Produkt, diese Website und unsere Dokumente.
+Am {{date:2026-11-30}} haben wir die wichtigsten Entscheidungen zur Marke getroffen. Sie gelten ab sofort: für das Produkt, für diese Website und für unsere Dokumente.
 
 ## Der Name
 
-Das Produkt heißt {{PRODUCT_NAME}}. Wir schreiben den Namen immer klein und mit Leerzeichen. Der Name wird in keiner Sprache übersetzt.
+Das Produkt heißt {{PRODUCT_NAME}}. Wir schreiben den Namen immer klein und mit Leerzeichen. In keiner Sprache wird er übersetzt.
 
 ## Die Domain
 
-Die eigene Domain des Produkts ist {{IDENTITY_DOMAIN}}. Die Anmeldeseite wird unter `{{LOGIN_HOST}}` laufen. Das Programm-Gateway wird unter `{{API_HOST}}` laufen. Beide Adressen kommen aus der Konfiguration. Der DNS-Eintrag und ein Test der Live-Adresse fehlen noch.
+Die eigene Domain des Produkts ist {{IDENTITY_DOMAIN}}. Die Anmeldeseite wird unter `{{LOGIN_HOST}}` laufen. Das Programm-Gateway wird unter `{{API_HOST}}` laufen. Beide Adressen stammen aus der Konfiguration. Noch fehlen der DNS-Eintrag und ein Test der Live-Adresse.
 
 ## Das Logo
 
-Das Logo zeigt sechs sanfte Pastellfarben auf dunklem Marineblau. Auf der Startseite bewegt es sich. Eine sichtbare Taste hält die Bewegung an und startet sie wieder. Wenn Ihr Gerät weniger Bewegung wünscht, bleibt das Logo still.
+Das Logo zeigt sechs sanfte Pastellfarben auf dunklem Marineblau. Auf der Startseite ist es in Bewegung. Eine sichtbare Taste hält die Bewegung an und startet sie wieder. Ist Ihr Gerät auf weniger Bewegung eingestellt, bleibt das Logo still.
 
 ## Drei Sprachen
 
-Die Website entsteht auf Deutsch, Englisch und Türkisch. Deutsch ist die erste Sprache. Jede Sprache bekommt eine eigene Übersetzung, nicht nur einen Austausch von Wörtern. Namen wie {{PRODUCT_NAME}}, corecore, Keycloak und Frappe bleiben in allen Sprachen gleich.
+Die Website entsteht auf Deutsch, Englisch und Türkisch, Deutsch zuerst. Jede Sprache bekommt eine eigene Übersetzung und keinen bloßen Austausch von Wörtern. Namen wie {{PRODUCT_NAME}}, corecore, Keycloak und Frappe bleiben in allen Sprachen gleich.
 
 ## Was gleich bleibt
 
-{{PRODUCT_NAME}} ist noch nicht in Betrieb. Der eigene Code steht weiter unter der MIT-Lizenz. Keycloak steht unter Apache-2.0. Fragen zum Produkt stellen Sie im öffentlichen Repository {{PRODUCT_REPO}} als [Issue auf GitHub](ext:productIssues).
+{{PRODUCT_NAME}} ist noch nicht in Betrieb. Der eigene Code steht weiterhin unter der MIT-Lizenz, Keycloak unter Apache-2.0. Fragen zum Produkt stellen Sie im öffentlichen Repository {{PRODUCT_REPO}} als [Issue auf GitHub](ext:productIssues).

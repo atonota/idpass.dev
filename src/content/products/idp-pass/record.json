@@ -2,6 +2,7 @@
   "id": "idp-pass",
   "type": "product",
   "owner": "product",
+  "image": "product-idp-pass",
   "order": 1,
   "status": "progress",
   "demo": true,
@@ -83,20 +84,20 @@
   "pricing": [
     { "id": "starter", "price": 0, "demo": true,
       "name": { "de-DE": "Starter", "en-GB": "Starter", "tr-TR": "Başlangıç" },
-      "description": { "de-DE": "Für Teams, die eine erste Anwendung anbinden.", "en-GB": "For teams connecting their first application.", "tr-TR": "İlk uygulamasını bağlayan ekipler için." },
-      "features": { "de-DE": ["Bis zu 1.000 aktive Personen", "Anmeldung mit Passwort und Link per E-Mail", "Community-Support über Issues"], "en-GB": ["Up to 1,000 active people", "Sign-in with password and e-mail link", "Community support through issues"], "tr-TR": ["En çok 1.000 etkin kişi", "Parola ve e-posta bağlantısıyla giriş", "Konu açarak topluluk desteği"] } },
+      "description": { "de-DE": "Für Teams, die ihre erste Anwendung anbinden und klein anfangen.", "en-GB": "For teams connecting their first application and starting small.", "tr-TR": "İlk uygulamasını bağlayan ekipler için." },
+      "features": { "de-DE": ["Bis zu 1.000 aktive Personen", "Anmeldung per Passwort oder per Link aus der E-Mail", "Hilfe aus der Community über Issues"], "en-GB": ["Up to 1,000 active people", "Sign-in by password or by e-mail link", "Help from the community through issues"], "tr-TR": ["En çok 1.000 etkin kişi", "Parola ve e-posta bağlantısıyla giriş", "Konu açarak topluluk desteği"] } },
     { "id": "business", "price": 290, "highlight": true, "demo": true,
       "name": { "de-DE": "Business", "en-GB": "Business", "tr-TR": "İşletme" },
-      "description": { "de-DE": "Für SaaS-Anbieter mit mehreren Organisationen.", "en-GB": "For SaaS providers serving several organisations.", "tr-TR": "Birden çok kuruluşa hizmet veren SaaS şirketleri için." },
-      "features": { "de-DE": ["Bis zu 25.000 aktive Personen", "Firmenanmeldung pro Organisation", "Zweiter Schritt und Passkeys", "Support an Werktagen"], "en-GB": ["Up to 25,000 active people", "Company sign-in per organisation", "Second step and passkeys", "Support on working days"], "tr-TR": ["En çok 25.000 etkin kişi", "Her kuruluş için şirket girişi", "İkinci adım ve geçiş anahtarı", "İş günlerinde destek"] } },
+      "description": { "de-DE": "Für SaaS-Anbieter, die mehrere Organisationen unter einem Dach betreuen.", "en-GB": "For SaaS providers looking after several organisations under one roof.", "tr-TR": "Birden çok kuruluşa hizmet veren SaaS şirketleri için." },
+      "features": { "de-DE": ["Bis zu 25.000 aktive Personen", "Firmenanmeldung für jede Organisation", "Ein zweiter Schritt und Passkeys", "Support an Werktagen"], "en-GB": ["Up to 25,000 active people", "Company sign-in for each organisation", "A second step and passkeys", "Support on working days"], "tr-TR": ["En çok 25.000 etkin kişi", "Her kuruluş için şirket girişi", "İkinci adım ve geçiş anahtarı", "İş günlerinde destek"] } },
     { "id": "enterprise", "price": null, "demo": true,
       "name": { "de-DE": "Enterprise", "en-GB": "Enterprise", "tr-TR": "Kurumsal" },
-      "description": { "de-DE": "Für Unternehmen mit eigenen Vorgaben an Betrieb und Prüfung.", "en-GB": "For companies with their own rules for operations and audits.", "tr-TR": "İşletim ve denetim için kendi kuralları olan şirketler için." },
-      "features": { "de-DE": ["Unbegrenzte aktive Personen", "Identitätsprüfung mit Dokument", "Eigene Umgebung und Datenregion", "Persönliche Ansprechperson"], "en-GB": ["Unlimited active people", "Identity verification with a document", "Own environment and data region", "Named contact person"], "tr-TR": ["Sınırsız etkin kişi", "Belge ile kimlik doğrulama", "Ayrı ortam ve veri bölgesi", "Size özel bir sorumlu kişi"] } }
+      "description": { "de-DE": "Für Unternehmen, die eigene Vorgaben für Betrieb und Prüfung mitbringen.", "en-GB": "For companies that bring their own rules for operations and audits.", "tr-TR": "İşletim ve denetim için kendi kuralları olan şirketler için." },
+      "features": { "de-DE": ["Unbegrenzt viele aktive Personen", "Identitätsprüfung mit Ausweisdokument", "Eigene Umgebung und eigene Datenregion", "Eine feste Ansprechperson"], "en-GB": ["Unlimited active people", "Identity verification with an ID document", "Your own environment and data region", "A named contact person"], "tr-TR": ["Sınırsız etkin kişi", "Belge ile kimlik doğrulama", "Ayrı ortam ve veri bölgesi", "Size özel bir sorumlu kişi"] } }
   ],
   "testimonials": [
-    { "demo": true, "name": "Lena Hoffmann", "company": "Nordlicht Logistik GmbH",
+    { "demo": true, "name": "Lena Hoffmann", "portrait": "portrait-lena-hoffmann", "company": "Nordlicht Logistik GmbH",
       "role": { "de-DE": "Leiterin IT-Sicherheit", "en-GB": "Head of IT Security", "tr-TR": "Bilgi güvenliği yöneticisi" },
-      "quote": { "de-DE": "Wir haben die Anmeldung für drei Kundenportale in einer Woche vereinheitlicht. Die Trennung von Anmeldung und Berechtigung hat unsere Prüfung stark vereinfacht.", "en-GB": "We unified sign-in for three customer portals in one week. Separating sign-in from permission made our audit much simpler.", "tr-TR": "Üç müşteri portalının girişini bir haftada birleştirdik. Girişi ve yetkiyi ayırmak denetimimizi çok kolaylaştırdı." } }
+      "quote": { "de-DE": "Drei Kundenportale, drei Anmeldungen, drei Baustellen. Eine Woche später hatten wir eine einzige. Und weil Anmeldung und Berechtigung getrennt sind, war unsere Prüfung plötzlich übersichtlich.", "en-GB": "Three customer portals, three sign-ins, three headaches. A week later we had just one. And because sign-in and permission are kept apart, our audit was suddenly easy to follow.", "tr-TR": "Üç müşteri portalının girişini bir haftada birleştirdik. Girişi ve yetkiyi ayırmak denetimimizi çok kolaylaştırdı." } }
   ]
 }

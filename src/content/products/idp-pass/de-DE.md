@@ -1,6 +1,6 @@
 ---
 title: "{{PRODUCT_NAME}}"
-summary: "Die gemeinsame Anmeldung für Ihre Anwendungen, gebaut auf Keycloak. Wer sich anmeldet und was diese Person tun darf, entscheidet {{PRODUCT_NAME}} getrennt."
+summary: "Eine Anmeldung für alle Ihre Anwendungen, gebaut auf Keycloak. {{PRODUCT_NAME}} klärt getrennt, wer sich anmeldet und was diese Person danach tun darf."
 slug: "idp-pass"
 status: "published"
 demo: true
@@ -8,27 +8,27 @@ demo: true
 
 ## Welches Problem löst {{PRODUCT_NAME}}?
 
-Viele Anwendungen bauen ihre Anmeldung selbst. Jede Anwendung speichert dann eigene Passwörter und eigene Regeln. Das kostet Zeit und öffnet Sicherheitslücken.
+Das Kundenportal hat sein eigenes Passwortfeld. Das Händlerportal hat ein zweites, die Verwaltung ein drittes. Jede Anwendung speichert eigene Passwörter, pflegt eigene Regeln und hat eigene blinde Flecken. Was als kleine Pflicht begann, wächst mit jeder neuen Anwendung: mehr Aufwand, mehr Angriffsfläche, mehr Türen, die niemand vollständig im Blick hat.
 
-{{PRODUCT_NAME}} ist eine gemeinsame Anmeldung für Anwendungen. Eine Person meldet sich einmal an und nutzt danach mehrere Anwendungen. Wir betreiben das Produkt als SaaS. Andere Unternehmen sollen es gegen Gebühr für ihre eigenen Anwendungen nutzen können.
+{{PRODUCT_NAME}} ersetzt dieses Nebeneinander durch eine gemeinsame Anmeldung. Eine Person meldet sich einmal an und arbeitet danach in mehreren Anwendungen. Wir betreiben das Produkt als SaaS. Andere Unternehmen sollen es gegen Gebühr für ihre eigenen Anwendungen nutzen können.
 
-Das Produkt trennt zwei Fragen. Keycloak prüft, wer eine Person ist. Der Frappe-Teil des Produkts prüft, ob diese Person eine bestimmte Aktion ausführen darf.
+Der eigentliche Kniff ist eine klare Trennung. Keycloak klärt, wer eine Person ist. Der Frappe-Teil des Produkts entscheidet, ob diese Person eine bestimmte Aktion ausführen darf. Eine gelungene Anmeldung öffnet also noch keine Tür von selbst: Jede Aktion bekommt ihre eigene Antwort.
 
 <div data-embed="capabilities"></div>
 
-## Anbindung und Kompatibilität
+## Anbindung und Zusammenspiel
 
 - **OIDC:** Ihre Anwendung bindet {{PRODUCT_NAME}} als gewöhnlichen OIDC-Client an. OIDC ist der offene Standard, mit dem Anwendungen eine Anmeldung prüfen.
-- **Keycloak:** Keycloak übernimmt Anmeldung, Anmeldeverfahren und Sitzungen. Der Code von Keycloak bleibt unverändert.
-- **Frappe:** Der Frappe-Teil verwaltet Mitgliedschaften und Entscheidungen über Aktionen. Er wird mit dem corecore-SDK fertiggestellt.
-- **corecore:** corecore nutzt {{PRODUCT_NAME}} als Standard für die Anmeldung. Der Anbieter lässt sich austauschen. Mehr dazu auf [corecore.dev](ext:corecoreDev).
-- **Adressen:** Die Anmeldeseite wird unter `{{LOGIN_HOST}}` laufen, das Programm-Gateway unter `{{API_HOST}}`. Beide Adressen kommen aus der Konfiguration. Der DNS-Eintrag fehlt noch.
+- **Keycloak:** Keycloak übernimmt Anmeldung, Anmeldeverfahren und Sitzungen. Sein Code bleibt dabei unverändert.
+- **Frappe:** Der Frappe-Teil verwaltet Mitgliedschaften und entscheidet über Aktionen. Er wird mit dem corecore-SDK vervollständigt.
+- **corecore:** corecore nutzt {{PRODUCT_NAME}} als Standard für seine Anmeldung. Der Anbieter bleibt austauschbar. Mehr dazu auf [corecore.dev](ext:corecoreDev).
+- **Adressen:** Die Anmeldeseite wird unter `{{LOGIN_HOST}}` laufen, das Programm-Gateway unter `{{API_HOST}}`. Beide Adressen stammen aus der Konfiguration. Der DNS-Eintrag fehlt noch.
 
-Die Einzelheiten lesen Sie im Leitfaden [Anwendung per OIDC anbinden](resource:connect-oidc).
+Wie die Anbindung Schritt für Schritt gelingt, zeigt der Leitfaden [Anwendung per OIDC anbinden](resource:connect-oidc).
 
 ## Preise
 
-Alle Preise verstehen sich in Euro zuzüglich Umsatzsteuer. Die Abrechnung erfolgt monatlich.
+Die Pläne wachsen mit Ihren Anwendungen: vom ersten Anschluss bis zur Plattform mit eigenen Vorgaben. Alle Preise verstehen sich in Euro zuzüglich Umsatzsteuer. Abgerechnet wird monatlich.
 
 <div data-embed="pricing"></div>
 
@@ -39,55 +39,55 @@ Alle Preise verstehen sich in Euro zuzüglich Umsatzsteuer. Die Abrechnung erfol
 <details>
 <summary>Kann ich {{PRODUCT_NAME}} heute schon nutzen?</summary>
 
-Noch nicht. Das Produkt ist noch nicht in Betrieb. Jede Funktion auf dieser Seite zeigt ihren aktuellen Stand.
+Noch nicht. Das Produkt ist noch nicht in Betrieb. Deshalb trägt jede Funktion auf dieser Seite ihren aktuellen Stand, damit Sie genau wissen, woran Sie sind.
 
 </details>
 
 <details>
 <summary>Mit welchen Konten kann ich mich anmelden?</summary>
 
-Zuerst mit Google, Apple und LinkedIn. Facebook und X bleiben ausgeschaltet, bis eine zusätzliche Prüfung fertig ist. Diese beiden Plattformen melden nicht, ob die E-Mail-Adresse bestätigt ist.
+Zuerst mit Google, Apple und LinkedIn. Facebook und X bleiben vorerst ausgeschaltet, bis eine zusätzliche Prüfung gebaut ist. Der Grund: Diese beiden Plattformen melden nicht, ob die E-Mail-Adresse bestätigt ist.
 
 </details>
 
 <details>
 <summary>Darf jede angemeldete Person alles tun?</summary>
 
-Nein. Eine Anmeldung ist keine Berechtigung. Ohne Mitgliedschaft in einer Organisation kann eine Person dort zum Beispiel keine Bestellung aufgeben.
+Nein. Eine Anmeldung ist keine Berechtigung. Ohne Mitgliedschaft in einer Organisation kann eine Person dort zum Beispiel keine Bestellung aufgeben, auch nicht nach einer erfolgreichen Anmeldung.
 
 </details>
 
 <details>
 <summary>Kann jemand mit meiner E-Mail-Adresse ein Konto anlegen?</summary>
 
-Nein. Eine E-Mail-Adresse allein verknüpft keine Konten. Eine Verknüpfung braucht Ihre Bestätigung und das Passwort Ihres bestehenden Kontos.
+Nein. Eine E-Mail-Adresse allein verknüpft keine Konten. Für eine Verknüpfung braucht es Ihre Bestätigung und das Passwort Ihres bestehenden Kontos.
 
 </details>
 
 <details>
 <summary>Wo liegen die Daten?</summary>
 
-Die Daten der Plattform liegen auf Servern von Hetzner. Die Daten eines externen Prüfanbieters sind davon getrennt. Ihre Region steht fest, sobald ein Anbieter gewählt ist.
+Die Daten der Plattform liegen auf Servern von Hetzner. Die Daten eines externen Prüfanbieters bleiben davon getrennt. Deren Region steht fest, sobald ein Anbieter gewählt ist.
 
 </details>
 
 <details>
 <summary>Ist der Code offen?</summary>
 
-Ja. Der eigene Code steht unter der MIT-Lizenz. Keycloak steht unter Apache-2.0.
+Ja. Der eigene Code steht unter der MIT-Lizenz, Keycloak unter Apache-2.0.
 
 </details>
 
 <details>
 <summary>Wie hängt {{PRODUCT_NAME}} mit corecore zusammen?</summary>
 
-corecore bezieht die Anmeldung von {{PRODUCT_NAME}}. Der Frappe-Teil von {{PRODUCT_NAME}} wird mit dem corecore-SDK gebaut. Die beiden Produkte hängen also bewusst voneinander ab.
+Die Verbindung läuft in beide Richtungen. corecore bezieht seine Anmeldung von {{PRODUCT_NAME}}. Der Frappe-Teil von {{PRODUCT_NAME}} wird wiederum mit dem corecore-SDK gebaut. Die beiden Produkte hängen also bewusst voneinander ab.
 
 </details>
 
 <details>
 <summary>Kann ich den Plan später wechseln?</summary>
 
-Ja. Sie können jederzeit zum nächsten Monat in einen anderen Plan wechseln.
+Ja. Sie können jederzeit zum Beginn des nächsten Monats in einen anderen Plan wechseln.
 
 </details>

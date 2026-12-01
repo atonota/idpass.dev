@@ -1,10 +1,12 @@
 ---
 title: "Konfigurations- und Sicherheitsprüfung"
-summary: "Wir prüfen Ihre Einstellungen in {{PRODUCT_NAME}} gegen die Regeln des Produkts und gegen bekannte Angriffe. Sie erhalten einen Bericht mit Maßnahmen nach Dringlichkeit."
+summary: "Wir prüfen Ihre Einstellungen in {{PRODUCT_NAME}} gegen die Regeln des Produkts und gegen bekannte Angriffe. Sie erhalten einen Bericht, der jede Maßnahme nach Dringlichkeit ordnet."
 slug: "sicherheitspruefung"
 status: "published"
 demo: true
 ---
+
+Viele Lücken in einer Anmeldung stecken nicht im Code, sondern in einer einzigen Einstellung: eine zu großzügige Rücksprungadresse, ein Firmenanbieter, der E-Mail-Adressen nicht bestätigt, eine Aktion ganz ohne Prüfung. Im Alltag fällt so etwas niemandem auf. Genau dort setzen wir an.
 
 ## Was Sie erhalten
 
@@ -16,36 +18,36 @@ demo: true
 ## So läuft es ab
 
 1. Sie geben uns Lesezugriff auf Ihre Konfiguration.
-2. Wir prüfen Clients, Anbieter und Regeln mit einer festen Checkliste. Dazu nutzen wir auch die eingebaute Prüfung des Produkts für Firmenanbieter.
-3. Wir spielen typische Angriffe durch, zum Beispiel ein vorab angelegtes Konto mit fremder E-Mail-Adresse.
-4. Wir besprechen die Befunde mit Ihnen in einem gemeinsamen Termin.
-5. Sie erhalten den Bericht. Nach der Umsetzung folgt eine kurze Nachprüfung.
+2. Wir prüfen Clients, Anbieter und Regeln anhand einer festen Checkliste. Für Firmenanbieter nutzen wir zusätzlich die eingebaute Prüfung des Produkts.
+3. Wir spielen typische Angriffe durch, etwa ein vorab angelegtes Konto mit fremder E-Mail-Adresse.
+4. In einem gemeinsamen Termin besprechen wir die Befunde mit Ihnen.
+5. Sie erhalten den Bericht. Haben Sie die Maßnahmen umgesetzt, folgt eine kurze Nachprüfung.
 
 ## Dauer und Preis
 
-Die Prüfung dauert fünf Arbeitstage. Der Festpreis beträgt 6.500 EUR zuzüglich Umsatzsteuer. Eine Nachprüfung innerhalb von 60 Tagen ist enthalten.
+Die Prüfung dauert fünf Arbeitstage. Der Festpreis beträgt 6.500 EUR zuzüglich Umsatzsteuer, eine Nachprüfung innerhalb von 60 Tagen ist enthalten.
 
-Wir empfehlen die Prüfung vor jedem Livegang und nach größeren Änderungen. Unsere Prüfer arbeiten nach ISO/IEC 27001 (Demo).
+Wir empfehlen die Prüfung vor jedem Livegang und nach jeder größeren Änderung. Unsere Prüfer arbeiten nach ISO/IEC 27001 (Demo).
 
 ## Häufige Fragen
 
 <details>
 <summary>Ändern Sie dabei etwas an unseren Einstellungen?</summary>
 
-Nein. Wir arbeiten nur mit Lesezugriff. Jede Änderung setzt Ihr Team selbst um.
+Nein. Wir arbeiten ausschließlich mit Lesezugriff. Jede Änderung setzt Ihr Team selbst um.
 
 </details>
 
 <details>
 <summary>Schalten Sie einen unsicheren Firmenanbieter ab?</summary>
 
-Nein. Die Prüfung meldet ihn mit einer klaren Empfehlung. Die Entscheidung, den Anbieter abzuschalten, trifft Ihr Team.
+Nein. Die Prüfung meldet ihn mit einer klaren Empfehlung. Ob der Anbieter abgeschaltet wird, entscheidet Ihr Team.
 
 </details>
 
 <details>
 <summary>Ersetzt die Prüfung einen Penetrationstest?</summary>
 
-Nein. Die Prüfung konzentriert sich auf Ihre Konfiguration von {{PRODUCT_NAME}}. Einen Penetrationstest Ihrer Anwendung empfehlen wir zusätzlich.
+Nein. Die Prüfung richtet sich auf Ihre Konfiguration von {{PRODUCT_NAME}}. Einen Penetrationstest Ihrer Anwendung empfehlen wir zusätzlich.
 
 </details>

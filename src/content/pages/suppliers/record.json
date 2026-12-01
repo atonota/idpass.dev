@@ -2,6 +2,7 @@
   "id": "suppliers",
   "type": "page",
   "owner": "procurement",
+  "image": "head-suppliers",
   "order": 3,
   "parent": "company",
   "demo": true,

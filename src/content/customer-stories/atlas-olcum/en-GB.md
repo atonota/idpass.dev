@@ -1,6 +1,6 @@
 ---
-title: "Atlas Ölçüm: step-up verification before sensitive approvals"
-summary: "In its pilot, Atlas Ölçüm requires a fresh second step before every payout. Evidence for auditors is now ready in two and a half days instead of nine."
+title: "Atlas Ölçüm: a fresh key before every payout"
+summary: "At Atlas Ölçüm, a morning sign-in was enough to release money in the afternoon. In the pilot, every payout needs a fresh second step, and audit evidence takes two and a half days instead of nine."
 slug: "atlas-olcum"
 status: "published"
 demo: true
@@ -9,23 +9,25 @@ date: "2026-11-19"
 
 ## The company
 
-Atlas Ölçüm A.Ş., based in Istanbul, measures credit risk and provides invoice financing for small and medium-sized businesses. Its 180 staff look after around 4,000 business customers. The finance team approves payouts worth millions every day.
+Atlas Ölçüm A.Ş., based in Istanbul, measures credit risk and provides invoice financing for small and medium-sized businesses. Its 180 staff look after around 4,000 business customers. Every day, payouts worth millions cross the finance team's desks, and each one needs an approval.
 
 ## The problem
 
-Until now, a payout rested on a sign-in that could be up to eight hours old. Anyone signed in during the morning could approve in the afternoon without a fresh check. The auditor asked for evidence that a fresh check happens before every sensitive action. Putting that evidence together cost the team nine working days each time.
+Until now, an approval rested on a sign-in that could be up to eight hours old. Someone who signed in at eight in the morning could approve a payout at four in the afternoon without the system asking again. A laptop left open over lunch was enough.
+
+The auditor wanted to see in black and white that a fresh check happens before every sensitive action. Gathering that evidence cost the team nine working days each time.
 
 ## The approach
 
-Before the start, the [Configuration and security review](service:security-review) checked the planned rules. A pilot project with test data began in a test environment on {{date:2026-09-15}}.
+Before the pilot began, the [Configuration and security review](service:security-review) put the planned rules under the microscope. On {{date:2026-09-15}} the pilot project started in a test environment with test data.
 
-Atlas Ölçüm named four sensitive actions: approve a payout, change bank details, raise a limit and export customer data. Before each of these actions, [{{PRODUCT_NAME}} Strong Auth](product:strong-auth) asks for the second step again. The finance team uses hardware keys for this. The decision on the action checks membership, role and evidence. In the pilot, evidence is valid for five minutes. [Managed operations and monitoring](service:managed-operations) looks after the test environment.
+Atlas Ölçüm named four actions where a mistake would be costly: approve a payout, change bank details, raise a limit and export customer data. Before each of them, [{{PRODUCT_NAME}} Strong Auth](product:strong-auth) asks for the second step again. The finance team uses hardware keys for this. The decision on the action then checks three things: membership, role and evidence. In the pilot, evidence is valid for five minutes, after which the system asks again. [Managed operations and monitoring](service:managed-operations) looks after the test environment.
 
-As a next step, Atlas Ölçüm plans identity verification for new business customers with [{{PRODUCT_NAME}} Verify](product:verify). A verification provider has to be chosen first.
+Next, Atlas Ölçüm wants to verify the identity of new business customers with [{{PRODUCT_NAME}} Verify](product:verify). Before that, the company has to choose a verification provider.
 
 ## The results
 
-The figures come from the nine-week pilot project.
+The figures come from nine weeks of the pilot.
 
 <div data-embed="stats"></div>
 

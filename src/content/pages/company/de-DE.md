@@ -1,7 +1,7 @@
 ---
 title: "Über uns"
 nav: "Über uns"
-summary: "Wir entwickeln {{PRODUCT_NAME}}, eine gemeinsame Anmeldung für Anwendungen. Wir arbeiten offen, prüfen jede Änderung mit Tests und bauen auf bewährter Open-Source-Software auf."
+summary: "Wir bauen {{PRODUCT_NAME}}: eine gemeinsame Anmeldung für viele Anwendungen. Offen im Code, mit dem Test vor jeder neuen Funktion und auf dem Fundament bewährter Open-Source-Software."
 path: "/unternehmen"
 status: "published"
 demo: true
@@ -9,46 +9,48 @@ demo: true
 
 ## Wer wir sind
 
-Wir sind ein Softwareunternehmen für Identität und Zugang. Unser Produkt {{PRODUCT_NAME}} gibt Anwendungen eine gemeinsame und sichere Anmeldung. Es baut auf Keycloak auf und trennt die Anmeldung von der Berechtigung.
+Fast jede Anwendung hat ihr eigenes, selbst gezimmertes Schloss an der Tür: ein eigenes Passwortfeld, eigene Regeln, eigene Schwachstellen. Wir sind ein Softwareunternehmen für Identität und Zugang und wollen diese vielen Schlösser durch eines ersetzen, das jede Person prüfen kann. Unser Produkt {{PRODUCT_NAME}} gibt Anwendungen eine gemeinsame, sichere Anmeldung. Es baut auf Keycloak auf und hält zwei Fragen auseinander, die oft verschwimmen: Wer sind Sie? Und was dürfen Sie tun? Denn eine Anmeldung ist noch keine Berechtigung.
 
-Wir bauen {{PRODUCT_NAME}} für SaaS-Anbieter und für Unternehmen, die mehrere Anwendungen betreiben. Diese Teams wollen Passwörter, Anmeldeverfahren und Regeln nicht in jeder Anwendung neu bauen. {{PRODUCT_NAME}} ist noch nicht in Betrieb. Den aktuellen Stand jeder Funktion zeigt die [Produktseite](product:idp-pass).
+Wir bauen {{PRODUCT_NAME}} für SaaS-Anbieter und für Unternehmen, die mehrere Anwendungen betreiben. Diese Teams haben Besseres zu tun, als Passwörter, Anmeldeverfahren und Regeln in jeder Anwendung neu zu erfinden. Noch ist {{PRODUCT_NAME}} nicht in Betrieb. Wie weit jede einzelne Funktion ist, zeigt die [Produktseite](product:idp-pass) ohne Beschönigung.
 
 ## So arbeiten wir
 
-- **Offener Code:** Der eigene Code von {{PRODUCT_NAME}} steht unter der MIT-Lizenz. Jede Person kann ihn lesen, prüfen und weiterverwenden.
-- **Erst der Test, dann der Code:** Jede neue Funktion beginnt mit einem Test, der zunächst fehlschlägt. Erst danach schreiben wir den Code.
-- **Dokumente zuerst auf Türkisch:** Anforderungen, Entscheidungen und Fahrplan schreiben wir zuerst auf Türkisch. Sie stehen öffentlich im [Leitfaden des Projekts](ext:guideline).
-- **Keycloak und Frappe bleiben unverändert:** Wir kopieren und verändern ihren Code nicht. Wir erweitern beide nur über die Wege, die diese Projekte selbst vorsehen.
+Vier Regeln bestimmen unseren Alltag, und keine davon steht nur auf dem Papier.
+
+- **Offener Code:** Der eigene Code von {{PRODUCT_NAME}} steht unter der MIT-Lizenz. Jede Person darf ihn lesen, prüfen und weiterverwenden, ohne uns vorher zu fragen.
+- **Erst der Test, dann der Code:** Jede neue Funktion beginnt mit einem Test, der zunächst scheitert. Er beschreibt, was die Funktion leisten soll. Erst danach schreiben wir den Code, der ihn bestehen lässt.
+- **Dokumente zuerst auf Türkisch:** Anforderungen, Entscheidungen und Fahrplan entstehen zuerst auf Türkisch. Sie liegen öffentlich im [Leitfaden des Projekts](ext:guideline), für alle lesbar.
+- **Keycloak und Frappe bleiben unverändert:** Wir kopieren ihren Code nicht und greifen nicht in ihn ein. Wir erweitern beide nur über die Wege, die diese Projekte selbst vorsehen. So lassen sich neue Versionen übernehmen, ohne eigene Eingriffe mühsam nachzuziehen.
 
 ## Unser Team
 
-Ein kleines Führungsteam verantwortet Produkt, Technik und Betrieb. Insgesamt arbeiten 24 Menschen aus neun Ländern an {{PRODUCT_NAME}}. Wir arbeiten auf Deutsch, Englisch und Türkisch zusammen.
+Ein kleines Führungsteam verantwortet Produkt, Technik und Betrieb. Insgesamt arbeiten 24 Menschen aus neun Ländern an {{PRODUCT_NAME}}. Im Gespräch wechseln wir zwischen Deutsch, Englisch und Türkisch, im Code sprechen alle dieselbe Sprache.
 
 <div data-embed="team"></div>
 
 ## Standorte und Regionen
 
-Wir arbeiten an drei Standorten in Deutschland, im Vereinigten Königreich und in der Türkei. Viele Kolleginnen und Kollegen arbeiten zusätzlich von zu Hause. Die Daten der Plattform liegen auf Servern von Hetzner.
+Wir arbeiten an drei Standorten: in Deutschland, im Vereinigten Königreich und in der Türkei. Viele Kolleginnen und Kollegen arbeiten zusätzlich von zu Hause, denn der Ort sagt wenig darüber, wie gut jemand arbeitet. Die Daten der Plattform liegen auf Servern von Hetzner.
 
 <div data-embed="offices"></div>
 
 ## Zahlen und Fakten
 
-Die folgenden Zahlen beschreiben unser Unternehmen heute.
+Ein paar Zahlen, die zeigen, wer wir heute sind.
 
 <div data-embed="stats"></div>
 
 ## Meilensteine
 
-Die Entwicklung von {{PRODUCT_NAME}} begann am {{date:2026-11-23}}. Seitdem halten wir jeden wichtigen Schritt schriftlich fest.
+Die Entwicklung von {{PRODUCT_NAME}} begann am {{date:2026-11-23}}. Seit diesem Tag halten wir jeden wichtigen Schritt schriftlich fest, und die Liste unten wächst mit jeder Entscheidung.
 
 <div data-embed="timeline"></div>
 
 ## {{PRODUCT_NAME}} und corecore
 
-corecore ist ein Open-Source-SDK für SaaS-Anwendungen auf Frappe. Ein SDK ist ein Werkzeugkasten, mit dem Entwicklerinnen und Entwickler eigene Software bauen. Die beiden Produkte hängen bewusst voneinander ab:
+corecore ist ein Open-Source-SDK für SaaS-Anwendungen auf Frappe. Ein SDK ist ein Werkzeugkasten, mit dem Entwicklerinnen und Entwickler eigene Software bauen. Die beiden Produkte greifen bewusst ineinander:
 
-- corecore bezieht seine Anmeldung von {{PRODUCT_NAME}}. Der Anbieter lässt sich austauschen.
-- Der Frappe-Teil von {{PRODUCT_NAME}} wird mit dem corecore-SDK gebaut.
+- corecore bezieht seine Anmeldung von {{PRODUCT_NAME}}. Der Anbieter lässt sich austauschen, corecore ist also nicht an uns gebunden.
+- Der Frappe-Teil von {{PRODUCT_NAME}} wird mit dem corecore-SDK gebaut. Wir arbeiten also selbst mit dem Werkzeug, das wir anderen empfehlen.
 
 Mehr über das SDK lesen Sie auf [corecore.dev](ext:corecoreDev). Was corecore für Unternehmen leistet, zeigt [corecore.app](ext:corecoreApp).

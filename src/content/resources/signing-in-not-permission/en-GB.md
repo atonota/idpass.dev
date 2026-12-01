@@ -1,15 +1,15 @@
 ---
 title: "Signing in is not permission"
-summary: "Who a person is and what that person may do are two separate questions. This guide shows how {{PRODUCT_NAME}} answers both."
+summary: "Who a person is and what that person may do are two different questions. This guide shows who answers each one in {{PRODUCT_NAME}}, and why signing in alone opens no door."
 slug: "signing-in-is-not-permission"
 status: "published"
 ---
 
 ## Two separate questions
 
-Every application has to answer two questions. The first question is: who is this person? The second question is: may this person carry out this action now? Many systems mix the two questions. Then signing in soon counts as permission for everything.
+Every application has to answer two questions. The first is: who is this person? The second: may this person carry out this action now? Many systems throw both questions into the same pot. Then a sign-in soon turns into a master key that opens every door.
 
-{{PRODUCT_NAME}} keeps the questions apart. Keycloak answers the first question. The product's Frappe part answers the second. Keycloak is an open-source sign-in server. Frappe is the platform's application framework.
+{{PRODUCT_NAME}} keeps the questions apart. Keycloak answers the first, the product's Frappe part the second. Keycloak is an open-source sign-in server. Frappe is the platform's application framework.
 
 ## Who does what
 
@@ -24,27 +24,27 @@ Every application has to answer two questions. The first question is: who is thi
 ## Everyday examples
 
 - A person has signed in but is not a member of the organisation. They cannot place an order there.
-- A guest may send an open form. But only a confirmed account may start a trial.
-- Company sign-in is complete, but the membership has not been reported yet. Frappe keeps this state as “waiting for the service result”.
-- A limited right is used only once. The last licence seat cannot be given twice through two requests.
-- A rule changes during an action. Then an old “ready” becomes invalid.
+- A guest may send an open form. Starting a trial, however, takes a confirmed account.
+- Company sign-in is complete, but the membership has not been reported yet. Frappe records this in-between state as “waiting for the service result”.
+- A limited right is used only once. The last licence seat cannot be given away twice through two requests.
+- A rule changes while an action is under way. An old “ready” then loses its validity.
 
 ## Three questions for every action
 
-Frappe asks three questions for every action:
+For every action, Frappe works through the same three questions:
 
 1. Does this check apply to this action?
 2. If it does, is the check mandatory?
 3. What does the current evidence say?
 
-An unknown mandatory condition never opens an action. Every action needs at least one mandatory check. An action without a check is refused. Evidence without an expiry time is not valid.
+Four firm rules follow from this. An unknown mandatory condition never opens an action. Every action needs at least one mandatory check. An action without a check is refused. Evidence without an expiry time is not valid.
 
 ## The server collects the evidence itself
 
-The server collects evidence from its own records. It never reads roles or evidence sent by the browser. The server checks every protected request again. It does not rely on an old role in the token. A token is the short proof the application receives after sign-in.
+The server trusts only what it knows itself. It collects evidence from its own records. It never reads roles or evidence sent by the browser. It checks every protected request again instead of relying on an old role in the token. A token is the short proof the application receives after sign-in.
 
 ## Status
 
-The decision is connected to Frappe. The Frappe part has two endpoints for it. An endpoint is an address that programmes call. The first endpoint says whether an action is allowed now. The second opens a paid plan. Both have passed the local tests. They have not been tried on a live server.
+The decision is connected to Frappe. The Frappe part has two endpoints for it. An endpoint is an address that other software calls. The first endpoint says whether an action is allowed now. The second opens a paid plan. Both have passed the local tests. They have not yet been tried on a live server.
 
 <div data-embed="capabilities"></div>

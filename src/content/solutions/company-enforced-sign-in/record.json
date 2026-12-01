@@ -2,6 +2,7 @@
   "id": "company-enforced-sign-in",
   "type": "solution",
   "owner": "marketing",
+  "image": "solution-company-sign-in",
   "order": 3,
   "kind": "use_case",
   "status": "progress",

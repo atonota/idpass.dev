@@ -2,6 +2,7 @@
   "id": "saas-providers",
   "type": "solution",
   "owner": "marketing",
+  "image": "solution-saas-providers",
   "order": 1,
   "kind": "industry",
   "status": "progress",

@@ -2,6 +2,7 @@
   "id": "connect-oidc",
   "type": "resource",
   "owner": "product",
+  "image": "resource-connect-oidc",
   "order": 1,
   "kind": "guide",
   "status": "progress",

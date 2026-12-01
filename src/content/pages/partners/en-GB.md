@@ -1,7 +1,7 @@
 ---
 title: "Partner with us"
 nav: "Partner with us"
-summary: "Offer your customers one secure, shared sign-in. Our partner programme supports consultancies, integrators and software providers."
+summary: "Bring your customers one secure, shared sign-in. Our partner programme backs consultancies, integrators and software providers with training, technical help and joint sales."
 path: "/company/partners"
 status: "published"
 demo: true
@@ -9,9 +9,9 @@ demo: true
 
 ## The partner programme
 
-Companies that unify their sign-in often need help. Partners advise these companies, connect their applications and support them in daily operation. We back our partners with training, technical help and joint sales.
+A company that sets out to unify its sign-in rarely faces just one problem. There are twelve applications, three password policies and a legacy system nobody wants to touch. Partners bring order to that tangle: they advise companies, connect their applications and support them in daily operation. We back our partners with training, technical help and joint sales.
 
-{{PRODUCT_NAME}} is not live yet. You can still register as an early partner today. Early partners get access to test environments as soon as these are ready.
+{{PRODUCT_NAME}} is not live yet. Even so, you can register as an early partner today. Early partners get access to test environments as soon as these are available, and so have a seat at the table from the start.
 
 ## Partner tiers
 
@@ -34,7 +34,7 @@ The discount applies to every plan you pass on to your customers. We invoice all
 
 ## Who fits with us
 
-We are looking for partners who take identity and security seriously. Good partners know OIDC, Keycloak or Frappe. OIDC is the open standard that applications use to verify a sign-in. Our partners work with companies that run several applications, for example in logistics, insurance or healthcare.
+We are looking for partners who take identity and security as seriously as we do. Good partners know OIDC, Keycloak or Frappe. OIDC is the open standard that applications use to verify a sign-in. Our partners work with companies that run several applications, for example in logistics, insurance or healthcare. There, every locked-out user costs real working time, and every overly generous permission carries real risk.
 
 ## How to become a partner
 
