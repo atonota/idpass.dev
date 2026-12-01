@@ -1,9 +1,11 @@
 ---
 // Renders one embed named in a Markdown body (<div data-embed="name"></div>). Unknown names stop the build.
+import { t } from '../i18n/index.mjs';
 import type { Locale, Site, SiteRecord } from '../lib/content';
 import Capabilities from './embeds/Capabilities.astro';
 import Environments from './embeds/Environments.astro';
 import Flow from './embeds/Flow.astro';
+import Gallery from './Gallery.astro';
 import Logos from './embeds/Logos.astro';
 import Offices from './embeds/Offices.astro';
 import Pricing from './embeds/Pricing.astro';
@@ -23,13 +25,14 @@ interface Props {
 }
 
 const { name, record, locale, site } = Astro.props;
-const KNOWN = ['capabilities', 'environments', 'flow', 'logos', 'offices', 'pricing', 'requirements', 'roadmap', 'security-report', 'stats', 'team', 'testimonials', 'timeline'];
+const KNOWN = ['capabilities', 'environments', 'flow', 'gallery', 'logos', 'offices', 'pricing', 'requirements', 'roadmap', 'security-report', 'stats', 'team', 'testimonials', 'timeline'];
 if (!KNOWN.includes(name)) throw new Error(`${record.type} ${record.id}: unknown embed "${name}"`);
 ---
 
 {name === 'capabilities' && <Capabilities record={record} locale={locale} site={site} />}
 {name === 'environments' && <Environments locale={locale} />}
 {name === 'flow' && <Flow record={record} locale={locale} />}
+{name === 'gallery' && <Gallery ids={(record as any).gallery ?? []} locale={locale} label={t(locale, 'gallery.label')} />}
 {name === 'logos' && <Logos record={record} locale={locale} />}
 {name === 'offices' && <Offices record={record} locale={locale} />}
 {name === 'pricing' && <Pricing record={record} locale={locale} site={site} />}

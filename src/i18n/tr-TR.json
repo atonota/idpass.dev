@@ -106,13 +106,15 @@
     "ctaProduct": "Ürünü inceleyin",
     "ctaSolutions": "Çözümleri inceleyin",
     "valueTitle": "{product} size neler sunacak?",
-    "valueIntro": "Ürün size yedi şey sunacak. Bugün hiçbiri kullanıma açık değildir. Her kart bugünkü durumu gösterir.",
+    "valueIntro": "Yedi vaat, yedi dürüst durum etiketi. Bugün hiçbiri kullanıma açık değil. Her kart işin ne kadar ilerlediğini size açıkça söylüyor.",
     "audienceTitle": "Nereden devam etmek istersiniz?",
     "businessTitle": "Şirketler için",
-    "businessText": "{product} ürününün hangi sorunu çözdüğünü okuyun. Şirketinizin girişi nasıl yönettiğini okuyun.",
+    "businessText": "{product} ürününün hangi sorunu çözdüğünü ve şirketinizin girişi nasıl sıkıca elinde tuttuğunu okuyun.",
     "developersTitle": "Geliştirici ekipler için",
-    "developersText": "Bir uygulamayı OIDC ile nasıl bağlayacağınızı okuyun. Bugün nelerin hazır olduğunu görün.",
-    "docsCentre": "Teknik belgeler (yönerge sitesi)"
+    "developersText": "Bir uygulamayı OIDC ile nasıl bağlayacağınızı ve hangi parçaların bugün hazır olduğunu okuyun.",
+    "docsCentre": "Teknik belgeler (yönerge sitesi)",
+    "storyTitle": "Sıradan bir pazartesi, yalnızca daha sakin",
+    "storyIntro": "{product} çalışmaya başladığında giriş böyle hissettirecek: Sıradan bir iş gününden üç sahne."
   },
   "listing": {
     "docsTitle": "Teknik belgeler",
@@ -257,5 +259,8 @@
     "offer": "Ne sunmak istiyorsunuz?",
     "outlet": "Yayın ya da yayın kuruluşu",
     "demoNote": "Bu sürümde form hiçbir şey göndermez. Gönderince yalnız teşekkür sayfası açılır."
+  },
+  "gallery": {
+    "label": "Çalışma günümüzden kareler"
   }
 }

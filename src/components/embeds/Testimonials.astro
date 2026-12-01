@@ -1,6 +1,8 @@
 ---
-// Quotes with the person's initials, name, role and company.
+// Quotes with the person's portrait (or initials when there is none), name, role and company. The
+// name sits next to the portrait, so the portrait is decorative (empty alt text).
 import type { Locale, SiteRecord } from '../../lib/content';
+import Photo from '../Photo.astro';
 import Initials from './Initials.astro';
 
 interface Props {
@@ -20,7 +22,7 @@ const items: any[] = (record as any).testimonials ?? [];
           <p>{q.quote[locale]}</p>
         </blockquote>
         <figcaption class="person">
-          <Initials name={q.name} />
+          {q.portrait ? <Photo id={q.portrait} locale={locale} variant="avatar" decorative class="avatar-photo" /> : <Initials name={q.name} />}
           <span>
             <strong>{q.name}</strong>
             <br />

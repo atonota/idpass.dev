@@ -17,6 +17,8 @@ export const SOURCES = {
   Pexels: { hosts: ['www.pexels.com', 'pexels.com'], licence: 'Pexels License', licenceUrl: 'https://www.pexels.com/license/' },
   Pixabay: { hosts: ['pixabay.com'], licence: 'Pixabay Content License', licenceUrl: 'https://pixabay.com/service/license-summary/' },
   Openverse: { hosts: ['openverse.org'], licence: ['CC0 1.0', 'Public Domain Mark 1.0'], licenceUrl: null },
+  // The owner's own photograph (for example a real team member who agreed). No source page.
+  Owner: { hosts: null, licence: null, licenceUrl: null },
 };
 
 /** Every photo entry of the manifest ({ photos: [...] }); an absent manifest means no photos. */

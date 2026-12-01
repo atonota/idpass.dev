@@ -27,6 +27,11 @@
   --c-status-progress: #7a5a00;
   --c-status-planned: #3f4560;
   --c-logo-ground: #141829;
+  /* Navy veil over a photo behind text. At 82 % opacity even a white photo leaves the navy dark enough
+     for light text at well above WCAG AA (about 10:1). Same value in both themes. */
+  --c-scrim: rgb(20 24 41 / 0.82);
+  /* Ground a photo shows while it loads. */
+  --c-photo-ground: var(--c-surface-2);
   --c-pastel-red: #f7a8a2;
   --c-pastel-yellow: #f7e39a;
   --c-pastel-green: #aee5a0;

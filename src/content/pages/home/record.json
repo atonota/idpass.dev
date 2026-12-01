@@ -21,5 +21,23 @@
     { "demo": true, "name": "Priya Raman", "portrait": "portrait-priya-raman", "company": "Brightwell Analytics Ltd.",
       "role": { "de-DE": "Produktleiterin", "en-GB": "Head of Product", "tr-TR": "Ürün yöneticisi" },
       "quote": { "de-DE": "Unsere Kundschaft meldet sich jetzt per Link an und vergisst keine Passwörter mehr. Wichtiger noch: Wir wissen bei jeder Aktion, warum sie erlaubt ist.", "en-GB": "Our customers now sign in with a link and no longer forget passwords. More importantly, we know for every action why it is allowed.", "tr-TR": "Müşterilerimiz artık bağlantıyla giriş yapıyor. Parola unutma sorunu bitti. Daha önemlisi, her işlemin neden izinli olduğunu biliyoruz." } }
-  ]
+  ],
+  "showcase": [
+    { "image": "home-sign-in-cafe", "demo": true,
+      "title": { "de-DE": "8:02 Uhr, zwischen Kaffee und erstem Termin", "en-GB": "8.02 am, between coffee and the first meeting", "tr-TR": "Saat 8.02, kahveyle ilk toplantı arasında" },
+      "text": { "de-DE": "Mara öffnet das Kundenportal auf dem Smartphone. Kein Passwort, an das sie sich erinnern müsste, kein Zettel unter der Tastatur: ein Link in ihrem Postfach, ein Tippen, und sie ist angemeldet. Der Kaffee ist noch warm.", "en-GB": "Mara opens the customer portal on her phone. No password to remember, no sticky note under the keyboard: a link in her inbox, one tap, and she is in. Her coffee is still warm.", "tr-TR": "Mara müşteri portalını telefonunda açıyor. Ne hatırlaması gereken bir parola var ne de klavyenin altına sıkıştırılmış bir kâğıt. E-postasına düşen bağlantıya bir kez dokunuyor ve içeride. Kahvesi henüz soğumadı bile." } },
+    { "image": "home-team-table", "demo": true,
+      "title": { "de-DE": "10:30 Uhr, die Teamleitung behält den Überblick", "en-GB": "10.30 am, a team lead with the full picture", "tr-TR": "Saat 10.30, ekip lideri resmin tamamını görüyor" },
+      "text": { "de-DE": "Im Besprechungsraum geht es um Zugänge. Wer gehört zur Organisation, wer darf Bestellungen freigeben? Die Antwort steht nicht in einer vergessenen Tabelle, sondern in klaren Mitgliedschaften. Wer das Unternehmen verlässt, verliert mit der Mitgliedschaft auch die Berechtigung.", "en-GB": "In the meeting room the topic is access. Who belongs to the organisation, and who may approve orders? The answer lives not in a forgotten spreadsheet but in clear memberships. Whoever leaves the company loses the permission along with the membership.", "tr-TR": "Toplantı odasında konu erişim. Kuruluşa kimler üye, siparişleri kim onaylayabilir? Cevap unutulmuş bir tabloda değil, açık seçik üyeliklerde yazıyor. Şirketten ayrılan kişi üyeliğiyle birlikte yetkisini de geride bırakıyor." } },
+    { "image": "home-developer-screens", "demo": true,
+      "title": { "de-DE": "15:15 Uhr, eine neue Anwendung geht an den Start", "en-GB": "3.15 pm, a new application goes live", "tr-TR": "Saat 15.15, yeni bir uygulama yola çıkıyor" },
+      "text": { "de-DE": "Zwei Entwicklerinnen binden das neue Händlerportal an. Kein eigenes Passwortfeld, keine eigene Benutzertabelle: Die Anwendung wird zum gewöhnlichen OIDC-Client und fragt bei jeder Aktion gesondert, ob sie erlaubt ist.", "en-GB": "Two developers connect the new dealer portal. No password field of its own, no user table of its own: the application becomes an ordinary OIDC client and asks separately, for every action, whether it is allowed.", "tr-TR": "İki yazılımcı yeni bayi portalını bağlıyor. Uygulamanın kendine ait bir parola alanı da kullanıcı tablosu da yok. Sıradan bir OIDC istemcisine dönüşüyor ve her işlemden önce o işleme izin olup olmadığını ayrıca soruyor." } }
+  ],
+  "audience": {
+    "business": { "image": "home-audience-business" },
+    "developers": { "image": "home-audience-developers" }
+  },
+  "band": { "image": "home-band-office", "demo": true,
+    "title": { "de-DE": "Lassen Sie uns über Ihre Anmeldung sprechen", "en-GB": "Let us talk about your sign-in", "tr-TR": "Girişinizi birlikte konuşalım" },
+    "text": { "de-DE": "Erzählen Sie uns, welche Anwendungen heute noch eigene Passwörter verlangen. Wir zeigen Ihnen, wie {{PRODUCT_NAME}} sie unter einem Dach versammeln soll, und sagen Ihnen offen, wie viel davon heute schon steht.", "en-GB": "Tell us which applications still demand passwords of their own. We will show you how {{PRODUCT_NAME}} is meant to bring them under one roof, and tell you frankly how much of it stands today.", "tr-TR": "Hangi uygulamalarınız hâlâ kendi parolasını istiyor, bize anlatın. {{PRODUCT_NAME}} ürününün onları tek bir çatı altında nasıl toplayacağını gösterelim. Bugün bunun ne kadarının hazır olduğunu da açık yüreklilikle söyleyelim." } }
 }

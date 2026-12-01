@@ -1,7 +1,7 @@
 ---
 title: "One sign-in for all your applications"
 nav: "Home"
-summary: "{{PRODUCT_NAME}} is the shared sign-in built on Keycloak. It decides separately who signs in and what that person may do."
+summary: "{{PRODUCT_NAME}} is the shared sign-in built on Keycloak. It settles who someone is and has every action checked on its own: getting in is not the same as being allowed everything."
 path: ""
 status: "published"
 demo: true
@@ -9,16 +9,16 @@ demo: true
 
 <h2 id="permission">Signing in is not permission</h2>
 
-A person can be signed in. That does not mean they may carry out every action. Without a membership in an organisation, for example, they cannot place an order there.
+Signing in proves who you are. Nothing more. A pass at the front desk does not open every door in the building either, and in the same way a signed-in person may not automatically carry out every action. Without a membership in an organisation, for example, they cannot place an order there.
 
-So {{PRODUCT_NAME}} answers two questions separately. Keycloak settles who a person is. The Frappe part settles whether that person may carry out a given action. Read more in the guide [Signing in is not permission](resource:signing-in-not-permission).
+So {{PRODUCT_NAME}} answers two questions separately. Keycloak settles who a person is. The Frappe part settles whether that person may carry out a given action. This separation is no technical footnote. It is the heart of the product. Read more in the guide [Signing in is not permission](resource:signing-in-not-permission).
 
 <h2 id="steps">Signed in, in four steps</h2>
 
 1. **You press the button.** In your application you choose “Sign in with {{PRODUCT_NAME}}”.
-2. **The sign-in screen opens.** The address bar shows `{{LOGIN_HOST}}`.
-3. **You confirm who you are.** You use your password, an e-mail link or an account you know.
-4. **You return to the application.** The application then asks separately whether you may carry out an action.
+2. **The sign-in screen opens.** The address bar shows `{{LOGIN_HOST}}`, an address you will soon learn to recognise.
+3. **You confirm who you are.** With your password, an e-mail link or an account you already know.
+4. **You return to the application.** Only there is the second decision taken: whether you may carry out the action you want.
 
 <div data-embed="stats"></div>
 

@@ -37,7 +37,7 @@ const contactBase = site.mustHref('page:contact', locale);
 const ctaQuery = ['product', 'service', 'solution'].includes(record.type) ? `intent=sales&${record.type}_id=${record.id}` : 'intent=general';
 ---
 
-<PageHead locale={locale} title={tr.title} lead={tr.summary} crumbs={crumbsFor(site, route)}>
+<PageHead locale={locale} title={tr.title} lead={tr.summary} crumbs={crumbsFor(site, route)} photo={(record as any).image}>
   {record.kind && <span class="kind on-ground-kind">{t(locale, `kind.${record.kind}`)}</span>}
   {record.status && record.kind !== 'news' && <Status status={record.status} locale={locale} />}
   {

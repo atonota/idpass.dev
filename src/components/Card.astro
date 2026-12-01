@@ -1,7 +1,9 @@
 ---
-// One record as a card in listings and related lists: title link, kind, status, date and summary.
+// One record as a card in listings and related lists: photo, title link, kind, status, date and
+// summary. The photo repeats what the title says, so it is decorative (empty alt text).
 import { formatDate, t } from '../i18n/index.mjs';
 import type { Locale, SiteRecord } from '../lib/content';
+import Photo from './Photo.astro';
 import Status from './Status.astro';
 
 interface Props {
@@ -18,7 +20,8 @@ const date = tr.date ?? record.date;
 const kindKey = record.kind ? `kind.${record.kind}` : null;
 ---
 
-<article class="card" data-record={`${record.type}:${record.id}`}>
+<article class:list={['card', { 'has-photo': record.image }]} data-record={`${record.type}:${record.id}`}>
+  {record.image && <Photo id={record.image} locale={locale} variant="card" decorative class="card-photo" />}
   <div class="meta">
     {kindKey && <span class="kind">{t(locale, kindKey)}</span>}
     {record.status && record.kind !== 'news' && <Status status={record.status} locale={locale} />}

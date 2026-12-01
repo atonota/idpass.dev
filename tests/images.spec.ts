@@ -36,7 +36,8 @@ test('every image file has a manifest entry and a credits entry, and every entry
     for (const label of ['Kaynak sayfa', 'Fotoğrafçı', 'Lisans', 'İndirme tarihi', 'Kullanıldığı yer', 'Durum']) {
       expect(c.lines[label], `${c.file}: "${label}" line`).toBeTruthy();
     }
-    expect(c.lines['Kaynak sayfa'], c.file).toMatch(/^https:\/\//);
+    const own = (PHOTOS as any[]).find((p) => p.file === c.file)?.source === 'Owner';
+    if (!own) expect(c.lines['Kaynak sayfa'], c.file).toMatch(/^https:\/\//);
   }
 });
 
@@ -47,9 +48,11 @@ test('every manifest entry names an allowed source, its author, licence, date an
     expect(p.file, where).toBe(`src/assets/images/${p.id}.jpg`);
     const source = (SOURCES as any)[p.source];
     expect(source, `${where}: source ${p.source}`).toBeTruthy();
-    expect(source.hosts, `${where}: source page host`).toContain(new URL(p.source_url).host);
-    if (Array.isArray(source.licence)) expect(source.licence, where).toContain(p.licence);
-    else expect(p.licence, where).toBe(source.licence);
+    if (source.hosts) {
+      expect(source.hosts, `${where}: source page host`).toContain(new URL(p.source_url).host);
+      if (Array.isArray(source.licence)) expect(source.licence, where).toContain(p.licence);
+      else expect(p.licence, where).toBe(source.licence);
+    }
     expect(String(p.author ?? '').trim().length, `${where}: author`).toBeGreaterThan(1);
     expect(p.downloaded, `${where}: download date`).toMatch(/^\d{4}-\d{2}-\d{2}$/);
     expect(['scene', 'portrait'], `${where}: kind`).toContain(p.kind);
@@ -59,13 +62,13 @@ test('every manifest entry names an allowed source, its author, licence, date an
   }
 });
 
-test('portraits shown next to a name come from Unsplash only (Pexels forbids implied endorsement)', () => {
+test('portraits shown next to a name come from Unsplash only (Pexels forbids implied endorsement) or from the owner', () => {
   const portraitUses = photoUses(RECORDS).filter((u) => /\.portrait$/.test(u.field));
   expect(portraitUses.length, 'portraits next to names').toBeGreaterThanOrEqual(12);
   for (const u of portraitUses) {
     const p: any = byId.get(u.photo);
     expect(p?.kind, `${u.record} ${u.field}`).toBe('portrait');
-    expect(p?.source, `${u.record} ${u.field}`).toBe('Unsplash');
+    expect(['Unsplash', 'Owner'], `${u.record} ${u.field}`).toContain(p?.source);
   }
 });
 
@@ -115,7 +118,12 @@ function builtPages() {
   return out;
 }
 
-const attr = (tag: string, name: string) => new RegExp(`\\s${name}="([^"]*)"`).exec(tag)?.[1];
+/** An attribute's value; a bare attribute (Astro writes an empty alt as `alt`) is the empty string. */
+const attr = (tag: string, name: string) => {
+  const value = new RegExp(`\\s${name}="([^"]*)"`).exec(tag)?.[1];
+  if (value !== undefined) return value;
+  return new RegExp(`\\s${name}(?=[\\s/>])`).test(tag) ? '' : undefined;
+};
 
 test('every built img has width, height and alt; photos come as AVIF, WebP and JPEG from this site', () => {
   const problems: string[] = [];

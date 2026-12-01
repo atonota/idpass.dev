@@ -1,12 +1,15 @@
 ---
-// Home page: hero with the moving logo, the not-live notice, the seven value propositions with their
-// real statuses, the record's body (permission, four steps, figures, quotes) and the audience block.
+// Home page: hero with the moving logo (the first view keeps it; no photo loads early here), the
+// not-live notice, a short story of one working day in photos, the seven value propositions with their
+// real statuses, the record's body (permission, four steps, figures, quotes), the audience block with
+// photos and a closing call to talk, set on a photo behind a navy scrim.
 import Body from '../components/Body.astro';
 import Capabilities from '../components/embeds/Capabilities.astro';
 import HeroLogo from '../components/HeroLogo.astro';
+import Photo from '../components/Photo.astro';
 import { t } from '../i18n/index.mjs';
 import { EXTERNAL_LINKS, PRODUCT_NAME } from '../site.config.mjs';
-import type { Locale, Site, SiteRecord } from '../lib/content';
+import { fillText, type Locale, type Site, type SiteRecord } from '../lib/content';
 import { pageLink } from '../lib/nav';
 
 interface Props {
@@ -29,6 +32,10 @@ const developers = [
   }),
   { href: EXTERNAL_LINKS.guideline, label: t(locale, 'home.docsCentre') },
 ].filter(Boolean) as any[];
+const showcase: any[] = (record as any).showcase ?? [];
+const audience = (record as any).audience ?? {};
+const band = (record as any).band;
+const contactHref = site.mustHref('page:contact', locale);
 ---
 
 <section class="hero on-ground">
@@ -56,6 +63,30 @@ const developers = [
   </div>
 </div>
 
+{
+  showcase.length > 0 && (
+    <section class="section" aria-labelledby="story-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="story-title">{t(locale, 'home.storyTitle')}</h2>
+          <p class="lead">{t(locale, 'home.storyIntro', { product: PRODUCT_NAME })}</p>
+        </div>
+        <ol class="showcase" role="list">
+          {showcase.map((item) => (
+            <li class="split">
+              <Photo id={item.image} locale={locale} variant="split" class="split-photo" />
+              <div class="split-text">
+                <h3>{fillText(item.title[locale])}</h3>
+                <p>{fillText(item.text[locale])}</p>
+              </div>
+            </li>
+          ))}
+        </ol>
+      </div>
+    </section>
+  )
+}
+
 <section class="section" aria-labelledby="value-title">
   <div class="wrap">
     <div class="section-head">
@@ -77,6 +108,7 @@ const developers = [
     <h2 id="audience-title" class="section-head">{t(locale, 'home.audienceTitle')}</h2>
     <div class="audience">
       <div class="card" data-audience="business">
+        {audience.business?.image && <Photo id={audience.business.image} locale={locale} variant="card" class="card-photo" />}
         <h3>{t(locale, 'home.businessTitle')}</h3>
         <p>{t(locale, 'home.businessText', { product: PRODUCT_NAME })}</p>
         <ul class="link-list" role="list">
@@ -84,6 +116,7 @@ const developers = [
         </ul>
       </div>
       <div class="card" data-audience="developers">
+        {audience.developers?.image && <Photo id={audience.developers.image} locale={locale} variant="card" class="card-photo" />}
         <h3>{t(locale, 'home.developersTitle')}</h3>
         <p>{t(locale, 'home.developersText')}</p>
         <ul class="link-list" role="list">
@@ -93,3 +126,20 @@ const developers = [
     </div>
   </div>
 </section>
+
+{
+  band && (
+    <section class="band on-ground" aria-labelledby="band-title">
+      <Photo id={band.image} locale={locale} variant="band" decorative class="band-photo" />
+      <div class="wrap band-inner">
+        <h2 id="band-title">{fillText(band.title[locale])}</h2>
+        <p class="lead">{fillText(band.text[locale])}</p>
+        <p>
+          <a class="btn btn-pastel" href={`${contactHref}?intent=sales&product_id=idp-pass`}>
+            {t(locale, 'nav.primaryAction')}
+          </a>
+        </p>
+      </div>
+    </section>
+  )
+}

@@ -19,7 +19,7 @@ Giriş ekranı, insanların {{PRODUCT_NAME}} ürününden gördüğü ilk şeydi
 - Önce 320 piksel genişliğindeki ekranlar için tasarlar, büyük ekranlara ancak sonra geçersiniz.
 - Her ekranın WCAG 2.2 kurallarının AA düzeyini karşılamasını sağlarsınız.
 - Her ekranı Chromium ve WebKit üzerinde fareyle, dokunmayla ve klavyeyle otomatik olarak sınarsınız.
-- Bütün metinleri Almanca, İngilizce ve Türkçe için hazırlarsınız. “Datenschutzeinstellungen” gibi yirmi dört harflik Almanca sözcükleri de hesaba katarsınız.
+- Bütün metinleri Almanca, İngilizce ve Türkçe için hazırlarsınız. “<span lang="de-DE">Datenschutzeinstellungen</span>” gibi yirmi dört harflik Almanca sözcükleri de hesaba katarsınız.
 
 ## Sizden beklediklerimiz
 

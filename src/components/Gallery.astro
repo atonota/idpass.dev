@@ -1,0 +1,23 @@
+---
+// A row of photographs from a record's gallery list, each with its alt text in the page language.
+import type { Locale } from '../lib/content';
+import Photo from './Photo.astro';
+
+interface Props {
+  ids: string[];
+  locale: Locale;
+  label: string;
+}
+
+const { ids, locale, label } = Astro.props;
+---
+
+<ul class="embed gallery" role="list" aria-label={label}>
+  {
+    ids.map((id) => (
+      <li>
+        <Photo id={id} locale={locale} variant="gallery" />
+      </li>
+    ))
+  }
+</ul>

@@ -106,13 +106,15 @@
     "ctaProduct": "Produkt ansehen",
     "ctaSolutions": "Lösungen ansehen",
     "valueTitle": "Was {product} Ihnen bieten wird",
-    "valueIntro": "Das Produkt wird Ihnen sieben Dinge bieten. Heute ist noch keines davon nutzbar. Jede Karte zeigt den aktuellen Stand.",
+    "valueIntro": "Sieben Versprechen, sieben ehrliche Statusangaben. Heute ist noch keines davon nutzbar, und jede Karte sagt Ihnen, wie weit die Arbeit gediehen ist.",
     "audienceTitle": "Wo möchten Sie weiterlesen?",
     "businessTitle": "Für Unternehmen",
-    "businessText": "Lesen Sie, welches Problem {product} löst und wie Ihr Unternehmen die Anmeldung steuert.",
+    "businessText": "Lesen Sie, welches Problem {product} löst und wie Ihr Unternehmen die Anmeldung fest in der eigenen Hand behält.",
     "developersTitle": "Für Entwicklungsteams",
-    "developersText": "Lesen Sie, wie Sie eine Anwendung per OIDC anbinden und was heute schon verfügbar ist.",
-    "docsCentre": "Technische Dokumentation (auf Türkisch)"
+    "developersText": "Lesen Sie, wie Sie eine Anwendung per OIDC anbinden und welche Teile heute schon verfügbar sind.",
+    "docsCentre": "Technische Dokumentation (auf Türkisch)",
+    "storyTitle": "Ein gewöhnlicher Montag, nur leiser",
+    "storyIntro": "So soll sich die Anmeldung anfühlen, sobald {product} in Betrieb ist: drei Szenen aus einem ganz normalen Arbeitstag."
   },
   "listing": {
     "docsTitle": "Technische Dokumentation",
@@ -257,5 +259,8 @@
     "offer": "Was möchten Sie anbieten?",
     "outlet": "Medium oder Redaktion",
     "demoNote": "In dieser Version sendet das Formular nichts. Nach dem Absenden sehen Sie nur die Dankeseite."
+  },
+  "gallery": {
+    "label": "Einblicke in unseren Arbeitsalltag"
   }
 }

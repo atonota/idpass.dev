@@ -1,0 +1,60 @@
+---
+// One photograph as <picture>: AVIF and WebP sources with a JPEG fallback, several widths with
+// sizes, explicit width and height (no layout shift) and the crop of its variant. Everything waits
+// until it is near the viewport (loading="lazy", decoding="async") except the one first-view photo of a
+// page (priority: eager with fetchpriority="high"). The crop keeps the focal point of the manifest.
+import { getImage } from 'astro:assets';
+import { photo } from '../lib/photos';
+import type { Locale } from '../lib/content';
+
+type Variant = 'head' | 'card' | 'split' | 'band' | 'team' | 'avatar' | 'gallery';
+
+interface Props {
+  id: string;
+  locale: Locale;
+  variant: Variant;
+  /** The first-view photo of the page: loads eagerly with high priority. At most one per page. */
+  priority?: boolean;
+  /** Decorative photos (next to a name or a title that says the same) get an empty alt text. */
+  decorative?: boolean;
+  class?: string;
+}
+
+// Ratio, generated widths and the sizes hint follow each variant's layout box in global.css.
+const VARIANTS: Record<Variant, { ratio: [number, number]; widths: number[]; sizes: string }> = {
+  head: { ratio: [3, 2], widths: [480, 720, 960, 1280], sizes: '(min-width: 72rem) 32rem, (min-width: 60rem) 44vw, calc(100vw - 2rem)' },
+  card: { ratio: [3, 2], widths: [480, 720], sizes: '(min-width: 72rem) 20rem, (min-width: 48rem) 40vw, calc(100vw - 5rem)' },
+  split: { ratio: [3, 2], widths: [480, 720, 960, 1280], sizes: '(min-width: 56rem) 34rem, calc(100vw - 2rem)' },
+  gallery: { ratio: [3, 2], widths: [480, 720, 960], sizes: '(min-width: 60rem) 22rem, (min-width: 40rem) 45vw, calc(100vw - 2rem)' },
+  band: { ratio: [3, 2], widths: [720, 1280, 1600], sizes: '100vw' },
+  team: { ratio: [4, 5], widths: [320, 480, 640], sizes: '(min-width: 72rem) 13rem, (min-width: 40rem) 30vw, calc(100vw - 5rem)' },
+  avatar: { ratio: [1, 1], widths: [96, 192, 288], sizes: '4rem' },
+};
+// Per-format quality: AVIF and WebP reach the look of the JPEG fallback at lower numbers.
+const QUALITY = { avif: 50, webp: 70, jpg: 74 } as const;
+
+const { id, locale, variant, priority = false, decorative = false, class: className } = Astro.props;
+const p = photo(id);
+const v = VARIANTS[variant];
+// The largest width the source allows keeps the crop inside the original picture.
+const maxWidth = Math.min(p.image.width, Math.floor((p.image.height * v.ratio[0]) / v.ratio[1]));
+const widths = [...new Set(v.widths.map((w) => Math.min(w, maxWidth)))];
+const width = widths[Math.min(1, widths.length - 1)];
+const height = Math.round((width * v.ratio[1]) / v.ratio[0]);
+// sharp crops with a named gravity; the manifest's focal point ("50% 30%") picks the nearest one.
+const [fx, fy] = p.focus.split(' ').map((n) => parseFloat(n));
+const gravity = [fy < 40 ? 'top' : fy > 60 ? 'bottom' : '', fx < 40 ? 'left' : fx > 60 ? 'right' : ''].filter(Boolean);
+const position = gravity.length === 2 ? `${gravity[1]} ${gravity[0]}` : gravity[0] ?? 'centre';
+
+const make = (format: 'avif' | 'webp' | 'jpg') =>
+  getImage({ src: p.image, width, height, widths, fit: 'cover', position, format, quality: QUALITY[format] });
+const [avif, webp, jpg] = await Promise.all([make('avif'), make('webp'), make('jpg')]);
+const alt = decorative ? '' : p.alt[locale];
+const loading = priority ? { loading: 'eager', fetchpriority: 'high' } : { loading: 'lazy', decoding: 'async' };
+---
+
+<picture class:list={['photo', `photo--${variant}`, className]} data-photo={id}>
+  <source type="image/avif" srcset={avif.srcSet.attribute} sizes={v.sizes} />
+  <source type="image/webp" srcset={webp.srcSet.attribute} sizes={v.sizes} />
+  <img src={jpg.src} srcset={jpg.srcSet.attribute} sizes={v.sizes} width={width} height={height} alt={alt} {...loading} style={`object-position: ${p.focus}`} />
+</picture>

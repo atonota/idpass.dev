@@ -106,13 +106,15 @@
     "ctaProduct": "See the product",
     "ctaSolutions": "See the solutions",
     "valueTitle": "What {product} will offer you",
-    "valueIntro": "The product will offer you seven things. None of them can be used today. Each card shows the current status.",
+    "valueIntro": "Seven promises, seven honest status labels. None of them can be used today, and every card tells you how far the work has come.",
     "audienceTitle": "Where would you like to continue?",
     "businessTitle": "For organisations",
-    "businessText": "Read which problem {product} solves and how your organisation controls sign-in.",
+    "businessText": "Read which problem {product} solves and how your organisation keeps sign-in firmly in its own hands.",
     "developersTitle": "For development teams",
-    "developersText": "Read how to connect an application over OIDC and what is already finished.",
-    "docsCentre": "Technical documentation (in Turkish)"
+    "developersText": "Read how to connect an application over OIDC and which parts are already available today.",
+    "docsCentre": "Technical documentation (in Turkish)",
+    "storyTitle": "An ordinary Monday, only quieter",
+    "storyIntro": "This is how signing in is meant to feel once {product} is live: three scenes from a perfectly ordinary working day."
   },
   "listing": {
     "docsTitle": "Technical documentation",
@@ -257,5 +259,8 @@
     "offer": "What would you like to offer?",
     "outlet": "Publication or newsroom",
     "demoNote": "In this version the form sends nothing. After sending you only see the thank-you page."
+  },
+  "gallery": {
+    "label": "A glimpse of our working day"
   }
 }

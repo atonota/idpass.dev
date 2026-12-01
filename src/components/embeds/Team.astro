@@ -1,6 +1,8 @@
 ---
-// People with initials and roles.
+// People with their portrait (or initials when there is none) and role. The name is written under
+// the portrait, so the portrait is decorative (empty alt text).
 import type { Locale, SiteRecord } from '../../lib/content';
+import Photo from '../Photo.astro';
 import Initials from './Initials.astro';
 
 interface Props {
@@ -14,15 +16,26 @@ const people: any[] = (record as any).team ?? [];
 
 <ul class="embed team grid grid-sm" role="list">
   {
-    people.map((p) => (
-      <li class="card person">
-        <Initials name={p.name} />
-        <span>
-          <strong>{p.name}</strong>
-          <br />
-          <span class="muted">{p.role[locale]}</span>
-        </span>
-      </li>
-    ))
+    people.map((p) =>
+      p.portrait ? (
+        <li class="card member">
+          <Photo id={p.portrait} locale={locale} variant="team" decorative class="member-photo" />
+          <span>
+            <strong>{p.name}</strong>
+            <br />
+            <span class="muted">{p.role[locale]}</span>
+          </span>
+        </li>
+      ) : (
+        <li class="card person">
+          <Initials name={p.name} />
+          <span>
+            <strong>{p.name}</strong>
+            <br />
+            <span class="muted">{p.role[locale]}</span>
+          </span>
+        </li>
+      ),
+    )
   }
 </ul>

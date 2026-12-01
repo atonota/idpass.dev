@@ -1,6 +1,7 @@
 ---
-// Office cards with a label and an address.
+// Office cards with a photo, a label and an address. The photo shows the place, so it keeps its alt text.
 import type { Locale, SiteRecord } from '../../lib/content';
+import Photo from '../Photo.astro';
 
 interface Props {
   record: SiteRecord;
@@ -15,6 +16,7 @@ const offices: any[] = (record as any).offices ?? [];
   {
     offices.map((o) => (
       <li class="card">
+        {o.image && <Photo id={o.image} locale={locale} variant="card" class="card-photo" />}
         <strong>{o.label[locale]}</strong>
         <address class="muted">{o.address}</address>
       </li>

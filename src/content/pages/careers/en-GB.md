@@ -21,6 +21,8 @@ Sign-in is the front door to every application. If it sticks, nobody gets in. If
 - **Three languages, one team:** we work together in German, English and Turkish.
 - **Diversity:** we welcome every application, regardless of gender, origin, age, religion, disability or sexual identity.
 
+<div data-embed="gallery"></div>
+
 ## What we offer
 
 - 30 days of annual leave and flexible working hours

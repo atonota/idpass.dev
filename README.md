@@ -18,8 +18,16 @@ Sonra tarayıcıda `http://localhost:4321/idpass.dev/` adresini açın. Bu adres
 
 - `npm run build && npm run test:e2e` bütün tarayıcı testlerini çalıştırır. Testler Chromium ve WebKit kullanır.
 - `npm run build:pseudo && npm run test:pseudo` uzun metin testini çalıştırır.
-- `npm run test:turkce` Türkçe sayfaları yalın dil kurallarına göre denetler.
+- `npm run test:turkce` Türkçe sayfaları yalın dil kurallarına göre tarar. Site sahibi 1 Aralık 2026 Salı günü sayfa metinleri için zengin dili seçti. Bu yüzden komut yalnız rapor verir. Hata sayısını görmek için komutu çalıştırın. Komutun hata verip durması için `--strict` ekleyin.
 - `npm run check:publish` yayın kilidini denetler.
+
+## Fotoğraflar
+
+Fotoğraflar `src/assets/images` klasöründedir. Bilgileri `src/data/photos.json` dosyasındadır. Kaynak listesi `GORSEL-KAYNAKLARI.md` dosyasındadır. Bu listeyi `npm run images:credits` komutu yazar.
+
+Site fotoğrafları derleme sırasında hazırlar. Her fotoğraf AVIF, WebP ve JPEG biçiminde birkaç genişlikte üretilir. Tarayıcı ekrana uyan dosyayı seçer.
+
+Site başka bir sunucudan fotoğraf istemez. Bütün dosyalar sitenin kendi adresinden gelir.
 
 ## İçerik
 

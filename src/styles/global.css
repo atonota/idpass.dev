@@ -81,7 +81,7 @@ h4,
 /* Grid and flex items keep min-width: auto, so their longest word piece would force overflow before
    the last-resort break can act. Layout children may always shrink to their container. */
 body > *,
-:where(.card, .grid, .stack-page, .body, .rows, .timeline, .features, .quote, .quotes, .stats, .audience, .hero-grid, .page-head .wrap) > * {
+:where(.card, .grid, .stack-page, .body, .rows, .timeline, .features, .quote, .quotes, .stats, .audience, .hero-grid, .page-head .wrap, .head-grid, .head-text, .showcase, .split, .gallery, .band-inner) > * {
   min-inline-size: 0;
 }
 
@@ -675,7 +675,9 @@ strong {
 
 /* ---------- Markdown body ---------- */
 
-.body > :is(p, ul, ol, h2, h3, h4, blockquote, pre, details) {
+/* Running text keeps a readable line length; embedded blocks (team, offices, figures, plans, galleries)
+   use the full page width. */
+.body > :is(p, ul, ol, h2, h3, h4, blockquote, pre, details):not(.embed) {
   max-inline-size: var(--text-max);
 }
 
@@ -1305,3 +1307,139 @@ thead th {
     grid-template-columns: minmax(0, 26rem) minmax(0, 1fr);
   }
 }
+
+/* ---------- Photographs ---------- */
+/* Every photo is cropped at build time to its variant's ratio; width and height attributes keep the box
+   from jumping while it loads. Frames and the loading ground use tokens; the photo itself never changes
+   with the colour scheme. */
+
+.photo {
+  display: block;
+}
+
+.photo img {
+  display: block;
+  inline-size: 100%;
+  block-size: auto;
+  object-fit: cover;
+  background: var(--c-photo-ground);
+}
+
+.head-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--sp-6);
+  align-items: center;
+}
+
+.head-photo img,
+.split-photo img,
+.gallery img {
+  border-radius: var(--r-lg);
+}
+
+.card-photo img,
+.member-photo img {
+  border-radius: var(--r-md);
+}
+
+@media (min-width: 60rem) {
+  .page-head.has-photo .head-grid {
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+  }
+}
+
+/* Testimonial portraits: a round photo in place of the initials. */
+.avatar-photo {
+  flex: none;
+  inline-size: var(--sp-8);
+}
+
+.avatar-photo img {
+  border-radius: var(--r-pill);
+}
+
+/* Team cards with a portrait: photo on top, name and role below. */
+.card.member {
+  gap: var(--sp-3);
+}
+
+/* Home page: a working day in three scenes, photo and text side by side on wide screens. */
+.showcase {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: var(--sp-7);
+}
+
+.split {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--sp-5);
+  align-items: center;
+}
+
+.split-text > * + * {
+  margin-block-start: var(--sp-3);
+}
+
+@media (min-width: 56rem) {
+  .split {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: var(--sp-7);
+  }
+
+  .split:nth-child(even) .split-photo {
+    order: 2;
+  }
+}
+
+.gallery {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: var(--sp-4);
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, var(--col-min)), 1fr));
+}
+
+/* Closing call on the home page: light text on a navy scrim over a photo. */
+.band {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  padding-block: var(--sp-9);
+}
+
+.band-photo {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+}
+
+.band-photo img {
+  block-size: 100%;
+}
+
+.band::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: var(--c-scrim);
+}
+
+.band-inner > * + * {
+  margin-block-start: var(--sp-4);
+}
+
+.band .lead {
+  max-inline-size: var(--text-max);
+}
+
+/* The closing band touches the footer: no strip of page ground between the band and the footer. */
+main:has(> .band:last-child) + footer.site-footer {
+  margin-block-start: 0;
+}
+

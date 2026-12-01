@@ -21,6 +21,8 @@ Die Anmeldung ist die erste Tür zu jeder Anwendung. Klemmt sie, kommt niemand h
 - **Drei Sprachen, ein Team:** Wir arbeiten auf Deutsch, Englisch und Türkisch zusammen.
 - **Vielfalt:** Wir freuen uns über jede Bewerbung, unabhängig von Geschlecht, Herkunft, Alter, Religion, Behinderung oder sexueller Identität.
 
+<div data-embed="gallery"></div>
+
 ## Was wir bieten
 
 - 30 Tage Urlaub im Jahr und flexible Arbeitszeiten

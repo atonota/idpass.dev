@@ -37,9 +37,9 @@ const sections = photos
     return [
       `### \`${p.file}\``,
       '',
-      `- Kaynak sayfa: ${p.source_url}`,
-      `- Fotoğrafçı: ${p.author} (${p.author_url})`,
-      `- Lisans: ${p.licence} (${p.licence_url})`,
+      `- Kaynak sayfa: ${p.source === 'Owner' ? 'Site sahibinin kendi fotoğrafı' : p.source_url}`,
+      `- Fotoğrafçı: ${p.author}${p.author_url ? ` (${p.author_url})` : ''}`,
+      `- Lisans: ${p.source === 'Owner' ? 'Site sahibinin kendi hakkı' : `${p.licence} (${p.licence_url})`}`,
       `- İndirme tarihi: ${longDate(p.downloaded)}`,
       `- Kullanıldığı yer: ${where.length ? where.join('. ') : 'Hiçbir kayıt kullanmıyor'}.`,
       `- Durum: ${approved ? 'Site sahibi onayladı.' : 'Örnek görsel. Yayından önce değiştirin ya da onaylayın.'}`,

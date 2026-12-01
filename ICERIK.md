@@ -93,6 +93,45 @@ Sitedeki bazı içerikler örnektir. Örneğin müşteri hikâyeleri, fiyatlar v
 4. Metin gerçek olunca o dosyadaki `demo: true` satırını silin.
 5. Listede satır kalmayana kadar işi sürdürün.
 
+## Fotoğraflar
+
+Sitedeki fotoğraflar ücretsiz stok fotoğraflardır. Fotoğrafların hepsi Unsplash sitesinden indirildi. Unsplash lisansı ticari kullanıma izin verir. Lisans ödeme istemez.
+
+Fotoğraflarla ilgili üç yer vardır:
+
+- Fotoğraf dosyaları `src/assets/images` klasöründedir.
+- Her fotoğrafın bilgisi `src/data/photos.json` dosyasındadır.
+- Fotoğrafların kaynak listesi `GORSEL-KAYNAKLARI.md` dosyasındadır.
+
+Her fotoğraf örnek içeriktir. Yayın kilidi her fotoğrafı ayrı sayar.
+
+### Bir fotoğrafı değiştirmek
+
+1. Yeni fotoğrafı JPEG dosyası olarak hazırlayın.
+2. Fotoğrafın uzun kenarı en çok 2400 piksel olsun. Kısa kenarı en az 600 piksel olsun.
+3. Dosyaya eski dosyanın adını verin. Örneğin `head-products.jpg` adını kullanın.
+4. Dosyayı `src/assets/images` klasörüne koyun. Eski dosyanın üstüne yazın.
+5. `src/data/photos.json` dosyasını açın. Aynı adı taşıyan kaydı bulun.
+6. Kayıttaki kaynak bilgisini değiştirin. Kaynak bilgisi şu alanlardadır: `source`, `source_url`, `author`, `author_url`, `licence`, `licence_url` ve `downloaded`.
+7. Fotoğraf sizin kendi fotoğrafınızsa `source` alanına `Owner` yazın. Bu durumda `source_url` alanını boş bırakabilirsiniz.
+8. `alt` alanına üç dilde kısa bir açıklama yazın. Açıklama fotoğrafta ne olduğunu söyler. Örneğin “İki kişi masada belgeleri inceliyor.” yazın.
+9. `focus` alanını ayarlayın. Bu alan fotoğrafın önemli yerini gösterir. Site fotoğrafı keserken bu yeri korur. Örneğin yüz fotoğrafın üst kısmındaysa `50% 25%` yazın.
+10. Fotoğrafı onaylıyorsanız `"demo": true` satırını silin.
+11. `npm run images:credits` komutunu çalıştırın. Komut `GORSEL-KAYNAKLARI.md` dosyasını yeniden yazar.
+12. `npm run build` komutunu çalıştırın.
+
+Yeni bir fotoğraf eklemek de aynı yoldan yapılır. Yeni kaydın `id` değeri dosya adıyla aynı olmalıdır. Fotoğrafı bir kayda bağlamak için kaydın `record.json` dosyasına `"image": "<id>"` satırını ekleyin.
+
+### Portreler neden yayımlanmaz?
+
+Sitedeki portreler stok fotoğraflardır. Fotoğraftaki kişiler gerçek insanlardır. Bu kişiler sitedeki örnek adları ve alıntıları bilmez.
+
+Bir stok portresi bir adın, bir alıntının ya da bir unvanın yanında durursa okur yanılır. Okur fotoğraftaki kişinin o sözü söylediğini sanır. Okur o kişinin ürünü önerdiğini de sanabilir.
+
+Pexels lisansı bunu açıkça yasaklar. Unsplash da bunu yapmamayı önerir. Bu yüzden sitedeki portrelerin hepsi Unsplash sitesinden gelir. Yine de her portre yalnız örnek olarak durur.
+
+Yayından önce her portreyi gerçek bir kişinin fotoğrafıyla değiştirin. Bu kişi, fotoğrafının sitede adıyla birlikte görünmesine izin vermiş olmalıdır. Portreler `DEMO-ICERIK-LISTESI.md` dosyasında ayrıca işaretlidir.
+
 ## Şirket bilgileri
 
 Şirket bilgileri `src/site.config.mjs` dosyasındadır. Bilgiler `COMPANY` alanında durur.
@@ -116,6 +155,7 @@ Yayından önce `npm run check:publish` komutunu çalıştırın.
 Komut şu durumlarda hata verir:
 
 - Bir dosyada `demo: true` işareti kalmışsa.
+- Onaylanmamış bir fotoğraf kalmışsa.
 - Form adresi boşsa.
 - Şirket bilgisi boşsa.
 

@@ -64,7 +64,7 @@ if (record.id === 'site_map') {
 const isLegal = !!(record as any).legal_draft;
 ---
 
-<PageHead locale={locale} title={tr.title} lead={tr.summary} crumbs={crumbsFor(site, route)} draft={isLegal} />
+<PageHead locale={locale} title={tr.title} lead={tr.summary} crumbs={crumbsFor(site, route)} draft={isLegal} photo={(record as any).image} />
 
 <div class="section">
   <div class="wrap stack-page">

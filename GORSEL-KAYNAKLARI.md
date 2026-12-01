@@ -18,7 +18,7 @@ Portreler gerçek kişilerin fotoğraflarıdır. Fotoğraftaki kişiler sitedeki
 - Fotoğrafçı: AllGo - An App For Plus Size People (https://unsplash.com/@canweallgo)
 - Lisans: Unsplash License (https://unsplash.com/license)
 - İndirme tarihi: 1 Aralık 2026 Salı
-- Kullanıldığı yer: Hiçbir kayıt kullanmıyor.
+- Kullanıldığı yer: `pages/careers` kaydında sayfanın fotoğraf galerisi.
 - Durum: Örnek görsel. Yayından önce değiştirin ya da onaylayın.
 
 ### `src/assets/images/gallery-team-cheer.jpg`
@@ -27,7 +27,7 @@ Portreler gerçek kişilerin fotoğraflarıdır. Fotoğraftaki kişiler sitedeki
 - Fotoğrafçı: Vitaly Gariev (https://unsplash.com/@silverkblack)
 - Lisans: Unsplash License (https://unsplash.com/license)
 - İndirme tarihi: 1 Aralık 2026 Salı
-- Kullanıldığı yer: Hiçbir kayıt kullanmıyor.
+- Kullanıldığı yer: `pages/careers` kaydında sayfanın fotoğraf galerisi.
 - Durum: Örnek görsel. Yayından önce değiştirin ya da onaylayın.
 
 ### `src/assets/images/head-careers.jpg`
@@ -36,7 +36,7 @@ Portreler gerçek kişilerin fotoğraflarıdır. Fotoğraftaki kişiler sitedeki
 - Fotoğrafçı: Vitaly Gariev (https://unsplash.com/@silverkblack)
 - Lisans: Unsplash License (https://unsplash.com/license)
 - İndirme tarihi: 1 Aralık 2026 Salı
-- Kullanıldığı yer: Hiçbir kayıt kullanmıyor.
+- Kullanıldığı yer: `pages/careers` kaydında sayfanın üst görseli ve kart görseli.
 - Durum: Örnek görsel. Yayından önce değiştirin ya da onaylayın.
 
 ### `src/assets/images/head-company.jpg`
@@ -45,7 +45,7 @@ Portreler gerçek kişilerin fotoğraflarıdır. Fotoğraftaki kişiler sitedeki
 - Fotoğrafçı: AllGo - An App For Plus Size People (https://unsplash.com/@canweallgo)
 - Lisans: Unsplash License (https://unsplash.com/license)
 - İndirme tarihi: 1 Aralık 2026 Salı
-- Kullanıldığı yer: Hiçbir kayıt kullanmıyor.
+- Kullanıldığı yer: `pages/company` kaydında sayfanın üst görseli ve kart görseli.
 - Durum: Örnek görsel. Yayından önce değiştirin ya da onaylayın.
 
 ### `src/assets/images/head-contact.jpg`
@@ -54,7 +54,7 @@ Portreler gerçek kişilerin fotoğraflarıdır. Fotoğraftaki kişiler sitedeki
 - Fotoğrafçı: LinkedIn Sales Solutions (https://unsplash.com/@linkedinsalesnavigator)
 - Lisans: Unsplash License (https://unsplash.com/license)
 - İndirme tarihi: 1 Aralık 2026 Salı
-- Kullanıldığı yer: Hiçbir kayıt kullanmıyor.
+- Kullanıldığı yer: `pages/contact` kaydında sayfanın üst görseli ve kart görseli.
 - Durum: Örnek görsel. Yayından önce değiştirin ya da onaylayın.
 
 ### `src/assets/images/head-customers.jpg`
@@ -63,7 +63,7 @@ Portreler gerçek kişilerin fotoğraflarıdır. Fotoğraftaki kişiler sitedeki
 - Fotoğrafçı: AllGo - An App For Plus Size People (https://unsplash.com/@canweallgo)
 - Lisans: Unsplash License (https://unsplash.com/license)
 - İndirme tarihi: 1 Aralık 2026 Salı
-- Kullanıldığı yer: Hiçbir kayıt kullanmıyor.
+- Kullanıldığı yer: `pages/customers` kaydında sayfanın üst görseli ve kart görseli.
 - Durum: Örnek görsel. Yayından önce değiştirin ya da onaylayın.
 
 ### `src/assets/images/head-governance.jpg`
@@ -72,7 +72,7 @@ Portreler gerçek kişilerin fotoğraflarıdır. Fotoğraftaki kişiler sitedeki
 - Fotoğrafçı: Dane Deaner (https://unsplash.com/@danedeaner)
 - Lisans: Unsplash License (https://unsplash.com/license)
 - İndirme tarihi: 1 Aralık 2026 Salı
-- Kullanıldığı yer: Hiçbir kayıt kullanmıyor.
+- Kullanıldığı yer: `pages/governance` kaydında sayfanın üst görseli ve kart görseli.
 - Durum: Örnek görsel. Yayından önce değiştirin ya da onaylayın.
 
 ### `src/assets/images/head-investors.jpg`
@@ -81,7 +81,7 @@ Portreler gerçek kişilerin fotoğraflarıdır. Fotoğraftaki kişiler sitedeki
 - Fotoğrafçı: Beatriz Cattel (https://unsplash.com/@bicattel)
 - Lisans: Unsplash License (https://unsplash.com/license)
 - İndirme tarihi: 1 Aralık 2026 Salı
-- Kullanıldığı yer: Hiçbir kayıt kullanmıyor.
+- Kullanıldığı yer: `pages/investors` kaydında sayfanın üst görseli ve kart görseli.
 - Durum: Örnek görsel. Yayından önce değiştirin ya da onaylayın.
 
 ### `src/assets/images/head-news.jpg`
@@ -90,7 +90,7 @@ Portreler gerçek kişilerin fotoğraflarıdır. Fotoğraftaki kişiler sitedeki
 - Fotoğrafçı: Claudio Schwarz (https://unsplash.com/@purzlbaum)
 - Lisans: Unsplash License (https://unsplash.com/license)
 - İndirme tarihi: 1 Aralık 2026 Salı
-- Kullanıldığı yer: Hiçbir kayıt kullanmıyor.
+- Kullanıldığı yer: `pages/news` kaydında sayfanın üst görseli ve kart görseli.
 - Durum: Örnek görsel. Yayından önce değiştirin ya da onaylayın.
 
 ### `src/assets/images/head-partners.jpg`
@@ -99,7 +99,7 @@ Portreler gerçek kişilerin fotoğraflarıdır. Fotoğraftaki kişiler sitedeki
 - Fotoğrafçı: LinkedIn Sales Solutions (https://unsplash.com/@linkedinsalesnavigator)
 - Lisans: Unsplash License (https://unsplash.com/license)
 - İndirme tarihi: 1 Aralık 2026 Salı
-- Kullanıldığı yer: Hiçbir kayıt kullanmıyor.
+- Kullanıldığı yer: `pages/partners` kaydında sayfanın üst görseli ve kart görseli.
 - Durum: Örnek görsel. Yayından önce değiştirin ya da onaylayın.
 
 ### `src/assets/images/head-products.jpg`
@@ -108,7 +108,7 @@ Portreler gerçek kişilerin fotoğraflarıdır. Fotoğraftaki kişiler sitedeki
 - Fotoğrafçı: Aleksei Zhivilov (https://unsplash.com/@bb009x)
 - Lisans: Unsplash License (https://unsplash.com/license)
 - İndirme tarihi: 1 Aralık 2026 Salı
-- Kullanıldığı yer: Hiçbir kayıt kullanmıyor.
+- Kullanıldığı yer: `pages/products` kaydında sayfanın üst görseli ve kart görseli.
 - Durum: Örnek görsel. Yayından önce değiştirin ya da onaylayın.
 
 ### `src/assets/images/head-resources.jpg`
@@ -117,7 +117,7 @@ Portreler gerçek kişilerin fotoğraflarıdır. Fotoğraftaki kişiler sitedeki
 - Fotoğrafçı: Mikey Harris (https://unsplash.com/@mikeyharris)
 - Lisans: Unsplash License (https://unsplash.com/license)
 - İndirme tarihi: 1 Aralık 2026 Salı
-- Kullanıldığı yer: Hiçbir kayıt kullanmıyor.
+- Kullanıldığı yer: `pages/resources` kaydında sayfanın üst görseli ve kart görseli. `resources/guideline-documents` kaydında sayfanın üst görseli ve kart görseli.
 - Durum: Örnek görsel. Yayından önce değiştirin ya da onaylayın.
 
 ### `src/assets/images/head-responsibility.jpg`
@@ -126,7 +126,7 @@ Portreler gerçek kişilerin fotoğraflarıdır. Fotoğraftaki kişiler sitedeki
 - Fotoğrafçı: Vitaly Gariev (https://unsplash.com/@silverkblack)
 - Lisans: Unsplash License (https://unsplash.com/license)
 - İndirme tarihi: 1 Aralık 2026 Salı
-- Kullanıldığı yer: Hiçbir kayıt kullanmıyor.
+- Kullanıldığı yer: `pages/responsibility` kaydında sayfanın üst görseli ve kart görseli.
 - Durum: Örnek görsel. Yayından önce değiştirin ya da onaylayın.
 
 ### `src/assets/images/head-services.jpg`
@@ -135,7 +135,7 @@ Portreler gerçek kişilerin fotoğraflarıdır. Fotoğraftaki kişiler sitedeki
 - Fotoğrafçı: Walls.io (https://unsplash.com/@walls_io)
 - Lisans: Unsplash License (https://unsplash.com/license)
 - İndirme tarihi: 1 Aralık 2026 Salı
-- Kullanıldığı yer: Hiçbir kayıt kullanmıyor.
+- Kullanıldığı yer: `pages/services` kaydında sayfanın üst görseli ve kart görseli.
 - Durum: Örnek görsel. Yayından önce değiştirin ya da onaylayın.
 
 ### `src/assets/images/head-solutions.jpg`
@@ -144,7 +144,7 @@ Portreler gerçek kişilerin fotoğraflarıdır. Fotoğraftaki kişiler sitedeki
 - Fotoğrafçı: Sebastien Bonneval (https://unsplash.com/@sebastien_bonneval)
 - Lisans: Unsplash License (https://unsplash.com/license)
 - İndirme tarihi: 1 Aralık 2026 Salı
-- Kullanıldığı yer: Hiçbir kayıt kullanmıyor.
+- Kullanıldığı yer: `pages/solutions` kaydında sayfanın üst görseli ve kart görseli.
 - Durum: Örnek görsel. Yayından önce değiştirin ya da onaylayın.
 
 ### `src/assets/images/head-speak-up.jpg`
@@ -153,7 +153,7 @@ Portreler gerçek kişilerin fotoğraflarıdır. Fotoğraftaki kişiler sitedeki
 - Fotoğrafçı: Shiona Das (https://unsplash.com/@shionadas)
 - Lisans: Unsplash License (https://unsplash.com/license)
 - İndirme tarihi: 1 Aralık 2026 Salı
-- Kullanıldığı yer: Hiçbir kayıt kullanmıyor.
+- Kullanıldığı yer: `pages/speak_up` kaydında sayfanın üst görseli ve kart görseli.
 - Durum: Örnek görsel. Yayından önce değiştirin ya da onaylayın.
 
 ### `src/assets/images/head-suppliers.jpg`
@@ -162,7 +162,7 @@ Portreler gerçek kişilerin fotoğraflarıdır. Fotoğraftaki kişiler sitedeki
 - Fotoğrafçı: Gabrielle Henderson (https://unsplash.com/@gabriellefaithhenderson)
 - Lisans: Unsplash License (https://unsplash.com/license)
 - İndirme tarihi: 1 Aralık 2026 Salı
-- Kullanıldığı yer: Hiçbir kayıt kullanmıyor.
+- Kullanıldığı yer: `pages/suppliers` kaydında sayfanın üst görseli ve kart görseli.
 - Durum: Örnek görsel. Yayından önce değiştirin ya da onaylayın.
 
 ### `src/assets/images/head-support.jpg`
@@ -171,7 +171,7 @@ Portreler gerçek kişilerin fotoğraflarıdır. Fotoğraftaki kişiler sitedeki
 - Fotoğrafçı: BaljkanN4 📸 (https://unsplash.com/@baljkann4)
 - Lisans: Unsplash License (https://unsplash.com/license)
 - İndirme tarihi: 1 Aralık 2026 Salı
-- Kullanıldığı yer: Hiçbir kayıt kullanmıyor.
+- Kullanıldığı yer: `pages/support` kaydında sayfanın üst görseli ve kart görseli.
 - Durum: Örnek görsel. Yayından önce değiştirin ya da onaylayın.
 
 ### `src/assets/images/head-trust.jpg`
@@ -180,7 +180,7 @@ Portreler gerçek kişilerin fotoğraflarıdır. Fotoğraftaki kişiler sitedeki
 - Fotoğrafçı: Sasun Bughdaryan (https://unsplash.com/@sasun1990)
 - Lisans: Unsplash License (https://unsplash.com/license)
 - İndirme tarihi: 1 Aralık 2026 Salı
-- Kullanıldığı yer: Hiçbir kayıt kullanmıyor.
+- Kullanıldığı yer: `pages/trust` kaydında sayfanın üst görseli ve kart görseli.
 - Durum: Örnek görsel. Yayından önce değiştirin ya da onaylayın.
 
 ### `src/assets/images/home-audience-business.jpg`
@@ -189,7 +189,7 @@ Portreler gerçek kişilerin fotoğraflarıdır. Fotoğraftaki kişiler sitedeki
 - Fotoğrafçı: AllGo - An App For Plus Size People (https://unsplash.com/@canweallgo)
 - Lisans: Unsplash License (https://unsplash.com/license)
 - İndirme tarihi: 1 Aralık 2026 Salı
-- Kullanıldığı yer: Hiçbir kayıt kullanmıyor.
+- Kullanıldığı yer: `pages/home` kaydında ana sayfadaki okur kartı.
 - Durum: Örnek görsel. Yayından önce değiştirin ya da onaylayın.
 
 ### `src/assets/images/home-audience-developers.jpg`
@@ -198,7 +198,7 @@ Portreler gerçek kişilerin fotoğraflarıdır. Fotoğraftaki kişiler sitedeki
 - Fotoğrafçı: Tim van der Kuip (https://unsplash.com/@timmykp)
 - Lisans: Unsplash License (https://unsplash.com/license)
 - İndirme tarihi: 1 Aralık 2026 Salı
-- Kullanıldığı yer: Hiçbir kayıt kullanmıyor.
+- Kullanıldığı yer: `pages/home` kaydında ana sayfadaki okur kartı.
 - Durum: Örnek görsel. Yayından önce değiştirin ya da onaylayın.
 
 ### `src/assets/images/home-band-office.jpg`
@@ -207,7 +207,7 @@ Portreler gerçek kişilerin fotoğraflarıdır. Fotoğraftaki kişiler sitedeki
 - Fotoğrafçı: AllGo - An App For Plus Size People (https://unsplash.com/@canweallgo)
 - Lisans: Unsplash License (https://unsplash.com/license)
 - İndirme tarihi: 1 Aralık 2026 Salı
-- Kullanıldığı yer: Hiçbir kayıt kullanmıyor.
+- Kullanıldığı yer: `pages/home` kaydında ana sayfanın sonundaki çağrı alanı.
 - Durum: Örnek görsel. Yayından önce değiştirin ya da onaylayın.
 
 ### `src/assets/images/home-developer-screens.jpg`
@@ -216,7 +216,7 @@ Portreler gerçek kişilerin fotoğraflarıdır. Fotoğraftaki kişiler sitedeki
 - Fotoğrafçı: Christina @ wocintechchat.com M (https://unsplash.com/@wocintechchat)
 - Lisans: Unsplash License (https://unsplash.com/license)
 - İndirme tarihi: 1 Aralık 2026 Salı
-- Kullanıldığı yer: Hiçbir kayıt kullanmıyor.
+- Kullanıldığı yer: `pages/home` kaydında ana sayfadaki bir günün anlatısı.
 - Durum: Örnek görsel. Yayından önce değiştirin ya da onaylayın.
 
 ### `src/assets/images/home-sign-in-cafe.jpg`
@@ -225,7 +225,7 @@ Portreler gerçek kişilerin fotoğraflarıdır. Fotoğraftaki kişiler sitedeki
 - Fotoğrafçı: Brooke Cagle (https://unsplash.com/@brookecagle)
 - Lisans: Unsplash License (https://unsplash.com/license)
 - İndirme tarihi: 1 Aralık 2026 Salı
-- Kullanıldığı yer: Hiçbir kayıt kullanmıyor.
+- Kullanıldığı yer: `pages/home` kaydında ana sayfadaki bir günün anlatısı.
 - Durum: Örnek görsel. Yayından önce değiştirin ya da onaylayın.
 
 ### `src/assets/images/home-team-table.jpg`
@@ -234,7 +234,7 @@ Portreler gerçek kişilerin fotoğraflarıdır. Fotoğraftaki kişiler sitedeki
 - Fotoğrafçı: AllGo - An App For Plus Size People (https://unsplash.com/@canweallgo)
 - Lisans: Unsplash License (https://unsplash.com/license)
 - İndirme tarihi: 1 Aralık 2026 Salı
-- Kullanıldığı yer: Hiçbir kayıt kullanmıyor.
+- Kullanıldığı yer: `pages/home` kaydında ana sayfadaki bir günün anlatısı.
 - Durum: Örnek görsel. Yayından önce değiştirin ya da onaylayın.
 
 ### `src/assets/images/news-brand-decisions.jpg`
@@ -243,7 +243,7 @@ Portreler gerçek kişilerin fotoğraflarıdır. Fotoğraftaki kişiler sitedeki
 - Fotoğrafçı: Rodrigo Rodrigues | WOLF Λ R T (https://unsplash.com/@wolfart32)
 - Lisans: Unsplash License (https://unsplash.com/license)
 - İndirme tarihi: 1 Aralık 2026 Salı
-- Kullanıldığı yer: Hiçbir kayıt kullanmıyor.
+- Kullanıldığı yer: `resources/news-brand-decisions` kaydında sayfanın üst görseli ve kart görseli.
 - Durum: Örnek görsel. Yayından önce değiştirin ya da onaylayın.
 
 ### `src/assets/images/news-funding-round.jpg`
@@ -252,7 +252,7 @@ Portreler gerçek kişilerin fotoğraflarıdır. Fotoğraftaki kişiler sitedeki
 - Fotoğrafçı: Vitaly Gariev (https://unsplash.com/@silverkblack)
 - Lisans: Unsplash License (https://unsplash.com/license)
 - İndirme tarihi: 1 Aralık 2026 Salı
-- Kullanıldığı yer: Hiçbir kayıt kullanmıyor.
+- Kullanıldığı yer: `resources/news-funding-round` kaydında sayfanın üst görseli ve kart görseli.
 - Durum: Örnek görsel. Yayından önce değiştirin ya da onaylayın.
 
 ### `src/assets/images/news-identity-days.jpg`
@@ -261,7 +261,7 @@ Portreler gerçek kişilerin fotoğraflarıdır. Fotoğraftaki kişiler sitedeki
 - Fotoğrafçı: Dámaris Azócar (https://unsplash.com/@az_damariss)
 - Lisans: Unsplash License (https://unsplash.com/license)
 - İndirme tarihi: 1 Aralık 2026 Salı
-- Kullanıldığı yer: Hiçbir kayıt kullanmıyor.
+- Kullanıldığı yer: `resources/news-identity-days-talk` kaydında sayfanın üst görseli ve kart görseli.
 - Durum: Örnek görsel. Yayından önce değiştirin ya da onaylayın.
 
 ### `src/assets/images/news-new-office.jpg`
@@ -270,7 +270,7 @@ Portreler gerçek kişilerin fotoğraflarıdır. Fotoğraftaki kişiler sitedeki
 - Fotoğrafçı: Tim Schmidbauer (https://unsplash.com/@timschmidbauer)
 - Lisans: Unsplash License (https://unsplash.com/license)
 - İndirme tarihi: 1 Aralık 2026 Salı
-- Kullanıldığı yer: Hiçbir kayıt kullanmıyor.
+- Kullanıldığı yer: `resources/news-new-office` kaydında sayfanın üst görseli ve kart görseli.
 - Durum: Örnek görsel. Yayından önce değiştirin ya da onaylayın.
 
 ### `src/assets/images/office-germany.jpg`
@@ -279,7 +279,7 @@ Portreler gerçek kişilerin fotoğraflarıdır. Fotoğraftaki kişiler sitedeki
 - Fotoğrafçı: Deliberate Directions (https://unsplash.com/@deliberatedirections)
 - Lisans: Unsplash License (https://unsplash.com/license)
 - İndirme tarihi: 1 Aralık 2026 Salı
-- Kullanıldığı yer: Hiçbir kayıt kullanmıyor.
+- Kullanıldığı yer: `pages/company` kaydında ofis kartının görseli.
 - Durum: Örnek görsel. Yayından önce değiştirin ya da onaylayın.
 
 ### `src/assets/images/office-turkiye.jpg`
@@ -288,7 +288,7 @@ Portreler gerçek kişilerin fotoğraflarıdır. Fotoğraftaki kişiler sitedeki
 - Fotoğrafçı: Petr (https://unsplash.com/@mpetrucho)
 - Lisans: Unsplash License (https://unsplash.com/license)
 - İndirme tarihi: 1 Aralık 2026 Salı
-- Kullanıldığı yer: Hiçbir kayıt kullanmıyor.
+- Kullanıldığı yer: `pages/company` kaydında ofis kartının görseli.
 - Durum: Örnek görsel. Yayından önce değiştirin ya da onaylayın.
 
 ### `src/assets/images/office-united-kingdom.jpg`
@@ -297,7 +297,7 @@ Portreler gerçek kişilerin fotoğraflarıdır. Fotoğraftaki kişiler sitedeki
 - Fotoğrafçı: Petr (https://unsplash.com/@mpetrucho)
 - Lisans: Unsplash License (https://unsplash.com/license)
 - İndirme tarihi: 1 Aralık 2026 Salı
-- Kullanıldığı yer: Hiçbir kayıt kullanmıyor.
+- Kullanıldığı yer: `pages/company` kaydında ofis kartının görseli.
 - Durum: Örnek görsel. Yayından önce değiştirin ya da onaylayın.
 
 ### `src/assets/images/portrait-alistair-penrose.jpg`
@@ -306,7 +306,7 @@ Portreler gerçek kişilerin fotoğraflarıdır. Fotoğraftaki kişiler sitedeki
 - Fotoğrafçı: Humberto Chávez (https://unsplash.com/@betoframe)
 - Lisans: Unsplash License (https://unsplash.com/license)
 - İndirme tarihi: 1 Aralık 2026 Salı
-- Kullanıldığı yer: Hiçbir kayıt kullanmıyor.
+- Kullanıldığı yer: `pages/governance` kaydında ekip kartındaki portre.
 - Durum: Örnek görsel. Yayından önce değiştirin ya da onaylayın.
 
 ### `src/assets/images/portrait-daniel-okafor.jpg`
@@ -315,7 +315,7 @@ Portreler gerçek kişilerin fotoğraflarıdır. Fotoğraftaki kişiler sitedeki
 - Fotoğrafçı: tekimax (https://unsplash.com/@tekimax)
 - Lisans: Unsplash License (https://unsplash.com/license)
 - İndirme tarihi: 1 Aralık 2026 Salı
-- Kullanıldığı yer: Hiçbir kayıt kullanmıyor.
+- Kullanıldığı yer: `pages/company` kaydında ekip kartındaki portre.
 - Durum: Örnek görsel. Yayından önce değiştirin ya da onaylayın.
 
 ### `src/assets/images/portrait-elif-aksoy.jpg`
@@ -324,7 +324,7 @@ Portreler gerçek kişilerin fotoğraflarıdır. Fotoğraftaki kişiler sitedeki
 - Fotoğrafçı: amirreza momennia (https://unsplash.com/@amirreza_momennia)
 - Lisans: Unsplash License (https://unsplash.com/license)
 - İndirme tarihi: 1 Aralık 2026 Salı
-- Kullanıldığı yer: Hiçbir kayıt kullanmıyor.
+- Kullanıldığı yer: `pages/company` kaydında ekip kartındaki portre.
 - Durum: Örnek görsel. Yayından önce değiştirin ya da onaylayın.
 
 ### `src/assets/images/portrait-elif-demirtas.jpg`
@@ -333,7 +333,7 @@ Portreler gerçek kişilerin fotoğraflarıdır. Fotoğraftaki kişiler sitedeki
 - Fotoğrafçı: Philip White (https://unsplash.com/@philipwhite)
 - Lisans: Unsplash License (https://unsplash.com/license)
 - İndirme tarihi: 1 Aralık 2026 Salı
-- Kullanıldığı yer: Hiçbir kayıt kullanmıyor.
+- Kullanıldığı yer: `resources/passkeys-webinar` kaydında ekip kartındaki portre.
 - Durum: Örnek görsel. Yayından önce değiştirin ya da onaylayın.
 
 ### `src/assets/images/portrait-elif-yildirim.jpg`
@@ -342,7 +342,7 @@ Portreler gerçek kişilerin fotoğraflarıdır. Fotoğraftaki kişiler sitedeki
 - Fotoğrafçı: Andre Styles (https://unsplash.com/@lovedisorder)
 - Lisans: Unsplash License (https://unsplash.com/license)
 - İndirme tarihi: 1 Aralık 2026 Salı
-- Kullanıldığı yer: Hiçbir kayıt kullanmıyor.
+- Kullanıldığı yer: `customer-stories/atlas-olcum` kaydında alıntının yanındaki portre.
 - Durum: Örnek görsel. Yayından önce değiştirin ya da onaylayın.
 
 ### `src/assets/images/portrait-emre-yildiz.jpg`
@@ -351,7 +351,7 @@ Portreler gerçek kişilerin fotoğraflarıdır. Fotoğraftaki kişiler sitedeki
 - Fotoğrafçı: Ernest Flowers (https://unsplash.com/@ernestflowerss)
 - Lisans: Unsplash License (https://unsplash.com/license)
 - İndirme tarihi: 1 Aralık 2026 Salı
-- Kullanıldığı yer: Hiçbir kayıt kullanmıyor.
+- Kullanıldığı yer: `pages/company` kaydında ekip kartındaki portre.
 - Durum: Örnek görsel. Yayından önce değiştirin ya da onaylayın.
 
 ### `src/assets/images/portrait-henrike-albers.jpg`
@@ -360,7 +360,7 @@ Portreler gerçek kişilerin fotoğraflarıdır. Fotoğraftaki kişiler sitedeki
 - Fotoğrafçı: Vitaly Gariev (https://unsplash.com/@silverkblack)
 - Lisans: Unsplash License (https://unsplash.com/license)
 - İndirme tarihi: 1 Aralık 2026 Salı
-- Kullanıldığı yer: Hiçbir kayıt kullanmıyor.
+- Kullanıldığı yer: `pages/governance` kaydında ekip kartındaki portre.
 - Durum: Örnek görsel. Yayından önce değiştirin ya da onaylayın.
 
 ### `src/assets/images/portrait-james-whitfield.jpg`
@@ -369,7 +369,7 @@ Portreler gerçek kişilerin fotoğraflarıdır. Fotoğraftaki kişiler sitedeki
 - Fotoğrafçı: Jurica Koletić (https://unsplash.com/@juricakoletic)
 - Lisans: Unsplash License (https://unsplash.com/license)
 - İndirme tarihi: 1 Aralık 2026 Salı
-- Kullanıldığı yer: Hiçbir kayıt kullanmıyor.
+- Kullanıldığı yer: `resources/passkeys-webinar` kaydında ekip kartındaki portre.
 - Durum: Örnek görsel. Yayından önce değiştirin ya da onaylayın.
 
 ### `src/assets/images/portrait-jonas-richter.jpg`
@@ -378,7 +378,7 @@ Portreler gerçek kişilerin fotoğraflarıdır. Fotoğraftaki kişiler sitedeki
 - Fotoğrafçı: Md Ishak Rahman (https://unsplash.com/@mdishakrahman)
 - Lisans: Unsplash License (https://unsplash.com/license)
 - İndirme tarihi: 1 Aralık 2026 Salı
-- Kullanıldığı yer: Hiçbir kayıt kullanmıyor.
+- Kullanıldığı yer: `pages/company` kaydında ekip kartındaki portre. `pages/governance` kaydında ekip kartındaki portre.
 - Durum: Örnek görsel. Yayından önce değiştirin ya da onaylayın.
 
 ### `src/assets/images/portrait-katharina-brandt.jpg`
@@ -387,7 +387,7 @@ Portreler gerçek kişilerin fotoğraflarıdır. Fotoğraftaki kişiler sitedeki
 - Fotoğrafçı: Abigail Boone (https://unsplash.com/@aboonefilm)
 - Lisans: Unsplash License (https://unsplash.com/license)
 - İndirme tarihi: 1 Aralık 2026 Salı
-- Kullanıldığı yer: Hiçbir kayıt kullanmıyor.
+- Kullanıldığı yer: `pages/company` kaydında ekip kartındaki portre. `pages/governance` kaydında ekip kartındaki portre. `resources/passkeys-webinar` kaydında ekip kartındaki portre.
 - Durum: Örnek görsel. Yayından önce değiştirin ya da onaylayın.
 
 ### `src/assets/images/portrait-lena-hoffmann.jpg`
@@ -396,7 +396,7 @@ Portreler gerçek kişilerin fotoğraflarıdır. Fotoğraftaki kişiler sitedeki
 - Fotoğrafçı: DarceyStone Photography (https://unsplash.com/@darceystone)
 - Lisans: Unsplash License (https://unsplash.com/license)
 - İndirme tarihi: 1 Aralık 2026 Salı
-- Kullanıldığı yer: Hiçbir kayıt kullanmıyor.
+- Kullanıldığı yer: `customer-stories/nordlicht-logistik` kaydında alıntının yanındaki portre. `products/idp-pass` kaydında alıntının yanındaki portre.
 - Durum: Örnek görsel. Yayından önce değiştirin ya da onaylayın.
 
 ### `src/assets/images/portrait-maren-sorensen.jpg`
@@ -405,7 +405,7 @@ Portreler gerçek kişilerin fotoğraflarıdır. Fotoğraftaki kişiler sitedeki
 - Fotoğrafçı: Christina @ wocintechchat.com M (https://unsplash.com/@wocintechchat)
 - Lisans: Unsplash License (https://unsplash.com/license)
 - İndirme tarihi: 1 Aralık 2026 Salı
-- Kullanıldığı yer: Hiçbir kayıt kullanmıyor.
+- Kullanıldığı yer: `pages/governance` kaydında ekip kartındaki portre.
 - Durum: Örnek görsel. Yayından önce değiştirin ya da onaylayın.
 
 ### `src/assets/images/portrait-oliver-bennett.jpg`
@@ -414,7 +414,7 @@ Portreler gerçek kişilerin fotoğraflarıdır. Fotoğraftaki kişiler sitedeki
 - Fotoğrafçı: David Mumma (https://unsplash.com/@dmumma)
 - Lisans: Unsplash License (https://unsplash.com/license)
 - İndirme tarihi: 1 Aralık 2026 Salı
-- Kullanıldığı yer: Hiçbir kayıt kullanmıyor.
+- Kullanıldığı yer: `customer-stories/brightwell-analytics` kaydında alıntının yanındaki portre.
 - Durum: Örnek görsel. Yayından önce değiştirin ya da onaylayın.
 
 ### `src/assets/images/portrait-priya-raman.jpg`
@@ -423,7 +423,7 @@ Portreler gerçek kişilerin fotoğraflarıdır. Fotoğraftaki kişiler sitedeki
 - Fotoğrafçı: IMANA (https://unsplash.com/@imanaindia)
 - Lisans: Unsplash License (https://unsplash.com/license)
 - İndirme tarihi: 1 Aralık 2026 Salı
-- Kullanıldığı yer: Hiçbir kayıt kullanmıyor.
+- Kullanıldığı yer: `pages/home` kaydında alıntının yanındaki portre.
 - Durum: Örnek görsel. Yayından önce değiştirin ya da onaylayın.
 
 ### `src/assets/images/portrait-sophie-wagner.jpg`
@@ -432,7 +432,7 @@ Portreler gerçek kişilerin fotoğraflarıdır. Fotoğraftaki kişiler sitedeki
 - Fotoğrafçı: Devin Santiago (https://unsplash.com/@ydcphotography)
 - Lisans: Unsplash License (https://unsplash.com/license)
 - İndirme tarihi: 1 Aralık 2026 Salı
-- Kullanıldığı yer: Hiçbir kayıt kullanmıyor.
+- Kullanıldığı yer: `pages/company` kaydında ekip kartındaki portre.
 - Durum: Örnek görsel. Yayından önce değiştirin ya da onaylayın.
 
 ### `src/assets/images/portrait-zeynep-korkmaz.jpg`
@@ -441,7 +441,7 @@ Portreler gerçek kişilerin fotoğraflarıdır. Fotoğraftaki kişiler sitedeki
 - Fotoğrafçı: Milad Shams (https://unsplash.com/@mmiladshams)
 - Lisans: Unsplash License (https://unsplash.com/license)
 - İndirme tarihi: 1 Aralık 2026 Salı
-- Kullanıldığı yer: Hiçbir kayıt kullanmıyor.
+- Kullanıldığı yer: `pages/governance` kaydında ekip kartındaki portre.
 - Durum: Örnek görsel. Yayından önce değiştirin ya da onaylayın.
 
 ### `src/assets/images/product-idp-pass.jpg`
@@ -450,7 +450,7 @@ Portreler gerçek kişilerin fotoğraflarıdır. Fotoğraftaki kişiler sitedeki
 - Fotoğrafçı: TheStandingDesk (https://unsplash.com/@thestandingdesk)
 - Lisans: Unsplash License (https://unsplash.com/license)
 - İndirme tarihi: 1 Aralık 2026 Salı
-- Kullanıldığı yer: Hiçbir kayıt kullanmıyor.
+- Kullanıldığı yer: `products/idp-pass` kaydında sayfanın üst görseli ve kart görseli.
 - Durum: Örnek görsel. Yayından önce değiştirin ya da onaylayın.
 
 ### `src/assets/images/product-organisations.jpg`
@@ -459,7 +459,7 @@ Portreler gerçek kişilerin fotoğraflarıdır. Fotoğraftaki kişiler sitedeki
 - Fotoğrafçı: AllGo - An App For Plus Size People (https://unsplash.com/@canweallgo)
 - Lisans: Unsplash License (https://unsplash.com/license)
 - İndirme tarihi: 1 Aralık 2026 Salı
-- Kullanıldığı yer: Hiçbir kayıt kullanmıyor.
+- Kullanıldığı yer: `products/organisations` kaydında sayfanın üst görseli ve kart görseli.
 - Durum: Örnek görsel. Yayından önce değiştirin ya da onaylayın.
 
 ### `src/assets/images/product-strong-auth.jpg`
@@ -468,7 +468,7 @@ Portreler gerçek kişilerin fotoğraflarıdır. Fotoğraftaki kişiler sitedeki
 - Fotoğrafçı: Onur Binay (https://unsplash.com/@onurbinay)
 - Lisans: Unsplash License (https://unsplash.com/license)
 - İndirme tarihi: 1 Aralık 2026 Salı
-- Kullanıldığı yer: Hiçbir kayıt kullanmıyor.
+- Kullanıldığı yer: `products/strong-auth` kaydında sayfanın üst görseli ve kart görseli.
 - Durum: Örnek görsel. Yayından önce değiştirin ya da onaylayın.
 
 ### `src/assets/images/product-verify.jpg`
@@ -477,7 +477,7 @@ Portreler gerçek kişilerin fotoğraflarıdır. Fotoğraftaki kişiler sitedeki
 - Fotoğrafçı: Andrey Matveev (https://unsplash.com/@zelebb)
 - Lisans: Unsplash License (https://unsplash.com/license)
 - İndirme tarihi: 1 Aralık 2026 Salı
-- Kullanıldığı yer: Hiçbir kayıt kullanmıyor.
+- Kullanıldığı yer: `products/verify` kaydında sayfanın üst görseli ve kart görseli.
 - Durum: Örnek görsel. Yayından önce değiştirin ya da onaylayın.
 
 ### `src/assets/images/resource-checklist.jpg`
@@ -486,7 +486,7 @@ Portreler gerçek kişilerin fotoğraflarıdır. Fotoğraftaki kişiler sitedeki
 - Fotoğrafçı: Cabri Caldwell (https://unsplash.com/@minimizethenorganize)
 - Lisans: Unsplash License (https://unsplash.com/license)
 - İndirme tarihi: 1 Aralık 2026 Salı
-- Kullanıldığı yer: Hiçbir kayıt kullanmıyor.
+- Kullanıldığı yer: `resources/b2b-sign-in-checklist` kaydında sayfanın üst görseli ve kart görseli.
 - Durum: Örnek görsel. Yayından önce değiştirin ya da onaylayın.
 
 ### `src/assets/images/resource-connect-oidc.jpg`
@@ -495,7 +495,7 @@ Portreler gerçek kişilerin fotoğraflarıdır. Fotoğraftaki kişiler sitedeki
 - Fotoğrafçı: Christina @ wocintechchat.com M (https://unsplash.com/@wocintechchat)
 - Lisans: Unsplash License (https://unsplash.com/license)
 - İndirme tarihi: 1 Aralık 2026 Salı
-- Kullanıldığı yer: Hiçbir kayıt kullanmıyor.
+- Kullanıldığı yer: `resources/connect-oidc` kaydında sayfanın üst görseli ve kart görseli.
 - Durum: Örnek görsel. Yayından önce değiştirin ya da onaylayın.
 
 ### `src/assets/images/resource-development-status.jpg`
@@ -504,7 +504,7 @@ Portreler gerçek kişilerin fotoğraflarıdır. Fotoğraftaki kişiler sitedeki
 - Fotoğrafçı: Walls.io (https://unsplash.com/@walls_io)
 - Lisans: Unsplash License (https://unsplash.com/license)
 - İndirme tarihi: 1 Aralık 2026 Salı
-- Kullanıldığı yer: Hiçbir kayıt kullanmıyor.
+- Kullanıldığı yer: `resources/development-status` kaydında sayfanın üst görseli ve kart görseli.
 - Durum: Örnek görsel. Yayından önce değiştirin ya da onaylayın.
 
 ### `src/assets/images/resource-email-linking.jpg`
@@ -513,7 +513,7 @@ Portreler gerçek kişilerin fotoğraflarıdır. Fotoğraftaki kişiler sitedeki
 - Fotoğrafçı: Vitaly Gariev (https://unsplash.com/@silverkblack)
 - Lisans: Unsplash License (https://unsplash.com/license)
 - İndirme tarihi: 1 Aralık 2026 Salı
-- Kullanıldığı yer: Hiçbir kayıt kullanmıyor.
+- Kullanıldığı yer: `resources/email-linking` kaydında sayfanın üst görseli ve kart görseli.
 - Durum: Örnek görsel. Yayından önce değiştirin ya da onaylayın.
 
 ### `src/assets/images/resource-not-permission.jpg`
@@ -522,7 +522,7 @@ Portreler gerçek kişilerin fotoğraflarıdır. Fotoğraftaki kişiler sitedeki
 - Fotoğrafçı: Maria Ziegler (https://unsplash.com/@schluesseldienstvergleich_eu)
 - Lisans: Unsplash License (https://unsplash.com/license)
 - İndirme tarihi: 1 Aralık 2026 Salı
-- Kullanıldığı yer: Hiçbir kayıt kullanmıyor.
+- Kullanıldığı yer: `resources/signing-in-not-permission` kaydında sayfanın üst görseli ve kart görseli.
 - Durum: Örnek görsel. Yayından önce değiştirin ya da onaylayın.
 
 ### `src/assets/images/resource-passkeys-webinar.jpg`
@@ -531,7 +531,7 @@ Portreler gerçek kişilerin fotoğraflarıdır. Fotoğraftaki kişiler sitedeki
 - Fotoğrafçı: Helena Lopes (https://unsplash.com/@helenalopesph)
 - Lisans: Unsplash License (https://unsplash.com/license)
 - İndirme tarihi: 1 Aralık 2026 Salı
-- Kullanıldığı yer: Hiçbir kayıt kullanmıyor.
+- Kullanıldığı yer: `resources/passkeys-webinar` kaydında sayfanın üst görseli ve kart görseli.
 - Durum: Örnek görsel. Yayından önce değiştirin ya da onaylayın.
 
 ### `src/assets/images/service-managed-operations.jpg`
@@ -540,7 +540,7 @@ Portreler gerçek kişilerin fotoğraflarıdır. Fotoğraftaki kişiler sitedeki
 - Fotoğrafçı: Christina @ wocintechchat.com M (https://unsplash.com/@wocintechchat)
 - Lisans: Unsplash License (https://unsplash.com/license)
 - İndirme tarihi: 1 Aralık 2026 Salı
-- Kullanıldığı yer: Hiçbir kayıt kullanmıyor.
+- Kullanıldığı yer: `services/managed-operations` kaydında sayfanın üst görseli ve kart görseli.
 - Durum: Örnek görsel. Yayından önce değiştirin ya da onaylayın.
 
 ### `src/assets/images/service-migration.jpg`
@@ -549,7 +549,7 @@ Portreler gerçek kişilerin fotoğraflarıdır. Fotoğraftaki kişiler sitedeki
 - Fotoğrafçı: airfocus (https://unsplash.com/@airfocus)
 - Lisans: Unsplash License (https://unsplash.com/license)
 - İndirme tarihi: 1 Aralık 2026 Salı
-- Kullanıldığı yer: Hiçbir kayıt kullanmıyor.
+- Kullanıldığı yer: `pages/careers` kaydında sayfanın fotoğraf galerisi. `services/migration` kaydında sayfanın üst görseli ve kart görseli.
 - Durum: Örnek görsel. Yayından önce değiştirin ya da onaylayın.
 
 ### `src/assets/images/service-onboarding.jpg`
@@ -558,7 +558,7 @@ Portreler gerçek kişilerin fotoğraflarıdır. Fotoğraftaki kişiler sitedeki
 - Fotoğrafçı: Alvaro Reyes (https://unsplash.com/@alvarordesign)
 - Lisans: Unsplash License (https://unsplash.com/license)
 - İndirme tarihi: 1 Aralık 2026 Salı
-- Kullanıldığı yer: Hiçbir kayıt kullanmıyor.
+- Kullanıldığı yer: `services/onboarding` kaydında sayfanın üst görseli ve kart görseli.
 - Durum: Örnek görsel. Yayından önce değiştirin ya da onaylayın.
 
 ### `src/assets/images/service-security-review.jpg`
@@ -567,7 +567,7 @@ Portreler gerçek kişilerin fotoğraflarıdır. Fotoğraftaki kişiler sitedeki
 - Fotoğrafçı: Blackcreek Corporate (https://unsplash.com/@blackcreek)
 - Lisans: Unsplash License (https://unsplash.com/license)
 - İndirme tarihi: 1 Aralık 2026 Salı
-- Kullanıldığı yer: Hiçbir kayıt kullanmıyor.
+- Kullanıldığı yer: `services/security-review` kaydında sayfanın üst görseli ve kart görseli.
 - Durum: Örnek görsel. Yayından önce değiştirin ya da onaylayın.
 
 ### `src/assets/images/solution-company-sign-in.jpg`
@@ -576,7 +576,7 @@ Portreler gerçek kişilerin fotoğraflarıdır. Fotoğraftaki kişiler sitedeki
 - Fotoğrafçı: AllGo - An App For Plus Size People (https://unsplash.com/@canweallgo)
 - Lisans: Unsplash License (https://unsplash.com/license)
 - İndirme tarihi: 1 Aralık 2026 Salı
-- Kullanıldığı yer: Hiçbir kayıt kullanmıyor.
+- Kullanıldığı yer: `solutions/company-enforced-sign-in` kaydında sayfanın üst görseli ve kart görseli.
 - Durum: Örnek görsel. Yayından önce değiştirin ya da onaylayın.
 
 ### `src/assets/images/solution-financial-services.jpg`
@@ -585,7 +585,7 @@ Portreler gerçek kişilerin fotoğraflarıdır. Fotoğraftaki kişiler sitedeki
 - Fotoğrafçı: Gorilla ROI Data Connector (https://unsplash.com/@gorillaroi)
 - Lisans: Unsplash License (https://unsplash.com/license)
 - İndirme tarihi: 1 Aralık 2026 Salı
-- Kullanıldığı yer: Hiçbir kayıt kullanmıyor.
+- Kullanıldığı yer: `solutions/financial-services` kaydında sayfanın üst görseli ve kart görseli.
 - Durum: Örnek görsel. Yayından önce değiştirin ya da onaylayın.
 
 ### `src/assets/images/solution-passwordless.jpg`
@@ -594,7 +594,7 @@ Portreler gerçek kişilerin fotoğraflarıdır. Fotoğraftaki kişiler sitedeki
 - Fotoğrafçı: Vitaly Gariev (https://unsplash.com/@silverkblack)
 - Lisans: Unsplash License (https://unsplash.com/license)
 - İndirme tarihi: 1 Aralık 2026 Salı
-- Kullanıldığı yer: Hiçbir kayıt kullanmıyor.
+- Kullanıldığı yer: `solutions/passwordless-access` kaydında sayfanın üst görseli ve kart görseli.
 - Durum: Örnek görsel. Yayından önce değiştirin ya da onaylayın.
 
 ### `src/assets/images/solution-saas-providers.jpg`
@@ -603,7 +603,7 @@ Portreler gerçek kişilerin fotoğraflarıdır. Fotoğraftaki kişiler sitedeki
 - Fotoğrafçı: AllGo - An App For Plus Size People (https://unsplash.com/@canweallgo)
 - Lisans: Unsplash License (https://unsplash.com/license)
 - İndirme tarihi: 1 Aralık 2026 Salı
-- Kullanıldığı yer: Hiçbir kayıt kullanmıyor.
+- Kullanıldığı yer: `solutions/saas-providers` kaydında sayfanın üst görseli ve kart görseli.
 - Durum: Örnek görsel. Yayından önce değiştirin ya da onaylayın.
 
 ### `src/assets/images/story-atlas.jpg`
@@ -612,7 +612,7 @@ Portreler gerçek kişilerin fotoğraflarıdır. Fotoğraftaki kişiler sitedeki
 - Fotoğrafçı: Lightsaber Collection (https://unsplash.com/@lightsabercollection)
 - Lisans: Unsplash License (https://unsplash.com/license)
 - İndirme tarihi: 1 Aralık 2026 Salı
-- Kullanıldığı yer: Hiçbir kayıt kullanmıyor.
+- Kullanıldığı yer: `customer-stories/atlas-olcum` kaydında sayfanın üst görseli ve kart görseli.
 - Durum: Örnek görsel. Yayından önce değiştirin ya da onaylayın.
 
 ### `src/assets/images/story-brightwell.jpg`
@@ -621,7 +621,7 @@ Portreler gerçek kişilerin fotoğraflarıdır. Fotoğraftaki kişiler sitedeki
 - Fotoğrafçı: Vitaly Gariev (https://unsplash.com/@silverkblack)
 - Lisans: Unsplash License (https://unsplash.com/license)
 - İndirme tarihi: 1 Aralık 2026 Salı
-- Kullanıldığı yer: Hiçbir kayıt kullanmıyor.
+- Kullanıldığı yer: `customer-stories/brightwell-analytics` kaydında sayfanın üst görseli ve kart görseli.
 - Durum: Örnek görsel. Yayından önce değiştirin ya da onaylayın.
 
 ### `src/assets/images/story-nordlicht.jpg`
@@ -630,5 +630,5 @@ Portreler gerçek kişilerin fotoğraflarıdır. Fotoğraftaki kişiler sitedeki
 - Fotoğrafçı: Centre for Ageing Better (https://unsplash.com/@ageing_better)
 - Lisans: Unsplash License (https://unsplash.com/license)
 - İndirme tarihi: 1 Aralık 2026 Salı
-- Kullanıldığı yer: Hiçbir kayıt kullanmıyor.
+- Kullanıldığı yer: `customer-stories/nordlicht-logistik` kaydında sayfanın üst görseli ve kart görseli.
 - Durum: Örnek görsel. Yayından önce değiştirin ya da onaylayın.

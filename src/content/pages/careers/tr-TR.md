@@ -21,6 +21,8 @@ Giriş, her uygulamanın ön kapısıdır. Kapı sıkışırsa kimse içeri gire
 - **Üç dil, tek ekip.** Almanca, İngilizce ve Türkçe konuşarak birlikte çalışırız.
 - **Çeşitlilik.** Her başvuruyu sevinçle karşılarız. Cinsiyet, köken, yaş, din, engellilik ya da cinsel kimlik kararımızı etkilemez.
 
+<div data-embed="gallery"></div>
+
 ## Size neler sunuyoruz?
 
 - Yılda 30 gün izin ve esnek çalışma saatleri

@@ -177,7 +177,7 @@ Fotoğrafların kaynakları `GORSEL-KAYNAKLARI.md` dosyasındadır. Fotoğrafı 
 
 ### pages/home
 
-- [ ] Kayıt verisi: `src/content/pages/home/record.json`. İçinde 12 demo liste öğesi var. Not: Value propositions, statuses and the four sign-in steps are real product facts. The key figures, customer wordmarks and the quote are demo content.
+- [ ] Kayıt verisi: `src/content/pages/home/record.json`. İçinde 16 demo liste öğesi var. Not: Value propositions, statuses and the four sign-in steps are real product facts. The key figures, customer wordmarks and the quote are demo content.
 - [ ] Almanca metin (yayında): `src/content/pages/home/de-DE.md`
 - [ ] İngilizce metin (yayında): `src/content/pages/home/en-GB.md`
 - [ ] Türkçe metin (yayında): `src/content/pages/home/tr-TR.md`

@@ -1,6 +1,10 @@
 ---
-// Navy page head: breadcrumbs, the page's only h1, the lead and optional meta (status, dates).
+// Navy page head: breadcrumbs, the page's only h1, the lead and optional meta (status, dates). A record
+// with a photo shows it beside the text on wide screens and under it on phones; that photo is the
+// page's first-view image, so it loads with high priority.
 import { t } from '../i18n/index.mjs';
+import type { Locale } from '../lib/content';
+import Photo from './Photo.astro';
 
 interface Props {
   locale: string;
@@ -8,12 +12,14 @@ interface Props {
   lead?: string;
   crumbs?: Array<{ label: string; href?: string }>;
   draft?: boolean;
+  /** Photo id from src/data/photos.json. */
+  photo?: string;
 }
 
-const { locale, title, lead, crumbs = [], draft = false } = Astro.props;
+const { locale, title, lead, crumbs = [], draft = false, photo } = Astro.props;
 ---
 
-<section class="page-head on-ground">
+<section class:list={['page-head on-ground', { 'has-photo': photo }]}>
   <div class="wrap">
     {
       crumbs.length > 0 && (
@@ -26,9 +32,14 @@ const { locale, title, lead, crumbs = [], draft = false } = Astro.props;
         </nav>
       )
     }
-    {draft && <p class="draft-note" data-draft>{t(locale, 'legal.draft')}</p>}
-    <h1>{title}</h1>
-    {lead && <p class="lead">{lead}</p>}
-    {Astro.slots.has('default') && <div class="head-meta"><slot /></div>}
+    <div class="head-grid">
+      <div class="head-text">
+        {draft && <p class="draft-note" data-draft>{t(locale, 'legal.draft')}</p>}
+        <h1>{title}</h1>
+        {lead && <p class="lead">{lead}</p>}
+        {Astro.slots.has('default') && <div class="head-meta"><slot /></div>}
+      </div>
+      {photo && <Photo id={photo} locale={locale as Locale} variant="head" priority class="head-photo" />}
+    </div>
   </div>
 </section>

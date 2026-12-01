@@ -1,7 +1,7 @@
 ---
 title: "Bütün uygulamalarınız için tek giriş"
 nav: "Ana sayfa"
-summary: "{{PRODUCT_NAME}} Keycloak üzerine kurulan ortak giriş kapısıdır. Kimin girdiğine ve neyi yapabileceğine ayrı ayrı karar verir."
+summary: "{{PRODUCT_NAME}}, Keycloak üzerine kurulu ortak giriş kapısıdır. Kimin geldiğini doğrular, her işlemi ise ayrıca tartar. İçeri girmek, her şeye izin almak demek değildir."
 path: ""
 status: "published"
 demo: true
@@ -9,16 +9,16 @@ demo: true
 
 <h2 id="permission">Giriş yetki değildir</h2>
 
-Bir kişi giriş yapmış olabilir. Bu, kişinin her işlemi yapabileceği anlamına gelmez. Örneğin kişinin kuruluş üyeliği yoksa o kuruluşta sipariş veremez.
+Giriş yapan kişi kim olduğunu kanıtlamış olur, o kadar. Kapıdaki görevliye gösterilen kart binadaki her odanın kapısını açmaz. Giriş yapmış bir kişi de aynı şekilde her işlemi kendiliğinden yapamaz. Örneğin bir kuruluşa üye değilse o kuruluşta sipariş veremez.
 
-{{PRODUCT_NAME}} bu yüzden iki soruyu ayrı yanıtlar. Keycloak kişinin kim olduğunu doğrular. Frappe tarafı kişinin bu işlemi yapıp yapamayacağına karar verir. Ayrıntılar [Giriş yetki değildir](resource:signing-in-not-permission) rehberindedir.
+{{PRODUCT_NAME}} bu yüzden iki soruyu ayrı ayrı yanıtlar. Keycloak kişinin kim olduğunu doğrular. Frappe tarafı ise o kişinin belli bir işlemi yapıp yapamayacağına karar verir. Bu ayrım teknik bir ayrıntı değil, ürünün kalbidir. Ayrıntıları [Giriş yetki değildir](resource:signing-in-not-permission) rehberinde bulabilirsiniz.
 
 <h2 id="steps">Dört adımda giriş</h2>
 
-1. **Düğmeye basarsınız.** Uygulamada “{{PRODUCT_NAME}} ile giriş yapın” düğmesine basarsınız.
-2. **Giriş ekranı açılır.** Adres çubuğunda `{{LOGIN_HOST}}` adresi görünür.
-3. **Kimliğinizi doğrularsınız.** Parolanızı, e-posta bağlantısını ya da bildiğiniz bir hesabı kullanırsınız.
-4. **Uygulamaya dönersiniz.** Uygulama işlem izninizi ayrıca sorar.
+1. **Düğmeye basarsınız.** Uygulamanızda “{{PRODUCT_NAME}} ile giriş yapın” düğmesini seçersiniz.
+2. **Giriş ekranı açılır.** Adres çubuğunda kısa sürede tanıyacağınız `{{LOGIN_HOST}}` adresi görünür.
+3. **Kim olduğunuzu doğrularsınız.** Parolanızla, e-posta bağlantısıyla ya da zaten kullandığınız bir hesapla.
+4. **Uygulamaya dönersiniz.** İkinci karar ancak orada verilir: İstediğiniz işlemi yapıp yapamayacağınız ayrıca sorulur.
 
 <div data-embed="stats"></div>
 
