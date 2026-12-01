@@ -19,7 +19,7 @@ concurrency:
 
 jobs:
   build-and-test:
-    name: Build and test
+    name: Build
     runs-on: ubuntu-24.04
     timeout-minutes: 90
     steps:
@@ -40,6 +40,24 @@ jobs:
           path: dist
           # dist/.well-known/security.txt sits in a hidden folder; without this it is left out.
           include-hidden-files: true
+
+  # Owner's decision (1 Dec 2026): publish at once. The tests run in their own job, report, and never hold the deploy back.
+  test:
+    name: Test
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - name: Build for the domain root
+        run: npm run build
+        env:
+          SITE_URL: https://idpass.dev
+          SITE_BASE: ''
       - run: npx playwright install --with-deps chromium webkit
       - name: Playwright (Chromium, WebKit, iPhone 13 touch profile)
         run: npx playwright test
