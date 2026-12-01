@@ -10,7 +10,7 @@ demo: true
 
 Friday is her last day. IT disables the company account, the laptop goes back, the building pass is left at reception. On Monday she signs in all the same: with the personal Google account she signed up with months ago. IT has no control over that account.
 
-Every company that wants to control how its staff sign in knows this gap. Then there is a quieter risk: the takeover of accounts opened in advance. Someone opens an account with your email address before you do. If a system links accounts by email address alone, that person will later be sitting inside your account.
+Every company that wants to control how its staff sign in will recognise this gap. Then there is a quieter risk: the takeover of accounts opened in advance. Someone opens an account with your email address before you do. If a system links accounts by email address alone, that person will later be sitting inside your account.
 
 ## Our recommended approach
 
@@ -20,7 +20,7 @@ Your organisation requires its own company sign-in in {{PRODUCT_NAME}}. Your sta
 
 ### Never link accounts by email address
 
-{{PRODUCT_NAME}} links an external account by the platform's name and its unchanging user number, never by email address. The rule works in four steps:
+{{PRODUCT_NAME}} links an external account by the platform's name and its permanent user ID, never by email address. The rule works in four steps:
 
 1. If the platform does not report a confirmed email address, the system rejects the sign-in.
 2. If no account with that email address exists yet, a new one is opened. The person cannot type in the address themselves.
@@ -31,7 +31,7 @@ An email link never links accounts either. Knowing your address puts no key in a
 
 ### Exceptions only with a second person
 
-The company provider must report confirmed e-mail addresses. Without that confirmation, the provider needs an exception record in Frappe. One person requests the record and a second person approves it. An approved record is never changed or deleted: every change creates a new record, so the history stays legible. Social platforms never receive an exception. The domain in the record must belong to the organisation.
+The company provider must report confirmed email addresses. Without that confirmation, the provider needs an exception record in Frappe. One person requests the record and a second person approves it. An approved record is never changed or deleted: every change creates a new record, so the history stays legible. Social platforms never receive an exception. The domain in the record must belong to the organisation.
 
 ## Capabilities this solution uses
 

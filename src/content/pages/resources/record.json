@@ -13,7 +13,7 @@
       "items": [
         {
           "q": { "de-DE": "Wo fange ich an?", "en-GB": "Where do I start?", "tr-TR": "Nereden başlarım?" },
-          "a": { "de-DE": "Mit dem Beitrag über Anmeldung und Berechtigung. Er erklärt die Grundidee, auf der alles andere aufbaut. Danach führt der Leitfaden zur OIDC-Anbindung Schritt für Schritt weiter.", "en-GB": "With the article on sign-in and permission. It explains the core idea on which everything else rests. After that, the guide to connecting with OIDC takes you through it step by step.", "tr-TR": "“Giriş yetki değildir” yazısıyla başlayın. Bu yazı, geri kalan her şeyin üzerine kurulduğu temel fikri anlatır. Ardından OIDC bağlantı rehberi sizi adım adım ileri taşır." }
+          "a": { "de-DE": "Mit dem Beitrag über Anmeldung und Berechtigung. Er erklärt die Grundidee, auf der alles andere aufbaut. Danach führt der Leitfaden zur OIDC-Anbindung Schritt für Schritt weiter.", "en-GB": "Start with the article on sign-in and permission. It explains the core idea on which everything else rests. After that, the guide to connecting with OIDC walks you through the set-up step by step.", "tr-TR": "“Giriş yetki değildir” yazısıyla başlayın. Bu yazı, geri kalan her şeyin üzerine kurulduğu temel fikri anlatır. Ardından OIDC bağlantı rehberi sizi adım adım ileri taşır." }
         },
         {
           "q": { "de-DE": "Sind die Ressourcen kostenlos?", "en-GB": "Are the resources free?", "tr-TR": "Kaynaklar ücretsiz mi?" },
@@ -36,7 +36,7 @@
       "demo": true,
       "title": { "de-DE": "Ihre Frage ist hier noch nicht beantwortet?", "en-GB": "Can't find an answer to your question here?", "tr-TR": "Burada henüz yanıtı olmayan bir sorunuz mu var?" },
       "lead": { "de-DE": "Schreiben Sie uns. Gute Fragen werden oft zum nächsten Leitfaden.", "en-GB": "Write to us. Good questions often become the next guide.", "tr-TR": "Bize yazın. İyi sorular çoğu zaman bir sonraki rehbere dönüşür." },
-      "action": { "de-DE": "Frage stellen", "en-GB": "Ask a question", "tr-TR": "Soru sorun" }
+      "action": { "de-DE": "Frage stellen", "en-GB": "Ask a question", "tr-TR": "Soru sor" }
     }
   ]
 }

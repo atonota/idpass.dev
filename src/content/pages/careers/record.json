@@ -48,7 +48,7 @@
         {
           "icon": "euro",
           "title": { "de-DE": "Faires Gehalt, offen genannt", "en-GB": "Fair pay, stated openly", "tr-TR": "Açıkça yazılan adil maaş" },
-          "text": { "de-DE": "Jahresgehälter zwischen 58.000 und 92.000 €, die Spanne steht in jeder Stellenanzeige.", "en-GB": "Annual salaries of between €58,000 and €92,000, with the range stated in every vacancy.", "tr-TR": "Yıllık maaşlar 58.000 ile 92.000 avro arasındadır. Maaş aralığı her ilanda açıkça yazar." }
+          "text": { "de-DE": "Jahresgehälter zwischen 48.000 und 92.000 €, die Spanne steht in jeder Stellenanzeige.", "en-GB": "Annual salaries of between €48,000 and €92,000, with the range stated in every vacancy.", "tr-TR": "Yıllık maaşlar 48.000 ile 92.000 avro arasındadır. Maaş aralığı her ilanda açıkça yazar." }
         },
         {
           "icon": "globe",
@@ -112,7 +112,7 @@
       "demo": true,
       "title": { "de-DE": "Keine passende Stelle dabei?", "en-GB": "No suitable role listed?", "tr-TR": "Size uygun bir ilan yok mu?" },
       "lead": { "de-DE": "Schreiben Sie uns trotzdem. Gute Leute finden bei uns oft eine Aufgabe, bevor wir sie ausgeschrieben haben.", "en-GB": "Write to us anyway. Good people often find a role with us before we have even advertised it.", "tr-TR": "Yine de bize yazın. İyi insanlar bizde çoğu zaman ilan verilmeden önce kendine bir görev bulur." },
-      "action": { "de-DE": "Initiativ bewerben", "en-GB": "Apply speculatively", "tr-TR": "Açık başvuru yapın" }
+      "action": { "de-DE": "Initiativ bewerben", "en-GB": "Apply speculatively", "tr-TR": "Açık başvuru yap" }
     }
   ]
 }

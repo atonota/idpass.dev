@@ -17,7 +17,7 @@ Uygulamalarınız için giriş hizmeti veririz. Bunun için bazı verileri işle
 
 ## 2. Süre
 
-Sözleşme, {{PRODUCT_NAME}} için yaptığınız ana sözleşme kadar sürer. Ana sözleşme bitince bu sözleşme de kendiliğinden biter. Silme ve gizlilik yükümlülükleri bundan sonra da sürer.
+Sözleşme, {{PRODUCT_NAME}} için yaptığınız ana sözleşme kadar sürer. Ana sözleşme bitince bu sözleşme de kendiliğinden biter. Silme ve gizlilik yükümlülükleri ise sözleşme bittikten sonra da geçerliliğini korur.
 
 ## 3. Teknik ve idari önlemler
 
@@ -36,6 +36,6 @@ Yalnız [alt veri işleyenler](page:subprocessors) listesindeki şirketlerle ça
 
 Sözleşmeye uyup uymadığımızı denetleyebilirsiniz. Önce size güncel denetim raporlarını veririz. Örneğin ISO/IEC 27001 (Demo) raporunu veririz. Raporlar yetmezse yılda bir kez yerinde denetim yapabilirsiniz. Denetimi en az 30 gün önce bize bildirin.
 
-## 6. Silme ve geri verme
+## 6. Silme ve iade
 
 Sözleşme bitince isterseniz verileri size geri veririz. Veriler yaygın bir dosya biçiminde gelir. Sonra verileri 30 gün içinde sileriz. Yedeklerdeki kopyalar bundan 30 gün sonra silinir. Silme işlemini size yazılı olarak bildiririz.

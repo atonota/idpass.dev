@@ -7,7 +7,7 @@ status: "published"
 demo: true
 ---
 
-## Bugün nereden yardım alırsınız
+## Bugün nereden yardım alırım?
 
 {{PRODUCT_NAME}} henüz kullanıma açılmadı, ama sorularınızı şimdiden bekliyoruz. Teknik sorularınızı [{{PRODUCT_REPO}}](ext:productIssues) deposunda bir konu olarak açın. Depo, projenin kodunun durduğu yerdir. Konu ise GitHub'da herkesin görebildiği bir kayıttır. Proje ekibi yanıtını orada, herkesin gözü önünde verir. Böylece her yanıt, aynı soruya takılacak bir sonraki kişinin de işine yarar.
 

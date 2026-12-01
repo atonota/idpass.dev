@@ -1,7 +1,7 @@
 ---
 title: "Erişilebilirlik beyanı"
 nav: "Erişilebilirlik"
-summary: "Bu site herkes için rahatça kullanılabilir olmalı. Bu beyan, siteyi nasıl sınadığımızı, hâlâ hangi sınırlar bulunduğunu ve bize bir engeli nasıl bildirebileceğinizi anlatır."
+summary: "Bu site herkes için rahatça kullanılabilir olmalı. Bu beyanda siteyi nasıl sınadığımızı, hâlâ hangi sınırlar bulunduğunu ve bize bir engeli nasıl bildirebileceğinizi anlatıyoruz."
 path: "/erisilebilirlik"
 status: "published"
 ---
@@ -10,7 +10,7 @@ status: "published"
 
 Herkes bu siteyi önüne hiçbir engel çıkmadan kullanabilmeli. Erişilebilir site, engelli kişilerin de rahatça kullanabildiği sitedir. Ölçütümüz WCAG 2.2 AA düzeyidir. WCAG, erişilebilir siteler için uluslararası bir kurallar dizisidir.
 
-## Siteyi nasıl deniyoruz
+## Siteyi nasıl deniyoruz?
 
 Siteyi birkaç yoldan sınarız:
 
@@ -31,7 +31,7 @@ Bugün bildiğimiz sınırlar şunlardır:
 - Ana sayfadaki logo hareket eder. Hareketi bir düğmeyle durdurabilirsiniz. Sisteminiz az hareket isterse logo kıpırdamadan durur.
 - Teknik belgeler [yönerge sitesinde](ext:guideline) durur ve yalnızca Türkçedir. Türkçe bilmeyen okurlar için bu bir sınırdır.
 
-## Engel bildirin
+## Bir engeli bize bildirin
 
 Bir engelle mi karşılaştınız? Bunu duymak isteriz. Lütfen engeli [{{PRODUCT_REPO}}](ext:productIssues) deposunda bir konu olarak bildirin. Konu açmak için bir GitHub hesabı gerekir. Hangi sayfada olduğunuzu, cihazınızı ve neyin çalışmadığını yazın. Her bildirimi inceler, yanıtımızı konunun içinde veririz.
 

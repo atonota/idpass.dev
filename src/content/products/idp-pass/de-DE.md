@@ -43,7 +43,7 @@ Die Pläne wachsen mit Ihren Anwendungen: vom ersten Anschluss bis zur Plattform
 <details>
 <summary>Kann ich {{PRODUCT_NAME}} heute schon nutzen?</summary>
 
-Noch nicht. Das Produkt ist noch nicht in Betrieb. Deshalb steht bei jeder Funktion auf dieser Seite ihr aktueller Stand, damit Sie genau wissen, woran Sie sind.
+Noch nicht, denn das Produkt ist bisher nicht in Betrieb. Deshalb steht bei jeder Funktion auf dieser Seite ihr aktueller Stand, damit Sie genau wissen, woran Sie sind.
 
 </details>
 

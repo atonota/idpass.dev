@@ -30,9 +30,9 @@ Mehr über die Holding, ihre Haltung und ihre anderen Beteiligungen lesen Sie au
 ## Warum {{PRODUCT_NAME}}?
 
 - **Ein wachsender Bedarf:** Jede Anwendung braucht eine Anmeldung. Immer mehr Unternehmen wollen sie nicht mehr selbst bauen und betreiben, weil jede selbst gebaute Anmeldung eine Dauerbaustelle bleibt.
-- **Offener Code schafft Vertrauen:** Der eigene Code steht unter der MIT-Lizenz. Kundschaft kann ihn prüfen, bevor sie sich entscheidet, statt sich auf ein Versprechen verlassen zu müssen.
+- **Offener Code schafft Vertrauen:** Unser eigener Code steht unter der MIT-Lizenz. Kundschaft kann ihn prüfen, bevor sie sich entscheidet, statt sich auf ein Versprechen verlassen zu müssen.
 - **Eine bewährte Grundlage:** Keycloak und Frappe sind etablierte Open-Source-Projekte. Wir verändern ihren Code nicht und können neue Versionen deshalb leichter übernehmen.
-- **Zwei Produkte, die sich stärken:** corecore nutzt {{PRODUCT_NAME}} als Standard für die Anmeldung. So kann jede Anwendung auf corecore {{PRODUCT_NAME}} zusätzliche Nutzung bringen.
+- **Zwei Produkte, die sich stärken:** corecore nutzt {{PRODUCT_NAME}} als Standard für die Anmeldung. So wächst mit jeder Anwendung auf corecore auch die Nutzung von {{PRODUCT_NAME}}.
 
 ## Chancen und Risiken
 

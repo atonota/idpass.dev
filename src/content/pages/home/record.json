@@ -139,7 +139,7 @@
     },
     "text": {
       "de-DE": "Erzählen Sie uns, welche Anwendungen heute noch eigene Passwörter verlangen. Wir zeigen Ihnen, wie {{PRODUCT_NAME}} sie unter einem Dach versammeln soll, und sagen Ihnen offen, wie viel davon heute schon steht.",
-      "en-GB": "Tell us which applications still demand passwords of their own. We will show you how {{PRODUCT_NAME}} is meant to bring them under one roof, and tell you frankly how much of it is already built.",
+      "en-GB": "Tell us which applications still demand passwords of their own. We will show you how {{PRODUCT_NAME}} is meant to gather them into a single sign-in, and tell you frankly how much of it is already built.",
       "tr-TR": "Hangi uygulamalarınız hâlâ kendi parolasını istiyor, bize anlatın. {{PRODUCT_NAME}} ürününün onları tek bir çatı altında nasıl toplayacağını gösterelim. Bugün bunun ne kadarının hazır olduğunu da açık yüreklilikle söyleyelim."
     }
   },
@@ -186,7 +186,7 @@
           "text": {
             "de-DE": "Ein zweiter Schritt mit Passkey oder Code, dazu ein Anmeldelink, der nur einmal gilt. Das Passwort verliert seine Rolle als einsamer Wächter am Tor.",
             "en-GB": "A second step with a passkey or a code, plus a sign-in link that works only once. The password is no longer the lone guard at the gate.",
-            "tr-TR": "Geçiş anahtarı ya da kodla atılan ikinci bir adım, üstüne yalnız bir kez geçerli bir e-posta bağlantısı. Parola artık kapıdaki yalnız bekçi olmaktan çıkıyor."
+            "tr-TR": "Geçiş anahtarı ya da kodla atılan ikinci bir adım, üstüne yalnız bir kez geçerli bir e-posta bağlantısı. Parola artık kapıdaki tek bekçi olmaktan çıkıyor."
           }
         },
         {
@@ -229,7 +229,7 @@
             "tr-TR": "Açık kod, el değmemiş Keycloak"
           },
           "text": {
-            "de-DE": "Der eigene Code steht unter der MIT-Lizenz. Keycloak und Frappe bleiben unangetastet, neue Versionen lassen sich deshalb leichter übernehmen.",
+            "de-DE": "Unser eigener Code steht unter der MIT-Lizenz. Keycloak und Frappe bleiben unangetastet, neue Versionen lassen sich deshalb leichter übernehmen.",
             "en-GB": "Our own code is MIT-licensed. Keycloak and Frappe stay untouched, so new versions are easier to adopt.",
             "tr-TR": "Kendi kodumuz MIT lisansıyla herkese açıktır. Keycloak ve Frappe koduna dokunulmaz. Bu sayede yeni sürümlere geçmek kolaylaşır."
           }
@@ -330,7 +330,7 @@
             {
               "de-DE": "Mitgliedschaft statt veralteter Rolle im Token",
               "en-GB": "Membership instead of a stale role in the token",
-              "tr-TR": "Token'daki eski rol yerine güncel üyelik"
+              "tr-TR": "Belirteçteki eski rol yerine güncel üyelik"
             }
           ]
         },
@@ -348,7 +348,7 @@
           "text": {
             "de-DE": "Administratorinnen und Administratoren melden sich mit Passkey oder Hardwareschlüssel an, die Rücksprungadresse muss exakt passen, und eine fehlende Regel gibt nie eine Aktion frei. Der Code liegt dabei offen auf dem Tisch.",
             "en-GB": "Administrators sign in with a passkey or a hardware key, the return address must match exactly, and a missing rule never opens an action. All the while, the code lies open on the table.",
-            "tr-TR": "Yöneticiler geçiş anahtarı ya da donanım anahtarıyla giriş yapar. Dönüş adresi birebir eşleşmek zorundadır. Eksik bir kural hiçbir işlemi açmaz. Kod ise bütün bu süre boyunca masada, herkesin gözü önündedir."
+            "tr-TR": "Yöneticiler geçiş anahtarı ya da donanım anahtarıyla giriş yapar. Dönüş adresi birebir eşleşmek zorundadır. Eksik bir kural hiçbir işlemi açmaz. Kod ise her an masada, herkesin gözü önündedir."
           },
           "points": [
             {
@@ -458,8 +458,8 @@
           },
           "a": {
             "de-DE": "Die Daten der Plattform sollen auf Servern von Hetzner liegen. Ein späterer Prüfanbieter für Ausweise hält seine Daten getrennt davon.",
-            "en-GB": "The platform’s data will be kept on Hetzner servers. A future provider of ID checks keeps its data separately.",
-            "tr-TR": "Platformun verileri Hetzner sunucularında tutulacak. İleride kimlik belgelerini denetleyecek sağlayıcı kendi verilerini bunlardan ayrı tutar."
+            "en-GB": "The platform’s data will be kept on Hetzner servers. A future ID-check provider will keep its data separately.",
+            "tr-TR": "Platformun verileri Hetzner sunucularında tutulacak. Kimlik belgelerini denetleyecek sağlayıcı ise kendi verilerini bunlardan ayrı saklayacak."
           }
         },
         {
@@ -482,7 +482,7 @@
           },
           "a": {
             "de-DE": "Lesen Sie den Leitfaden zur OIDC-Anbindung, oder sprechen Sie mit unserem Team. Wir zeigen Ihnen, was heute schon steht und was noch kommt.",
-            "en-GB": "Read the guide to connecting with OIDC, or talk to our team. We will show you what is already built and what is still to come.",
+            "en-GB": "Read the guide to connecting with OIDC, or talk to our team. We will show you what is already in place and what is still to come.",
             "tr-TR": "OIDC bağlantı rehberini okuyun ya da ekibimizle konuşun. Bugün neyin hazır olduğunu ve neyin yolda olduğunu size gösterelim."
           }
         }
@@ -506,7 +506,7 @@
       "action": {
         "de-DE": "Vormerken lassen",
         "en-GB": "Join the demo list",
-        "tr-TR": "Listeye yazılın"
+        "tr-TR": "Adımı listeye yaz"
       }
     }
   ]

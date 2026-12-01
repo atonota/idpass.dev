@@ -36,4 +36,4 @@ A consumer mostly wants to get in quickly. A business customer arrives with a qu
 
 ## How {{PRODUCT_NAME}} helps
 
-{{PRODUCT_NAME}} brings these points together in one shared sign-in, so that no team has to reinvent them. In all honesty: the product is not live yet. Some rules are built and tested locally, others are planned. The [product page](product:idp-pass) shows where every capability stands. Our [solutions for SaaS providers](solution:saas-providers) show how SaaS providers can use the product.
+{{PRODUCT_NAME}} brings these points together in one shared sign-in, so that no team has to reinvent them. In all honesty: the product is not live yet. Some rules are built and tested locally, others are planned. The [product page](product:idp-pass) shows where every capability stands. Our [solutions for SaaS providers](solution:saas-providers) explain how you can put {{PRODUCT_NAME}} to work on your own platform.

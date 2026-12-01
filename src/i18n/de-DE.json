@@ -162,7 +162,7 @@
     "technicalLink": "Issues von {repo} öffnen",
     "security": "Sicherheitslücken melden Sie bitte nicht öffentlich. Lesen Sie zuerst das Trust Center.",
     "securityLink": "Zum Trust Center",
-    "noChannel": "Für Kundenanfragen gibt es noch keinen Kanal. Es gibt noch keine E-Mail-Adresse, kein Telefon und kein Formular. Sobald ein Kanal bereitsteht, nennen wir ihn auf dieser Seite.",
+    "noChannel": "Für Kundenanfragen gibt es noch keinen Kanal: keine E-Mail-Adresse, kein Telefon und kein Formular. Sobald ein Kanal bereitsteht, nennen wir ihn auf dieser Seite.",
     "intent": {
       "sales": "Vertrieb",
       "demo": "Vorführung",
@@ -208,7 +208,9 @@
     "onRequest": "Auf Anfrage",
     "popular": "Beliebt",
     "cta": "Plan anfragen",
-    "features": "Enthalten"
+    "features": "Enthalten",
+    "provisional": "Vorläufige Preise",
+    "provisionalNote": "Die endgültige Preisliste ist noch nicht veröffentlicht."
   },
   "capabilities": {
     "note": "Stand: {note}"

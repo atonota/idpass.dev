@@ -31,4 +31,4 @@ employment: "Vollzeit"
 
 ## Was wir bieten
 
-Sie erhalten ein Jahresgehalt zwischen 68.000 und 80.000 EUR. Dazu kommen 30 Tage Urlaub, 2.000 € Lernbudget im Jahr und fünf Tage für Open-Source-Beiträge. Alle Vorteile lesen Sie auf der Seite [Karriere](page:careers).
+Sie erhalten ein Jahresgehalt zwischen 68.000 und 80.000 €. Dazu kommen 30 Tage Urlaub, 2.000 € Lernbudget im Jahr und fünf Tage für Open-Source-Beiträge. Alle Vorteile lesen Sie auf der Seite [Karriere](page:careers).

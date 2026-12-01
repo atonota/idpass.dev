@@ -58,7 +58,7 @@ OIDC_ISSUER=https://{{LOGIN_HOST}}/realms/{{REALM}}
 
 Bu adres henüz çalışmaz, çünkü DNS kayıtları ve canlı adresler daha ortada yok. Yoldaki `{{REALM}}` realm adıdır. Realm, Keycloak içinde bir araya getirilmiş kullanıcılar ve ayarlar kümesidir.
 
-## Neler var, neler açık?
+## Neler hazır, neler eksik?
 
 Şu parçalar yazıldı ve yerel testlerden geçti:
 

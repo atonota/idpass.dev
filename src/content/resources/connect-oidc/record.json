@@ -17,7 +17,7 @@
       "text": { "de-DE": "Wählt die Person „Mit Google anmelden“, meldet sie sich direkt bei Google an.", "en-GB": "If the person chooses “Sign in with Google”, they sign in at Google itself.", "tr-TR": "Kişi “Google ile oturum aç” düğmesini seçerse Google'da giriş yapar." } },
     { "label": { "de-DE": "Zurück zur Anmeldeseite", "en-GB": "Back to sign-in", "tr-TR": "Giriş ekranına dönüş" },
       "text": { "de-DE": "Google schickt den Browser zur Anmeldeseite unter {{LOGIN_HOST}} zurück.", "en-GB": "Google sends the browser back to the sign-in screen at {{LOGIN_HOST}}.", "tr-TR": "Google tarayıcıyı {{LOGIN_HOST}} adresindeki giriş ekranına geri gönderir." } },
-    { "label": { "de-DE": "Code an Anwendung", "en-GB": "Code to app", "tr-TR": "Kodla uygulamaya" },
+    { "label": { "de-DE": "Code an Anwendung", "en-GB": "Code to app", "tr-TR": "Kodla uygulamaya dönüş" },
       "text": { "de-DE": "Die Anmeldeseite schickt die Person mit einem einmaligen Code zu Ihrer Anwendung zurück.", "en-GB": "The sign-in screen sends the person back to your application with a one-time code.", "tr-TR": "Giriş ekranı kişiyi tek kullanımlık bir kodla uygulamanıza geri gönderir." } },
     { "label": { "de-DE": "Frappe entscheidet", "en-GB": "Frappe decides", "tr-TR": "Frappe karar verir" },
       "text": { "de-DE": "Ihre Anwendung fragt den Frappe-Teil, ob die Person Mitglied ist und die gewünschte Aktion ausführen darf.", "en-GB": "Your application asks the Frappe part whether the person is a member and may carry out the action.", "tr-TR": "Uygulamanız kişinin üyeliğini ve işlem yetkisini Frappe tarafına sorar." } }

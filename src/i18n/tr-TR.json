@@ -75,7 +75,7 @@
     "resources": "İlgili kaynaklar",
     "capabilities": "Özellikler ve durumları",
     "back": "“{page}” sayfasına dön",
-    "more": "Devamını okuyun: {title}",
+    "more": "Devamını oku: {title}",
     "services": "İlgili hizmetler",
     "stories": "Müşteri hikâyeleri",
     "jobs": "Açık pozisyonlar",
@@ -111,7 +111,7 @@
   "home": {
     "ctaProduct": "Ürünü incele",
     "ctaSolutions": "Çözümleri incele",
-    "valueTitle": "{product} size neler sunacak?",
+    "valueTitle": "{product} bana neler sunacak?",
     "valueIntro": "Yedi vaat, yedi dürüst durum etiketi. Bugün hiçbiri kullanıma açık değil. Her kart işin ne kadar ilerlediğini size açıkça söylüyor.",
     "audienceTitle": "Nereden devam etmek istersiniz?",
     "businessTitle": "Şirketler için",
@@ -159,7 +159,7 @@
     "contextTopic": "Konu: {topic}",
     "channelsTitle": "Bugün açık olan kanallar",
     "technical": "Teknik sorularınızı {repo} deposunda konu açarak sorun.",
-    "technicalLink": "{repo} deposundaki konulara gidin",
+    "technicalLink": "{repo} deposundaki konulara git",
     "security": "Güvenlik açığını herkese açık yazmayın. Önce güven merkezi sayfasını okuyun.",
     "securityLink": "Güven merkezine gidin",
     "noChannel": "Müşteri talepleri için kanal henüz açılmadı. E-posta adresi, telefon ve form yoktur. Kanal açılınca bu sayfada duyuracağız.",
@@ -207,8 +207,10 @@
     "free": "Ücretsiz",
     "onRequest": "Teklif üzerine",
     "popular": "Önerilen",
-    "cta": "Bu plan hakkında bilgi alın",
-    "features": "Dâhil olanlar"
+    "cta": "Bu plan hakkında bilgi al",
+    "features": "Dâhil olanlar",
+    "provisional": "Geçici fiyatlar",
+    "provisionalNote": "Kesin fiyat listesi henüz yayımlanmadı."
   },
   "capabilities": {
     "note": "{note}"
@@ -246,10 +248,10 @@
     "profile": "Profilinizin ya da özgeçmişinizin bağlantısı",
     "consent": "Gizlilik bildirimini okudum.",
     "consentLink": "Gizlilik bildirimini oku",
-    "send": "Gönder",
-    "contactTitle": "Ekibimize mesaj",
+    "send": "Mesajı gönder",
+    "contactTitle": "Ekibimize mesaj gönderin",
     "supportTitle": "Destek iste",
-    "speakUpTitle": "Bildirim yapın",
+    "speakUpTitle": "Bildirim yap",
     "applyTitle": "Hemen başvur",
     "category": "Bildirimin türü",
     "categoryCorruption": "Rüşvet ya da dolandırıcılık",
@@ -276,7 +278,7 @@
   "consent": {
     "label": "Çerez onayı",
     "title": "Seçim sizin, veri sizin",
-    "text": "İleride anonim kullanım istatistikleri toplamak ve pazarlama hizmetlerinden yararlanmak istiyoruz. Bunu yalnız onayınızla yaparız. Bugün bu site bu hizmetlerin hiçbirini yüklemez. Reddetmek kabul etmek kadar kolaydır. Seçiminizi istediğiniz zaman değiştirebilirsiniz.",
+    "text": "İleride anonim kullanım istatistikleri toplamak ve pazarlama hizmetlerinden yararlanmak istiyoruz. Bunu yalnız onayınızla yaparız. Bugün site bu hizmetlerin hiçbirini yüklemez. Reddetmek kabul etmek kadar kolaydır. Seçiminizi istediğiniz zaman değiştirebilirsiniz.",
     "accept": "Tümünü kabul et",
     "reject": "Tümünü reddet",
     "settings": "Ayarlar",
@@ -287,7 +289,7 @@
     "analytics": "İstatistik",
     "analyticsText": "Örneğin Google Analytics ya da Yandex Metrica. Hangi sayfaların işe yaradığını anlamamızı sağlar.",
     "marketing": "Pazarlama",
-    "marketingText": "Örneğin Meta Pixel, Criteo, AdRoll ya da Taboola. Reklamları size daha uygun hâle getirir.",
+    "marketingText": "Örneğin Meta pikseli, Criteo, AdRoll ya da Taboola. Bu hizmetler reklamları size daha uygun hâle getirir.",
     "policy": "Çerez politikasını okuyun",
     "saved": "Seçiminiz kaydedildi."
   },
@@ -295,7 +297,7 @@
     "choose": "Seç"
   },
   "card": {
-    "more": "Ayrıntıları görün",
+    "more": "Ayrıntıları gör",
     "story": "Hikâyeyi oku",
     "read": "Okumaya devam edin",
     "featured": "Öne çıkan",
@@ -323,7 +325,7 @@
       "junior": "Junior",
       "mid": "Mid-Level",
       "senior": "Kıdemli",
-      "lead": "Lider"
+      "lead": "Lead"
     }
   },
   "news": {
@@ -354,6 +356,6 @@
   "moved": {
     "title": "Bu sayfa taşındı",
     "text": "Bu iş ilanının adresi değişti.",
-    "link": "Yeni adrese gidin"
+    "link": "Yeni adrese git"
   }
 }

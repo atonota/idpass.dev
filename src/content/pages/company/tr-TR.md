@@ -21,7 +21,7 @@ Günlerimize dört kural yön verir. Hiçbiri kâğıt üzerinde kalmaz.
 
 - **Kodumuz açık.** {{PRODUCT_NAME}} ürününün kendi kodu MIT lisansı altındadır. Herkes bu kodu okuyabilir, denetleyebilir ve bize sormadan yeniden kullanabilir.
 - **Önce test, sonra kod.** Her yeni özellik, önce başarısız olan bir testle başlar. Bu test, özelliğin ne yapması gerektiğini tarif eder. Testi geçiren kodu ancak ondan sonra yazarız.
-- **Belgeler önce Türkçe doğar.** Gereksinimler, kararlar ve yol haritası ilk önce Türkçe yazılır. Hepsi herkese açık [yönerge sitesinde](ext:guideline) durur, isteyen herkes okuyabilir.
+- **Belgeler önce Türkçe doğar.** Gereksinimler, kararlar ve yol haritası ilk önce Türkçe yazılır. Hepsi herkese açık [yönerge sitesinde](ext:guideline) durur ve isteyen okuyabilir.
 - **Keycloak ve Frappe olduğu gibi kalır.** Kodlarını kopyalamayız, kodlarına el de sürmeyiz. İkisini yalnızca bu projelerin kendi açtığı yollardan genişletiriz. Böylece yeni sürümleri, kendi müdahalelerimizi tek tek söküp yeniden takmak zorunda kalmadan alabiliriz.
 
 ## Ekibimiz

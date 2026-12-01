@@ -16,6 +16,7 @@ const contact = site.mustHref('page:contact', locale);
 const idField = record.type === 'service' ? 'service_id' : 'product_id';
 ---
 
+<p class="embed price-note" data-provisional><strong>{t(locale, 'pricing.provisional')}.</strong> {t(locale, 'pricing.provisionalNote')}</p>
 <ul class="embed grid plans" role="list">
   {
     plans.map((p) => (
@@ -51,3 +52,11 @@ const idField = record.type === 'service' ? 'service_id' : 'product_id';
     ))
   }
 </ul>
+
+<style>
+  /* The note sits right above the plans it describes. */
+  .price-note {
+    margin-block-end: calc(-1 * var(--sp-4));
+    max-inline-size: var(--text-max);
+  }
+</style>

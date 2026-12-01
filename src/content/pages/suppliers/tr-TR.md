@@ -1,7 +1,7 @@
 ---
 title: "Tedarikçiler"
 nav: "Tedarikçiler"
-summary: "Bize ürün ya da hizmet sağlayan, güvenliğimizin de bir parçası olur. Güvenliği, kişisel verileri ve adil çalışmayı ciddiye alan tedarikçilerle çalışırız. İş birliğinin nasıl başladığını burada okuyun."
+summary: "Bize ürün ya da hizmet sağlayan her şirket, güvenliğimizin de bir parçası olur. Güvenliği, kişisel verileri ve adil çalışmayı ciddiye alan tedarikçilerle çalışırız. İş birliğinin nasıl başladığını burada okuyun."
 path: "/sirket/tedarikciler"
 status: "published"
 demo: true

@@ -28,7 +28,7 @@ Wer kein Passwort möchte, erhält einen Anmeldelink per E-Mail. Der Link gilt n
 
 Die Kontowiederherstellung erhält eine eigene Prüfung. Der Zugriff auf das E-Mail-Postfach allein stellt kein Konto wieder her, ein Gesichtsabgleich allein ebenso wenig. Wer ein Konto zurückholen will, muss mehr vorweisen als einen einzigen Beleg.
 
-Ein gespeichertes Gerät ist kein Identitätsnachweis. Entfernen Sie ein gespeichertes Gerät, enden alle Sitzungen dieses Geräts. Bei der Abmeldung wählen Sie den Umfang: diese Sitzung, eine andere Sitzung oder alle Geräte. Diese Abläufe sind noch geplant.
+Ein gespeichertes Gerät ist kein Identitätsnachweis. Entfernen Sie ein solches Gerät, enden alle Sitzungen, die darauf laufen. Bei der Abmeldung wählen Sie den Umfang: diese Sitzung, eine andere Sitzung oder alle Geräte. Diese Abläufe sind noch geplant.
 
 ## Preise
 

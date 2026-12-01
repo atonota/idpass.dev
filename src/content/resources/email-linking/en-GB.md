@@ -1,6 +1,6 @@
 ---
 title: "Why an email address alone never links accounts"
-summary: "A matching e-mail address proves nothing. This guide explains how pre-account takeover works and the five rules {{PRODUCT_NAME}} uses to block it."
+summary: "A matching email address proves nothing. This guide explains how pre-account takeover works and the five rules {{PRODUCT_NAME}} uses to block it."
 slug: "why-an-e-mail-address-alone-never-links-accounts"
 status: "published"
 ---
@@ -9,7 +9,7 @@ status: "published"
 
 Many systems link accounts as soon as the email address matches. It feels convenient. It is also dangerous. An email address is like a postal address, not a key: it says where a message goes. It does not prove that the person owns the mailbox.
 
-So {{PRODUCT_NAME}} never links an outside account through the e-mail address. An outside account is, for example, an account at Google. The link rests on two other identifiers: the platform's name and the permanent ID the platform gives the person.
+So {{PRODUCT_NAME}} never links an outside account through the email address. An outside account is, for example, an account at Google. The link rests on two other identifiers: the platform's name and the permanent ID the platform gives the person.
 
 ## Pre-account takeover
 
@@ -39,12 +39,12 @@ A check command examines every company provider. It reports an error in these ca
 - There is neither an email rule nor an approved exception.
 - The exception has expired.
 
-Every exception follows the four-eyes principle. One person requests it, another approves it. Social platforms never get an exception.
+Every exception needs two-person approval. One person requests it, another approves it. Social platforms never get an exception.
 
-An organisation can also require its company sign-in. Read more about [company-enforced sign-in](solution:company-enforced-sign-in).
+An organisation can also require its own company sign-in. Read more about [company-enforced sign-in](solution:company-enforced-sign-in).
 
 ## Status
 
-The linking rule has passed the local tests. It has not yet been tried on a live server. The check of company providers and the exception record are written and tested locally. Two pieces are still missing: the DNS check of the company domain and the code that grants the required role. Facebook and X stay switched off, because these two platforms do not report whether the email address is confirmed.
+The linking rule has passed the local tests. It has not yet been tried on a live server. The check on company providers and the exception record have been written and tested locally. Two pieces are still missing: the DNS check of the company domain and the code that grants the required role. Facebook and X stay switched off, because these two platforms do not report whether the email address is confirmed.
 
 <div data-embed="capabilities"></div>

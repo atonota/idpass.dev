@@ -1,5 +1,5 @@
 ---
-title: "Kıdemli Müşteri Başarısı Yöneticisi"
+title: "Kıdemli Customer Success Yöneticisi"
 summary: "{{PRODUCT_NAME}} ürününü ilk kullanacak şirketlere, ilk görüşmeden girişin artık kimsenin aklına gelmediği güne kadar siz eşlik edersiniz."
 slug: "kidemli-musteri-basarisi-yoneticisi"
 status: "published"

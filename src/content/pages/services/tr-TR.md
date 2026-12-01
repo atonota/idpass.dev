@@ -20,7 +20,7 @@ Yeni bir giriş sistemi, uygulamanızı kullanan herkese dokunur: ay sonunda ace
 
 Her paketi tek başına da alabilirsiniz.
 
-## Sabit fiyat, açık sonuç
+## Sabit fiyat, net sonuç
 
 Her paketin kapsamı sabit, fiyatı avro cinsinden bellidir. İşin sonunda elinizde, şirket içinde paylaşabileceğiniz yazılı bir sonuç olur.
 

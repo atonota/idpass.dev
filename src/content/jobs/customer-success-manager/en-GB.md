@@ -1,5 +1,5 @@
 ---
-title: "Senior Mid-level Customer Success Manager"
+title: "Senior Customer Success Manager"
 summary: "You guide the first companies that introduce {{PRODUCT_NAME}}, from the first conversation to the day nobody notices their sign-in any more."
 slug: "senior-customer-success-manager"
 status: "published"
@@ -31,4 +31,4 @@ employment: "Full-time"
 
 ## What we offer
 
-You receive an annual salary between EUR 68,000 and EUR 80,000. On top come 30 days of leave, a learning budget of €2,000 a year and five days for open-source contributions. See all benefits on the [Careers](page:careers) page.
+You receive an annual salary between €68,000 and €80,000. On top come 30 days of leave, a learning budget of €2,000 a year and five days for open-source contributions. See all benefits on the [Careers](page:careers) page.

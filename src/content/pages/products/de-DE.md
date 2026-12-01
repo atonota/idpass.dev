@@ -23,4 +23,4 @@ Eine gute Anmeldung fällt niemandem auf. Man tippt, bestätigt und arbeitet. Da
 
 ## Offen und austauschbar
 
-Der eigene Code steht unter der MIT-Lizenz, Keycloak unter Apache-2.0. Ihre Anwendung bindet {{PRODUCT_NAME}} per OIDC an, den offenen Standard für Anmeldungen. So bleiben Sie unabhängig von einem einzelnen Anbieter, auch von uns.
+Unser eigener Code steht unter der MIT-Lizenz, Keycloak unter Apache-2.0. Ihre Anwendung bindet {{PRODUCT_NAME}} per OIDC an, den offenen Standard für Anmeldungen. So bleiben Sie unabhängig von einem einzelnen Anbieter, auch von uns.

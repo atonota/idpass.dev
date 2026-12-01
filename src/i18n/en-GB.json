@@ -181,7 +181,7 @@
     },
     "formTitle": "Send a message",
     "formName": "Name",
-    "formEmail": "E-mail address",
+    "formEmail": "Email address",
     "formMessage": "Message",
     "formSend": "Send"
   },
@@ -208,7 +208,9 @@
     "onRequest": "On request",
     "popular": "Popular",
     "cta": "Ask about this plan",
-    "features": "Included"
+    "features": "Included",
+    "provisional": "Provisional prices",
+    "provisionalNote": "The final price list has not been published yet."
   },
   "capabilities": {
     "note": "Status: {note}"

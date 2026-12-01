@@ -192,7 +192,7 @@
           "text": {
             "de-DE": "Organisationen, starke Anmeldung und eigene Anmeldeseiten, gebaut mit Keycloakify, damit sie nicht nach Keycloak aussehen.",
             "en-GB": "Organisations, strong sign-in and our own sign-in screens, built with Keycloakify so they do not look like Keycloak.",
-            "tr-TR": "Kuruluşlar, güçlü giriş ve Keycloakify ile yazılan, Keycloak'a benzemeyen kendi giriş ekranlarımız."
+            "tr-TR": "Organisations modülü, güçlü giriş ve Keycloakify ile yazılan, Keycloak'a benzemeyen kendi giriş ekranlarımız."
           }
         },
         {
@@ -333,7 +333,7 @@
           },
           "a": {
             "de-DE": "AtonotA besetzt einen von drei Sitzen in unserem Beirat und hat umfassende Informationsrechte. Dazu gehören Einsicht in Planung, Zahlen und Risiken, jederzeit und ohne Umweg.",
-            "en-GB": "AtonotA holds one of three seats on our advisory board and has full information rights. These include access to plans, figures and risks, at any time and directly.",
+            "en-GB": "AtonotA holds one of three seats on our advisory board and has full information rights. These include direct access to plans, figures and risks at any time.",
             "tr-TR": "AtonotA, danışma kurulumuzdaki üç sandalyeden birinde temsil edilir. Geniş bilgi alma hakları da vardır. Planlarımızı, rakamlarımızı ve risklerimizi her zaman, dolaysız biçimde görebilir."
           }
         },
@@ -405,7 +405,7 @@
       "action": {
         "de-DE": "Finanzteam kontaktieren",
         "en-GB": "Contact the finance team",
-        "tr-TR": "Finans ekibine yazın"
+        "tr-TR": "Finans ekibimize yazın"
       }
     }
   ]

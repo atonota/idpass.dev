@@ -27,7 +27,7 @@ employment: "Vollzeit"
 - Erfahrung mit Frappe ist ein großes Plus, ein vergleichbares Python-Framework ist ein guter Anfang
 - Erfahrung mit Datenbanken, Schnittstellen und automatisierten Tests
 - Ein feines Gespür für Sicherheit, Rollen und Berechtigungen
-- Sehr gutes Englisch, Türkisch oder Deutsch ist ein Plus
+- Sehr gutes Englisch; Türkisch oder Deutsch ist ein Plus
 
 ## Was wir bieten
 

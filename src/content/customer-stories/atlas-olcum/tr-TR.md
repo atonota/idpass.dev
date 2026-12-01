@@ -13,7 +13,7 @@ date: "2026-11-19"
 
 ## Sorun
 
-Bir onay, sekiz saat öncesine kadar uzanabilen bir girişe dayanıyordu. Sabah sekizde giriş yapan biri, sistem bir kez bile yeniden sormadan öğleden sonra dörtte bir ödemeyi onaylayabiliyordu. Öğle arasında açık bırakılmış bir dizüstü bilgisayar bunun için yeterdi.
+Bir onay, sekiz saat öncesine kadar uzanabilen bir girişe dayanıyordu. Sabah sekizde giriş yapan biri, sistem bir kez bile yeniden sormadan öğleden sonra saat dörtte bir ödemeyi onaylayabiliyordu. Öğle arasında açık bırakılmış bir dizüstü bilgisayar bunun için yeterdi.
 
 Denetçi, her hassas işlemden önce taze bir doğrulama yapıldığını belgeleriyle görmek istiyordu. Bu kanıtları toplamak ekibe her seferinde dokuz iş gününe mal oluyordu.
 

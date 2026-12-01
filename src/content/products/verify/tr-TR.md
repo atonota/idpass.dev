@@ -8,7 +8,7 @@ demo: true
 
 ## {{PRODUCT_NAME}} Verify nedir?
 
-{{PRODUCT_NAME}} Verify, kimlik belgesi ve yüz karşılaştırmasıyla kimlik doğrulaması yapacak, planlanmış bir modüldür. Modülün sonucu, hassas bir işlemle ilgili kararda doğrudan kullanılacak.
+{{PRODUCT_NAME}} Verify, kimlik belgesi ve yüz eşleştirmesiyle kimlik doğrulaması yapacak, planlanmış bir modüldür. Modülün sonucu, hassas bir işlemle ilgili kararda doğrudan kullanılacak.
 
 ## İşlemi gerçekten kimin yaptığını bilin
 

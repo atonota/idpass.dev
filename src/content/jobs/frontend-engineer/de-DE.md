@@ -1,5 +1,5 @@
 ---
-title: "Junior Frontend-Entwickler (m/w/d) React, TypeScript"
+title: "Junior Frontend-Entwickler (m/w/d) für React und TypeScript"
 summary: "Sie gestalten die Anmeldeseiten von {{PRODUCT_NAME}} mit React und TypeScript: klar, schnell und barrierefrei, auch auf einem Bildschirm von 320 Pixeln Breite."
 slug: "junior-frontend-entwickler-react-typescript"
 status: "published"
@@ -28,8 +28,8 @@ Die Anmeldeseite ist das Erste, was Menschen von {{PRODUCT_NAME}} sehen, und das
 - Fundiertes Wissen über barrierefreie Oberflächen
 - Erfahrung mit automatisierten Tests im Browser, zum Beispiel mit Playwright
 - Freude an sauberem CSS und an Designsystemen
-- Sehr gutes Englisch, Deutsch oder Türkisch ist ein Plus
+- Sehr gutes Englisch; Deutsch oder Türkisch ist ein Plus
 
 ## Was wir bieten
 
-Sie erhalten ein Jahresgehalt zwischen 48.000 und 58.000 EUR. Dazu kommen 30 Tage Urlaub, 2.000 € Lernbudget im Jahr und fünf Tage für Open-Source-Beiträge. Alle Vorteile lesen Sie auf der Seite [Karriere](page:careers).
+Sie erhalten ein Jahresgehalt zwischen 48.000 und 58.000 €. Dazu kommen 30 Tage Urlaub, 2.000 € Lernbudget im Jahr und fünf Tage für Open-Source-Beiträge. Alle Vorteile lesen Sie auf der Seite [Karriere](page:careers).

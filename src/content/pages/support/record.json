@@ -39,7 +39,7 @@
       "items": [
         {
           "q": { "de-DE": "Wo stelle ich heute eine technische Frage?", "en-GB": "Where do I ask a technical question today?", "tr-TR": "Teknik bir soruyu bugün nereye sorarım?" },
-          "a": { "de-DE": "Als Issue im Repository des Produkts. Das Projektteam antwortet dort öffentlich, damit die Antwort auch anderen hilft.", "en-GB": "As an issue in the product repository. The project team answers there in public, so the answer helps others too.", "tr-TR": "Ürün deposunda bir konu açarak. Proje ekibi orada herkesin görebileceği biçimde yanıt verir, böylece yanıt başkalarına da yardım eder." }
+          "a": { "de-DE": "Als Issue im Repository des Produkts. Das Projektteam antwortet dort öffentlich, damit die Antwort auch anderen hilft.", "en-GB": "As an issue in the product repository. The project team answers there in public, so the answer helps others too.", "tr-TR": "Ürün deposunda bir konu açarak. Proje ekibi orada herkesin görebileceği biçimde yanıt verir, böylece başkaları da bundan yararlanır." }
         },
         {
           "q": { "de-DE": "Was schreibe ich besser nicht in ein Issue?", "en-GB": "What should I leave out of an issue?", "tr-TR": "Bir kayda neleri yazmamalıyım?" },

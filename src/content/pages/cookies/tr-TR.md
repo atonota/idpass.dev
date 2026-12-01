@@ -19,7 +19,7 @@ Bu site bugün tek bir çerez bile bırakmaz ve hiçbir ölçüm ya da reklam hi
 
 Bazı çerezler sitenin kendisine aittir. Bazıları ise sitenin içine yerleştirdiği hizmetlerin sağlayıcılarından gelir. Kimi çerez tarayıcıyı kapattığınız anda kaybolur, kimi aylarca, hatta yıllarca kalır. Her çerezin adını, amacını ve süresini bu yüzden tek tek yazıyoruz.
 
-## Üç tür
+## Üç tür kayıt
 
 - **Zorunlu kayıtlar:** Bu kayıtlar olmadan istediğiniz bir işlev çalışmaz. Örneğin tema seçiminiz ya da çerez kararınız hatırlanamaz. Bu kayıtlar her zaman açıktır ve onay gerektirmez.
 - **Ölçüm:** Bu hizmetler ziyaretleri sayar, hangi sayfaların okunduğunu gösterir ve siteyi daha anlaşılır kılmamıza yardım eder. Yalnız onayınızla çalışır.
@@ -100,7 +100,7 @@ Veriler Amerika Birleşik Devletleri'ne gider. NextRoll, Inc. AB-ABD Veri Gizlil
 
 ### Taboola
 
-Taboola haber sitelerinde içerik önerir. Böyle bir önerinin bize bir ziyarete ya da talebe dönüşüp dönüşmediğini ölçer. Sağlayıcı, Amerika Birleşik Devletleri'nin New York kentindeki Taboola Inc. şirketidir.
+Taboola haber sitelerinde içerik önerir. Böyle bir önerinin sitemize bir ziyaret ya da talep getirip getirmediğini ölçer. Sağlayıcı, Amerika Birleşik Devletleri'nin New York kentindeki Taboola Inc. şirketidir.
 
 | Çerez | Amaç | Süre | Sağlayıcı |
 | --- | --- | --- | --- |
@@ -116,13 +116,13 @@ Zorunlu kayıtlar, sitenin istediğiniz biçimde çalışması için gereklidir.
 
 Bütün ölçüm ve pazarlama hizmetleri açık rızanızı gerektirir. Türkiye'den gelen ziyaretçiler için dayanak KVKK'nın 5. maddesinin 1. fıkrasıdır. Yurt dışına aktarım KVKK'nın 9. maddesine göre yapılır. Yeterlilik kararı yoksa aktarım, Kurula bildirilmiş standart sözleşmelere dayanır. Avrupa Birliği'nden gelen ziyaretçiler için dayanak GDPR'ın 6. maddesinin 1. fıkrasının (a) bendidir.
 
-## Onay vermek ve geri almak
+## Onayımı nasıl veririm, nasıl geri alırım?
 
 Siteyi ilk kez açtığınızda ekranın altında bir bildirim belirir. Bildirim size eşit ağırlıkta üç yol sunar:
 
 1. “Tümünü kabul et” ölçüme ve pazarlamaya izin verir.
 2. “Tümünü reddet” yalnız zorunlu kayıtlara izin verir.
-3. “Ayarlar” çerez türlerini gösterir. Orada ölçümü ve pazarlamayı ayrı ayrı açıp kapatır, sonra seçiminizi kaydedersiniz.
+3. “Ayarlar” çerez türlerini gösterir. Orada ölçümü ve pazarlamayı ayrı ayrı açıp kapatırsınız, sonra seçiminizi kaydedersiniz.
 
 Reddetmek kabul etmek kadar kolaydır. Reddederseniz hiçbir şey kaybetmezsiniz. Onayınızı istediğiniz an, ileriye dönük olarak geri alabilirsiniz. Bunun için sayfanın altındaki “Çerez ayarları” bağlantısını açın ve seçiminizi değiştirin. Geri almak, onay vermek kadar kolaydır. Geri almadan önce yapılan işlemler hukuka uygun kalır.
 

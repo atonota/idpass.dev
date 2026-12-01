@@ -93,7 +93,7 @@
       "items": [
         {
           "q": { "de-DE": "Wo liegen unsere Daten?", "en-GB": "Where is the data kept?", "tr-TR": "Verilerimiz nerede tutulur?" },
-          "a": { "de-DE": "Auf Servern von Hetzner. Ein künftiger Prüfanbieter für Ausweise wird seine Daten getrennt speichern. Die Region steht fest, sobald er gewählt ist.", "en-GB": "On Hetzner servers. A future ID-check provider will store its data separately. The region will be fixed once a provider is chosen.", "tr-TR": "Hetzner sunucularında. İleride kimlik denetimini yapacak sağlayıcı kendi verilerini ayrı saklar. Sağlayıcı seçildiğinde bölge de belli olur." }
+          "a": { "de-DE": "Vorgesehen sind Server von Hetzner. Ein künftiger Prüfanbieter für Ausweise wird seine Daten getrennt speichern. Die Region steht fest, sobald er gewählt ist.", "en-GB": "On Hetzner servers. A future ID-check provider will store its data separately. The region will be fixed once a provider is chosen.", "tr-TR": "Hetzner sunucularında. İleride kimlik denetimini yapacak sağlayıcı kendi verilerini ayrı saklar. Sağlayıcı seçildiğinde bölge de belli olur." }
         },
         {
           "q": { "de-DE": "Erhalte ich Prüfberichte?", "en-GB": "Can I receive audit reports?", "tr-TR": "Denetim raporlarını alabilir miyim?" },
@@ -120,7 +120,7 @@
       "demo": true,
       "title": { "de-DE": "Fragen Ihres Sicherheitsteams?", "en-GB": "Questions from your security team?", "tr-TR": "Güvenlik ekibinizin soruları mı var?" },
       "lead": { "de-DE": "Wir beantworten Fragebögen, erklären unsere Regeln im Detail und zeigen den Code dahinter.", "en-GB": "We answer questionnaires, explain our rules in detail and show you the code behind them.", "tr-TR": "Soru formlarını yanıtlar, kurallarımızı ayrıntısıyla anlatır ve arkalarındaki kodu gösteririz." },
-      "action": { "de-DE": "Frage zur Sicherheit stellen", "en-GB": "Ask a security question", "tr-TR": "Güvenlik sorusu sorun" }
+      "action": { "de-DE": "Frage zur Sicherheit stellen", "en-GB": "Ask a security question", "tr-TR": "Güvenlik sorusu sor" }
     }
   ]
 }

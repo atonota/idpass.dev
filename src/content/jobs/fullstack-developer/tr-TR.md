@@ -1,6 +1,6 @@
 ---
 title: "Mid-Level Full-stack Geliştirici (TypeScript, Python)"
-summary: "{{PRODUCT_NAME}} çevresindeki yönetim ve self servis ekranlarını siz kurarsınız. Şirketler kuruluşlarını bu ekranlarda yönetir, kişiler de kendi hesaplarını burada düzende tutar."
+summary: "{{PRODUCT_NAME}} çevresindeki yönetim ve self servis ekranlarını siz kurarsınız. Şirketler kuruluşlarını bu ekranlarda yönetir, kişiler de kendi hesaplarını burada derli toplu tutar."
 slug: "mid-level-full-stack-gelistirici-typescript-python"
 status: "published"
 demo: true
@@ -17,7 +17,7 @@ Girişi anlatmak kolaydır. Asıl zorluk girişten sonra başlar. Yeni bir çal�
 
 - Kuruluşlar, üyelikler ve roller için yönetim ekranları geliştirirsiniz. Ön yüzde TypeScript, arka yüzde Python kullanırsınız.
 - Hesaplar için self servis ekranları kurarsınız: parola, geçiş anahtarları, ikinci adım ve oturumu açık cihazlar.
-- Arayüzü Frappe tarafına açık ve sınanmış API'lerle bağlarsınız.
+- Arayüzü, açık ve sınanmış API'lerle Frappe tarafına bağlarsınız.
 - Önce testi, ardından kodu yazarsınız. Bu kural tarayıcıda da sunucuda da geçerlidir.
 - Her ekranın erişilebilir olmasını ve 320 piksel genişliğindeki bir ekranda çalışmasını sağlarsınız.
 

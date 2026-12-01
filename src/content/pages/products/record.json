@@ -41,7 +41,7 @@
           "values": ["progress", false, "progress", false]
         },
         {
-          "label": { "de-DE": "Anmeldung ohne Passwort per Anmeldelink", "en-GB": "Passwordless sign-in by link", "tr-TR": "Parolasız, e-posta bağlantısıyla giriş" },
+          "label": { "de-DE": "Anmeldelink per E-Mail statt Passwort", "en-GB": "Passwordless sign-in by link", "tr-TR": "Parolasız, e-posta bağlantısıyla giriş" },
           "values": ["progress", false, "progress", false]
         },
         {
@@ -102,7 +102,7 @@
       "demo": true,
       "title": { "de-DE": "Welcher Zuschnitt passt zu Ihnen?", "en-GB": "Which set-up suits me?", "tr-TR": "Bana hangi düzen uyar?" },
       "lead": { "de-DE": "Erzählen Sie uns, welche Anwendungen Sie anbinden wollen. Wir schlagen Ihnen den schlanksten Zuschnitt vor, nicht den teuersten.", "en-GB": "Tell us which applications you want to connect. We will suggest the leanest set-up, not the most expensive one.", "tr-TR": "Hangi uygulamaları bağlamak istediğinizi anlatın. Size en pahalı düzeni değil, en yalın olanı önerelim." },
-      "action": { "de-DE": "Beratung anfragen", "en-GB": "Ask for advice", "tr-TR": "Danışmanlık isteyin" }
+      "action": { "de-DE": "Beratung anfragen", "en-GB": "Ask for advice", "tr-TR": "Danışmanlık iste" }
     }
   ]
 }

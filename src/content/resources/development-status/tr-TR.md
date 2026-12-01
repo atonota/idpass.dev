@@ -23,7 +23,7 @@ Geliştirme çoktan başladı. Erken başlangıç ürünün yerini yine de deği
 
 <div data-embed="roadmap"></div>
 
-## G-157 ile G-167 arası gereksinimler
+## G-157 ile G-167 arasındaki gereksinimler
 
 Ürünün gereksinimleri G-157 ile G-167 arasındaki kimlikleri taşır. Gereksinim, ürünün karşılaması gereken bir kuraldır. Bunlardan yalnızca G-157 hazırdır. Öteki bütün gereksinimler geliştiriliyor.
 

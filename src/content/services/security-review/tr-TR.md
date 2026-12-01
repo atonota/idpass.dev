@@ -1,6 +1,6 @@
 ---
 title: "Ayar ve güvenlik incelemesi"
-summary: "{{PRODUCT_NAME}} ayarlarınızı ürünün kendi kurallarına ve bilinen saldırılara karşı sınarız. Elinize her önlemi aciliyetine göre sıralayan bir rapor geçer."
+summary: "{{PRODUCT_NAME}} ayarlarınızı ürünün kendi kurallarına göre ve bilinen saldırılara karşı sınarız. Elinize her önlemi aciliyetine göre sıralayan bir rapor geçer."
 slug: "guvenlik-incelemesi"
 status: "published"
 demo: true

@@ -1,5 +1,5 @@
 ---
-title: "Mid-Level Full-stack-Entwickler (m/w/d) TypeScript, Python"
+title: "Mid-Level Full-Stack-Entwickler (m/w/d) für TypeScript und Python"
 summary: "Sie bauen die Verwaltungs- und Selbstbedienungsseiten rund um {{PRODUCT_NAME}}: dort, wo Unternehmen ihre Organisationen pflegen und Menschen ihr eigenes Konto in Ordnung halten."
 slug: "mid-level-full-stack-entwickler-typescript-python"
 status: "published"
@@ -11,7 +11,7 @@ employment: "Vollzeit"
 
 ## Über die Rolle
 
-Eine Anmeldung ist schnell erklärt. Schwieriger wird es danach: Wer lädt neue Kolleginnen in eine Organisation ein? Wo ändert ein Mensch sein Passwort, registriert einen Passkey oder sieht, auf welchen Geräten er noch angemeldet ist? Genau diese Seiten bauen Sie, vom Datenmodell bis zur letzten Beschriftung. Sie arbeiten an beiden Enden zugleich: an der Oberfläche, die Menschen sehen, und an den Schnittstellen dahinter, die entscheiden, was sie dort tun dürfen.
+Eine Anmeldung ist schnell erklärt. Schwieriger wird es danach: Wer lädt neue Kolleginnen und Kollegen in eine Organisation ein? Wo ändert ein Mensch sein Passwort, registriert einen Passkey oder sieht, auf welchen Geräten er noch angemeldet ist? Genau diese Seiten bauen Sie, vom Datenmodell bis zur letzten Beschriftung. Sie arbeiten an beiden Enden zugleich: an der Oberfläche, die Menschen sehen, und an den Schnittstellen dahinter, die entscheiden, was sie dort tun dürfen.
 
 ## Ihre Aufgaben
 
@@ -23,12 +23,12 @@ Eine Anmeldung ist schnell erklärt. Schwieriger wird es danach: Wer lädt neue 
 
 ## Ihr Profil
 
-- Zwei bis vier Jahre Erfahrung als Full-stack-Entwicklerin oder Full-stack-Entwickler
+- Zwei bis vier Jahre Erfahrung als Full-Stack-Entwicklerin oder Full-Stack-Entwickler
 - Sicherer Umgang mit TypeScript und React im Frontend
 - Erfahrung mit Python im Backend, Kenntnisse in Frappe sind ein großes Plus
 - Grundwissen über Keycloak, OIDC oder vergleichbare Identitätssysteme ist willkommen
-- Sehr gutes Englisch, Deutsch oder Türkisch ist ein Plus
+- Sehr gutes Englisch; Deutsch oder Türkisch ist ein Plus
 
 ## Was wir bieten
 
-Sie erhalten ein Jahresgehalt zwischen 60.000 und 74.000 EUR. Dazu kommen 30 Tage Urlaub, 2.000 EUR Lernbudget im Jahr und fünf Tage für Open-Source-Beiträge. Alle Vorteile lesen Sie auf der Seite [Karriere](page:careers).
+Sie erhalten ein Jahresgehalt zwischen 60.000 und 74.000 €. Dazu kommen 30 Tage Urlaub, 2.000 € Lernbudget im Jahr und fünf Tage für Open-Source-Beiträge. Alle Vorteile lesen Sie auf der Seite [Karriere](page:careers).

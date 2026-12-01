@@ -25,7 +25,7 @@ Moving sign-in is like moving house while the family still lives there: nobody s
 
 ## No linking by email address
 
-{{PRODUCT_NAME}} links an external account by the platform's name and its permanent user ID. An e-mail address alone never links accounts. This keeps a well-known trap shut: nobody can open an account with someone else's e-mail address in advance and take it over later. For the migration, it means that each person confirms their own link. Read the background in [Why an email address alone never links accounts](resource:email-linking).
+{{PRODUCT_NAME}} links an external account by the platform's name and its permanent user ID. An email address alone never links accounts. This keeps a well-known trap shut: nobody can open an account with someone else's email address in advance and take it over later. For the migration, it means that each person confirms their own link. Read the background in [Why an email address alone never links accounts](resource:email-linking).
 
 ## Duration and price
 

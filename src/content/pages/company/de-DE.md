@@ -32,7 +32,7 @@ Ein kleines Führungsteam verantwortet Produkt, Technik und Betrieb. Insgesamt a
 
 ## Standorte und Regionen
 
-Wir arbeiten an drei Standorten: in Deutschland, im Vereinigten Königreich und in der Türkei. Viele Kolleginnen und Kollegen arbeiten zusätzlich von zu Hause, denn der Ort sagt wenig darüber, wie gut jemand arbeitet. Die Daten der Plattform sollen auf Servern von Hetzner liegen.
+Unsere drei Standorte liegen in Deutschland, im Vereinigten Königreich und in der Türkei. Viele Kolleginnen und Kollegen arbeiten zusätzlich von zu Hause, denn der Ort sagt wenig darüber, wie gut jemand arbeitet. Die Daten der Plattform sollen auf Servern von Hetzner liegen.
 
 <div data-embed="offices"></div>
 

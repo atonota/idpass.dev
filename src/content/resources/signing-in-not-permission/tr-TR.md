@@ -45,6 +45,6 @@ Sunucu yalnızca kendi bildiğine güvenir. Kanıtları kendi kayıtlarından to
 
 ## Durum
 
-İşlem kararı Frappe tarafına bağlandı. Frappe tarafında bu iş için iki uç nokta bulunur. Uç nokta, programların çağırdığı bir adrestir. Birinci uç, bir işleme şimdi izin verilip verilmediğini söyler. İkinci uç ücretli bir plan açar. İki uç da yerel testlerden geçti ama canlı bir sunucuda henüz denenmedi.
+İşlem kararı Frappe tarafına bağlandı. Frappe tarafında bu iş için iki uç nokta bulunur. Uç nokta, programların çağırdığı bir adrestir. Birinci uç nokta, bir işleme şimdi izin verilip verilmediğini söyler. İkincisi ücretli bir plan açar. İki uç nokta da yerel testlerden geçti ama canlı bir sunucuda henüz denenmedi.
 
 <div data-embed="capabilities"></div>

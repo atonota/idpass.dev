@@ -17,7 +17,7 @@ So {{PRODUCT_NAME}} answers two questions separately. Keycloak settles who a per
 
 1. **You press the button.** In your application you choose “Sign in with {{PRODUCT_NAME}}”.
 2. **The sign-in screen opens.** The address bar shows `{{LOGIN_HOST}}`, an address you will soon learn to recognise.
-3. **You confirm who you are.** With your password, an email link or an account you already know.
+3. **You confirm who you are.** With your password, an email link or an account you already have.
 4. **You return to the application.** Only there is the second decision taken: whether you may carry out the action you want.
 
 <div data-embed="stats"></div>

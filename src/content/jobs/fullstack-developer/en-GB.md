@@ -6,12 +6,12 @@ status: "published"
 demo: true
 date: "2026-11-28"
 location: "Musterstadt, Örnekkent or remote"
-employment: "Full time"
+employment: "Full-time"
 ---
 
 ## About the role
 
-Signing in is quickly explained. What comes after it is harder. Who invites a new colleague into an organisation? Where does someone change a password, register a passkey or see which devices are still signed in? You build exactly these screens, from the data model to the last label. You work at both ends at once: on the interface people see, and on the services behind it that decide what they may do there.
+Signing in is easy to explain. What comes after it is harder. Who invites a new colleague into an organisation? Where does someone change a password, register a passkey or see which devices are still signed in? These are the screens you build, from the data model to the last label. You work at both ends at once: on the interface people see, and on the services behind it that decide what they may do there.
 
 ## Your tasks
 
@@ -31,4 +31,4 @@ Signing in is quickly explained. What comes after it is harder. Who invites a ne
 
 ## What we offer
 
-You receive an annual salary between EUR 60,000 and EUR 74,000. On top come 30 days of leave, a learning budget of EUR 2,000 a year and five days for open-source contributions. Read all benefits on the [Careers](page:careers) page.
+You receive an annual salary between €60,000 and €74,000. On top come 30 days of leave, a learning budget of €2,000 a year and five days for open-source contributions. See all benefits on the [Careers](page:careers) page.

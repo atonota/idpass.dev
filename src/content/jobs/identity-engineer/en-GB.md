@@ -16,7 +16,7 @@ Keycloak is the heart of {{PRODUCT_NAME}}. It handles sign-in, sign-in methods a
 ## Your tasks
 
 - You set up sign-in flows, for example with Google, Apple and LinkedIn.
-- You drive forward methods that are still in development: the email link and the second step with a passkey.
+- You take forward the sign-in methods that are still in development: the email link and the second step with a passkey.
 - You write extensions for Keycloak without changing Keycloak's code.
 - You work with the front-end team on the sign-in screens that are to be built with Keycloakify.
 - You check every change with tests and take part in security reviews.

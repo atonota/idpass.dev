@@ -1,13 +1,13 @@
 ---
 title: "AtonotA investiert 4,8 Mio. € in {{PRODUCT_NAME}}"
-summary: "Die Holding AtonotA, die auch corecore hält, beteiligt sich mit 4,8 Mio. EUR an {{PRODUCT_NAME}}. Das Kapital fließt in das Produkt, unabhängige Sicherheitsprüfungen, ein größeres Team und drei Märkte."
+summary: "Die Holding AtonotA, die auch corecore hält, beteiligt sich mit 4,8 Mio. € an {{PRODUCT_NAME}}. Das Kapital fließt in das Produkt, unabhängige Sicherheitsprüfungen, ein größeres Team und drei Märkte."
 slug: "finanzierungsrunde-abgeschlossen"
 status: "published"
 demo: true
 date: "2026-07-14"
 ---
 
-Musterstadt, {{date:2026-07-14}}. Die Holding AtonotA beteiligt sich mit 4,8 Mio. EUR an {{PRODUCT_NAME}}. Sie ist damit an beiden Produkten beteiligt, die gemeinsam eine Lücke schließen sollen: corecore als offenes SDK für SaaS-Anwendungen auf Frappe und {{PRODUCT_NAME}} als Anmeldung, die jede dieser Anwendungen und jede andere nutzen kann.
+Musterstadt, {{date:2026-07-14}}. Die Holding AtonotA beteiligt sich mit 4,8 Mio. € an {{PRODUCT_NAME}}. Sie ist damit an beiden Produkten beteiligt, die gemeinsam eine Lücke schließen sollen: corecore als offenes SDK für SaaS-Anwendungen auf Frappe und {{PRODUCT_NAME}} als Anmeldung, die jede dieser Anwendungen und jede andere nutzen kann.
 
 ## Wofür wir das Kapital einsetzen
 
@@ -18,7 +18,7 @@ Musterstadt, {{date:2026-07-14}}. Die Holding AtonotA beteiligt sich mit 4,8 Mio
 
 ## Was sich ändert und was nicht
 
-AtonotA erhält einen Sitz in unserem dreiköpfigen Beirat und umfassende Informationsrechte. Über Fahrplan, Funktionen und Preise entscheidet weiterhin unsere Geschäftsführung. {{PRODUCT_NAME}} bleibt markenneutral und offen für jede Anwendung, auch für solche, die nichts mit corecore zu tun haben. Unser eigener Code steht weiter unter der MIT-Lizenz, Keycloak und Frappe bleiben unverändert. Und eines bleibt ebenfalls, wie es ist: {{PRODUCT_NAME}} ist noch nicht in Betrieb.
+AtonotA erhält einen Sitz in unserem dreiköpfigen Beirat und umfassende Informationsrechte. Über Fahrplan, Funktionen und Preise entscheidet weiterhin unsere Geschäftsführung. {{PRODUCT_NAME}} bleibt markenneutral und offen für jede Anwendung, auch für solche, die nichts mit corecore zu tun haben. Unser eigener Code steht weiter unter der MIT-Lizenz, Keycloak und Frappe bleiben unverändert. Und eines ändert sich ebenfalls nicht: {{PRODUCT_NAME}} ist noch nicht in Betrieb.
 
 ## Stimmen zur Beteiligung
 

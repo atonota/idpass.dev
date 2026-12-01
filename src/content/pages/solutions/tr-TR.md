@@ -7,7 +7,7 @@ status: "published"
 demo: true
 ---
 
-## Sorundan doğru girişe
+## Sorundan uygun giriş yöntemine
 
 Bir banka ile bir yazılım şirketi, giriş sisteminden bambaşka şeyler bekler. Her sektörün kendine özgü soruları vardır. Bir finans kuruluşu, para hareket etmeden önce ek bir denetim ister, yani her onaydan önce ikinci bir bakış. Bir SaaS şirketi ise müşterilerinin her biri için ayrı bir kuruluş ister. SaaS, internet üzerinden kiralanan yazılımdır.
 

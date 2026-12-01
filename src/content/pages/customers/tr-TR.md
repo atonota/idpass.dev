@@ -19,4 +19,4 @@ demo: true
 
 ## Her hikâye aynı düzende
 
-Her hikâye aynı sırayı izler: şirket, sorun, izlenen yol ve rakamlarla sonuçlar. Son sözü projeden sorumlu bir kişi kendisi söyler.
+Her hikâye aynı sırayı izler: şirket, sorun, izlenen yol ve rakamlarla sonuçlar. Son sözü ise projeden sorumlu kişilerden biri kendi ağzıyla söyler.

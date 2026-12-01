@@ -1,0 +1,31 @@
+---
+// A small copy of the official moving logo (public/brand/idp-pass-logo.svg, never edited) for the
+// header, the footer and the 404 page (RENK-IDPASS.md section 4). It is the same file with the same
+// geometry, colours and motion. Without script it is the still picture (pictures never run scripts);
+// with script (logo-mark.ts) the file plays its own first change once, faster, under 5 seconds, and
+// again when the logo link is hovered or focused. With reduced motion it stays the still picture.
+// The logo is decorative here: the link around it carries the name.
+import { hrefOf } from '../lib/routes.mjs';
+
+const LOGO = { path: 'brand/idp-pass-logo.svg', width: 420, height: 160 };
+---
+
+<span class="logo-mark" data-logo-mark data-src={hrefOf(LOGO.path)}>
+  <img src={hrefOf(LOGO.path)} alt="" width={LOGO.width} height={LOGO.height} decoding="async" />
+</span>
+
+<style>
+  .logo-mark {
+    display: block;
+    block-size: 1.9em;
+    aspect-ratio: 420 / 160;
+  }
+
+  .logo-mark :global(img),
+  .logo-mark :global(object) {
+    display: block;
+    inline-size: 100%;
+    block-size: 100%;
+    pointer-events: none;
+  }
+</style>

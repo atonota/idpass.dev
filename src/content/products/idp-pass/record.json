@@ -85,7 +85,7 @@
     { "id": "starter", "price": 0, "demo": true,
       "name": { "de-DE": "Starter", "en-GB": "Starter", "tr-TR": "Başlangıç" },
       "description": { "de-DE": "Für Teams, die ihre erste Anwendung anbinden und klein anfangen.", "en-GB": "For teams connecting their first application and starting small.", "tr-TR": "İlk uygulamasını bağlayan ve işe küçük adımlarla başlayan ekipler için." },
-      "features": { "de-DE": ["Bis zu 1.000 aktive Personen", "Anmeldung per Passwort oder Anmeldelink per E-Mail", "Hilfe aus der Community über Issues"], "en-GB": ["Up to 1,000 active users", "Sign-in by password or by e-mail link", "Community help through public GitHub issues"], "tr-TR": ["En çok 1.000 etkin kullanıcı", "Parolayla ya da e-posta bağlantısıyla giriş", "Açtığınız konularda topluluktan destek"] } },
+      "features": { "de-DE": ["Bis zu 1.000 aktive Personen", "Anmeldung per Passwort oder Anmeldelink per E-Mail", "Hilfe aus der Community über Issues"], "en-GB": ["Up to 1,000 active users", "Sign-in by password or by email link", "Community help through public GitHub issues"], "tr-TR": ["En çok 1.000 etkin kullanıcı", "Parolayla ya da e-posta bağlantısıyla giriş", "Açtığınız konularda topluluktan destek"] } },
     { "id": "business", "price": 290, "highlight": true, "demo": true,
       "name": { "de-DE": "Business", "en-GB": "Business", "tr-TR": "İşletme" },
       "description": { "de-DE": "Für SaaS-Anbieter, die mehrere Organisationen unter einem Dach betreuen.", "en-GB": "For SaaS providers looking after several organisations under one roof.", "tr-TR": "Birçok kuruluşa tek çatı altında hizmet veren SaaS şirketleri için." },
@@ -98,6 +98,6 @@
   "testimonials": [
     { "demo": true, "name": "Lena Hoffmann", "portrait": "portrait-lena-hoffmann", "company": "Nordlicht Logistik GmbH",
       "role": { "de-DE": "Leiterin IT-Sicherheit", "en-GB": "Head of IT Security", "tr-TR": "Bilgi güvenliği yöneticisi" },
-      "quote": { "de-DE": "Drei Kundenportale, drei Anmeldungen, drei Baustellen. Im Pilotprojekt hatten wir nach einer Woche eine einzige. Und weil Anmeldung und Berechtigung getrennt sind, war unsere Prüfung plötzlich übersichtlich.", "en-GB": "Three customer portals, three sign-ins, three headaches. A week into the pilot, we had just one. And because sign-in and permission are kept apart, our audit was suddenly easy to follow.", "tr-TR": "Üç müşteri portalı, üç ayrı giriş, üç ayrı baş ağrısı. Bir hafta sonra tek bir girişimiz vardı. Giriş ile yetki birbirinden ayrıldığı için denetimimiz de bir anda berraklaştı." } }
+      "quote": { "de-DE": "Drei Kundenportale, drei Anmeldungen, drei Baustellen. Im Pilotprojekt hatten wir nach einer Woche nur noch eine einzige Anmeldung. Und weil Anmeldung und Berechtigung getrennt sind, war unsere Prüfung plötzlich übersichtlich.", "en-GB": "Three customer portals, three sign-ins, three headaches. A week into the pilot, we had just one. And because sign-in and permission are kept apart, our audit was suddenly easy to follow.", "tr-TR": "Üç müşteri portalı, üç ayrı giriş, üç ayrı baş ağrısı. Bir hafta sonra tek bir girişimiz vardı. Giriş ile yetki birbirinden ayrıldığı için denetimimiz de bir anda berraklaştı." } }
   ]
 }

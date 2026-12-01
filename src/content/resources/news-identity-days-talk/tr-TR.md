@@ -22,6 +22,6 @@ Sophie Wagner şöyle dedi: “Birçok güvenlik açığı, bir uygulamanın gir
 
 Güvenlik ve yazılım geliştirme alanından yaklaşık 300 uzman konuşmayı izledi. Ardından gelen soru cevap bölümünde neredeyse her şey iki konunun etrafında döndü: şirket girişi ve hesap kurtarma. Sunum dosyasını size seve seve göndeririz. [İletişim formu](page:contact?intent=general) üzerinden bize yazmanız yeterli.
 
-## Daha fazla bilgi
+## Ürün hakkında daha fazla bilgi
 
 Ürünümüzün bu ilkeleri nasıl hayata geçirdiğini ve her özelliğin bugün hangi aşamada olduğunu [ürün sayfasında](product:idp-pass) görebilirsiniz.

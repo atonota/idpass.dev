@@ -1,6 +1,6 @@
 ---
 title: "Legal notice"
-nav: "Imprint"
+nav: "Legal notice"
 summary: "Legal information about the provider of this website under § 5 of the German Digital Services Act (Digitale-Dienste-Gesetz, DDG)."
 path: "/imprint"
 status: "draft"

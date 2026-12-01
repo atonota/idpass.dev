@@ -11,7 +11,7 @@ This policy explains how this website handles cookies and similar technologies u
 
 ## Where things stand today
 
-This website sets no cookies at all today and loads no analytics or advertising service, whatever you choose in the banner. We describe the services below so that you know, here and now, what you would be deciding on should we ever switch one of them on after asking for your consent. That never happens without your express consent.
+This website sets no cookies at all today and loads no analytics or advertising service, whatever you choose in the banner. We describe the services below so that you know, here and now, what you would be deciding on should we ever switch one of them on. We would do so only with your express consent.
 
 ## What cookies and similar technologies are
 

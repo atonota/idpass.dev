@@ -1,7 +1,7 @@
 ---
 title: "Cookie-Richtlinie"
 nav: "Cookie-Richtlinie"
-summary: "Welche Cookies diese Website nur mit Ihrer Einwilligung setzen dürfte, wozu sie dienen, wie lange sie bleiben und wie Sie Ihre Wahl jederzeit widerrufen. Heute setzt die Website kein einziges."
+summary: "Welche Cookies diese Website nur mit Ihrer Einwilligung setzen dürfte, wozu sie dienen, wie lange sie bleiben und wie Sie Ihre Einwilligung jederzeit widerrufen. Heute setzt die Website kein einziges."
 path: "/rechtliches/cookies"
 status: "published"
 demo: true

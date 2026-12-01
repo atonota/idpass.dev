@@ -32,7 +32,7 @@ The diagram follows a sign-in with Google, from the button in your application t
 {{PRODUCT_NAME}} works with two addresses, and each has exactly one job:
 
 - `{{LOGIN_HOST}}` is the sign-in screen. Your application sends people here.
-- `{{API_HOST}}` is the API, the address that software talks to. It has no public routes yet.
+- `{{API_HOST}}` is the API address, the one that software talks to. It has no public routes yet.
 
 Both addresses come from configuration and are never written into code. That way each environment carries its own addresses:
 

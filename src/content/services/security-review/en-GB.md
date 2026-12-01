@@ -19,7 +19,7 @@ Many gaps in a sign-in hide not in the code but in a single setting: a return ad
 
 1. You give us read access to your configuration.
 2. We review clients, providers and rules against a fixed checklist. For company providers we also use the product's built-in check.
-3. We simulate typical attacks, such as an account opened in advance with someone else's e-mail address.
+3. We simulate typical attacks, such as an account opened in advance with someone else's email address.
 4. We go through the findings with you in a joint session.
 5. You receive the report. Once you have made your fixes, a short follow-up review comes next.
 

@@ -29,7 +29,7 @@ Keycloak bu ilkeyi ayrı bir giriş akışında uygular. Orada olup bitenleri be
 
 Parolası olmayan biri bu yoldan hesap bağlayamaz. Önce hesabına bir parola eklemesi gerekir. Bu bir dikkatsizlik değil, bilinçli bir seçimdir. Nedeni 4. kuraldır: bu kural var olan hesabın parolasını ister. Parola yoksa tam da bu kanıt eksik kalır.
 
-## Şirket sağlayıcısı da bildirmelidir
+## Şirket sağlayıcısı da doğrulamayı bildirmelidir
 
 Şirket giriş sağlayıcısı, bir kuruluşun kendi giriş sistemidir. Aynı yükümlülük onun için de geçerlidir: o da e-posta adresinin doğrulandığını bildirmelidir. Bu bildirimi yapmayan bir sağlayıcı, önceden ele geçirmeye kapıyı aralık bırakır.
 

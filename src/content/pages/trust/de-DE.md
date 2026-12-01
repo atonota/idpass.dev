@@ -16,7 +16,7 @@ Die Sicherheitsregeln stammen aus der Produktanalyse im [Leitfaden](ext:guidelin
 - **Der Anmeldelink per E-Mail verrät kein Konto.** Wer einen Link anfordert, liest immer denselben Satz: „Prüfen Sie Ihr E-Mail-Postfach.“ Ob hinter der Adresse ein Konto steht, erfährt so niemand.
 - **Administratorinnen und Administratoren melden sich besonders sicher an.** Sie brauchen einen Passkey oder einen Hardwareschlüssel. Vor heiklen Aktionen bestätigen sie ihre Identität erneut.
 - **Die Wiederherstellung ist eine eigene Prüfung.** Der Zugang zum E-Mail-Postfach allein stellt kein Konto wieder her. Auch ein Gesichtsabgleich allein genügt nicht.
-- **Ein registriertes Gerät ist kein Identitätsnachweis.** Wer ein gespeichertes Gerät entfernt, beendet damit alle Sitzungen auf diesem Gerät.
+- **Ein gespeichertes Gerät ist kein Identitätsnachweis.** Wer ein solches Gerät entfernt, beendet damit alle Sitzungen auf diesem Gerät.
 - **Ein Kontowechsel führt keine Identitäten zusammen.** Ein offener Tab kann nicht mit den Rechten des vorherigen Kontos weiterarbeiten.
 - **Der Support kann keine Pflichtbedingung überspringen.** Fehlt eine Bedingung, kann auch der Support den Status „bereit“ nicht vergeben, ganz gleich, wie dringend die Anfrage klingt.
 

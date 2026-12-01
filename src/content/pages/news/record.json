@@ -40,7 +40,7 @@
       "demo": true,
       "title": { "de-DE": "Sie schreiben über Identität und Sicherheit?", "en-GB": "Writing about identity and security?", "tr-TR": "Kimlik ve güvenlik üzerine mi yazıyorsunuz?" },
       "lead": { "de-DE": "Wir erklären gern, warum eine Anmeldung noch keine Berechtigung ist, und vermitteln Ihnen Gesprächspartnerinnen und -partner aus Produkt und Technik.", "en-GB": "We are happy to explain why signing in alone is not permission, and to put you in touch with people from product and engineering.", "tr-TR": "Giriş yapmanın neden tek başına yetki anlamına gelmediğini memnuniyetle anlatırız. Sizi ürün ve teknik ekiplerimizden konuşmacılarla da buluştururuz." },
-      "action": { "de-DE": "Presseanfrage senden", "en-GB": "Send a press enquiry", "tr-TR": "Basın talebi gönderin" }
+      "action": { "de-DE": "Presseanfrage senden", "en-GB": "Send a press enquiry", "tr-TR": "Basın talebi gönder" }
     }
   ]
 }

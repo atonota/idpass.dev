@@ -1,6 +1,6 @@
 ---
 title: "Brightwell Analytics: a link instead of a forgotten password"
-summary: "Anyone who signs in only at month end has long since forgotten their password. In its pilot, Brightwell Analytics introduced the e-mail sign-in link, and password requests to support fell by more than half."
+summary: "Anyone who signs in only at month end has long since forgotten their password. In its pilot, Brightwell Analytics introduced the email sign-in link, and password requests to support fell by more than half."
 slug: "brightwell-analytics"
 status: "published"
 demo: true

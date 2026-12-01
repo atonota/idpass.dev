@@ -15,7 +15,7 @@ The security rules come from the product analysis in the [guideline](ext:guideli
 
 - **The email link never reveals an account.** Whoever asks for a link always reads the same sentence: “Check your email.” So nobody learns whether an account lies behind the address.
 - **Administrators use strong sign-in.** They need a passkey or a hardware key. Before sensitive actions they confirm their identity again.
-- **Recovery is a separate review.** Access to the email inbox alone never recovers an account. A face check alone is not enough either.
+- **Recovery will go through a separate review.** Access to the email inbox alone never recovers an account. A face check alone is not enough either.
 - **A registered device is not proof of identity.** Forgetting a device ends every session on that device.
 - **Switching accounts never merges identities.** An open tab cannot carry on with the rights of the previous account.
 - **Support cannot skip a mandatory condition.** If a condition is missing, support cannot mark the case as “ready” either, however urgent the request may sound.

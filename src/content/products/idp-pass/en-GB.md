@@ -16,7 +16,7 @@ The customer portal has its own password field. The dealer portal has a second, 
 
 {{PRODUCT_NAME}} replaces this patchwork with one shared sign-in. A person signs in once and then works across several applications. We run the product as SaaS. Other companies will be able to use it for their own applications for a fee.
 
-The real trick is a clean separation. Keycloak settles who a person is. The product's Frappe part decides whether that person may carry out a given action. A successful sign-in therefore opens no door by itself: every action gets its own answer.
+The real trick is a clean separation. Keycloak establishes who a person is. The product's Frappe part decides whether that person may carry out a given action. A successful sign-in therefore opens no door by itself: every action gets its own answer.
 
 <div data-embed="capabilities"></div>
 

@@ -16,7 +16,7 @@
     { "value": 0.64, "format": "percent", "demo": true,
       "label": { "de-DE": "der Anmeldungen im Pilot kamen ohne Passwort aus", "en-GB": "of sign-ins in the pilot needed no password", "tr-TR": "girişte, pilot proje boyunca parola hiç sorulmadı" } },
     { "value": 0.52, "format": "percent", "demo": true,
-      "label": { "de-DE": "weniger Supportanfragen zu Passwörtern", "en-GB": "fewer support requests about passwords", "tr-TR": "daha az parola kaynaklı destek isteği" } }
+      "label": { "de-DE": "weniger Supportanfragen zu Passwörtern", "en-GB": "fewer support requests about passwords", "tr-TR": "daha az parola konulu destek talebi" } }
   ],
   "testimonials": [
     { "demo": true, "name": "Oliver Bennett", "portrait": "portrait-oliver-bennett", "company": "Brightwell Analytics Ltd.",

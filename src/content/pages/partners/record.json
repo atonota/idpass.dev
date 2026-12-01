@@ -62,7 +62,7 @@
         },
         {
           "title": { "de-DE": "Stufe klären", "en-GB": "Agree the tier", "tr-TR": "Düzeyi belirleyin" },
-          "text": { "de-DE": "Im Gespräch sprechen wir über Ihre Kundschaft und Ihre Erfahrung und klären die passende Stufe.", "en-GB": "In the call, we discuss your customers, your experience and the right tier.", "tr-TR": "Görüşmede müşterilerinizi, deneyiminizi ve size uygun düzeyi konuşuruz." }
+          "text": { "de-DE": "Im Gespräch geht es um Ihre Kundschaft und Ihre Erfahrung, und gemeinsam klären wir die passende Stufe.", "en-GB": "In the call, we discuss your customers, your experience and the right tier.", "tr-TR": "Görüşmede müşterilerinizi, deneyiminizi ve size uygun düzeyi konuşuruz." }
         },
         {
           "title": { "de-DE": "Starten", "en-GB": "Get started", "tr-TR": "Başlayın" },
@@ -77,7 +77,7 @@
       "demo": true,
       "title": { "de-DE": "Werden Sie Partner der ersten Stunde", "en-GB": "Become an early partner", "tr-TR": "Erken iş ortağımız olun" },
       "lead": { "de-DE": "Frühe Partner sitzen von Anfang an mit am Tisch und erhalten Testumgebungen, sobald sie bereitstehen.", "en-GB": "Early partners have a seat at the table from the start and receive test environments as soon as they are ready.", "tr-TR": "Erken iş ortakları en baştan masada yer alır. Deneme ortamları hazır olur olmaz onlara açılır." },
-      "action": { "de-DE": "Partner werden", "en-GB": "Become a partner", "tr-TR": "İş ortağı olun" }
+      "action": { "de-DE": "Partner werden", "en-GB": "Become a partner", "tr-TR": "Ortaklık için başvur" }
     }
   ]
 }

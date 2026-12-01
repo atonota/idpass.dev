@@ -9,7 +9,7 @@ demo: true
 
 ## Unser Anspruch
 
-Eine Anmeldung ist die Türklinke, die Menschen jeden Tag drücken, oft mehrmals und oft in Eile. Klemmt sie, kostet das Nerven. Ist sie unsicher, gefährdet sie andere Menschen. Deshalb muss sie sicher, verständlich und für alle zugänglich sein. Wir setzen uns konkrete Ziele und berichten offen, wo wir stehen.
+Eine Anmeldung ist die Türklinke, die Menschen jeden Tag drücken, oft mehrmals und oft in Eile. Klemmt sie, kostet das Nerven. Ist sie unsicher, öffnet sie auch Fremden die Tür. Deshalb muss sie sicher, verständlich und für alle zugänglich sein. Wir setzen uns konkrete Ziele und berichten offen, wo wir stehen.
 
 <div data-embed="stats"></div>
 

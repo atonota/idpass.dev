@@ -34,7 +34,7 @@ The article [Signing in is not permission](resource:signing-in-not-permission) e
 
 ## Company sign-in per organisation
 
-Your customers can require their own company sign-in for their organisation. Their staff then no longer sign in with a personal account. The company provider must confirm that an e-mail address has been verified. Without that confirmation, the provider needs an approved exception record, and the four-eyes principle applies: one person requests the record, a second person approves it. Read more in the solution [Company-enforced sign-in](solution:company-enforced-sign-in).
+Your customers can require their own company sign-in for their organisation. Their staff then no longer sign in with a personal account. The company provider must confirm that an email address has been verified. Without that confirmation, the provider needs an approved exception record, and two-person approval applies: one person requests the record, a second person approves it. Read more on the [Company-enforced sign-in](solution:company-enforced-sign-in) solution page.
 
 ## Pricing
 

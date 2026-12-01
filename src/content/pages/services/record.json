@@ -24,7 +24,7 @@
         },
         {
           "title": { "de-DE": "Umsetzung mit Probelauf", "en-GB": "Delivery with a dry run", "tr-TR": "Deneme çalıştırmalarıyla kurulum" },
-          "text": { "de-DE": "Wir arbeiten in kleinen Schritten, jeder mit Test und Probelauf. Nichts geht in Betrieb, bevor es in einer Testumgebung bestanden hat.", "en-GB": "We work in small steps, each with a test and a dry run. Nothing goes live before it has passed in a test environment.", "tr-TR": "Küçük adımlarla ilerliyoruz. Her adımın kendi testi ve deneme çalıştırması vardır. Deneme ortamında geçmeyen hiçbir şey canlıya çıkmaz." }
+          "text": { "de-DE": "Wir arbeiten in kleinen Schritten, jeder mit Test und Probelauf. Nichts geht in Betrieb, bevor es sich in einer Testumgebung bewährt hat.", "en-GB": "We work in small steps, each with a test and a dry run. Nothing goes live before it has passed in a test environment.", "tr-TR": "Küçük adımlarla ilerliyoruz. Her adımın kendi testi ve deneme çalıştırması vardır. Deneme ortamında geçmeyen hiçbir şey canlıya çıkmaz." }
         },
         {
           "title": { "de-DE": "Übergabe", "en-GB": "Handover", "tr-TR": "Teslim" },
@@ -105,7 +105,7 @@
       "demo": true,
       "title": { "de-DE": "Ein Paket für Ihren Start", "en-GB": "A package to get you started", "tr-TR": "Başlangıcınız için bir paket" },
       "lead": { "de-DE": "Beschreiben Sie Ihr Vorhaben in ein paar Sätzen. Sie erhalten ein Angebot mit festem Preis und klarem Umfang.", "en-GB": "Describe your plans in a few sentences. You will receive a proposal with a fixed price and a clear scope.", "tr-TR": "Planınızı birkaç cümleyle anlatın. Sabit fiyatlı ve kapsamı belli bir teklif alırsınız." },
-      "action": { "de-DE": "Angebot anfragen", "en-GB": "Request a proposal", "tr-TR": "Teklif isteyin" }
+      "action": { "de-DE": "Angebot anfragen", "en-GB": "Request a proposal", "tr-TR": "Teklif iste" }
     }
   ]
 }

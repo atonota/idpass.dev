@@ -32,4 +32,4 @@ The sign-in screen is the first thing people see of {{PRODUCT_NAME}}, and the th
 
 ## What we offer
 
-You receive an annual salary between EUR 48,000 and EUR 58,000. On top come 30 days of leave, a learning budget of €2,000 a year and five days for open-source contributions. See all benefits on the [Careers](page:careers) page.
+You receive an annual salary between €48,000 and €58,000. On top come 30 days of leave, a learning budget of €2,000 a year and five days for open-source contributions. See all benefits on the [Careers](page:careers) page.
