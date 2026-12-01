@@ -158,6 +158,21 @@ test('robots.txt and security.txt', async ({ request }) => {
   expect(expires - Date.now()).toBeLessThanOrEqual(366 * 24 * 3600 * 1000);
 });
 
+test('the 404 page speaks the language of the address prefix', async ({ page }) => {
+  for (const l of LOCALES) {
+    const response = await page.goto(`${l.prefix}/gibt-es-nicht`);
+    expect(response?.status()).toBe(404);
+    await expect(page.locator('html')).toHaveAttribute('lang', l.code);
+    await expect(page.locator('h1')).toHaveText(msg(l.code, 'notFound.title'));
+    await expect(page).toHaveTitle(new RegExp(`^${msg(l.code, 'notFound.title')}`));
+    await expect(page.locator('a.skip-link')).toHaveText(msg(l.code, 'skip'));
+    await expect(page.locator('header a.wordmark')).toHaveAttribute('href', `${SITE_BASE}/${pathOf('page:home', l.code)}`);
+    // A minimal header: the logo and the three locale home pages, no menu of one language.
+    await expect(page.locator('header nav#site-menu')).toHaveCount(0);
+    for (const other of LOCALES) await expect(page.locator(`header a[hreflang="${other.code}"]`)).toHaveAttribute('href', `${SITE_BASE}/${pathOf('page:home', other.code)}`);
+  }
+});
+
 test('missing pages answer 404 in all three languages with a way home', async ({ page }) => {
   const response = await page.goto('tr/yok-boyle-bir-sayfa');
   expect(response?.status()).toBe(404);

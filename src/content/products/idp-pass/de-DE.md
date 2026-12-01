@@ -22,7 +22,7 @@ Das Produkt trennt zwei Fragen. Keycloak prüft, wer eine Person ist. Der Frappe
 - **Keycloak:** Keycloak übernimmt Anmeldung, Anmeldeverfahren und Sitzungen. Der Code von Keycloak bleibt unverändert.
 - **Frappe:** Der Frappe-Teil verwaltet Mitgliedschaften und Entscheidungen über Aktionen. Er wird mit dem corecore-SDK fertiggestellt.
 - **corecore:** corecore nutzt {{PRODUCT_NAME}} als Standard für die Anmeldung. Der Anbieter lässt sich austauschen. Mehr dazu auf [corecore.dev](ext:corecoreDev).
-- **Adressen:** Die Anmeldeseite läuft unter `{{LOGIN_HOST}}`, das Programm-Gateway unter `{{API_HOST}}`. Beide Adressen kommen aus der Konfiguration.
+- **Adressen:** Die Anmeldeseite wird unter `{{LOGIN_HOST}}` laufen, das Programm-Gateway unter `{{API_HOST}}`. Beide Adressen kommen aus der Konfiguration. Der DNS-Eintrag fehlt noch.
 
 Die Einzelheiten lesen Sie im Leitfaden [Anwendung per OIDC anbinden](resource:connect-oidc).
 

@@ -58,10 +58,24 @@ body {
   overflow-wrap: break-word;
   hyphens: auto;
   -webkit-hyphens: auto;
-  /* Only words of 12 letters or more are hyphenated, with at least 5 letters on each side. Chromium
-     and WebKit both read this property; the older -webkit-hyphenate-limit-* properties are left out
-     because in WebKit they widened long words instead of limiting breaks (probe of 1 Dec 2026). */
+  /* Body text: only words of 12 letters or more are hyphenated, with at least 5 letters on each side,
+     so short words never break. WebKit also reads the prefixed before and after limits. */
   hyphenate-limit-chars: 12 5 5;
+  -webkit-hyphenate-limit-before: 5;
+  -webkit-hyphenate-limit-after: 5;
+}
+
+/* Headings are large, so long compounds ("Nutzungsbedingungen") must split earlier. WebKit ignores
+   overflow-wrap while hyphens is auto, so hyphenation is the only way these words fit. The minimum
+   stays at 11 letters, so a word of 10 letters or fewer is never hyphenated. */
+h1,
+h2,
+h3,
+h4,
+.card-title {
+  hyphenate-limit-chars: 11 3 3;
+  -webkit-hyphenate-limit-before: 3;
+  -webkit-hyphenate-limit-after: 3;
 }
 
 /* Grid and flex items keep min-width: auto, so their longest word piece would force overflow before
@@ -974,6 +988,22 @@ thead th {
   display: grid;
   gap: var(--sp-2);
   padding-inline-start: var(--sp-5);
+}
+
+/* Narrow plan lists (phones, large text): less card padding and list indent, so the feature list
+   keeps a real width for long German words. */
+.plans {
+  container: plans / inline-size;
+}
+
+@container plans (max-width: 36rem) {
+  .plan {
+    padding: var(--sp-3);
+  }
+
+  .plan .features {
+    padding-inline-start: var(--sp-4);
+  }
 }
 
 .plan .btn {

@@ -22,7 +22,7 @@ The product separates two questions. Keycloak checks who a person is. The produc
 - **Keycloak:** Keycloak handles sign-in, sign-in methods and sessions. Keycloak's code stays unchanged.
 - **Frappe:** the Frappe part manages memberships and decisions about actions. It will be completed with the corecore SDK.
 - **corecore:** corecore uses {{PRODUCT_NAME}} as its default sign-in. The provider can be replaced. Read more on [corecore.dev](ext:corecoreDev).
-- **Addresses:** the sign-in screen runs at `{{LOGIN_HOST}}` and the programme gateway at `{{API_HOST}}`. Both addresses come from configuration.
+- **Addresses:** the sign-in screen will run at `{{LOGIN_HOST}}` and the programme gateway at `{{API_HOST}}`. Both addresses come from configuration. The DNS record does not exist yet.
 
 Read the details in the guide [Connect an application over OIDC](resource:connect-oidc).
 

@@ -144,7 +144,12 @@ export async function standaloneControls(page: Page) {
   return page.evaluate(() => {
     const INLINE = 'p, td, th, dd, figcaption, blockquote, .body li, .inline-text';
     return Array.from(document.querySelectorAll<HTMLElement>('a[href], button, summary, [role="button"], .choice'))
-      .filter((el) => !el.closest(INLINE) || el.matches('.btn, .hit-link, .card-link'))
+      .filter((el) => {
+        if (el.matches('.btn, .hit-link, .card-link')) return true;
+        const block = el.closest(INLINE);
+        // A link inside running text is exempt; a link that is the whole paragraph stands alone.
+        return !block || (block.textContent ?? '').trim() === (el.textContent ?? '').trim();
+      })
       .filter((el) => !el.classList.contains('skip-link'))
       .filter((el) => {
         const style = getComputedStyle(el);

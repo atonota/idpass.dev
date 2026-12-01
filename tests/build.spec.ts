@@ -82,6 +82,20 @@ test('the demo list counts exactly what the publish lock reports', () => {
   expect(reportItems).toBe(lockCount);
 });
 
+test('product texts do not claim the sign-in address is live (G-158 is planned)', () => {
+  const root = join(ROOT, 'src/content/products');
+  const hits: string[] = [];
+  for (const product of readdirSync(root)) {
+    for (const file of ['de-DE.md', 'en-GB.md', 'tr-TR.md']) {
+      const text = readFileSync(join(root, product, file), 'utf8');
+      for (const line of text.split('\n')) {
+        if (/\{\{(LOGIN|API)_HOST\}\}/.test(line) && /läuft unter|\bruns at\b|adresinde çalışır\b/.test(line)) hits.push(`${product}/${file}`);
+      }
+    }
+  }
+  expect(hits).toEqual([]);
+});
+
 test('the site makes no claim that guideline addresses differ from the configured ones', () => {
   const root = join(ROOT, 'src/content');
   const hits: string[] = [];

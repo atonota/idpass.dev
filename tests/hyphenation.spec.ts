@@ -9,10 +9,12 @@ const GERMAN = ROUTES.filter((r) => r.locale === 'de-DE');
 test('short German words are never split across lines at 320 px', async ({ page, browserName }, info) => {
   await page.setViewportSize({ width: 320, height: 568 });
   const problems: string[] = [];
+  const checked = new Set<string>();
   for (const route of GERMAN) {
     await open(page, route.path);
     const split = await page.evaluate(() => {
       const out: string[] = [];
+      const seen: string[] = [];
       const walker = document.createTreeWalker(document.querySelector('main')!, NodeFilter.SHOW_TEXT);
       for (let node = walker.nextNode(); node; node = walker.nextNode()) {
         const parent = node.parentElement;
@@ -30,14 +32,18 @@ test('short German words are never split across lines at 320 px', async ({ page,
           range.setEnd(node, start + core.length);
           const tops = new Set(Array.from(range.getClientRects()).filter((r) => r.width > 0).map((r) => Math.round(r.top)));
           if (tops.size > 1) out.push(m[0]);
+          seen.push(core);
         }
       }
-      return out;
+      return { out, seen };
     });
-    for (const word of split) problems.push(`${route.path}: ${word}`);
+    for (const word of split.out) problems.push(`${route.path}: ${word}`);
+    for (const word of split.seen) checked.add(word);
   }
   const line = `${browserName}: ${problems.length} short words split${problems.length ? ` (${problems.slice(0, 10).join(', ')})` : ''}`;
   console.log(line);
   info.annotations.push({ type: 'short words split', description: line });
+  // Words the QA found split with punctuation around them ("(optio-nal)", "anmel-den“,", "Post-fach.“").
+  for (const word of ['optional', 'anmelden', 'Postfach']) expect(checked.has(word), `"${word}" is on a German page and checked`).toBe(true);
   if (browserName === 'chromium') expect(problems).toEqual([]);
 });

@@ -49,6 +49,21 @@ test.describe('landmarks and order', () => {
   });
 });
 
+test.describe('every German page at 200 % root text on 320 px', () => {
+  // German has the longest words, so every German page is checked in both engines.
+  for (const route of ROUTES.filter((r) => r.locale === 'de-DE')) {
+    test(`"${route.path}" keeps reflow`, async ({ page }) => {
+      await page.setViewportSize({ width: 320, height: 568 });
+      await open(page, route.path);
+      await page.evaluate(() => {
+        document.documentElement.style.fontSize = '200%';
+      });
+      await ready(page);
+      expect(await pageOverflow(page), `overflow: ${await widestElements(page)}`).toBeLessThanOrEqual(0);
+    });
+  }
+});
+
 test.describe('enlarged text and short viewports', () => {
   const cases = [
     { width: 320, height: 568 },

@@ -16,7 +16,7 @@ const contact = site.mustHref('page:contact', locale);
 const idField = record.type === 'service' ? 'service_id' : 'product_id';
 ---
 
-<ul class="embed grid" role="list">
+<ul class="embed grid plans" role="list">
   {
     plans.map((p) => (
       <li class:list={['card plan', { highlight: p.highlight }]}>

@@ -22,7 +22,7 @@ Birçok uygulama kendi girişini kendisi yazar. O zaman her uygulama kendi parol
 - **Keycloak.** Keycloak girişi, giriş yöntemlerini ve oturumları yönetir. Keycloak'ın kodu değişmez.
 - **Frappe.** Frappe tarafı üyelikleri ve işlem kararlarını yönetir. Bu taraf corecore SDK ile tamamlanacak.
 - **corecore.** corecore varsayılan giriş olarak {{PRODUCT_NAME}} ürününü kullanır. Giriş sağlayıcısı değiştirilebilir. Ayrıntılar [corecore.dev](ext:corecoreDev) sitesindedir.
-- **Adresler.** Giriş ekranı `{{LOGIN_HOST}}` adresinde çalışır. Program kapısı `{{API_HOST}}` adresinde çalışır. İki adres de ayardan gelir.
+- **Adresler.** Giriş ekranı `{{LOGIN_HOST}}` adresinde çalışacak. Program kapısı `{{API_HOST}}` adresinde çalışacak. İki adres de ayardan gelir. DNS kaydı henüz yok.
 
 Ayrıntıları [Uygulamayı OIDC ile bağlayın](resource:connect-oidc) rehberinde okuyun.
 

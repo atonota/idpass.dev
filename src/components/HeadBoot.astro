@@ -1,0 +1,30 @@
+---
+// Runs before the first paint on every page: marks script support, holds transitions back until load,
+// applies a stored theme and starts the keyboard focus mode.
+import { THEME_STORAGE_KEY } from '../site.config.mjs';
+---
+
+<script is:inline define:vars={{ key: THEME_STORAGE_KEY }}>
+  const root = document.documentElement;
+  // "preload" holds transitions back until the page has loaded, so nothing fades in on first paint.
+  root.classList.add('js', 'preload');
+  addEventListener('load', () => requestAnimationFrame(() => root.classList.remove('preload')));
+  try {
+    const saved = localStorage.getItem(key);
+    if (saved === 'light' || saved === 'dark') root.setAttribute('data-theme', saved);
+  } catch (error) {
+    /* Storage can be blocked; the system theme then applies. */
+  }
+  // Focus mode: only the Tab key turns the visible focus mark on (with Shift, or with Option as
+  // Safari needs to reach links); a pointer turns it off. Ctrl+Tab and Cmd+Tab switch browser tabs.
+  addEventListener(
+    'keydown',
+    (event) => {
+      if (event.key === 'Tab' && !event.ctrlKey && !event.metaKey) root.setAttribute('data-kbd', '');
+    },
+    true,
+  );
+  const off = () => root.removeAttribute('data-kbd');
+  addEventListener('pointerdown', off, true);
+  addEventListener('touchstart', off, { capture: true, passive: true });
+</script>

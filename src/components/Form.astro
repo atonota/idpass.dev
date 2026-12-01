@@ -153,7 +153,7 @@ const autocomplete: Record<string, string> = { name: 'name', email: 'email', com
       <input type="checkbox" id={id('consent')} required data-consent aria-describedby={id('consent-error')} />
       <span class="choice-text">{t(locale, 'form.consent')}</span>
     </label>
-    <p class="small"><a href={privacy}>{t(locale, 'form.consentLink')}</a></p>
+    <p class="small"><a class="hit-link" href={privacy}>{t(locale, 'form.consentLink')}</a></p>
     <p class="field-error" id={id('consent-error')}></p>
   </div>
   <div class="btn-row">

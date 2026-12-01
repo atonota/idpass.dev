@@ -1,46 +1,185 @@
 ---
-// One error page for every address GitHub Pages cannot find. It speaks all three languages; a small
-// script puts the visitor's language first by the address prefix. Not indexed.
-import Base from '../layouts/Base.astro';
+// One error page for every address the host cannot find. It has a minimal header and footer (the
+// logo and the three locale home pages) and speaks all three languages. A small script reads the
+// address prefix (/de, /en-gb, /tr) and sets the page language, title, heading, skip link and logo
+// link to match; without script the page stays German, the owner's default. Not indexed.
+import '../styles/tokens.css';
+import '../styles/fonts.css';
+import '../styles/global.css';
+import outfitLatin from '@fontsource-variable/outfit/files/outfit-latin-wght-normal.woff2?url';
+import HeadBoot from '../components/HeadBoot.astro';
+import Wordmark from '../components/Wordmark.astro';
 import { DEFAULT_LOCALE, LOCALES } from '../i18n/locales.mjs';
 import { t } from '../i18n/index.mjs';
-import { loadSite, type Locale } from '../lib/content';
+import { PRODUCT_NAME, SITE_BASE } from '../site.config.mjs';
+import { loadSite } from '../lib/content';
 import { hrefOf } from '../lib/routes.mjs';
 
 const site = await loadSite();
-const blocks = LOCALES.map((l) => ({ code: l.code as Locale, prefix: l.prefix, home: site.index.get('page:home', l.code) })).filter((b) => b.home);
+const blocks = LOCALES.map((l) => ({
+  code: l.code,
+  prefix: l.prefix,
+  name: l.name,
+  home: hrefOf(site.index.get('page:home', l.code)!.path),
+  title: t(l.code, 'notFound.title'),
+  text: t(l.code, 'notFound.text'),
+  homeLabel: t(l.code, 'notFound.home'),
+  skip: t(l.code, 'skip'),
+  logo: t(l.code, 'header.logoName', { product: PRODUCT_NAME }),
+  languages: t(l.code, 'header.language'),
+}));
+const first = blocks.find((b) => b.code === DEFAULT_LOCALE)!;
+const icon =
+  "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23141829'/%3E%3Crect x='7' y='7' width='8' height='8' rx='2' fill='%23f7a8a2'/%3E%3Crect x='17' y='7' width='8' height='8' rx='2' fill='%23aee5a0'/%3E%3Crect x='7' y='17' width='8' height='8' rx='2' fill='%239adde3'/%3E%3Crect x='17' y='17' width='8' height='8' rx='2' fill='%23e3aeeb'/%3E%3C/svg%3E";
 ---
 
-<Base locale={DEFAULT_LOCALE as Locale} title={t(DEFAULT_LOCALE, 'notFound.title')} description={t(DEFAULT_LOCALE, 'notFound.text')} routeKey={null} indexable={false}>
-  <section class="page-head on-ground">
-    <div class="wrap">
-      <h1>{t(DEFAULT_LOCALE, 'notFound.title')}</h1>
-    </div>
-  </section>
-  <div class="section">
-    <div class="wrap grid not-found">
-      {
-        blocks.map((b) => (
-          <section class="card" lang={b.code} data-prefix={b.prefix}>
-            <h2>{t(b.code, 'notFound.title')}</h2>
-            <p>{t(b.code, 'notFound.text')}</p>
-            <p>
-              <a class="btn btn-primary" href={hrefOf(b.home.path)}>
-                {t(b.code, 'notFound.home')}
-              </a>
-            </p>
-          </section>
-        ))
-      }
-    </div>
-  </div>
-  <script is:inline>
-    (() => {
-      const grid = document.querySelector('.not-found');
-      if (!grid) return;
-      for (const block of grid.querySelectorAll('[data-prefix]')) {
-        if (location.pathname.includes(`/${block.dataset.prefix}/`) || location.pathname.endsWith(`/${block.dataset.prefix}`)) grid.prepend(block);
-      }
-    })();
-  </script>
-</Base>
+<!doctype html>
+<html lang={first.code}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>{`${first.title} | ${PRODUCT_NAME}`}</title>
+    <meta name="robots" content="noindex" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href={icon} />
+    <link rel="preload" href={outfitLatin} as="font" type="font/woff2" crossorigin />
+    <HeadBoot />
+  </head>
+  <body>
+    <a class="skip-link" href="#main" data-nf="skip">{first.skip}</a>
+    <header class="site-header">
+      <div class="wrap nf-bar">
+        <a class="wordmark" href={first.home} aria-label={first.logo} data-nf="logo"><Wordmark /></a>
+        <nav aria-label={first.languages} data-nf="languages">
+          <ul class="nf-languages" role="list">
+            {
+              blocks.map((b) => (
+                <li>
+                  <a href={b.home} hreflang={b.code} lang={b.code}>
+                    {b.name}
+                  </a>
+                </li>
+              ))
+            }
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main id="main" tabindex="-1">
+      <section class="page-head on-ground">
+        <div class="wrap">
+          <h1 data-nf="title">{first.title}</h1>
+        </div>
+      </section>
+      <div class="section">
+        <div class="wrap grid not-found">
+          {
+            blocks.map((b) => (
+              <section class="card" lang={b.code} data-prefix={b.prefix}>
+                <h2>{b.title}</h2>
+                <p>{b.text}</p>
+                <p>
+                  <a class="btn btn-primary" href={b.home}>
+                    {b.homeLabel}
+                  </a>
+                </p>
+              </section>
+            ))
+          }
+        </div>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <div class="wrap nf-foot">
+        <span class="wordmark" aria-hidden="true"><Wordmark /></span>
+        <ul class="nf-languages" role="list">
+          {
+            blocks.map((b) => (
+              <li>
+                <a href={b.home} hreflang={b.code} lang={b.code}>
+                  {b.name}
+                </a>
+              </li>
+            ))
+          }
+        </ul>
+      </div>
+    </footer>
+    <script is:inline define:vars={{ blocks, base: SITE_BASE, product: PRODUCT_NAME }}>
+      (() => {
+        const prefix = location.pathname.slice(base.length).split('/').filter(Boolean)[0] || '';
+        const b = blocks.find((x) => x.prefix === prefix);
+        if (!b) return;
+        const set = (name, fn) => document.querySelectorAll(`[data-nf="${name}"]`).forEach(fn);
+        document.documentElement.lang = b.code;
+        document.title = `${b.title} | ${product}`;
+        set('title', (el) => (el.textContent = b.title));
+        set('skip', (el) => (el.textContent = b.skip));
+        set('languages', (el) => el.setAttribute('aria-label', b.languages));
+        set('logo', (el) => {
+          el.setAttribute('href', b.home);
+          el.setAttribute('aria-label', b.logo);
+        });
+        // The visitor's language block comes first.
+        const grid = document.querySelector('.not-found');
+        const own = grid && grid.querySelector(`[data-prefix="${b.prefix}"]`);
+        if (own) grid.prepend(own);
+      })();
+    </script>
+  </body>
+</html>
+
+<style>
+  .site-header {
+    background: var(--c-surface);
+  }
+
+  .nf-bar,
+  .nf-foot {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--sp-2) var(--sp-4);
+    padding-block: var(--sp-3);
+  }
+
+  .wordmark {
+    display: inline-flex;
+    align-items: center;
+    margin-inline-end: auto;
+    min-block-size: var(--hit);
+    padding-inline: var(--sp-4);
+    border-radius: var(--r-pill);
+    background: var(--c-logo-ground);
+    font-size: var(--fs-lead);
+    font-weight: var(--fw-heavy);
+    line-height: 1;
+    text-decoration: none;
+    --focus-color: var(--c-pastel-yellow);
+  }
+
+  .nf-languages {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 var(--sp-3);
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  .nf-languages a {
+    display: inline-grid;
+    grid-template-columns: minmax(0, 1fr);
+    align-items: center;
+    min-block-size: var(--hit);
+    min-inline-size: var(--hit);
+    color: var(--c-ink);
+    font-weight: var(--fw-strong);
+  }
+
+  .site-footer {
+    margin-block-start: var(--sp-8);
+    padding-block: var(--sp-5);
+    background: var(--c-surface-2);
+  }
+</style>
