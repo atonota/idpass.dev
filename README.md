@@ -29,6 +29,31 @@ Site fotoğrafları derleme sırasında hazırlar. Her fotoğraf AVIF, WebP ve J
 
 Site başka bir sunucudan fotoğraf istemez. Bütün dosyalar sitenin kendi adresinden gelir.
 
+## Ağ bütçesi
+
+Ağ testi ilk ekranda inen dosyaları ölçer. Test Chromium ve WebKit ile çalışır. Chromium ekranı 1 piksel yoğunlukla açar. WebKit ekranı 2 piksel yoğunlukla açar. Bu yüzden WebKit daha büyük fotoğraf indirir. Test ana sayfayı ve yedi iç sayfayı 320, 390 ve 1366 piksel genişlikte açar.
+
+Sınırlar şunlardır:
+
+- JavaScript en çok 10 KB olabilir. Bu değer sıkıştırılmış boyuttur.
+- CSS en çok 30 KB olabilir. Bu değer sıkıştırılmış boyuttur.
+- Yazı tipleri en çok 90 KB olabilir.
+- HTML en çok 40 KB olabilir. Bu değer sıkıştırılmış boyuttur.
+- Telefonda fotoğraflar en çok 200 KB olabilir. Bu sınır 320 ve 390 piksel genişlik için geçerlidir.
+- 1366 piksel genişlikte fotoğraflar en çok 400 KB olabilir.
+- Tek bir fotoğraf dosyası en çok 250 KB olabilir.
+
+1 Aralık 2026 Salı günü ölçülen en yüksek değerler şunlardır:
+
+- JavaScript 2,4 KB oldu.
+- CSS 7,2 KB oldu.
+- Yazı tipleri Chromium'da 52,1 KB, WebKit'te 83,5 KB oldu.
+- HTML 12,9 KB oldu. Bu değer ürün sayfasına aittir.
+- Hareketli logo 19,0 KB oldu. Logo yalnız ana sayfada iner.
+- 390 piksel genişlikte fotoğraflar Chromium'da 43,2 KB, WebKit'te 39,0 KB oldu.
+- 1366 piksel genişlikte fotoğraflar Chromium'da 89,2 KB, WebKit'te 103,2 KB oldu.
+- Derlemedeki en büyük AVIF dosyası 86,5 KB, en büyük WebP dosyası 143,4 KB oldu. En büyük JPEG dosyası 183,7 KB oldu. JPEG dosyasını yalnız AVIF ve WebP göstermeyen tarayıcılar indirir.
+
 ## İçerik
 
 İçerik `src/content` klasöründedir. İçeriği nasıl düzenleyeceğiniz `ICERIK.md` dosyasında yazar.
