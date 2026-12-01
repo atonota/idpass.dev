@@ -6,6 +6,7 @@ import { setupComboboxes } from './combobox';
 import { setupConsent } from './consent';
 import { setupLogoMarks } from './logo-mark';
 import { setupScrim } from './scrim';
+import { setupContents, setupReveal } from './reveal';
 import { setupTabs } from './tabs';
 
 type Theme = 'auto' | 'light' | 'dark';
@@ -235,3 +236,5 @@ setupTabs();
 setupConsent();
 setupLogoMarks();
 setupScrim();
+setupReveal();
+setupContents();

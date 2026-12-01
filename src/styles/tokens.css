@@ -140,7 +140,12 @@
   --ease-scroll: linear;
   /* Parallax: the photo is scaled a little inside its mask and travels this far up and down. */
   --parallax-scale: 1.12;
-  --parallax-shift: 5%;
+  --parallax-shift: 10%;
+  /* Micro-interactions: a card photo zooms this much on hover and focus; a pressed button gives way. */
+  --zoom: 1.04;
+  --press: 0.97;
+  /* Width of the side column of long reading pages (in-page contents). */
+  --aside-w: 16rem;
 }
 
 @media (any-pointer: coarse) {

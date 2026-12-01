@@ -388,5 +388,9 @@
       "value": "4",
       "label": "adımda girişten yetkiye"
     }
+  },
+  "contents": {
+    "label": "Bu sayfanın içeriği",
+    "title": "Bu sayfada"
   }
 }

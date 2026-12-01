@@ -2,6 +2,7 @@
 // Every registry page except the home page: head, body, and what the page id adds (record listings,
 // contact intents and form, support and speak-up forms, the human sitemap).
 import Body from '../components/Body.astro';
+import DocAside from '../components/DocAside.astro';
 import Form from '../components/Form.astro';
 import Listing from '../components/Listing.astro';
 import PageHead from '../components/PageHead.astro';
@@ -14,6 +15,7 @@ import { keyOf, type Locale, type Route, type Site, type SiteRecord } from '../l
 import { crumbsFor } from '../lib/crumbs';
 import { sectionsOf } from '../lib/sections';
 import { bandsFor } from '../lib/bands';
+import { headingsOf, isLong } from '../lib/reading';
 
 interface Props {
   site: Site;
@@ -49,6 +51,10 @@ if (record.id === 'contact') {
 
 const sections = sectionsOf(site, record, locale);
 const isLegal = !!(record as any).legal_draft;
+// Legal and policy pages are long reading pages: contents beside the text and a reading-progress bar.
+const READING_PAGES = ['privacy', 'cookies', 'impressum', 'terms', 'data_processing', 'subprocessors', 'accessibility', 'governance', 'responsibility', 'trust'];
+const headings = READING_PAGES.includes(record.id) || isLegal ? headingsOf(site, record, locale) : [];
+const reading = isLong(headings);
 // Photo bands (HAREKET.md 6): the page's own call to action becomes the closing band; a page with a
 // second group of sections gets a band between the groups. Photos the page already shows are skipped.
 const bands = bandsFor(site, record, locale, route.path, {
@@ -62,7 +68,19 @@ const bands = bandsFor(site, record, locale, route.path, {
 
 <div class="section">
   <div class="wrap stack-page">
-    <Body record={record} locale={locale} site={site} />
+    {reading && <div class="reading-progress" aria-hidden="true" />}
+    {
+      reading ? (
+        <div class="doc-layout">
+          <DocAside locale={locale} headings={headings} />
+          <div class="doc-main">
+            <Body record={record} locale={locale} site={site} />
+          </div>
+        </div>
+      ) : (
+        <Body record={record} locale={locale} site={site} />
+      )
+    }
 
     {sections.before.map((sec) => <Section section={sec} record={record} locale={locale} site={site} />)}
 

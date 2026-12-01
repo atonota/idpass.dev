@@ -3,6 +3,7 @@
 // records on both sides of every relation, a call to action and the way back to the listing page.
 import Body from '../components/Body.astro';
 import Card from '../components/Card.astro';
+import DocAside from '../components/DocAside.astro';
 import Form from '../components/Form.astro';
 import PageHead from '../components/PageHead.astro';
 import PhotoBand from '../components/PhotoBand.astro';
@@ -14,6 +15,7 @@ import { crumbsFor } from '../lib/crumbs';
 import { related } from '../lib/nav';
 import { hrefOf } from '../lib/routes.mjs';
 import { bandsFor } from '../lib/bands';
+import { headingsOf, isLong } from '../lib/reading';
 
 interface Props {
   site: Site;
@@ -43,6 +45,9 @@ const isArticle = record.type === 'resource' || record.type === 'customer_story'
 const bands = bandsFor(site, record, locale, route.path, {
   used: [(record as any).image, ...relatedSections.flatMap((s) => s.items.map((r) => (r as any).image))],
 });
+// Long articles and job ads get the in-page contents beside the text and a reading-progress bar.
+const headings = ['resource', 'customer_story', 'job'].includes(record.type) ? headingsOf(site, record, locale) : [];
+const reading = isLong(headings);
 const ctaQuery = ['product', 'service', 'solution'].includes(record.type) ? `intent=sales&${record.type}_id=${record.id}` : 'intent=general';
 ---
 
@@ -72,7 +77,19 @@ const ctaQuery = ['product', 'service', 'solution'].includes(record.type) ? `int
 
 <div class="section">
   <div class="wrap stack-page">
-    <Body record={record} locale={locale} site={site} />
+    {reading && <div class="reading-progress" aria-hidden="true" />}
+    {
+      reading ? (
+        <div class="doc-layout">
+          <DocAside locale={locale} headings={headings} />
+          <div class="doc-main">
+            <Body record={record} locale={locale} site={site} />
+          </div>
+        </div>
+      ) : (
+        <Body record={record} locale={locale} site={site} />
+      )
+    }
 
     {record.type === 'job' && <Form kind="apply" locale={locale} site={site} context={{ job_id: record.id }} />}
 

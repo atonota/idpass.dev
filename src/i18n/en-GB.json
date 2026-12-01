@@ -388,5 +388,9 @@
       "value": "4",
       "label": "steps from sign-in to permission"
     }
+  },
+  "contents": {
+    "label": "Contents of this page",
+    "title": "On this page"
   }
 }

@@ -1313,3 +1313,79 @@
     position: static;
   }
 }
+
+/* Long reading pages (HAREKET.md 5): the in-page contents sit beside the text on wide screens and stay
+   in view while the text scrolls; they stop at the end of their section. On phones and on short
+   screens (landscape phones, 200 % text) the contents come first and do not stick. */
+.doc-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--sp-6);
+}
+
+.doc-aside {
+  display: grid;
+  gap: var(--sp-4);
+  align-content: start;
+}
+
+@media (min-width: 64rem) {
+  .doc-layout {
+    grid-template-columns: minmax(0, 1fr) var(--aside-w);
+    align-items: start;
+  }
+
+  .doc-aside {
+    order: 2;
+  }
+}
+
+@media (min-width: 64rem) and (min-height: 36rem) {
+  .doc-aside {
+    position: sticky;
+    inset-block-start: var(--sp-5);
+  }
+}
+
+.contents {
+  display: grid;
+  gap: var(--sp-2);
+  padding: var(--sp-4);
+  border-radius: var(--r-lg);
+  background: var(--c-surface);
+  box-shadow: var(--sh-1);
+}
+
+.contents-title {
+  margin: 0;
+  font-weight: var(--fw-strong);
+}
+
+.contents ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.contents a {
+  display: flex;
+  align-items: center;
+  min-block-size: var(--hit);
+  color: var(--c-ink-2);
+  text-decoration: none;
+  transition: color var(--dur-fast) var(--ease);
+}
+
+.contents a[aria-current='location'] {
+  color: var(--c-ink);
+  font-weight: var(--fw-strong);
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.25em;
+}
+
+@media (hover: hover) {
+  .contents a:hover {
+    color: var(--c-ink);
+  }
+}

@@ -305,3 +305,40 @@ Dört karşıt çift vardır:
 - Yan yana iki renk renk körü okur için fazla benzerse.
 
 Gövde yazısı açık zeminde hiçbir zaman pastel renkte olmaz. Pastel renkler yalnız süs içindir. Markanın zemin rengi lacivert kalır.
+
+## Fotoğraf şeritleri
+
+Fotoğraf şeridi, sayfa genişliğinde bir fotoğraftır. Fotoğrafın üstünde bir başlık, bir paragraf ve bir düğme durur. Şerit kaydırılırken fotoğraf yerinde kalır.
+
+Şeritleri `src/lib/bands.ts` dosyası planlar. Bir şeridi elle sayfaya eklemeyin.
+
+Şu sayfalarda şerit vardır:
+
+1. Ana sayfada iki şerit vardır. Ortadaki şerit tanıtım ister. Sondaki şerit görüşme ister.
+2. Her liste sayfası ve her ayrıntı sayfası bir şeritle biter.
+3. Sayfada iki bölüm grubu varsa grupların arasına ikinci bir şerit gelir.
+4. İletişim, teşekkür ve site haritası sayfalarında şerit yoktur.
+
+Şeridin düğmesi sayfaya göre seçilir:
+
+- Ürün, çözüm ve hizmet sayfaları tanıtım ister.
+- Kaynak, haber ve müşteri hikâyesi sayfaları ürüne götürür.
+- İş ilanları kariyer sayfasına götürür.
+- Şirket, yönetim ve sorumluluk sayfaları yatırımcı sayfasına götürür.
+- Öteki sayfalar görüşme ister.
+
+Sayfanın kendi eylem kutusu varsa kapanış şeridi o kutunun başlığını ve metnini kullanır.
+
+Bir sayfa aynı fotoğrafı iki kez göstermez. Şerit, sayfada zaten görünen fotoğrafları atlar.
+
+## Kayan sayfada yerinde duran parçalar
+
+Uzun okuma sayfalarında sayfa içeriği metnin yanında durur. İçerik listesi, metin kaydırılırken ekranda kalır. Okunan bölüm listede işaretlidir. Sayfanın üstünde ince bir okuma çubuğu da vardır.
+
+Bu düzen şu sayfalarda vardır:
+
+- kaynaklar, haberler, müşteri hikâyeleri ve iş ilanları, en az üç bölümü varsa,
+- gizlilik, çerez, künye, kullanım koşulları, veri işleme ve alt işleyen sayfaları,
+- erişilebilirlik, yönetim, sorumluluk ve güven merkezi sayfaları.
+
+Telefonda içerik listesi metnin üstünde durur ve kaymaz. Ekran kısa olduğunda da liste kaymaz.

@@ -388,5 +388,9 @@
       "value": "4",
       "label": "Schritte von der Anmeldung bis zur Berechtigung"
     }
+  },
+  "contents": {
+    "label": "Inhalt dieser Seite",
+    "title": "Auf dieser Seite"
   }
 }
