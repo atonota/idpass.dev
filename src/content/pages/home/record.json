@@ -169,9 +169,9 @@
             "tr-TR": "Giriş ve yetki, birbirinden ayrı"
           },
           "text": {
-            "de-DE": "Keycloak klärt, wer sich anmeldet. Der Frappe-Teil entscheidet bei jeder Aktion neu, ob sie erlaubt ist. Eine Anmeldung allein öffnet noch keine einzige Tür.",
-            "en-GB": "Keycloak settles who is signing in. The Frappe part decides afresh, for every action, whether it is allowed. Signing in alone opens not a single door.",
-            "tr-TR": "Kimin giriş yaptığını Keycloak belirler. Frappe tarafı ise her işlemde o işleme izin olup olmadığına yeniden karar verir. Yalnız giriş yapmak hiçbir kapıyı açmaz."
+            "de-DE": "Die Identitäts- und Zugriffsverwaltung (IAM) klärt, wer sich anmeldet. Die Anwendungsschicht entscheidet bei jeder Aktion neu, ob sie erlaubt ist. Eine Anmeldung allein öffnet noch keine einzige Tür.",
+            "en-GB": "The identity and access management (IAM) layer settles who is signing in. The application layer decides afresh, for every action, whether it is allowed. Signing in alone opens not a single door.",
+            "tr-TR": "Kimin giriş yaptığını kimlik ve erişim yönetimi (IAM) katmanı belirler. Uygulama katmanı ise her işlemde o işleme izin olup olmadığına yeniden karar verir. Yalnız giriş yapmak hiçbir kapıyı açmaz."
           }
         },
         {
@@ -224,14 +224,14 @@
           "tone": "surface",
           "icon": "book",
           "title": {
-            "de-DE": "Offener Code, unveränderter Keycloak",
-            "en-GB": "Open code, Keycloak left untouched",
-            "tr-TR": "Açık kod, el değmemiş Keycloak"
+            "de-DE": "Offener Code, unveränderte Grundlagen",
+            "en-GB": "Open code, foundations left untouched",
+            "tr-TR": "Açık kod, el değmemiş temel"
           },
           "text": {
-            "de-DE": "Unser eigener Code steht unter der MIT-Lizenz. Keycloak und Frappe bleiben unangetastet, neue Versionen lassen sich deshalb leichter übernehmen.",
-            "en-GB": "Our own code is MIT-licensed. Keycloak and Frappe stay untouched, so new versions are easier to adopt.",
-            "tr-TR": "Kendi kodumuz MIT lisansıyla herkese açıktır. Keycloak ve Frappe koduna dokunulmaz. Bu sayede yeni sürümlere geçmek kolaylaşır."
+            "de-DE": "Unser eigener Code steht unter der MIT-Lizenz. Die Open-Source-Bausteine, auf denen wir aufbauen, bleiben unangetastet, neue Versionen lassen sich deshalb leichter übernehmen.",
+            "en-GB": "Our own code is MIT-licensed. The open-source components we build on stay untouched, so new versions are easier to adopt.",
+            "tr-TR": "Kendi kodumuz MIT lisansıyla herkese açıktır. Üzerine kurduğumuz açık kaynak bileşenlerin koduna dokunmayız. Bu sayede yeni sürümlere geçmek kolaylaşır."
           }
         },
         {
@@ -396,9 +396,9 @@
               "tr-TR": "Her adımdan önce yerel testler"
             },
             {
-              "de-DE": "Keine Änderungen am Keycloak-Code",
-              "en-GB": "No changes to the Keycloak code",
-              "tr-TR": "Keycloak kodunda hiçbir değişiklik yok"
+              "de-DE": "Keine Änderungen am Code der Identitätsschicht",
+              "en-GB": "No changes to the identity layer's code",
+              "tr-TR": "Kimlik katmanının kodunda hiçbir değişiklik yok"
             }
           ]
         }
@@ -421,9 +421,9 @@
             "tr-TR": "{{PRODUCT_NAME}} nedir?"
           },
           "a": {
-            "de-DE": "Die gemeinsame Anmeldung für Ihre Anwendungen, gebaut auf Keycloak. Das Produkt klärt getrennt, wer sich anmeldet und was diese Person danach tun darf.",
-            "en-GB": "The shared sign-in for your applications, built on Keycloak. The product settles separately who is signing in and what that person may do afterwards.",
-            "tr-TR": "Uygulamalarınız için Keycloak üzerine kurulan ortak giriştir. Ürün, kimin giriş yaptığını ve o kişinin sonra neler yapabileceğini ayrı ayrı belirler."
+            "de-DE": "Die gemeinsame Anmeldung für Ihre Anwendungen, gebaut auf einer quelloffenen Identitäts- und Zugriffsverwaltung (IAM). Das Produkt klärt getrennt, wer sich anmeldet und was diese Person danach tun darf.",
+            "en-GB": "The shared sign-in for your applications, built on an open-source identity and access management (IAM) layer. The product settles separately who is signing in and what that person may do afterwards.",
+            "tr-TR": "Uygulamalarınız için açık kaynak bir kimlik ve erişim yönetimi (IAM) katmanı üzerine kurulan ortak giriştir. Ürün, kimin giriş yaptığını ve o kişinin sonra neler yapabileceğini ayrı ayrı belirler."
           }
         },
         {
@@ -457,21 +457,21 @@
             "tr-TR": "Verilerimiz nerede tutulur?"
           },
           "a": {
-            "de-DE": "Die Daten der Plattform sollen auf Servern von Hetzner liegen. Ein späterer Prüfanbieter für Ausweise hält seine Daten getrennt davon.",
-            "en-GB": "The platform's data will be kept on Hetzner servers. A future ID-check provider will keep its data separately.",
-            "tr-TR": "Platformun verileri Hetzner sunucularında tutulacak. Kimlik belgelerini denetleyecek sağlayıcı ise kendi verilerini bunlardan ayrı saklayacak."
+            "de-DE": "Die Daten der Plattform sollen in Rechenzentren in Deutschland (EU) liegen. Ein späterer Prüfanbieter für Ausweise hält seine Daten getrennt davon.",
+            "en-GB": "The platform's data will be kept in data centres in Germany (EU). A future ID-check provider will keep its data separately.",
+            "tr-TR": "Platformun verileri Almanya'daki veri merkezlerinde (AB) tutulacak. Kimlik belgelerini denetleyecek sağlayıcı ise kendi verilerini bunlardan ayrı saklayacak."
           }
         },
         {
           "q": {
-            "de-DE": "Verändern Sie Keycloak?",
-            "en-GB": "Do you modify Keycloak?",
-            "tr-TR": "Keycloak kodunu değiştiriyor musunuz?"
+            "de-DE": "Verändern Sie die zugrunde liegende Identitätsschicht?",
+            "en-GB": "Do you modify the underlying identity layer?",
+            "tr-TR": "Kullandığınız kimlik katmanının kodunu değiştiriyor musunuz?"
           },
           "a": {
-            "de-DE": "Nein. Keycloak und Frappe bleiben unverändert. {{PRODUCT_NAME}} dockt an den vorgesehenen Erweiterungspunkten an.",
-            "en-GB": "No. Keycloak and Frappe stay unchanged. {{PRODUCT_NAME}} plugs into their intended extension points.",
-            "tr-TR": "Hayır. Keycloak ve Frappe olduğu gibi kalır. {{PRODUCT_NAME}} yalnız öngörülen genişletme noktalarına bağlanır."
+            "de-DE": "Nein. Die Identitätsschicht und die Anwendungsschicht bleiben unverändert. {{PRODUCT_NAME}} dockt an den vorgesehenen Erweiterungspunkten an.",
+            "en-GB": "No. The identity layer and the application layer stay unchanged. {{PRODUCT_NAME}} plugs into their intended extension points.",
+            "tr-TR": "Hayır. Kimlik katmanı ve uygulama katmanı olduğu gibi kalır. {{PRODUCT_NAME}} yalnız öngörülen genişletme noktalarına bağlanır."
           }
         },
         {

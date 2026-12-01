@@ -10,11 +10,12 @@
   },
   "scripts": {
     "dev": "astro dev",
-    "build": "astro build",
+    "build": "node scripts/check-deny.mjs && astro build",
     "preview": "astro preview",
     "build:pseudo": "PSEUDO_LOCALE=1 ASTRO_OUT_DIR=./dist-pseudo astro build",
     "test:e2e": "playwright test",
     "test:pseudo": "playwright test -c playwright.pseudo.config.ts",
+    "check:deny": "node scripts/check-deny.mjs",
     "test:turkce": "node scripts/turkce-denetim.mjs",
     "demo:report": "node scripts/demo-report.mjs",
     "images:credits": "node scripts/image-credits.mjs",

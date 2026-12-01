@@ -22,8 +22,8 @@ Logo, koyu lacivert bir zemin üzerinde altı yumuşak pastel tonu buluşturur. 
 
 ## Üç dil
 
-Site Almanca, İngilizce ve Türkçe olarak hazırlanıyor, önce Almanca. Her dil kendi çevirisini alır. Kelimeler birebir yer değiştirmez. {{PRODUCT_NAME}}, corecore, Keycloak ve Frappe gibi adlar her dilde aynı kalır.
+Site Almanca, İngilizce ve Türkçe olarak hazırlanıyor, önce Almanca. Her dil kendi çevirisini alır. Kelimeler birebir yer değiştirmez. {{PRODUCT_NAME}} ve corecore gibi adlar her dilde aynı kalır.
 
 ## Değişmeyenler
 
-{{PRODUCT_NAME}} henüz canlıda değil. Ürünün kendi kodu MIT lisanslı olmayı sürdürür, Keycloak ise Apache-2.0 lisanslıdır. Ürünle ilgili sorularınızı herkese açık {{PRODUCT_REPO}} deposunda sorabilirsiniz. Bunun için GitHub'da [yeni bir konu açın](ext:productIssues).
+{{PRODUCT_NAME}} henüz canlıda değil. Ürünün kendi kodu MIT lisanslı olmayı sürdürür. Ürünün dayandığı açık kaynak parçalar kendi lisanslarını taşır. Parçaların tam listesini istek üzerine paylaşırız. Ürünle ilgili sorularınızı herkese açık {{PRODUCT_REPO}} deposunda sorabilirsiniz. Bunun için GitHub'da [yeni bir konu açın](ext:productIssues).

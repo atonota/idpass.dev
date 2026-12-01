@@ -6,7 +6,7 @@
   "order": 4,
   "parent": "company",
   "demo": true,
-  "demo_note": "Real: MIT licence, Keycloak and Frappe stay unchanged, the WCAG 2.2 AA target, no trackers on the website. Demo: the other figures and the environment and people measures.",
+  "demo_note": "Real: MIT licence, the identity layer and the application framework stay unchanged, the WCAG 2.2 AA target, no trackers on the website. Demo: the other figures and the environment and people measures.",
   "stats": [
     { "value": 1, "format": "percent", "demo": true,
       "label": { "de-DE": "Ökostrom in unseren Büros", "en-GB": "Renewable electricity in our offices", "tr-TR": "Ofislerimizde yenilenebilir elektrik" } },

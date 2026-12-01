@@ -11,7 +11,7 @@ Sign-in rarely fails during office hours. It falls over on a Sunday evening beca
 ## What you get
 
 - Monitoring of sign-ins, error rates and certificates 365 days a year.
-- Updates to Keycloak and the {{PRODUCT_NAME}} extensions, each one agreed with you beforehand.
+- Updates to the identity layer and the {{PRODUCT_NAME}} extensions, each one agreed with you beforehand.
 - Help with incidents within fixed response times.
 - A monthly report with key figures, incidents and concrete recommendations.
 
@@ -41,7 +41,7 @@ The contract runs for twelve months and then renews annually. The price is €1,
 <details>
 <summary>Where do the servers run?</summary>
 
-The platform runs on Hetzner servers. An external verification provider keeps its data separately.
+The platform runs on servers in data centres in Germany (EU). An external verification provider keeps its data separately.
 
 </details>
 

@@ -6,7 +6,7 @@
   "order": 6,
   "parent": "company",
   "demo": true,
-  "demo_note": "Demo: AtonotA's profile, the amount and date of its investment, the quote of its partner, the governance details (advisory board, reporting rhythm, reserved matters), all figures, the financial calendar and the investor e-mail address. Real: AtonotA (atonota.com) holds corecore and idp pass; the product is not live (phase P7, after the corecore SDK); own code MIT, Keycloak Apache-2.0; Keycloak and Frappe stay unchanged; corecore uses idp pass as its default sign-in.",
+  "demo_note": "Demo: AtonotA's profile, the amount and date of its investment, the quote of its partner, the governance details (advisory board, reporting rhythm, reserved matters), all figures, the financial calendar and the investor e-mail address. Real: AtonotA (atonota.com) holds corecore and idp pass; the product is not live (phase P7, after the corecore SDK); own code MIT, the open-source components under their own licences; the identity layer and the application framework stay unchanged; corecore uses idp pass as its default sign-in.",
   "stats": [
     {
       "value": 4.8,
@@ -125,9 +125,9 @@
             "tr-TR": "Kendini kanıtlamış temel olduğu gibi kalır"
           },
           "text": {
-            "de-DE": "Keycloak (Apache-2.0) und Frappe werden nicht verändert, nur über ihre vorgesehenen Wege erweitert. Das macht neue Versionen planbar.",
-            "en-GB": "Keycloak (Apache-2.0) and Frappe are not modified, only extended in the ways they provide. That keeps new versions predictable.",
-            "tr-TR": "Keycloak (Apache-2.0) ve Frappe değiştirilmez, yalnızca kendi açtıkları yollardan genişletilir. Bu sayede yeni sürümler öngörülebilir kalır."
+            "de-DE": "Die Open-Source-Bausteine, auf denen wir aufbauen, behalten ihre eigenen Lizenzen. Wir verändern sie nicht, wir erweitern sie nur über ihre vorgesehenen Wege. Das macht neue Versionen planbar. Die vollständige Liste der Bausteine erhalten Sie auf Anfrage.",
+            "en-GB": "The open-source components we build on keep their own licences. We do not modify them, we only extend them in the ways they provide. That keeps new versions predictable. The full list of components is available on request.",
+            "tr-TR": "Üzerine kurduğumuz açık kaynak bileşenler kendi lisanslarını korur. Bu bileşenleri değiştirmeyiz. Onları yalnızca kendi açtıkları yollardan genişletiriz. Bu sayede yeni sürümlere geçişi önceden planlayabiliriz. Bileşenlerin tam listesini istek üzerine paylaşırız."
           }
         },
         {
@@ -140,9 +140,9 @@
             "tr-TR": "İki ürün, tek bir fikir"
           },
           "text": {
-            "de-DE": "corecore gibt Teams ein offenes SDK für SaaS-Anwendungen auf Frappe, {{PRODUCT_NAME}} gibt ihnen die Anmeldung dazu. AtonotA hat in beide investiert, weil jede neue Anwendung auf corecore ein möglicher Anlass ist, {{PRODUCT_NAME}} zu nutzen.",
-            "en-GB": "corecore gives teams an open SDK for SaaS applications on Frappe; {{PRODUCT_NAME}} gives them the sign-in to go with it. AtonotA invested in both because every new application on corecore is a possible reason to use {{PRODUCT_NAME}}.",
-            "tr-TR": "corecore, ekiplere Frappe üzerinde SaaS uygulamaları için açık bir SDK sunar. {{PRODUCT_NAME}} ise bu uygulamalara girişi getirir. AtonotA ikisine birden yatırım yaptı, çünkü corecore üzerinde doğan her yeni uygulama {{PRODUCT_NAME}} için yeni bir kullanım fırsatıdır."
+            "de-DE": "corecore gibt Teams ein offenes SDK für SaaS-Anwendungen, {{PRODUCT_NAME}} gibt ihnen die Anmeldung dazu. AtonotA hat in beide investiert, weil jede neue Anwendung auf corecore ein möglicher Anlass ist, {{PRODUCT_NAME}} zu nutzen.",
+            "en-GB": "corecore gives teams an open SDK for SaaS applications; {{PRODUCT_NAME}} gives them the sign-in to go with it. AtonotA invested in both because every new application on corecore is a possible reason to use {{PRODUCT_NAME}}.",
+            "tr-TR": "corecore, ekiplere SaaS uygulamaları için açık bir SDK sunar. {{PRODUCT_NAME}} ise bu uygulamalara girişi getirir. AtonotA ikisine birden yatırım yaptı, çünkü corecore üzerinde doğan her yeni uygulama {{PRODUCT_NAME}} için yeni bir kullanım fırsatıdır."
           }
         }
       ]
@@ -190,9 +190,9 @@
             "tr-TR": "Ürün"
           },
           "text": {
-            "de-DE": "Organisationen, starke Anmeldung und eigene Anmeldeseiten, gebaut mit Keycloakify, damit sie nicht nach Keycloak aussehen.",
-            "en-GB": "Organisations, strong sign-in and our own sign-in screens, built with Keycloakify so they do not look like Keycloak.",
-            "tr-TR": "Organisations modülü, güçlü giriş ve Keycloakify ile yazılan, Keycloak'a benzemeyen kendi giriş ekranlarımız."
+            "de-DE": "Organisationen, starke Anmeldung und eigene Anmeldeseiten, gebaut mit einem Werkzeug zur Gestaltung der Anmeldeseiten, damit sie nicht wie Standardmasken von der Stange aussehen.",
+            "en-GB": "Organisations, strong sign-in and our own sign-in screens, built with a tool for designing the sign-in pages so they do not look like stock screens.",
+            "tr-TR": "Organisations modülü, güçlü giriş ve kendi giriş ekranlarımız. Bu ekranları, giriş sayfalarını tasarlamaya yarayan bir araçla yazıyoruz. Bu yüzden ekranlar hazır ekranlara benzemez."
           }
         },
         {

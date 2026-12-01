@@ -39,9 +39,9 @@ Drei Dinge: eine Testumgebung Ihrer Anwendung, eine technische Ansprechperson un
 </details>
 
 <details>
-<summary>Ändert das Paket den Code von Keycloak?</summary>
+<summary>Ändert das Paket den Code der Identitätsschicht?</summary>
 
-Nein. Der Code von Keycloak bleibt unangetastet. Wir arbeiten ausschließlich mit Konfiguration und den vorgesehenen Erweiterungspunkten von Keycloak.
+Nein. Der Code der Identitätsschicht bleibt unangetastet. Wir arbeiten ausschließlich mit Konfiguration und den vorgesehenen Erweiterungspunkten.
 
 </details>
 

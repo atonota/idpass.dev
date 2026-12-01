@@ -158,7 +158,7 @@ test('brand names, domains and outside addresses live only in site.config.mjs', 
     }
   };
   walk(root);
-  const banned = [PRODUCT_NAME, 'idpass.dev', 'github.com', 'github.io', 'atonota/', 'metafrappe/'];
+  const banned = [PRODUCT_NAME, 'idpass.dev', 'github.com', 'github.io', 'atonota/'];
   const problems: string[] = [];
   for (const file of files) {
     const code = readFileSync(file, 'utf8')

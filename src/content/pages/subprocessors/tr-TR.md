@@ -13,7 +13,7 @@ Bazı işler için uzman şirketlerle çalışırız. Bu şirketlere alt veri i�
 
 | Ad | Amaç | Konum |
 |---|---|---|
-| Hetzner Online GmbH | Platformun sunucuları | Almanya |
+| Almanya'daki veri merkezi işletmecisi (AB) | Platformun sunucuları | Almanya |
 | Kranichpost Mailversand GmbH | E-posta gönderimi, örneğin giriş bağlantıları | Almanya |
 | Fernhill Support Systems Ltd. | Destek talepleri için yazılım | İrlanda |
 | Kuura Backup Oy | Şifreli yedeklerin saklanması | Finlandiya |

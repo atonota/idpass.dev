@@ -22,8 +22,8 @@ The logo shows six soft pastel colours on a deep navy ground. On the home page i
 
 ## Three languages
 
-The website is being written in German, English and Turkish, with German first. Each language gets its own translation rather than words swapped one for one. Names such as {{PRODUCT_NAME}}, corecore, Keycloak and Frappe stay the same in every language.
+The website is being written in German, English and Turkish, with German first. Each language gets its own translation rather than words swapped one for one. Names such as {{PRODUCT_NAME}} and corecore stay the same in every language.
 
 ## What stays the same
 
-{{PRODUCT_NAME}} is not live yet. The product's own code remains MIT licensed, and Keycloak is Apache-2.0 licensed. Ask questions about the product in the public repository {{PRODUCT_REPO}} by opening an [issue on GitHub](ext:productIssues).
+{{PRODUCT_NAME}} is not live yet. The product's own code remains MIT licensed, and the open-source components it builds on keep their own licences. Ask questions about the product in the public repository {{PRODUCT_REPO}} by opening an [issue on GitHub](ext:productIssues).

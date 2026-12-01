@@ -11,11 +11,11 @@ employment: "Full-time"
 
 ## About the role
 
-The sign-in screen is the first thing people see of {{PRODUCT_NAME}}, and the thing they remember when something goes wrong. We plan to build these screens in React with Keycloakify. That way they will not look like Keycloak, even though Keycloak serves them and stays in charge of the security flows. You make sure that these screens are clear, fast and usable by everyone.
+The sign-in screen is the first thing people see of {{PRODUCT_NAME}}, and the thing they remember when something goes wrong. We plan to build these screens in React, with a tool for designing the sign-in pages. That way they will look like our own product rather than a stock login form, even though the identity layer serves them and stays in charge of the security flows. You make sure that these screens are clear, fast and usable by everyone.
 
 ## Your tasks
 
-- You build the sign-in screens with React, TypeScript and Keycloakify.
+- You build the sign-in screens with React, TypeScript and a tool for designing the sign-in pages.
 - You design for screens 320 pixels wide first, and only then for larger ones.
 - You make sure that every screen meets WCAG 2.2 at level AA.
 - You test every screen automatically in Chromium and WebKit, with mouse, touch and keyboard.
@@ -24,7 +24,7 @@ The sign-in screen is the first thing people see of {{PRODUCT_NAME}}, and the th
 ## Your profile
 
 - First professional experience with React and TypeScript, around one to two years or your own projects that you can show us
-- Experience with Keycloakify is a plus; we will gladly show you the ropes
+- Experience with theming the sign-in pages of an identity and access management (IAM) system is a plus; we will gladly show you the ropes
 - Solid knowledge of accessible interfaces
 - Experience with automated browser tests, for example with Playwright
 - A love of clean CSS and of design systems

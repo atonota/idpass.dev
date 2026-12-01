@@ -24,14 +24,14 @@ Kuruluşunuz, {{PRODUCT_NAME}} ürününde kendi şirket girişini zorunlu kıla
 
 1. Platform e-posta adresinin doğrulandığını bildirmezse sistem girişi reddeder.
 2. Bu e-posta adresiyle açılmış bir hesap yoksa yeni bir hesap açılır. Kişi adresi kendisi yazamaz.
-3. Bu adresle bir hesap zaten varsa Keycloak kişiye sorar. Kişi bağlamayı onaylar.
+3. Bu adresle bir hesap zaten varsa kimlik ve erişim yönetimi (IAM) katmanı kişiye sorar. Kişi bağlamayı onaylar.
 4. Ardından kişi, var olan hesabın parolasıyla yeniden giriş yapar.
 
 E-postaya gelen bir bağlantı da hesapları bağlamaz. Adresinizi bilmek kimsenin eline bir anahtar vermez.
 
 ### İstisnayı yalnızca ikinci bir kişi onaylar
 
-Şirketin kimlik sağlayıcısı, e-posta adresinin doğrulandığını bildirmek zorundadır. Sağlayıcı bunu bildirmiyorsa Frappe'de bir istisna kaydı gerekir. Bu kaydı bir kişi ister, başka bir kişi onaylar. Onaydan sonra kayıt mühürlenir, artık ne değiştirilebilir ne de silinebilir. Her değişiklik yeni bir kayıt açar ve geçmiş böylece okunaklı kalır. Kayıttaki alan adı kuruluşa ait olmalıdır. Sosyal platformlar ise hiçbir zaman istisna alamaz.
+Şirketin kimlik sağlayıcısı, e-posta adresinin doğrulandığını bildirmek zorundadır. Sağlayıcı bunu bildirmiyorsa uygulama katmanında bir istisna kaydı gerekir. Bu kaydı bir kişi ister, başka bir kişi onaylar. Onaydan sonra kayıt mühürlenir, artık ne değiştirilebilir ne de silinebilir. Her değişiklik yeni bir kayıt açar ve geçmiş böylece okunaklı kalır. Kayıttaki alan adı kuruluşa ait olmalıdır. Sosyal platformlar ise hiçbir zaman istisna alamaz.
 
 ## Bu çözümün kullandığı özellikler
 

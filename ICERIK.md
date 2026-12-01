@@ -194,7 +194,7 @@ Liste sayfaları geniş ekranda üç sütun gösterir. Tablette iki sütun, tele
 
 ## İş ilanları
 
-İlan adı üç parçadan oluşur: düzey, teknoloji ya da alan ve rol. Örneğin “Kıdemli Python Backend Geliştirici” yazın. Frappe ve Keycloak gibi ürün adları başlıkta yer almaz. Bu adları ilanın aranan nitelikler bölümüne yazın.
+İlan adı üç parçadan oluşur: düzey, teknoloji ya da alan ve rol. Örneğin “Kıdemli Python Backend Geliştirici” yazın. Kullandığımız yazılımların ve sağlayıcıların adları ne başlıkta ne de metinde yer alır. Aranan nitelikler bölümüne yalnız alan ve dil adı yazın. Örneğin “ERP sistemleri”, “IAM” ya da “Python” yazın.
 
 Her ilanın `record.json` dosyasında `level` alanı vardır. Değer şu dördünden biridir: `junior`, `mid`, `senior` ya da `lead`. Kariyer sayfası düzeyi tabloda gösterir. Ziyaretçi ilanları düzeye göre süzebilir.
 

@@ -9,7 +9,7 @@ demo: true
 
 ## İlk günden yanınızdayız
 
-Yeni bir giriş sistemi, uygulamanızı kullanan herkese dokunur: ay sonunda acele eden müşteriye, gece yarısı nöbetteki yöneticiye, ilk sabahını yaşayan yeni çalışma arkadaşına. Bu yüzden hiçbir adımı şansa bırakmaz, sizi açık bir planla yolun sonuna kadar götürürüz. Uzmanlarımız Keycloak ile Frappe sistemlerini ve {{PRODUCT_NAME}} ürününün kurallarını ilk elden tanır.
+Yeni bir giriş sistemi, uygulamanızı kullanan herkese dokunur: ay sonunda acele eden müşteriye, gece yarısı nöbetteki yöneticiye, ilk sabahını yaşayan yeni çalışma arkadaşına. Bu yüzden hiçbir adımı şansa bırakmaz, sizi açık bir planla yolun sonuna kadar götürürüz. Uzmanlarımız {{PRODUCT_NAME}} ürününün kimlik ve erişim yönetimi (IAM) katmanını, uygulama katmanını ve kurallarını ilk elden tanır.
 
 ## Birbirini tamamlayan dört paket
 

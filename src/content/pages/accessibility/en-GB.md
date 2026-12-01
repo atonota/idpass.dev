@@ -29,7 +29,7 @@ These are the limits we know of today:
 
 - We have not yet tested the website on real devices. Tests with screen readers are also still outstanding.
 - The logo on the home page moves. You can pause the movement with a button. If your system asks for reduced motion, the logo stays still.
-- The technical documentation in the [guideline](ext:guideline) is available in Turkish only.
+- The technical documentation in our guideline is available in Turkish only.
 
 ## Report a barrier
 

@@ -120,28 +120,28 @@ Fotoğrafların kaynakları `GORSEL-KAYNAKLARI.md` dosyasındadır. Fotoğrafı 
 
 ### jobs/frontend-engineer
 
-- [ ] Kayıt verisi: `src/content/jobs/frontend-engineer/record.json`. İçinde 3 demo liste öğesi var. Not: The job advert, location, salary and benefits are demo content. Real: sign-in screens are planned with Keycloakify and React, the WCAG 2.2 AA target, three languages.
+- [ ] Kayıt verisi: `src/content/jobs/frontend-engineer/record.json`. İçinde 3 demo liste öğesi var. Not: The job advert, location, salary and benefits are demo content. Real: sign-in screens are planned with React and a tool for designing the sign-in pages, the WCAG 2.2 AA target, three languages.
 - [ ] Almanca metin (yayında): `src/content/jobs/frontend-engineer/de-DE.md`
 - [ ] İngilizce metin (yayında): `src/content/jobs/frontend-engineer/en-GB.md`
 - [ ] Türkçe metin (yayında): `src/content/jobs/frontend-engineer/tr-TR.md`
 
 ### jobs/fullstack-developer
 
-- [ ] Kayıt verisi: `src/content/jobs/fullstack-developer/record.json`. İçinde 3 demo liste öğesi var. Not: The job advert, location, salary and benefits are demo content. Real: sign-in and permission are separate, the Frappe part is built with the corecore SDK, sign-in screens are planned with Keycloakify and React, three languages.
+- [ ] Kayıt verisi: `src/content/jobs/fullstack-developer/record.json`. İçinde 3 demo liste öğesi var. Not: The job advert, location, salary and benefits are demo content. Real: sign-in and permission are separate, the application part is built with the corecore SDK, sign-in screens are planned with React and a tool for designing the sign-in pages, three languages.
 - [ ] Almanca metin (yayında): `src/content/jobs/fullstack-developer/de-DE.md`
 - [ ] İngilizce metin (yayında): `src/content/jobs/fullstack-developer/en-GB.md`
 - [ ] Türkçe metin (yayında): `src/content/jobs/fullstack-developer/tr-TR.md`
 
 ### jobs/identity-engineer
 
-- [ ] Kayıt verisi: `src/content/jobs/identity-engineer/record.json`. İçinde 3 demo liste öğesi var. Not: The job advert, location, salary and benefits are demo content. Real: Keycloak handles sign-in and sessions, its code stays unchanged, the sign-in platforms and the second step.
+- [ ] Kayıt verisi: `src/content/jobs/identity-engineer/record.json`. İçinde 3 demo liste öğesi var. Not: The job advert, location, salary and benefits are demo content. Real: the identity and access management (IAM) layer handles sign-in and sessions, its code stays unchanged, the sign-in platforms and the second step.
 - [ ] Almanca metin (yayında): `src/content/jobs/identity-engineer/de-DE.md`
 - [ ] İngilizce metin (yayında): `src/content/jobs/identity-engineer/en-GB.md`
 - [ ] Türkçe metin (yayında): `src/content/jobs/identity-engineer/tr-TR.md`
 
 ### jobs/senior-backend-engineer
 
-- [ ] Kayıt verisi: `src/content/jobs/senior-backend-engineer/record.json`. İçinde 3 demo liste öğesi var. Not: The job advert, location, salary and benefits are demo content. Real: the Frappe part decides about actions and is built with the corecore SDK.
+- [ ] Kayıt verisi: `src/content/jobs/senior-backend-engineer/record.json`. İçinde 3 demo liste öğesi var. Not: The job advert, location, salary and benefits are demo content. Real: the application part decides about actions and is built with the corecore SDK.
 - [ ] Almanca metin (yayında): `src/content/jobs/senior-backend-engineer/de-DE.md`
 - [ ] İngilizce metin (yayında): `src/content/jobs/senior-backend-engineer/en-GB.md`
 - [ ] Türkçe metin (yayında): `src/content/jobs/senior-backend-engineer/tr-TR.md`
@@ -208,7 +208,7 @@ Fotoğrafların kaynakları `GORSEL-KAYNAKLARI.md` dosyasındadır. Fotoğrafı 
 
 ### pages/investors
 
-- [ ] Kayıt verisi: `src/content/pages/investors/record.json`. İçinde 13 demo liste öğesi var. Not: Demo: AtonotA's profile, the amount and date of its investment, the quote of its partner, the governance details (advisory board, reporting rhythm, reserved matters), all figures, the financial calendar and the investor e-mail address. Real: AtonotA (atonota.com) holds corecore and idp pass; the product is not live (phase P7, after the corecore SDK); own code MIT, Keycloak Apache-2.0; Keycloak and Frappe stay unchanged; corecore uses idp pass as its default sign-in.
+- [ ] Kayıt verisi: `src/content/pages/investors/record.json`. İçinde 13 demo liste öğesi var. Not: Demo: AtonotA's profile, the amount and date of its investment, the quote of its partner, the governance details (advisory board, reporting rhythm, reserved matters), all figures, the financial calendar and the investor e-mail address. Real: AtonotA (atonota.com) holds corecore and idp pass; the product is not live (phase P7, after the corecore SDK); own code MIT, the open-source components under their own licences; the identity layer and the application framework stay unchanged; corecore uses idp pass as its default sign-in.
 - [ ] Almanca metin (yayında): `src/content/pages/investors/de-DE.md`
 - [ ] İngilizce metin (yayında): `src/content/pages/investors/en-GB.md`
 - [ ] Türkçe metin (yayında): `src/content/pages/investors/tr-TR.md`
@@ -244,7 +244,7 @@ Fotoğrafların kaynakları `GORSEL-KAYNAKLARI.md` dosyasındadır. Fotoğrafı 
 
 ### pages/responsibility
 
-- [ ] Kayıt verisi: `src/content/pages/responsibility/record.json`. İçinde 6 demo liste öğesi var. Not: Real: MIT licence, Keycloak and Frappe stay unchanged, the WCAG 2.2 AA target, no trackers on the website. Demo: the other figures and the environment and people measures.
+- [ ] Kayıt verisi: `src/content/pages/responsibility/record.json`. İçinde 6 demo liste öğesi var. Not: Real: MIT licence, the identity layer and the application framework stay unchanged, the WCAG 2.2 AA target, no trackers on the website. Demo: the other figures and the environment and people measures.
 - [ ] Almanca metin (yayında): `src/content/pages/responsibility/de-DE.md`
 - [ ] İngilizce metin (yayında): `src/content/pages/responsibility/en-GB.md`
 - [ ] Türkçe metin (yayında): `src/content/pages/responsibility/tr-TR.md`
@@ -272,14 +272,14 @@ Fotoğrafların kaynakları `GORSEL-KAYNAKLARI.md` dosyasındadır. Fotoğrafı 
 
 ### pages/subprocessors
 
-- [ ] Kayıt verisi: `src/content/pages/subprocessors/record.json`. İçinde 3 demo liste öğesi var. Not: Real: Hetzner hosts the platform, the verification provider is not chosen yet, the website is served by the configured host. Demo: the e-mail, support desk and backup companies (fictional), the 30-day notice period.
+- [ ] Kayıt verisi: `src/content/pages/subprocessors/record.json`. İçinde 3 demo liste öğesi var. Not: Real: data centres in Germany (EU) host the platform, the verification provider is not chosen yet, the website is served by the configured host. Demo: the e-mail, support desk and backup companies (fictional), the 30-day notice period.
 - [ ] Almanca metin (yayında): `src/content/pages/subprocessors/de-DE.md`
 - [ ] İngilizce metin (yayında): `src/content/pages/subprocessors/en-GB.md`
 - [ ] Türkçe metin (yayında): `src/content/pages/subprocessors/tr-TR.md`
 
 ### pages/suppliers
 
-- [ ] Kayıt verisi: `src/content/pages/suppliers/record.json`. İçinde 3 demo liste öğesi var. Not: Onboarding steps, requirements, payment terms and the invoice address are demo content. Real: platform servers at Hetzner.
+- [ ] Kayıt verisi: `src/content/pages/suppliers/record.json`. İçinde 3 demo liste öğesi var. Not: Onboarding steps, requirements, payment terms and the invoice address are demo content. Real: platform servers in data centres in Germany (EU).
 - [ ] Almanca metin (yayında): `src/content/pages/suppliers/de-DE.md`
 - [ ] İngilizce metin (yayında): `src/content/pages/suppliers/en-GB.md`
 - [ ] Türkçe metin (yayında): `src/content/pages/suppliers/tr-TR.md`
@@ -307,7 +307,7 @@ Fotoğrafların kaynakları `GORSEL-KAYNAKLARI.md` dosyasındadır. Fotoğrafı 
 
 ### pages/trust
 
-- [ ] Kayıt verisi: `src/content/pages/trust/record.json`. İçinde 7 demo liste öğesi var. Not: Real: the security principles (guideline product page, section Güvenlik kuralları), session cookie, PKCE and exact return address, Hetzner hosting, raw document and face data kept out of the decision record, the separate verification provider, the four environments and all licences. Demo: the availability and recovery targets, the certificates, the penetration test and the offer of audit reports.
+- [ ] Kayıt verisi: `src/content/pages/trust/record.json`. İçinde 7 demo liste öğesi var. Not: Real: the security principles (guideline product page, section Güvenlik kuralları), session cookie, PKCE and exact return address, hosting in data centres in Germany (EU), raw document and face data kept out of the decision record, the separate verification provider, the four environments and all licences. Demo: the availability and recovery targets, the certificates, the penetration test and the offer of audit reports.
 - [ ] Almanca metin (yayında): `src/content/pages/trust/de-DE.md`
 - [ ] İngilizce metin (yayında): `src/content/pages/trust/en-GB.md`
 - [ ] Türkçe metin (yayında): `src/content/pages/trust/tr-TR.md`
@@ -377,7 +377,7 @@ Fotoğrafların kaynakları `GORSEL-KAYNAKLARI.md` dosyasındadır. Fotoğrafı 
 
 ### services/managed-operations
 
-- [ ] Kayıt verisi: `src/content/services/managed-operations/record.json`. İçinde 3 demo liste öğesi var. Not: The service package, its response times, duration and price are demo content. Hetzner as the platform host is a real product fact.
+- [ ] Kayıt verisi: `src/content/services/managed-operations/record.json`. İçinde 3 demo liste öğesi var. Not: The service package, its response times, duration and price are demo content. Hosting the platform in data centres in Germany (EU) is a real product fact.
 - [ ] Almanca metin (yayında): `src/content/services/managed-operations/de-DE.md`
 - [ ] İngilizce metin (yayında): `src/content/services/managed-operations/en-GB.md`
 - [ ] Türkçe metin (yayında): `src/content/services/managed-operations/tr-TR.md`
@@ -391,7 +391,7 @@ Fotoğrafların kaynakları `GORSEL-KAYNAKLARI.md` dosyasındadır. Fotoğrafı 
 
 ### services/onboarding
 
-- [ ] Kayıt verisi: `src/content/services/onboarding/record.json`. İçinde 3 demo liste öğesi var. Not: The service package, its steps, duration and price are demo content. The product rules it names (OIDC, PKCE, sign-in platforms, unchanged Keycloak code) are real.
+- [ ] Kayıt verisi: `src/content/services/onboarding/record.json`. İçinde 3 demo liste öğesi var. Not: The service package, its steps, duration and price are demo content. The product rules it names (OIDC, PKCE, sign-in platforms, unchanged code of the identity layer) are real.
 - [ ] Almanca metin (yayında): `src/content/services/onboarding/de-DE.md`
 - [ ] İngilizce metin (yayında): `src/content/services/onboarding/en-GB.md`
 - [ ] Türkçe metin (yayında): `src/content/services/onboarding/tr-TR.md`

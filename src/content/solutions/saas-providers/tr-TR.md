@@ -16,7 +16,7 @@ Birçok ekip bunun için kendi giriş sistemini yazar. Parolaları saklar, rolle
 
 ## Önerdiğimiz yol
 
-1. **OIDC ile bağlanın.** Uygulamanız {{PRODUCT_NAME}} ürününe sıradan bir OIDC istemcisi gibi bağlanır. OIDC, uygulamaların bir girişi doğrularken kullandığı açık bir standarttır. Girişi, giriş yöntemlerini ve oturumları Keycloak yönetir.
+1. **OIDC ile bağlanın.** Uygulamanız {{PRODUCT_NAME}} ürününe sıradan bir OIDC istemcisi gibi bağlanır. OIDC, uygulamaların bir girişi doğrularken kullandığı açık bir standarttır. Girişi, giriş yöntemlerini ve oturumları kimlik ve erişim yönetimi (IAM) katmanı yönetir.
 2. **Kuruluşları birbirinden ayırın.** [{{PRODUCT_NAME}} Organisations](product:organisations) modülüyle her kişinin her kuruluşta ayrı bir üyeliği ve ayrı bir rolü olur.
 3. **Yetkiyi ayrıca denetleyin.** Her işlem kendi başına karara bağlanır. Giriş tek başına hiçbir işlemi açmaz.
 4. **Şirket girişi sunun.** Kendi kimlik sağlayıcısı olan müşteri, bu sağlayıcıyı kendi kuruluşu için zorunlu kılabilir.

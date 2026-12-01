@@ -41,7 +41,7 @@ An independent audit firm audits the annual accounts every year. The Compliance 
 
 ## Transparency
 
-We record important product decisions in writing. They are published in the [decision log on our guideline site](ext:guidelineDecisions). So anyone can read what we decided and why, even years later.
+We record important product decisions in writing. They are kept in a decision log, which is available on request. So anyone who asks can read what we decided and why, even years later.
 
 ## Reporting misconduct
 

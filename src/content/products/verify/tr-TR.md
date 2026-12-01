@@ -16,7 +16,7 @@ Cuma öğleden sonra, hafta sonuna az kalmış. Bir hesap yeni bir banka bilgisi
 
 Bazı işlemler girişten fazlasını ister. Yeni bir müşteri hesap açar. Biri banka bilgilerini değiştirir. Bir satıcı daha yüksek bir sınır talep eder. Böyle anlarda ekranın başında gerçekten kimin oturduğunu bilmek istersiniz.
 
-{{PRODUCT_NAME}} Verify bu denetimi üstlenecek. Dış bir sağlayıcı kimlik belgesini inceleyecek ve yüzü belgedeki fotoğrafla karşılaştıracak. {{PRODUCT_NAME}} ürününün Frappe tarafı sonucu kendi kurallarıyla tartacak. İşlem ancak bundan sonra açılacak.
+{{PRODUCT_NAME}} Verify bu denetimi üstlenecek. Dış bir sağlayıcı kimlik belgesini inceleyecek ve yüzü belgedeki fotoğrafla karşılaştıracak. {{PRODUCT_NAME}} ürününün uygulama katmanı sonucu kendi kurallarıyla tartacak. İşlem ancak bundan sonra açılacak.
 
 <div data-embed="capabilities"></div>
 
@@ -32,7 +32,7 @@ Kamera açılmazsa kişi telefonuna geçebilecek ya da izin verilen başka bir y
 
 ## Gizlilik en baştan
 
-Belgenin ve yüzün ham verisi karar kaydına hiç girmez. Kayıt yalnızca sonucu ve kanıtını tutar. Platformun verileri Hetzner sunucularında saklanır. Doğrulama sağlayıcısının verileri bunlardan ayrı tutulur. Bu verilerin bölgesi, sağlayıcı seçildiğinde belli olacak.
+Belgenin ve yüzün ham verisi karar kaydına hiç girmez. Kayıt yalnızca sonucu ve kanıtını tutar. Platformun verileri Almanya'daki veri merkezlerinde (AB) saklanır. Doğrulama sağlayıcısının verileri bunlardan ayrı tutulur. Bu verilerin bölgesi, sağlayıcı seçildiğinde belli olacak.
 
 ## Fiyatlar
 
@@ -52,7 +52,7 @@ Hayır. Verify modülü planlandı. Doğrulama sağlayıcısı henüz seçilmedi
 <details>
 <summary>Bugüne kadar ne yapıldı?</summary>
 
-Doğrulama bildirimlerini karşılayan kod Frappe'de zaten var. Bu kod imzası geçersiz her bildirimi reddeder ve aynı bildirimi asla iki kez işlemez. Sağlayıcı seçilene kadar gelen her bildirimi geri çevirir.
+Doğrulama bildirimlerini karşılayan kod uygulama katmanında zaten var. Bu kod imzası geçersiz her bildirimi reddeder ve aynı bildirimi asla iki kez işlemez. Sağlayıcı seçilene kadar gelen her bildirimi geri çevirir.
 
 </details>
 

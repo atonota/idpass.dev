@@ -31,12 +31,12 @@ You can read more about the holding company, its outlook and its other investmen
 
 - **Growing demand:** every application needs a sign-in. More and more companies no longer want to build and run it themselves, because every home-built sign-in is a job that is never finished.
 - **Open code builds trust:** the product's own code is MIT licensed. Customers can check it before they decide, instead of having to rely on a promise.
-- **A proven foundation:** Keycloak and Frappe are established open-source projects. We do not change their code, so we can adopt new versions more easily.
+- **A proven foundation:** the identity layer and the application framework are established open-source projects. We do not change their code, so we can adopt new versions more easily.
 - **Two products that strengthen each other:** corecore uses {{PRODUCT_NAME}} as its default sign-in. Every application built on corecore can therefore bring new users to {{PRODUCT_NAME}}.
 
 ## Opportunities and risks
 
-We talk openly about risks. The product is not live yet, so {{PRODUCT_NAME}} does not generate any revenue yet. We build on Keycloak and Frappe and follow both projects closely, because their direction shapes ours. The market for sign-in is fiercely contested and crowded with large providers. Our answer is open code and a clear separation of sign-in and permission.
+We talk openly about risks. The product is not live yet, so {{PRODUCT_NAME}} does not generate any revenue yet. We build on an open-source identity layer and an open-source application framework and follow both projects closely, because their direction shapes ours. The market for sign-in is fiercely contested and crowded with large providers. Our answer is open code and a clear separation of sign-in and permission.
 
 Our closeness to corecore cuts both ways, too. It brings us users, but it can create the impression that {{PRODUCT_NAME}} is merely a component of corecore. That is why our product stays brand-neutral, replaceable and open to any application. And because AtonotA is our only investor today, our funding rests in a single pair of hands. The governance set out above is meant to ensure that those hands support without steering.
 

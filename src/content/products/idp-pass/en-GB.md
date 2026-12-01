@@ -1,6 +1,6 @@
 ---
 title: "{{PRODUCT_NAME}}"
-summary: "One sign-in for all your applications, built on Keycloak. {{PRODUCT_NAME}} keeps two questions apart: who is signing in, and what that person may do next."
+summary: "One sign-in for all your applications, built on an open-source identity layer. {{PRODUCT_NAME}} keeps two questions apart: who is signing in, and what that person may do next."
 slug: "idp-pass"
 status: "published"
 demo: true
@@ -8,7 +8,7 @@ demo: true
 
 ## What is {{PRODUCT_NAME}}?
 
-{{PRODUCT_NAME}} is a shared sign-in for applications, built on Keycloak and run as SaaS. Keycloak establishes who a person is, and the Frappe part decides whether that person may carry out a given action. The product is not live yet.
+{{PRODUCT_NAME}} is a shared sign-in for applications, built on an open-source identity and access management (IAM) layer and run as SaaS. The identity layer establishes who a person is, and the application layer decides whether that person may carry out a given action. The product is not live yet.
 
 ## What problem does {{PRODUCT_NAME}} solve?
 
@@ -16,15 +16,15 @@ The customer portal has its own password field. The dealer portal has a second, 
 
 {{PRODUCT_NAME}} replaces this patchwork with one shared sign-in. A person signs in once and then works across several applications. We run the product as SaaS. Other companies will be able to use it for their own applications for a fee.
 
-The real trick is a clean separation. Keycloak establishes who a person is. The product's Frappe part decides whether that person may carry out a given action. A successful sign-in therefore opens no door by itself: every action gets its own answer.
+The real trick is a clean separation. The identity layer establishes who a person is. The product's application layer decides whether that person may carry out a given action. A successful sign-in therefore opens no door by itself: every action gets its own answer.
 
 <div data-embed="capabilities"></div>
 
 ## Integration and compatibility
 
 - **OIDC:** your application connects to {{PRODUCT_NAME}} as an ordinary OIDC client. OIDC is the open standard that applications use to verify a sign-in.
-- **Keycloak:** Keycloak handles sign-in, sign-in methods and sessions. Its code stays unchanged.
-- **Frappe:** the Frappe part manages memberships and decides on actions. It will be completed with the corecore SDK.
+- **Identity layer:** this layer handles sign-in, sign-in methods and sessions. It builds on open-source IAM software whose code stays unchanged.
+- **Application layer:** this layer manages memberships and decides on actions. It will be completed with the corecore SDK.
 - **corecore:** corecore uses {{PRODUCT_NAME}} as its default sign-in. The provider remains replaceable. Read more on [corecore.dev](ext:corecoreDev).
 - **Addresses:** the sign-in screen will run at `{{LOGIN_HOST}}` and the API at `{{API_HOST}}`. Both addresses come from configuration. The DNS record does not exist yet.
 
@@ -71,21 +71,21 @@ No. An email address alone never links accounts. Linking needs your confirmation
 <details>
 <summary>Where is the data kept?</summary>
 
-Platform data is kept on Hetzner servers. Data held by an external verification provider is kept apart. Its region will be known once a provider is chosen.
+Platform data is kept in data centres in Germany (EU). Data held by an external verification provider is kept apart. Its region will be known once a provider is chosen.
 
 </details>
 
 <details>
 <summary>Is the code open?</summary>
 
-Yes. The product's own code is MIT licensed. Keycloak is licensed under Apache-2.0.
+Yes. The product's own code is MIT licensed. The open-source components it builds on keep their own licences. The full list of components is available on request.
 
 </details>
 
 <details>
 <summary>How is {{PRODUCT_NAME}} related to corecore?</summary>
 
-The connection runs both ways. corecore takes its sign-in from {{PRODUCT_NAME}}. The Frappe part of {{PRODUCT_NAME}}, in turn, is built with the corecore SDK. The two products depend on each other by design.
+The connection runs both ways. corecore takes its sign-in from {{PRODUCT_NAME}}. The application layer of {{PRODUCT_NAME}}, in turn, is built with the corecore SDK. The two products depend on each other by design.
 
 </details>
 

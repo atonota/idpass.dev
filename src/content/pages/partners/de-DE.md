@@ -25,4 +25,4 @@ Der Rabatt gilt auf alle Pläne, die Sie an Ihre Kundschaft weitergeben. Alle Be
 
 ## Wer zu uns passt
 
-Wir suchen Partner, die Identität und Sicherheit so ernst nehmen wie wir. Gute Partner kennen OIDC, Keycloak oder Frappe. OIDC ist der offene Standard, mit dem Anwendungen eine Anmeldung prüfen. Unsere Partner begleiten Unternehmen, die mehrere Anwendungen betreiben, etwa in Logistik, Versicherung oder Gesundheitswesen. Dort kostet jede gesperrte Anmeldung echte Arbeitszeit, und jede zu großzügige Berechtigung wird zum echten Risiko.
+Wir suchen Partner, die Identität und Sicherheit so ernst nehmen wie wir. Gute Partner kennen OIDC, die Identitäts- und Zugriffsverwaltung (IAM) oder ERP-Systeme. OIDC ist der offene Standard, mit dem Anwendungen eine Anmeldung prüfen. Unsere Partner begleiten Unternehmen, die mehrere Anwendungen betreiben, etwa in Logistik, Versicherung oder Gesundheitswesen. Dort kostet jede gesperrte Anmeldung echte Arbeitszeit, und jede zu großzügige Berechtigung wird zum echten Risiko.

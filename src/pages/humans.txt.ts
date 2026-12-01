@@ -10,7 +10,7 @@ export function GET() {
     '',
     '/* THANKS */',
     `Photos: free stock photographs; every photographer and licence is listed in ${REPOS.site.url}/blob/main/GORSEL-KAYNAKLARI.md`,
-    'Sign-in technology: Keycloak (Apache-2.0), Frappe',
+    'Sign-in technology: open-source components under their own licences; the full list is available on request',
     '',
     '/* SITE */',
     `Last update: ${CONTENT_AS_OF}`,

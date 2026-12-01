@@ -7,18 +7,18 @@ demo: true
 date: "2026-07-14"
 ---
 
-Musterstadt, {{date:2026-07-14}}. AtonotA holdingi {{PRODUCT_NAME}} şirketine 4,8 milyon avro yatırım yaptı. Böylece holding, birlikte tek bir boşluğu doldurması beklenen iki ürünün de ortağı oldu. corecore, Frappe üzerinde SaaS uygulamaları için açık bir SDK sunar. {{PRODUCT_NAME}} ise bu uygulamaların ve başka her uygulamanın kullanabileceği girişi sağlar.
+Musterstadt, {{date:2026-07-14}}. AtonotA holdingi {{PRODUCT_NAME}} şirketine 4,8 milyon avro yatırım yaptı. Böylece holding, birlikte tek bir boşluğu doldurması beklenen iki ürünün de ortağı oldu. corecore, SaaS uygulamaları için açık bir SDK sunar. {{PRODUCT_NAME}} ise bu uygulamaların ve başka her uygulamanın kullanabileceği girişi sağlar.
 
 ## Sermayeyi nereye harcayacağız?
 
-- **Ürün.** Organisations modülü, güçlü giriş ve Keycloakify ile yazılan kendi giriş ekranlarımız.
+- **Ürün.** Organisations modülü, güçlü giriş ve kendi tasarımımızla yazılan giriş ekranlarımız.
 - **Güvenlik.** Bağımsız uzmanlar yazılımımızı kullanıma açılmadan önce ve açıldıktan sonra düzenli olarak denetleyecek.
 - **Ekip.** Ekibimizi 24 kişiye çıkarıyor ve Türkiye'de, Örnekkent'te bir ofis daha açıyoruz.
 - **Pazarlar.** Almanya, Avusturya, İsviçre, Birleşik Krallık ve Türkiye. Bu pazarlara üç dilde özenle yazılmış metinlerle gidiyoruz.
 
 ## Neler değişiyor, neler aynı kalıyor?
 
-AtonotA, üç kişilik danışma kurulumuzda bir sandalye ve geniş bilgi alma hakları elde ediyor. Yol haritasına, özelliklere ve fiyatlara yine yönetimimiz karar veriyor. {{PRODUCT_NAME}} tek bir markaya bağlanmıyor ve corecore ile ilgisi olmayanlar dâhil her uygulamaya açık kalıyor. Ürünün kendi kodu MIT lisanslı olmayı sürdürüyor. Keycloak ve Frappe'ye de dokunulmuyor. Değişmeyen bir şey daha var: {{PRODUCT_NAME}} henüz kullanıma açılmadı.
+AtonotA, üç kişilik danışma kurulumuzda bir sandalye ve geniş bilgi alma hakları elde ediyor. Yol haritasına, özelliklere ve fiyatlara yine yönetimimiz karar veriyor. {{PRODUCT_NAME}} tek bir markaya bağlanmıyor ve corecore ile ilgisi olmayanlar dâhil her uygulamaya açık kalıyor. Ürünün kendi kodu MIT lisanslı olmayı sürdürüyor. Ürünün dayandığı açık kaynak parçalara da dokunulmuyor. Değişmeyen bir şey daha var: {{PRODUCT_NAME}} henüz kullanıma açılmadı.
 
 ## Yatırım üzerine görüşler
 

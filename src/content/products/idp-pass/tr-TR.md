@@ -1,6 +1,6 @@
 ---
 title: "{{PRODUCT_NAME}}"
-summary: "Uygulamalarınızın hepsine tek kapıdan giriş. Keycloak üzerine kurulan {{PRODUCT_NAME}} ürünü, kimin içeri girdiğine ve o kişinin sonra neler yapabileceğine ayrı ayrı karar verir."
+summary: "Uygulamalarınızın hepsine tek kapıdan giriş. Kimlik ve erişim yönetimi (IAM) katmanı üzerine kurulan {{PRODUCT_NAME}} ürünü, kimin içeri girdiğine ve o kişinin sonra neler yapabileceğine ayrı ayrı karar verir."
 slug: "idp-pass"
 status: "published"
 demo: true
@@ -8,7 +8,7 @@ demo: true
 
 ## {{PRODUCT_NAME}} nedir?
 
-{{PRODUCT_NAME}}, uygulamalar için Keycloak üzerine kurulan ve hizmet olarak işletilen ortak bir giriş ürünüdür. Keycloak kişinin kim olduğunu doğrular, Frappe tarafı ise o kişinin belli bir işlemi yapıp yapamayacağına karar verir. Ürün henüz kullanıma açılmadı.
+{{PRODUCT_NAME}}, uygulamalar için kimlik ve erişim yönetimi (IAM) katmanı üzerine kurulan ve hizmet olarak işletilen ortak bir giriş ürünüdür. Kimlik katmanı kişinin kim olduğunu doğrular, uygulama katmanı ise o kişinin belli bir işlemi yapıp yapamayacağına karar verir. Ürün henüz kullanıma açılmadı.
 
 ## {{PRODUCT_NAME}} hangi sorunu çözer?
 
@@ -16,15 +16,15 @@ Müşteri portalının kendine ait bir parola alanı var. Bayi portalında ikinc
 
 {{PRODUCT_NAME}} bu dağınıklığın yerine ortak bir giriş koyar. Kişi bir kez giriş yapar, ardından birçok uygulamada işine devam eder. Ürünü SaaS olarak biz işletiriz. Başka şirketler de ürünü ücret karşılığında kendi uygulamalarında kullanabilecek.
 
-İşin püf noktası net bir ayrımdır. Keycloak kişinin kim olduğunu belirler. Ürünün Frappe tarafı ise o kişinin belli bir işlemi yapıp yapamayacağına karar verir. Başarılı bir giriş hiçbir kapıyı kendiliğinden açmaz. Her işlem kendi yanıtını ayrıca alır.
+İşin püf noktası net bir ayrımdır. Kimlik katmanı kişinin kim olduğunu belirler. Ürünün uygulama katmanı ise o kişinin belli bir işlemi yapıp yapamayacağına karar verir. Başarılı bir giriş hiçbir kapıyı kendiliğinden açmaz. Her işlem kendi yanıtını ayrıca alır.
 
 <div data-embed="capabilities"></div>
 
 ## Bağlantı ve uyumluluk
 
 - **OIDC.** Uygulamanız {{PRODUCT_NAME}} ürününe sıradan bir OIDC istemcisi gibi bağlanır. OIDC, uygulamaların bir girişi doğrularken kullandığı açık bir standarttır.
-- **Keycloak.** Girişi, giriş yöntemlerini ve oturumları Keycloak yönetir. Keycloak'ın koduna dokunulmaz.
-- **Frappe.** Üyelikleri Frappe tarafı yönetir, işlemler hakkındaki kararı da o verir. Bu taraf corecore SDK ile tamamlanacak.
+- **Kimlik katmanı.** Girişi, giriş yöntemlerini ve oturumları bu katman yönetir. Katmanın koduna dokunulmaz.
+- **Uygulama katmanı.** Üyelikleri bu katman yönetir, işlemler hakkındaki kararı da o verir. Bu katman corecore SDK ile tamamlanacak.
 - **corecore.** corecore, girişini varsayılan olarak {{PRODUCT_NAME}} ürününden alır. Sağlayıcı yine de değiştirilebilir. Ayrıntıları [corecore.dev](ext:corecoreDev) sitesinde bulursunuz.
 - **Adresler.** Giriş ekranı `{{LOGIN_HOST}}` adresinde, API ise `{{API_HOST}}` adresinde çalışacak. İki adres de ayardan gelir. DNS kaydı henüz yok.
 
@@ -71,21 +71,21 @@ Hayır. E-posta adresi tek başına hiçbir hesabı bağlamaz. Hesap bağlamak i
 <details>
 <summary>Verilerimiz nerede durur?</summary>
 
-Platformun verileri Hetzner sunucularında saklanır. Dış doğrulama sağlayıcısının verileri bunlardan ayrı tutulur. Bu verilerin hangi bölgede duracağı, sağlayıcı seçildiğinde belli olacak.
+Platformun verileri Almanya'daki veri merkezlerinde (AB) saklanır. Dış doğrulama sağlayıcısının verileri bunlardan ayrı tutulur. Bu verilerin hangi bölgede duracağı, sağlayıcı seçildiğinde belli olacak.
 
 </details>
 
 <details>
 <summary>Kod açık kaynak mı?</summary>
 
-Evet. Ürünün kendi kodu MIT lisanslıdır. Keycloak ise Apache-2.0 lisansını taşır.
+Evet. Ürünün kendi kodu MIT lisanslıdır. Ürünün dayandığı açık kaynak parçalar kendi lisanslarını taşır. Parçaların tam listesini istek üzerine paylaşırız.
 
 </details>
 
 <details>
 <summary>{{PRODUCT_NAME}} ile corecore arasında nasıl bir bağ var?</summary>
 
-Bağ iki yönlüdür. corecore girişini {{PRODUCT_NAME}} ürününden alır. {{PRODUCT_NAME}} ürününün Frappe tarafı da corecore SDK ile yazılır. İki ürünü birbirine bilerek, isteyerek bağladık.
+Bağ iki yönlüdür. corecore girişini {{PRODUCT_NAME}} ürününden alır. {{PRODUCT_NAME}} ürününün uygulama katmanı da corecore SDK ile yazılır. İki ürünü birbirine bilerek, isteyerek bağladık.
 
 </details>
 

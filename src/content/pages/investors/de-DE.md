@@ -31,12 +31,12 @@ Mehr über die Holding, ihre Haltung und ihre anderen Beteiligungen lesen Sie au
 
 - **Ein wachsender Bedarf:** Jede Anwendung braucht eine Anmeldung. Immer mehr Unternehmen wollen sie nicht mehr selbst bauen und betreiben, weil jede selbst gebaute Anmeldung eine Dauerbaustelle bleibt.
 - **Offener Code schafft Vertrauen:** Unser eigener Code steht unter der MIT-Lizenz. Kundschaft kann ihn prüfen, bevor sie sich entscheidet, statt sich auf ein Versprechen verlassen zu müssen.
-- **Eine bewährte Grundlage:** Keycloak und Frappe sind etablierte Open-Source-Projekte. Wir verändern ihren Code nicht und können neue Versionen deshalb leichter übernehmen.
+- **Eine bewährte Grundlage:** Identitätsschicht und Anwendungsschicht beruhen auf etablierten Open-Source-Projekten. Wir verändern deren Code nicht und können neue Versionen deshalb leichter übernehmen.
 - **Zwei Produkte, die sich stärken:** corecore nutzt {{PRODUCT_NAME}} als Standard für die Anmeldung. So wächst mit jeder Anwendung auf corecore auch die Nutzung von {{PRODUCT_NAME}}.
 
 ## Chancen und Risiken
 
-Wir sprechen offen über Risiken. Das Produkt ist noch nicht in Betrieb, deshalb erzielt {{PRODUCT_NAME}} noch keine Umsätze. Wir bauen auf Keycloak und Frappe auf und verfolgen beide Projekte genau, denn ihre Entwicklung prägt auch unsere. Der Markt für Anmeldelösungen ist hart umkämpft und von großen Anbietern besetzt. Wir halten mit offenem Code dagegen und mit der klaren Trennung von Anmeldung und Berechtigung.
+Wir sprechen offen über Risiken. Das Produkt ist noch nicht in Betrieb, deshalb erzielt {{PRODUCT_NAME}} noch keine Umsätze. Wir bauen auf etablierten Open-Source-Projekten auf und verfolgen sie genau, denn ihre Entwicklung prägt auch unsere. Der Markt für Anmeldelösungen ist hart umkämpft und von großen Anbietern besetzt. Wir halten mit offenem Code dagegen und mit der klaren Trennung von Anmeldung und Berechtigung.
 
 Auch die Nähe zu corecore hat zwei Seiten. Sie bringt Nutzung, kann aber den Eindruck erwecken, {{PRODUCT_NAME}} sei nur ein Baustein von corecore. Deshalb bleibt unser Produkt markenneutral, austauschbar und offen für jede Anwendung. Und weil AtonotA heute unser einziger Investor ist, hängt unsere Finanzierung an einer Hand. Die Governance oben soll dafür sorgen, dass diese Hand unterstützt, ohne zu lenken.
 

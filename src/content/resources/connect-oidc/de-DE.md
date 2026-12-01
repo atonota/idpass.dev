@@ -23,7 +23,7 @@ Zwei Regeln bewachen diesen Weg:
 
 ## Der Weg einer Anmeldung
 
-Das Bild folgt einer Anmeldung mit Google, von der Schaltfläche in Ihrer Anwendung bis zur Entscheidung im Frappe-Teil. Andere Plattformen nehmen denselben Weg.
+Das Bild folgt einer Anmeldung mit Google, von der Schaltfläche in Ihrer Anwendung bis zur Entscheidung in der Anwendungsschicht. Andere Plattformen nehmen denselben Weg.
 
 <div data-embed="flow"></div>
 
@@ -53,10 +53,10 @@ const provider = await fetch(discoveryUrl).then((response) => response.json())
 Die Umgebungsvariable sieht so aus:
 
 ```sh
-OIDC_ISSUER=https://{{LOGIN_HOST}}/realms/{{REALM}}
+OIDC_ISSUER=https://{{LOGIN_HOST}}/t/{{TENANT}}
 ```
 
-Diese Adresse funktioniert noch nicht, denn die DNS-Einträge und die Live-Adressen fehlen noch. `{{REALM}}` im Pfad ist der Name des Realms. Ein Realm ist in Keycloak eine Gruppe von Personen und Einstellungen.
+Diese Adresse funktioniert noch nicht, denn die DNS-Einträge und die Live-Adressen fehlen noch. `{{TENANT}}` im Pfad ist der Name des Mandanten. Ein Mandant ist ein abgegrenzter Bereich mit eigenen Personen und Einstellungen.
 
 ## Was es gibt und was noch offen ist
 
@@ -64,7 +64,7 @@ Diese Teile sind geschrieben und haben die lokalen Tests bestanden:
 
 - Die Liste der Anmeldeplattformen kommt aus Datendateien.
 - Die Regel zur Kontoverknüpfung: Eine E-Mail-Adresse allein verknüpft keine Konten.
-- Der Frappe-Teil entscheidet über Aktionen.
+- Die Anwendungsschicht entscheidet über Aktionen.
 - Der Anmeldelink per E-Mail gilt nur einmal.
 - Der Anmeldeablauf hat einen zweiten Schritt.
 
@@ -74,13 +74,13 @@ Diese Punkte sind noch offen:
 - Echte Konten bei Plattformen wie Google.
 - Öffentliche Routen am API-Gateway.
 - Ein dokumentierter Weg, über den externe Anwendungen sich als Client registrieren.
-- Anmeldeseiten mit Keycloakify.
+- Anmeldeseiten mit eigener Gestaltung.
 
 Keiner dieser Teile wurde bisher auf einem Live-Server geprüft.
 
 ## Repositorys und Arbeitsweise
 
-Der Code liegt heute im Ordner `identity` von [{{CURRENT_REPO}}](ext:currentRepo). Das eigene Repository [{{PRODUCT_REPO}}](ext:productRepo) ist angelegt, wartet aber noch auf seinen Inhalt. corecore liegt in [{{CORECORE_REPO}}](ext:corecoreRepo).
+Der Code liegt heute in einem Ordner des Plattform-Backends. Diesen Stand zeigen wir Ihnen auf Anfrage. Das eigene Repository [{{PRODUCT_REPO}}](ext:productRepo) ist angelegt, wartet aber noch auf seinen Inhalt. corecore liegt in [{{CORECORE_REPO}}](ext:corecoreRepo).
 
 Die Arbeitsweise folgt einer festen Reihenfolge: Jede neue Funktion beginnt mit einem Test, erst danach entsteht der Code. Unser eigener Code steht unter der MIT-Lizenz.
 

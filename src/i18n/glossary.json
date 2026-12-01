@@ -1,5 +1,5 @@
 {
-  "about": "Agreed terms in the three languages. Use them in messages and content. Brand and product names (idp pass, corecore, Keycloak, Frappe, Keycloakify, OIDC) are never translated.",
+  "about": "Agreed terms in the three languages. Use them in messages and content. Brand and product names (idp pass, corecore) and open standards (OIDC) are never translated. Names of the software and vendors the product builds on are not written on the site.",
   "terms": [
     {
       "id": "sign-in",

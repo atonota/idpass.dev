@@ -9,7 +9,7 @@ demo: true
 
 ## Wer wir sind
 
-Fast jede Anwendung hat ihr eigenes, selbst gezimmertes Schloss an der Tür: ein eigenes Passwortfeld, eigene Regeln, eigene Schwachstellen. Wir sind ein Softwareunternehmen für Identität und Zugang und wollen diese vielen Schlösser durch eines ersetzen, das jede Person prüfen kann. Unser Produkt {{PRODUCT_NAME}} gibt Anwendungen eine gemeinsame, sichere Anmeldung. Es baut auf Keycloak auf und hält zwei Fragen auseinander, die oft verschwimmen: Wer sind Sie? Und was dürfen Sie tun? Denn eine Anmeldung ist noch keine Berechtigung.
+Fast jede Anwendung hat ihr eigenes, selbst gezimmertes Schloss an der Tür: ein eigenes Passwortfeld, eigene Regeln, eigene Schwachstellen. Wir sind ein Softwareunternehmen für Identität und Zugang und wollen diese vielen Schlösser durch eines ersetzen, das jede Person prüfen kann. Unser Produkt {{PRODUCT_NAME}} gibt Anwendungen eine gemeinsame, sichere Anmeldung. Es baut auf einer quelloffenen Identitäts- und Zugriffsverwaltung (IAM) auf und hält zwei Fragen auseinander, die oft verschwimmen: Wer sind Sie? Und was dürfen Sie tun? Denn eine Anmeldung ist noch keine Berechtigung.
 
 Wir bauen {{PRODUCT_NAME}} für SaaS-Anbieter und für Unternehmen, die mehrere Anwendungen betreiben. Diese Teams haben Besseres zu tun, als Passwörter, Anmeldeverfahren und Regeln in jeder Anwendung neu zu erfinden. Noch ist {{PRODUCT_NAME}} nicht in Betrieb. Wie weit jede einzelne Funktion ist, zeigt die [Produktseite](product:idp-pass) ohne Beschönigung.
 
@@ -21,8 +21,8 @@ Vier Regeln bestimmen unseren Alltag, und keine davon steht nur auf dem Papier.
 
 - **Offener Code:** Der eigene Code von {{PRODUCT_NAME}} steht unter der MIT-Lizenz. Jede Person darf ihn lesen, prüfen und weiterverwenden, ohne uns vorher zu fragen.
 - **Erst der Test, dann der Code:** Jede neue Funktion beginnt mit einem Test, der zunächst scheitert. Er beschreibt, was die Funktion leisten soll. Erst danach schreiben wir den Code, der ihn bestehen lässt.
-- **Dokumente zuerst auf Türkisch:** Anforderungen, Entscheidungen und Fahrplan entstehen zuerst auf Türkisch. Sie liegen öffentlich auf der [Leitfaden-Website des Projekts](ext:guideline), für alle lesbar.
-- **Keycloak und Frappe bleiben unverändert:** Wir kopieren ihren Code nicht und greifen nicht in ihn ein. Wir erweitern beide nur über die Wege, die diese Projekte selbst vorsehen. So lassen sich neue Versionen übernehmen, ohne eigene Eingriffe mühsam nachzuziehen.
+- **Dokumente zuerst auf Türkisch:** Anforderungen, Entscheidungen und Fahrplan entstehen zuerst auf Türkisch. Wir geben sie auf Anfrage weiter.
+- **Offene Grundlagen bleiben unverändert:** Den Code der Open-Source-Komponenten, auf denen wir aufbauen, kopieren wir nicht, und wir greifen nicht in ihn ein. Wir erweitern sie nur über die Wege, die diese Projekte selbst vorsehen. So lassen sich neue Versionen übernehmen, ohne eigene Eingriffe mühsam nachzuziehen.
 
 ## Unser Team
 
@@ -32,7 +32,7 @@ Ein kleines Führungsteam verantwortet Produkt, Technik und Betrieb. Insgesamt a
 
 ## Standorte und Regionen
 
-Unsere drei Standorte liegen in Deutschland, im Vereinigten Königreich und in der Türkei. Viele Kolleginnen und Kollegen arbeiten zusätzlich von zu Hause, denn der Ort sagt wenig darüber, wie gut jemand arbeitet. Die Daten der Plattform sollen auf Servern von Hetzner liegen.
+Unsere drei Standorte liegen in Deutschland, im Vereinigten Königreich und in der Türkei. Viele Kolleginnen und Kollegen arbeiten zusätzlich von zu Hause, denn der Ort sagt wenig darüber, wie gut jemand arbeitet. Die Daten der Plattform sollen in Rechenzentren in Deutschland (EU) liegen.
 
 <div data-embed="offices"></div>
 
@@ -56,9 +56,9 @@ Warum AtonotA investiert hat, wofür das Geld arbeitet und wie die Governance ge
 
 ## {{PRODUCT_NAME}} und corecore
 
-corecore ist ein Open-Source-SDK für SaaS-Anwendungen auf Frappe. Ein SDK ist ein Werkzeugkasten, mit dem Entwicklerinnen und Entwickler eigene Software bauen. Die beiden Produkte greifen bewusst ineinander:
+corecore ist ein Open-Source-SDK für SaaS-Anwendungen. Ein SDK ist ein Werkzeugkasten, mit dem Entwicklerinnen und Entwickler eigene Software bauen. Die beiden Produkte greifen bewusst ineinander:
 
 - corecore bezieht seine Anmeldung von {{PRODUCT_NAME}}. Der Anbieter lässt sich austauschen, corecore ist also nicht an uns gebunden.
-- Der Frappe-Teil von {{PRODUCT_NAME}} wird mit dem corecore-SDK gebaut. Wir arbeiten also selbst mit dem Werkzeug, das wir anderen empfehlen.
+- Die Anwendungsschicht von {{PRODUCT_NAME}} wird mit dem corecore-SDK gebaut. Wir arbeiten also selbst mit dem Werkzeug, das wir anderen empfehlen.
 
 Mehr über das SDK lesen Sie auf [corecore.dev](ext:corecoreDev). Was corecore für Unternehmen leistet, zeigt [corecore.app](ext:corecoreApp).

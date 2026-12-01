@@ -16,7 +16,7 @@ Friday afternoon, shortly before the weekend. An account asks for new bank detai
 
 Some actions need more than a sign-in. A new customer opens an account. A person changes their bank details. A merchant applies for a higher limit. At moments like these you want to know who is really in front of the screen.
 
-{{PRODUCT_NAME}} Verify will take on this check. An external provider will then check the ID document and compare the face. The Frappe part of {{PRODUCT_NAME}} will assess the result against its own rules. Only then will it allow the action.
+{{PRODUCT_NAME}} Verify will take on this check. An external provider will then check the ID document and compare the face. The application layer of {{PRODUCT_NAME}} will assess the result against its own rules. Only then will it allow the action.
 
 <div data-embed="capabilities"></div>
 
@@ -32,7 +32,7 @@ If the camera will not start, the person switches to their phone or chooses anot
 
 ## Privacy from the start
 
-Raw document and face data never reach the decision record. It holds only the result and its evidence. Platform data is kept on Hetzner servers. Data held by the verification provider is kept apart. Its region will be known once a provider is chosen.
+Raw document and face data never reach the decision record. It holds only the result and its evidence. Platform data is kept in data centres in Germany (EU). Data held by the verification provider is kept apart. Its region will be known once a provider is chosen.
 
 ## Pricing
 
@@ -52,7 +52,7 @@ No. Verify is planned. No verification provider has been chosen yet, and the cod
 <details>
 <summary>What has already been built?</summary>
 
-The receiving end for verification messages is already in place in Frappe. It rejects any message with an invalid signature and never processes the same message twice. Until a provider is chosen, it rejects every message.
+The receiving end for verification messages is already in place in the application layer. It rejects any message with an invalid signature and never processes the same message twice. Until a provider is chosen, it rejects every message.
 
 </details>
 

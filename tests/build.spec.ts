@@ -94,7 +94,7 @@ test('no content or message file uses an old status word', () => {
   expect(['de-DE', 'en-GB', 'tr-TR'].map((c) => messages(c).report.ready)).toEqual(['Verfügbar', 'Available', 'Hazır']);
   // The old labels and the sentences that used them as a status. Plain verbs ("bis eine Prüfung fertig
   // ist"), project phases ("P1 and P2 are finished", "fertiggestellt") and the decision result "ready"
-  // of the Frappe part are not status labels and stay.
+  // of the application layer are not status labels and stay.
   const OLD: Record<string, RegExp> = {
     'de-DE': /„Fertig“|\bFertig\b|\b(ist|sind|schon) fertig\b/,
     'en-GB': /“Ready”|"Ready"|\bReady\b|\bFinished\b/,

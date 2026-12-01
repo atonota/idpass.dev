@@ -11,7 +11,7 @@ Vertrauen lässt sich nicht behaupten. Es wächst aus Regeln, die alle nachprüf
 
 ## Unser Ansatz für Informationssicherheit
 
-Die Sicherheitsregeln stammen aus der Produktanalyse im [Leitfaden](ext:guidelineProduct). Welchen Stand jede Funktion heute hat, zeigt die [Produktseite](product:idp-pass).
+Die Sicherheitsregeln stammen aus der Produktanalyse in unserem Leitfaden, den wir auf Anfrage weitergeben. Welchen Stand jede Funktion heute hat, zeigt die [Produktseite](product:idp-pass).
 
 - **Der Anmeldelink per E-Mail verrät kein Konto.** Wer einen Link anfordert, liest immer denselben Satz: „Prüfen Sie Ihr E-Mail-Postfach.“ Ob hinter der Adresse ein Konto steht, erfährt so niemand.
 - **Administratorinnen und Administratoren melden sich besonders sicher an.** Sie brauchen einen Passkey oder einen Hardwareschlüssel. Vor heiklen Aktionen bestätigen sie ihre Identität erneut.
@@ -30,7 +30,7 @@ Sie sind auf eine Schwachstelle gestoßen? Dann melden Sie sie bitte vertraulich
 
 ## Datenschutz
 
-Die Daten der Plattform sollen auf Servern von Hetzner liegen. Rohdaten aus Ausweisdokumenten und Gesichtsaufnahmen gelangen nie in den Entscheidungsdatensatz. Ein externer Prüfanbieter hält seine Daten getrennt. In welcher Region er sie speichert, steht fest, sobald ein Anbieter gewählt ist.
+Die Daten der Plattform sollen in Rechenzentren in Deutschland (EU) liegen. Rohdaten aus Ausweisdokumenten und Gesichtsaufnahmen gelangen nie in den Entscheidungsdatensatz. Ein externer Prüfanbieter hält seine Daten getrennt. In welcher Region er sie speichert, steht fest, sobald ein Anbieter gewählt ist.
 
 Wie wir Daten im Auftrag unserer Kunden verarbeiten, fasst der [Auftragsverarbeitungsvertrag](page:data_processing) zusammen. Welche Dienstleister daran mitwirken, nennt die Liste der [Unterauftragsverarbeiter](page:subprocessors).
 
@@ -62,8 +62,8 @@ Kunden erhalten Prüfberichte auf Anfrage, geschützt durch eine Vertraulichkeit
 | Bestandteil | Lizenz |
 |---|---|
 | Eigener Code von {{PRODUCT_NAME}} | MIT |
-| Keycloak | Apache-2.0 |
+| Open-Source-Komponenten, auf denen {{PRODUCT_NAME}} aufbaut | Lizenz der jeweiligen Komponente |
 | Forks anderer Projekte | Lizenz des jeweiligen Projekts |
 | Schriften Outfit und JetBrains Mono | SIL Open Font License 1.1 |
 
-Der Code von Keycloak wird weder kopiert noch verändert. {{PRODUCT_NAME}} dockt an den Erweiterungspunkten von Keycloak an. Ein Fork ist eine eigenständige Weiterentwicklung eines anderen Projekts, und er behält immer seine eigene Lizenz. Ein Beispiel ist eine Erweiterung für Ereignisse, die als Fork unter Apache-2.0 steht. Diese Website nutzt die Schriften Outfit und JetBrains Mono.
+Der Code dieser Komponenten wird weder kopiert noch verändert. {{PRODUCT_NAME}} dockt an ihren vorgesehenen Erweiterungspunkten an. Die vollständige Liste der Komponenten erhalten Sie auf Anfrage. Ein Fork ist eine eigenständige Weiterentwicklung eines anderen Projekts, und er behält immer seine eigene Lizenz. Diese Website nutzt die Schriften Outfit und JetBrains Mono.

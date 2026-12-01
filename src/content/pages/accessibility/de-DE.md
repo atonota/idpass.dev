@@ -29,7 +29,7 @@ Diese Grenzen kennen wir heute:
 
 - Wir haben die Website noch nicht auf echten Geräten getestet. Auch Tests mit Screenreadern stehen noch aus.
 - Das Logo auf der Startseite bewegt sich. Mit einer Schaltfläche können Sie die Bewegung anhalten. Verlangt Ihr System reduzierte Bewegung, steht das Logo still.
-- Die technische Dokumentation im [Leitfaden](ext:guideline) gibt es nur auf Türkisch.
+- Die technische Dokumentation gibt es nur auf Türkisch. Sie erhalten sie auf Anfrage.
 
 ## Barriere melden
 

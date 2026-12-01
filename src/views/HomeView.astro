@@ -10,7 +10,7 @@ import Photo from '../components/Photo.astro';
 import PhotoBand from '../components/PhotoBand.astro';
 import Section from '../components/Section.astro';
 import { t } from '../i18n/index.mjs';
-import { EXTERNAL_LINKS, PRODUCT_NAME } from '../site.config.mjs';
+import { PRODUCT_NAME } from '../site.config.mjs';
 import { fillText, type Locale, type Site, type SiteRecord } from '../lib/content';
 import { pageLink } from '../lib/nav';
 import { sectionsOf } from '../lib/sections';
@@ -34,7 +34,7 @@ const developers = [
     const href = site.href(`resource:${id}`, locale);
     return href ? { href, label: site.byKey.get(`resource:${id}`)!.t[locale].title } : null;
   }),
-  { href: EXTERNAL_LINKS.guideline, label: t(locale, 'home.docsCentre') },
+  { href: `${site.mustHref('page:contact', locale)}?intent=general`, label: t(locale, 'home.docsCentre') },
 ].filter(Boolean) as any[];
 const showcase: any[] = (record as any).showcase ?? [];
 const audience = (record as any).audience ?? {};

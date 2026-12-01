@@ -24,14 +24,14 @@ Ihre Organisation schreibt in {{PRODUCT_NAME}} die eigene Firmenanmeldung vor. D
 
 1. Meldet die Plattform keine bestätigte E-Mail-Adresse, lehnt das System die Anmeldung ab.
 2. Gibt es noch kein Konto mit dieser E-Mail-Adresse, entsteht ein neues. Die Person kann die Adresse dabei nicht selbst eintippen.
-3. Gibt es schon ein Konto, fragt Keycloak nach. Die Person bestätigt die Verknüpfung.
+3. Gibt es schon ein Konto, fragt das System nach. Die Person bestätigt die Verknüpfung.
 4. Danach meldet sie sich mit dem Passwort des bestehenden Kontos erneut an.
 
 Auch ein Link per E-Mail verknüpft keine Konten. Wer nur Ihre Adresse kennt, hat damit noch keinen Schlüssel in der Hand.
 
 ### Ausnahmen nur mit zweiter Person
 
-Der Firmenanbieter muss bestätigte E-Mail-Adressen melden. Fehlt diese Regel, braucht er einen Ausnahmeeintrag in Frappe. Eine Person beantragt den Eintrag, eine zweite gibt ihn frei. Ein freigegebener Eintrag wird weder geändert noch gelöscht: Jede Änderung erzeugt einen neuen Eintrag, und der Verlauf bleibt nachvollziehbar. Social-Media-Plattformen erhalten nie eine Ausnahme. Die Domain im Eintrag muss der Organisation gehören.
+Der Firmenanbieter muss bestätigte E-Mail-Adressen melden. Fehlt diese Regel, braucht er einen Ausnahmeeintrag in der Anwendungsschicht. Eine Person beantragt den Eintrag, eine zweite gibt ihn frei. Ein freigegebener Eintrag wird weder geändert noch gelöscht: Jede Änderung erzeugt einen neuen Eintrag, und der Verlauf bleibt nachvollziehbar. Social-Media-Plattformen erhalten nie eine Ausnahme. Die Domain im Eintrag muss der Organisation gehören.
 
 ## Welche Funktionen diese Lösung nutzt
 

@@ -11,7 +11,7 @@ Güven, iddia edilerek kazanılmaz. Herkesin denetleyebildiği kurallardan filiz
 
 ## Bilgi güvenliği yaklaşımımız
 
-Güvenlik kuralları, [rehberdeki ürün sayfasında](ext:guidelineProduct) yer alan ürün çözümlemesinden gelir. Her özelliğin bugün hangi aşamada olduğunu [ürün sayfası](product:idp-pass) gösterir.
+Güvenlik kuralları, yönerge belgelerindeki ürün çözümlemesinden gelir. Bu belgeleri istek üzerine paylaşırız. Her özelliğin bugün hangi aşamada olduğunu [ürün sayfası](product:idp-pass) gösterir.
 
 - **E-posta bağlantısı hesabı ele vermez.** Bağlantı isteyen herkes her seferinde aynı cümleyi okur: “E-postanızı kontrol edin.” Böylece kimse o adresin ardında bir hesap olup olmadığını öğrenemez.
 - **Yöneticiler güçlü bir yöntemle giriş yapar.** Bunun için bir geçiş anahtarı ya da donanım anahtarı kullanırlar. Geçiş anahtarı, parolanın yerini alan dijital bir anahtardır. Hassas işlemlerden önce kimliklerini yeniden doğrularlar.
@@ -30,7 +30,7 @@ Bir zayıf nokta mı fark ettiniz? Lütfen onu herkese açık bir konu olarak de
 
 ## Veri koruma
 
-Platformun verileri Hetzner sunucularında durur. Kimlik belgelerinden ve yüz görüntülerinden gelen ham veriler karar kaydına asla girmez. Karar kaydı, doğrulamanın sonucunu tutan kayıttır. Dış doğrulama sağlayıcısı kendi verilerini ayrı tutar. Verilerin hangi bölgede saklanacağı, sağlayıcı seçildiğinde belli olacak.
+Platformun verileri Almanya'daki veri merkezlerinde (AB) durur. Kimlik belgelerinden ve yüz görüntülerinden gelen ham veriler karar kaydına asla girmez. Karar kaydı, doğrulamanın sonucunu tutan kayıttır. Dış doğrulama sağlayıcısı kendi verilerini ayrı tutar. Verilerin hangi bölgede saklanacağı, sağlayıcı seçildiğinde belli olacak.
 
 Müşterilerimiz adına veriyi nasıl işlediğimizi [veri işleme sözleşmesi](page:data_processing) özetler. Bu işe katkıda bulunan hizmet sağlayıcıları [alt veri işleyenler](page:subprocessors) listesinde tek tek bulabilirsiniz.
 
@@ -62,8 +62,8 @@ Denetimler başladığında müşterilerimiz denetim raporlarını isteyebilecek
 | Parça | Lisans |
 |---|---|
 | {{PRODUCT_NAME}} ürününün kendi kodu | MIT |
-| Keycloak | Apache-2.0 |
+| Temel aldığımız açık kaynak parçalar | Her parçanın kendi lisansı |
 | Başka projelerden çatallanan kod | O projenin lisansı |
 | Outfit ve JetBrains Mono yazı tipleri | SIL Open Font License 1.1 |
 
-Keycloak kodunu ne kopyalarız ne de değiştiririz. {{PRODUCT_NAME}}, Keycloak'ın eklenti noktalarına bağlanır. Çatal, başka bir projenin kendi yolunda gelişen bağımsız bir kopyasıdır ve her zaman kendi lisansını korur. Örneğin bir olay eklentisi, Apache-2.0 lisanslı bir çataldır. Bu site Outfit ve JetBrains Mono yazı tiplerini kullanır.
+Temel aldığımız parçaların kodunu ne kopyalarız ne de değiştiririz. Parçaların tam listesini istek üzerine paylaşırız. {{PRODUCT_NAME}}, kimlik ve erişim yönetimi (IAM) katmanının eklenti noktalarına bağlanır. Çatal, başka bir projenin kendi yolunda gelişen bağımsız bir kopyasıdır ve her zaman kendi lisansını korur. Bu site Outfit ve JetBrains Mono yazı tiplerini kullanır.

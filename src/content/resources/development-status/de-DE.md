@@ -13,7 +13,7 @@ Termine und Zeitspannen suchen Sie hier vergeblich, und das mit Absicht. Die Rei
 
 ## Wovon die Reihenfolge abhängt
 
-Das Produkt gehört zur Phase P7 der Plattform. P7 beginnt erst, wenn P1 und P2 abgeschlossen sind. P1 legt das Fundament: die Keycloak-Anmeldung der Plattform, auf der {{PRODUCT_NAME}} aufbaut. P2 bringt die Abrechnung, denn das Produkt ist kostenpflichtig. Der Frappe-Teil des Produkts wird mit dem corecore-SDK fertiggestellt.
+Das Produkt gehört zur Phase P7 der Plattform. P7 beginnt erst, wenn P1 und P2 abgeschlossen sind. P1 legt das Fundament: die Anmeldung der Plattform über die Identitäts- und Zugriffsverwaltung (IAM), auf der {{PRODUCT_NAME}} aufbaut. P2 bringt die Abrechnung, denn das Produkt ist kostenpflichtig. Die Anwendungsschicht des Produkts wird mit dem corecore-SDK fertiggestellt.
 
 Die Entwicklung hat bereits begonnen. Der frühe Start verschiebt das Produkt aber nicht: Es bleibt in Phase P7.
 
@@ -29,4 +29,4 @@ Die Anforderungen des Produkts tragen die Kennungen G-157 bis G-167. Nur G-157 i
 
 <div data-embed="requirements"></div>
 
-Den vollständigen Text jeder Anforderung finden Sie auf der [Leitfaden-Website](ext:guidelineRequirements). Wie die Phasen aufeinander aufbauen und voneinander abhängen, zeigt der [Fahrplan](ext:guidelineRoadmap).
+Den vollständigen Text jeder Anforderung erhalten Sie auf Anfrage. Das gilt auch für den Fahrplan, der zeigt, wie die Phasen aufeinander aufbauen und voneinander abhängen.

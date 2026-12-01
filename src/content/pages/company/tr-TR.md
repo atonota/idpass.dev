@@ -9,7 +9,7 @@ demo: true
 
 ## Biz kimiz?
 
-Hemen her uygulamanın kapısında, kendi eliyle takılmış bir kilit vardır: kendi parola alanı, kendi kuralları, kendi zayıf noktaları. Biz kimlik ve erişim üzerine çalışan bir yazılım şirketiyiz. Bu dağınık kilitlerin yerine, herkesin açıp inceleyebileceği tek bir kilit takmak istiyoruz. Ürünümüz {{PRODUCT_NAME}}, uygulamalara ortak ve güvenli bir giriş kazandırır. Keycloak üzerine kurulur ve çoğu zaman birbirine karışan iki soruyu ayrı tutar: Siz kimsiniz? Peki, neler yapabilirsiniz? Çünkü giriş, yetki değildir.
+Hemen her uygulamanın kapısında, kendi eliyle takılmış bir kilit vardır: kendi parola alanı, kendi kuralları, kendi zayıf noktaları. Biz kimlik ve erişim üzerine çalışan bir yazılım şirketiyiz. Bu dağınık kilitlerin yerine, herkesin açıp inceleyebileceği tek bir kilit takmak istiyoruz. Ürünümüz {{PRODUCT_NAME}}, uygulamalara ortak ve güvenli bir giriş kazandırır. Ürün, bir kimlik ve erişim yönetimi (IAM) katmanı üzerine kurulur ve çoğu zaman birbirine karışan iki soruyu ayrı tutar: Siz kimsiniz? Peki, neler yapabilirsiniz? Çünkü giriş, yetki değildir.
 
 {{PRODUCT_NAME}} ürününü SaaS sağlayıcıları ve birden çok uygulama işleten şirketler için geliştiriyoruz. Bu ekiplerin parolayı, giriş yöntemlerini ve kuralları her uygulamada yeniden icat etmekten daha önemli işleri var. {{PRODUCT_NAME}} henüz kullanıma açılmadı. Her özelliğin bugün nerede durduğunu [ürün sayfası](product:idp-pass) süslemeden gösterir.
 
@@ -21,8 +21,8 @@ Günlerimize dört kural yön verir. Hiçbiri kâğıt üzerinde kalmaz.
 
 - **Kodumuz açık.** {{PRODUCT_NAME}} ürününün kendi kodu MIT lisansı altındadır. Herkes bu kodu okuyabilir, denetleyebilir ve bize sormadan yeniden kullanabilir.
 - **Önce test, sonra kod.** Her yeni özellik, önce başarısız olan bir testle başlar. Bu test, özelliğin ne yapması gerektiğini tarif eder. Testi geçiren kodu ancak ondan sonra yazarız.
-- **Belgeler önce Türkçe doğar.** Gereksinimler, kararlar ve yol haritası ilk önce Türkçe yazılır. Hepsi herkese açık [yönerge sitesinde](ext:guideline) durur ve isteyen okuyabilir.
-- **Keycloak ve Frappe olduğu gibi kalır.** Kodlarını kopyalamayız, kodlarına el de sürmeyiz. İkisini yalnızca bu projelerin kendi açtığı yollardan genişletiriz. Böylece yeni sürümleri, kendi müdahalelerimizi tek tek söküp yeniden takmak zorunda kalmadan alabiliriz.
+- **Belgeler önce Türkçe doğar.** Gereksinimler, kararlar ve yol haritası ilk önce Türkçe yazılır. Bu belgeleri istek üzerine paylaşırız.
+- **Kimlik katmanı ve uygulama çatısı olduğu gibi kalır.** Kodlarını kopyalamayız, kodlarına el de sürmeyiz. İkisini yalnızca bu projelerin kendi açtığı yollardan genişletiriz. Böylece yeni sürümleri, kendi müdahalelerimizi tek tek söküp yeniden takmak zorunda kalmadan alabiliriz.
 
 ## Ekibimiz
 
@@ -32,7 +32,7 @@ Günlerimize dört kural yön verir. Hiçbiri kâğıt üzerinde kalmaz.
 
 ## Ofisler ve bölgeler
 
-Üç ofisten çalışırız: Almanya, Birleşik Krallık ve Türkiye. Birçok çalışma arkadaşımız bunun yanında evden de çalışır. Bir insanın nerede oturduğu, işini ne kadar iyi yaptığı hakkında pek az şey söyler. Platformun verileri Hetzner sunucularında tutulacak.
+Üç ofisten çalışırız: Almanya, Birleşik Krallık ve Türkiye. Birçok çalışma arkadaşımız bunun yanında evden de çalışır. Bir insanın nerede oturduğu, işini ne kadar iyi yaptığı hakkında pek az şey söyler. Platformun verileri Almanya'daki veri merkezlerinde (AB) tutulacak.
 
 <div data-embed="offices"></div>
 
@@ -56,9 +56,9 @@ AtonotA'nın neden yatırım yaptığını, paranın neye harcandığını ve y�
 
 ## {{PRODUCT_NAME}} ve corecore
 
-corecore, Frappe üzerinde SaaS uygulamaları geliştirmek için açık kaynaklı bir SDK'dır. SDK, yazılımcıların kendi yazılımlarını kurarken başvurduğu bir alet çantasıdır. İki ürün bilerek birbirine kenetlenir:
+corecore, SaaS uygulamaları geliştirmek için açık kaynaklı bir SDK'dır. SDK, yazılımcıların kendi yazılımlarını kurarken başvurduğu bir alet çantasıdır. İki ürün bilerek birbirine kenetlenir:
 
 - corecore girişini {{PRODUCT_NAME}} ürününden alır. Giriş sağlayıcısı değiştirilebilir, yani corecore bize bağlı değildir.
-- {{PRODUCT_NAME}} ürününün Frappe tarafı corecore SDK ile geliştiriliyor. Başkalarına önerdiğimiz alet çantasıyla biz de çalışıyoruz.
+- {{PRODUCT_NAME}} ürününün uygulama katmanı corecore SDK ile geliştiriliyor. Uygulama katmanı, yetkilerin ve verilerin durduğu kısımdır. Başkalarına önerdiğimiz alet çantasıyla biz de çalışıyoruz.
 
 SDK hakkında daha fazlasını [corecore.dev](ext:corecoreDev) sitesinde okuyabilirsiniz. corecore ürününün şirketlere neler kazandırdığını ise [corecore.app](ext:corecoreApp) gösterir.

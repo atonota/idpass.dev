@@ -39,9 +39,9 @@ Paket genellikle on iş günü sürer. Tek bir uygulama için sabit fiyat 4.900 
 </details>
 
 <details>
-<summary>Paket Keycloak kodunu değiştirir mi?</summary>
+<summary>Paket kimlik katmanının kodunu değiştirir mi?</summary>
 
-Hayır. Keycloak'ın koduna dokunulmaz. Yalnız ayarlarla ve Keycloak'ın bu iş için sunduğu genişletme noktalarıyla çalışırız.
+Hayır. Kimlik ve erişim yönetimi (IAM) katmanının koduna dokunulmaz. Yalnız ayarlarla ve katmanın bu iş için sunduğu genişletme noktalarıyla çalışırız.
 
 </details>
 

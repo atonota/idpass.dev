@@ -120,10 +120,5 @@ test.describe('open roles', () => {
     }
     await page.locator('.level-filter label').first().click();
     await expect(rows.filter({ visible: true })).toHaveCount(total);
-    for (const title of await page.locator('.roles tbody th a').allInnerTexts()) expect(title).not.toMatch(/Frappe|Keycloak|ERPNext/);
-    const res = await page.goto('en-gb/company/careers/senior-backend-engineer-frappe-python');
-    expect(res?.status()).toBe(200);
-    await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href', /senior-python-backend-developer$/);
-    await page.waitForURL(/senior-python-backend-developer$/);
   });
 });

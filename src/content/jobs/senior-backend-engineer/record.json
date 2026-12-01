@@ -5,11 +5,6 @@
   "order": 1,
   "date": "2026-11-25",
   "demo": true,
-  "demo_note": "The job advert, location, salary and benefits are demo content. Real: the Frappe part decides about actions and is built with the corecore SDK.",
-  "level": "senior",
-  "old_slugs": {
-    "de-DE": "senior-backend-engineer-frappe-python",
-    "en-GB": "senior-backend-engineer-frappe-python",
-    "tr-TR": "kidemli-backend-muhendisi-frappe-python"
-  }
+  "demo_note": "The job advert, location, salary and benefits are demo content. Real: the application part decides about actions and is built with the corecore SDK.",
+  "level": "senior"
 }

@@ -17,11 +17,11 @@ Uzmanlar bu saldırıya “önceden ele geçirme” der. Saldırı sessizce baş
 
 ## Beş kural
 
-Keycloak bu ilkeyi ayrı bir giriş akışında uygular. Orada olup bitenleri beş kural belirler:
+Kimlik ve erişim yönetimi (IAM) katmanı bu ilkeyi ayrı bir giriş akışında uygular. Orada olup bitenleri beş kural belirler:
 
 1. Platform, e-posta adresinin doğrulandığını bildirmek zorundadır. Bu bildirim yoksa sistem girişi reddeder ve hesap açmaz.
 2. Bu e-posta adresiyle açılmış bir hesap yoksa yeni bir hesap açılır. Kişi bu sırada e-posta adresini kendisi yazamaz.
-3. Bu e-posta adresiyle açılmış bir hesap zaten varsa Keycloak önce kişiye sorar. Kişi bağlamayı onaylar.
+3. Bu e-posta adresiyle açılmış bir hesap zaten varsa kimlik katmanı önce kişiye sorar. Kişi bağlamayı onaylar.
 4. Ardından kişi, var olan hesabın parolasıyla yeniden giriş yapar.
 5. Aynı e-posta adresi tek başına asla bağ kurmaz. E-postayla gelen bir bağlantı da bağ kurmaz.
 

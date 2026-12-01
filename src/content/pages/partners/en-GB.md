@@ -25,4 +25,4 @@ The discount applies to every plan you pass on to your customers. We invoice all
 
 ## Who we are looking for
 
-We are looking for partners who take identity and security as seriously as we do. Good partners know OIDC, Keycloak or Frappe. OIDC is the open standard that applications use to verify a sign-in. Our partners work with companies that run several applications, for example in logistics, insurance or healthcare. There, every locked-out user costs real working time, and every overly generous permission carries real risk.
+We are looking for partners who take identity and security as seriously as we do. Good partners know OIDC, identity and access management (IAM) or ERP systems. OIDC is the open standard that applications use to verify a sign-in. Our partners work with companies that run several applications, for example in logistics, insurance or healthcare. There, every locked-out user costs real working time, and every overly generous permission carries real risk.

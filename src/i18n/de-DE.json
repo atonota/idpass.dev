@@ -1,6 +1,6 @@
 {
   "meta": {
-    "description": "{product} ist ein Anmeldeprodukt auf Basis von Keycloak. Diese Website beschreibt Produkt, Lösungen und Entwicklungsstand.",
+    "description": "{product} ist ein Anmeldeprodukt für Identitäts- und Zugriffsverwaltung. Diese Website beschreibt Produkt, Lösungen und Entwicklungsstand.",
     "languageName": "Deutsch",
     "published": "Veröffentlicht am {date}",
     "eventDate": "Termin: {date}",
@@ -118,14 +118,14 @@
     "businessText": "Lesen Sie, welches Problem {product} löst und wie Ihr Unternehmen die Anmeldung fest in der eigenen Hand behält.",
     "developersTitle": "Für Entwicklungsteams",
     "developersText": "Lesen Sie, wie Sie eine Anwendung per OIDC anbinden und welche Teile heute schon verfügbar sind.",
-    "docsCentre": "Technische Dokumentation (auf Türkisch)",
+    "docsCentre": "Technische Dokumentation auf Anfrage",
     "storyTitle": "Ein gewöhnlicher Montag, nur leiser",
     "storyIntro": "So soll sich die Anmeldung anfühlen, sobald {product} in Betrieb ist: drei Szenen aus einem ganz normalen Arbeitstag."
   },
   "listing": {
     "docsTitle": "Technische Dokumentation",
-    "docsText": "Anforderungen, Entscheidungen und der genaue Entwicklungsstand stehen auf der Leitfaden-Website des Projekts. Diese Website ist auf Türkisch.",
-    "docsLink": "Leitfaden-Website öffnen (auf Türkisch)",
+    "docsText": "Anforderungen, Entscheidungen und den genauen Entwicklungsstand schicken wir Ihnen auf Anfrage. Diese Unterlagen sind auf Türkisch.",
+    "docsLink": "Unterlagen anfragen",
     "empty": "Hier gibt es noch keine veröffentlichten Einträge."
   },
   "product": {
@@ -144,7 +144,7 @@
     "evidence": "Nachweis: {file}",
     "why": "Warum noch nicht: {reason}",
     "requirementsTitle": "Anforderungen G-157 bis G-167",
-    "requirementsText": "Jede Anforderung führt zu ihrer Zeile auf der Leitfaden-Website. Diese Website ist auf Türkisch."
+    "requirementsText": "Die Nummern entsprechen unserer internen Anforderungsliste. Diese Liste schicken wir Ihnen auf Anfrage, sie ist auf Türkisch."
   },
   "trust": {
     "reportingClosed": "Die private Meldung über GitHub ist für dieses Repository noch nicht eingeschaltet. Bis dahin können Sie dort keine vertrauliche Meldung senden. Bitte veröffentlichen Sie eine Lücke nicht als offenes Issue.",
@@ -371,7 +371,7 @@
     },
     "product": {
       "title": "{product} kennenlernen",
-      "text": "Auf Keycloak gebaut, soll {product} eine Anmeldung für alle Ihre Anwendungen bieten. Die Produktseite zeigt, welche Funktionen geplant sind und wie weit jede einzelne schon ist.",
+      "text": "{product} soll Ihnen eine Anmeldung für alle Ihre Anwendungen bieten. Die Produktseite zeigt, welche Funktionen geplant sind und wie weit jede einzelne schon ist.",
       "action": "Zum Produkt"
     },
     "careers": {

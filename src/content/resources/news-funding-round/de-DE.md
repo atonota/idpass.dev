@@ -7,18 +7,18 @@ demo: true
 date: "2026-07-14"
 ---
 
-Musterstadt, {{date:2026-07-14}}. Die Holding AtonotA beteiligt sich mit 4,8 Mio. € an {{PRODUCT_NAME}}. Damit hält sie Anteile an beiden Produkten, die gemeinsam eine Lücke schließen sollen: corecore als offenes SDK für SaaS-Anwendungen auf Frappe und {{PRODUCT_NAME}} als Anmeldung, die jede dieser Anwendungen und jede andere nutzen kann.
+Musterstadt, {{date:2026-07-14}}. Die Holding AtonotA beteiligt sich mit 4,8 Mio. € an {{PRODUCT_NAME}}. Damit hält sie Anteile an beiden Produkten, die gemeinsam eine Lücke schließen sollen: corecore als offenes SDK für SaaS-Anwendungen und {{PRODUCT_NAME}} als Anmeldung, die jede dieser Anwendungen und jede andere nutzen kann.
 
 ## Wofür wir das Kapital einsetzen
 
-- **Produkt:** Organisationen, starke Anmeldung und eigene Anmeldeseiten, gebaut mit Keycloakify.
+- **Produkt:** Organisationen, starke Anmeldung und selbst gestaltete Anmeldeseiten.
 - **Sicherheit:** Unabhängige Fachleute prüfen unsere Software regelmäßig, vor dem Start und danach.
 - **Team:** Wir wachsen auf 24 Personen und eröffnen ein weiteres Büro in Örnekkent in der Türkei.
 - **Märkte:** Deutschland, Österreich und die Schweiz, das Vereinigte Königreich und die Türkei, mit sorgfältigen Texten in drei Sprachen.
 
 ## Was sich ändert und was nicht
 
-AtonotA erhält einen Sitz in unserem dreiköpfigen Beirat und umfassende Informationsrechte. Über Fahrplan, Funktionen und Preise entscheidet weiterhin unsere Geschäftsführung. {{PRODUCT_NAME}} bleibt markenneutral und offen für jede Anwendung, auch für solche, die nichts mit corecore zu tun haben. Unser eigener Code steht weiter unter der MIT-Lizenz, Keycloak und Frappe bleiben unverändert. Und eines ändert sich ebenfalls nicht: {{PRODUCT_NAME}} ist noch nicht in Betrieb.
+AtonotA erhält einen Sitz in unserem dreiköpfigen Beirat und umfassende Informationsrechte. Über Fahrplan, Funktionen und Preise entscheidet weiterhin unsere Geschäftsführung. {{PRODUCT_NAME}} bleibt markenneutral und offen für jede Anwendung, auch für solche, die nichts mit corecore zu tun haben. Unser eigener Code steht weiter unter der MIT-Lizenz, und die Open-Source-Komponenten, auf denen wir aufbauen, bleiben unverändert. Und eines ändert sich ebenfalls nicht: {{PRODUCT_NAME}} ist noch nicht in Betrieb.
 
 ## Stimmen zur Beteiligung
 

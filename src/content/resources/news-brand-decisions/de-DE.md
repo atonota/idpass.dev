@@ -22,8 +22,8 @@ Das Logo zeigt sechs sanfte Pastellfarben auf dunklem Marineblau. Auf der Starts
 
 ## Drei Sprachen
 
-Die Website entsteht auf Deutsch, Englisch und Türkisch, Deutsch zuerst. Jede Sprachfassung ist eine eigene Übersetzung und kein bloßer Austausch von Wörtern. Namen wie {{PRODUCT_NAME}}, corecore, Keycloak und Frappe bleiben in allen Sprachen gleich.
+Die Website entsteht auf Deutsch, Englisch und Türkisch, Deutsch zuerst. Jede Sprachfassung ist eine eigene Übersetzung und kein bloßer Austausch von Wörtern. Namen wie {{PRODUCT_NAME}} und corecore bleiben in allen Sprachen gleich.
 
 ## Was gleich bleibt
 
-{{PRODUCT_NAME}} ist noch nicht in Betrieb. Unser eigener Code steht weiterhin unter der MIT-Lizenz, Keycloak unter Apache-2.0. Fragen zum Produkt stellen Sie im öffentlichen Repository {{PRODUCT_REPO}} als [Issue auf GitHub](ext:productIssues).
+{{PRODUCT_NAME}} ist noch nicht in Betrieb. Unser eigener Code steht weiterhin unter der MIT-Lizenz. Die Open-Source-Komponenten, auf denen wir aufbauen, behalten ihre eigenen Lizenzen. Fragen zum Produkt stellen Sie im öffentlichen Repository {{PRODUCT_REPO}} als [Issue auf GitHub](ext:productIssues).

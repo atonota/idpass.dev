@@ -11,7 +11,7 @@ demo: true
 
 Good sign-in goes unnoticed. You type, confirm and get on with your work. Behind it sit two questions that must be kept strictly apart: who is signing in? And what may that person do next?
 
-{{PRODUCT_NAME}} is the shared sign-in for your applications. The product is built on Keycloak and answers both questions separately. Around this core sit three modules. You pay only for what your application really needs and leave the rest.
+{{PRODUCT_NAME}} is the shared sign-in for your applications. The product is built on a proven identity and access management (IAM) layer and answers both questions separately. Around this core sit three modules. You pay only for what your application really needs and leave the rest.
 
 - **[{{PRODUCT_NAME}} Organisations](product:organisations):** memberships, roles and a company sign-in that your customers can require.
 - **[{{PRODUCT_NAME}} Strong Auth](product:strong-auth):** second step, passkeys, hardware keys for administrators and account recovery.
@@ -23,4 +23,4 @@ Good sign-in goes unnoticed. You type, confirm and get on with your work. Behind
 
 ## Open and replaceable
 
-The product's own code is MIT licensed, and Keycloak is licensed under Apache-2.0. Your application connects to {{PRODUCT_NAME}} over OIDC, the open standard for sign-in. So you never depend on a single vendor, us included.
+The product's own code is MIT licensed, and the open-source components it builds on keep their own licences. Your application connects to {{PRODUCT_NAME}} over OIDC, the open standard for sign-in. So you never depend on a single vendor, us included.

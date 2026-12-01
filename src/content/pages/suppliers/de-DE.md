@@ -9,7 +9,7 @@ demo: true
 
 ## Was wir einkaufen
 
-Wir kaufen vor allem Serverleistungen, Software, Beratung und Büroausstattung ein. Für die Plattform sind Server von Hetzner vorgesehen. Ein Dienstleister mit Zugang zu unseren Systemen wird zwangsläufig Teil unserer Sicherheit, ob er will oder nicht. Jede weitere Leistung kann also die Sicherheit des Produkts berühren. Deshalb wählen wir Lieferanten sorgfältig aus und prüfen sie regelmäßig.
+Wir kaufen vor allem Serverleistungen, Software, Beratung und Büroausstattung ein. Für die Plattform sind Server in Rechenzentren in Deutschland (EU) vorgesehen. Ein Dienstleister mit Zugang zu unseren Systemen wird zwangsläufig Teil unserer Sicherheit, ob er will oder nicht. Jede weitere Leistung kann also die Sicherheit des Produkts berühren. Deshalb wählen wir Lieferanten sorgfältig aus und prüfen sie regelmäßig.
 
 ## Unsere Anforderungen
 

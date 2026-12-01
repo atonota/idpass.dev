@@ -17,11 +17,11 @@ Security experts call this attack “pre-account takeover”. It starts quietly.
 
 ## The five rules
 
-Keycloak applies this protection in a separate sign-in flow. Five rules govern what happens there:
+The identity layer applies this protection in a separate sign-in flow. Five rules govern what happens there:
 
 1. The platform must report that the email address is confirmed. Without that report, the system refuses the sign-in and opens no account.
 2. If no account with this email address exists, a new one is opened. The person cannot type in the email address themselves.
-3. If an account with this email address already exists, Keycloak asks first. The person confirms the link.
+3. If an account with this email address already exists, the identity layer asks first. The person confirms the link.
 4. The person then signs in again, with the password of the existing account.
 5. A matching email address alone never creates a link. Nor does a link sent by email.
 

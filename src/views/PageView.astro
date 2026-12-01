@@ -10,7 +10,7 @@ import PhotoBand from '../components/PhotoBand.astro';
 import Section from '../components/Section.astro';
 import SitemapGroups from '../components/SitemapGroups.astro';
 import { t } from '../i18n/index.mjs';
-import { CONTACT_CHANNELS, EXTERNAL_LINKS, PRODUCT_NAME, REPOS } from '../site.config.mjs';
+import { CONTACT_CHANNELS, PRODUCT_NAME, REPOS } from '../site.config.mjs';
 import { keyOf, type Locale, type Route, type Site, type SiteRecord } from '../lib/content';
 import { crumbsFor } from '../lib/crumbs';
 import { sectionsOf } from '../lib/sections';
@@ -92,7 +92,7 @@ const bands = bandsFor(site, record, locale, route.path, {
           <h2 id="docs-title">{t(locale, 'listing.docsTitle')}</h2>
           <p>{t(locale, 'listing.docsText')}</p>
           <p>
-            <a class="btn btn-secondary" href={EXTERNAL_LINKS.guideline} hreflang="tr">
+            <a class="btn btn-secondary" href={`${site.mustHref('page:contact', locale)}?intent=general`}>
               {t(locale, 'listing.docsLink')}
             </a>
           </p>

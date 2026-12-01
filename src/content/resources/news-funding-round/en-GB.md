@@ -7,18 +7,18 @@ demo: true
 date: "2026-07-14"
 ---
 
-Musterstadt, {{date:2026-07-14}}. The holding company AtonotA is investing €4.8 million in {{PRODUCT_NAME}}. It now holds stakes in two products designed to close the same gap together: corecore as an open SDK for SaaS applications on Frappe, and {{PRODUCT_NAME}} as the sign-in that any of those applications, and any other, can use.
+Musterstadt, {{date:2026-07-14}}. The holding company AtonotA is investing €4.8 million in {{PRODUCT_NAME}}. It now holds stakes in two products designed to close the same gap together: corecore as an open SDK for SaaS applications built on an application framework, and {{PRODUCT_NAME}} as the sign-in that any of those applications, and any other, can use.
 
 ## How we will use the capital
 
-- **Product:** organisations, strong sign-in and our own sign-in screens, built with Keycloakify.
+- **Product:** organisations, strong sign-in and our own sign-in screens, built with a tool for designing the sign-in pages.
 - **Security:** independent experts will review our software regularly, before launch and afterwards.
 - **Team:** we are growing to 24 people and opening another office in Örnekkent, Türkiye.
 - **Markets:** Germany, Austria and Switzerland, the United Kingdom and Türkiye, with carefully written texts in three languages.
 
 ## What changes, and what does not
 
-AtonotA takes one seat on our three-member advisory board and receives full information rights. Our management team continues to decide the roadmap, the features and the prices. {{PRODUCT_NAME}} stays brand-neutral and open to any application, including those that have nothing to do with corecore. The product's own code remains MIT licensed, and Keycloak and Frappe stay unchanged. One more thing stays as it is: {{PRODUCT_NAME}} is not live yet.
+AtonotA takes one seat on our three-member advisory board and receives full information rights. Our management team continues to decide the roadmap, the features and the prices. {{PRODUCT_NAME}} stays brand-neutral and open to any application, including those that have nothing to do with corecore. The product's own code remains MIT licensed, and the open-source foundations it builds on stay unchanged. One more thing stays as it is: {{PRODUCT_NAME}} is not live yet.
 
 ## What they say
 

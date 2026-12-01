@@ -1,7 +1,6 @@
 ---
-// Requirements G-157 to G-167, each linked to its row on the guideline site.
+// Requirements G-157 to G-167 with their status. The internal requirements list is shared on request.
 import { t } from '../../i18n/index.mjs';
-import { requirementUrl } from '../../site.config.mjs';
 import type { Locale, SiteRecord } from '../../lib/content';
 import Status from '../Status.astro';
 
@@ -22,9 +21,7 @@ const items: any[] = (record as any).requirements ?? [];
       items.map((r) => (
         <li data-req={r.id}>
           <div class="meta">
-            <a class="hit-link" href={requirementUrl(r.id)} hreflang="tr">
-              {r.id}
-            </a>
+            <span class="req">{r.id}</span>
             <Status status={r.status} locale={locale} />
           </div>
           <span>{r.topic[locale]}</span>

@@ -23,7 +23,7 @@ Bu yolu iki kural bekler:
 
 ## Bir girişin yolu
 
-Çizim, Google ile yapılan bir girişi uygulamanızdaki düğmeden Frappe tarafındaki karara kadar izler. Öteki platformlar da aynı yoldan geçer.
+Çizim, Google ile yapılan bir girişi uygulamanızdaki düğmeden uygulama katmanındaki karara kadar izler. Öteki platformlar da aynı yoldan geçer.
 
 <div data-embed="flow"></div>
 
@@ -53,10 +53,10 @@ const provider = await fetch(discoveryUrl).then((response) => response.json())
 Ortam değişkeni şöyle görünür:
 
 ```sh
-OIDC_ISSUER=https://{{LOGIN_HOST}}/realms/{{REALM}}
+OIDC_ISSUER=https://{{LOGIN_HOST}}/t/{{TENANT}}
 ```
 
-Bu adres henüz çalışmaz, çünkü DNS kayıtları ve canlı adresler daha ortada yok. Yoldaki `{{REALM}}` realm adıdır. Realm, Keycloak içinde bir araya getirilmiş kullanıcılar ve ayarlar kümesidir.
+Bu adres henüz çalışmaz, çünkü DNS kayıtları ve canlı adresler daha ortada yok. Yoldaki `{{TENANT}}` kısmı kiracının adıdır. Kiracı, kimlik ve erişim yönetimi (IAM) katmanında bir araya getirilmiş kullanıcılar ve ayarlar kümesidir.
 
 ## Neler hazır, neler eksik?
 
@@ -64,7 +64,7 @@ Bu adres henüz çalışmaz, çünkü DNS kayıtları ve canlı adresler daha or
 
 - Giriş platformlarının listesi veri dosyalarından gelir.
 - Hesap bağlama kuralı yerinde: e-posta adresi tek başına hesap bağlamaz.
-- İşlem kararını Frappe tarafı verir.
+- İşlem kararını uygulama katmanı verir.
 - E-posta bağlantısı yalnızca bir kez geçerlidir.
 - Giriş akışında ikinci bir adım vardır.
 
@@ -74,13 +74,13 @@ Bu adres henüz çalışmaz, çünkü DNS kayıtları ve canlı adresler daha or
 - Google gibi platformlarda gerçek hesaplar.
 - API'de herkese açık uç noktalar.
 - Dış uygulamaların kendilerini istemci olarak kaydettirebileceği, yazıya dökülmüş bir yol. İstemci, girişi kullanan uygulamadır.
-- Keycloakify ile hazırlanacak giriş ekranları.
+- Kendi tasarımımızla hazırlanacak giriş ekranları.
 
 Bu parçaların hiçbiri şimdiye kadar canlı bir sunucuda denenmedi.
 
 ## Kod depoları ve çalışma biçimi
 
-Kod bugün [{{CURRENT_REPO}}](ext:currentRepo) deposunun `identity` klasöründe duruyor. Ürünün kendi deposu [{{PRODUCT_REPO}}](ext:productRepo) açıldı ama içi henüz boş. corecore ise [{{CORECORE_REPO}}](ext:corecoreRepo) deposunda.
+Kod bugün platformun arka uç deposunda, bir klasörde duruyor. Bu kodu istek üzerine gösteririz. Ürünün kendi deposu [{{PRODUCT_REPO}}](ext:productRepo) açıldı ama içi henüz boş. corecore ise [{{CORECORE_REPO}}](ext:corecoreRepo) deposunda.
 
 Çalışma biçimi sabit bir sırayı izler. Her yeni özellik önce bir testle başlar, kod ancak ondan sonra yazılır. Ürünün kendi kodu MIT lisansı altındadır.
 

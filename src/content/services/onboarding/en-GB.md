@@ -39,9 +39,9 @@ Three things: a test environment for your application, a technical contact perso
 </details>
 
 <details>
-<summary>Does the package change Keycloak's code?</summary>
+<summary>Does the package change the identity layer's code?</summary>
 
-No. Keycloak's code stays untouched. We work only with configuration and the extension points that Keycloak provides.
+No. The code of the identity layer stays untouched. We work only with configuration and the extension points it provides.
 
 </details>
 

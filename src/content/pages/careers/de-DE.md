@@ -16,7 +16,7 @@ Die Anmeldung ist die erste Tür zu jeder Anwendung. Klemmt sie, kommt niemand h
 ## Unsere Kultur
 
 - **Sorgfalt vor Tempo:** Wir schreiben zuerst den Test, dann den Code. Einen Fehler finden wir lieber im Test als nachts im Betrieb.
-- **Offen arbeiten:** Entscheidungen stehen schriftlich im öffentlichen [Leitfaden](ext:guideline). Wer wissen will, warum wir etwas so gebaut haben, kann es nachlesen, statt raten zu müssen.
+- **Offen arbeiten:** Wir halten Entscheidungen schriftlich in einem Leitfaden fest, den wir auf Anfrage weitergeben. Wer wissen will, warum wir etwas so gebaut haben, kann es nachlesen, statt raten zu müssen.
 - **Klare Sprache:** Wir schreiben so, dass uns auch Menschen ohne Fachwissen verstehen. Das gilt für Dokumente ebenso wie für Oberflächen.
 - **Drei Sprachen, ein Team:** Wir arbeiten auf Deutsch, Englisch und Türkisch zusammen.
 - **Vielfalt:** Wir freuen uns über jede Bewerbung, unabhängig von Geschlecht, Herkunft, Alter, Religion, Behinderung oder sexueller Identität.

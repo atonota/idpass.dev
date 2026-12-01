@@ -13,7 +13,7 @@ Burada tarih ya da süre aramayın, onları bilerek yazmadık. Sırayı yalnızc
 
 ## Sıra neye bağlı?
 
-Ürün, platformun P7 fazında yer alır. Faz, projenin bir aşamasıdır. P7 ancak P1 ve P2 tamamlandığında açılır. P1 temeli atar ve platformun Keycloak girişini kurar. {{PRODUCT_NAME}} bu girişin üzerinde yükselir. P2 tahsilatı getirir, çünkü ürün ücretlidir. Ürünün Frappe tarafı corecore SDK ile tamamlanacak. SDK, geliştiricilerin kendi yazılımlarını kurarken kullandığı bir araç takımıdır.
+Ürün, platformun P7 fazında yer alır. Faz, projenin bir aşamasıdır. P7 ancak P1 ve P2 tamamlandığında açılır. P1 temeli atar ve platformun girişini kurar. {{PRODUCT_NAME}} bu girişin üzerinde yükselir. P2 tahsilatı getirir, çünkü ürün ücretlidir. Ürünün uygulama katmanı corecore SDK ile tamamlanacak. SDK, geliştiricilerin kendi yazılımlarını kurarken kullandığı bir araç takımıdır.
 
 Geliştirme çoktan başladı. Erken başlangıç ürünün yerini yine de değiştirmez ve ürün P7 fazında kalır.
 
@@ -29,4 +29,4 @@ Geliştirme çoktan başladı. Erken başlangıç ürünün yerini yine de deği
 
 <div data-embed="requirements"></div>
 
-Her gereksinimin tam metnini [yönerge sitesinde](ext:guidelineRequirements) bulabilirsiniz. Fazların birbirinin üzerine nasıl kurulduğunu ve birbirine nasıl bağlandığını [yol haritası](ext:guidelineRoadmap) gösterir.
+Her gereksinimin tam metni yönerge belgelerinde yazılıdır. Fazların birbirinin üzerine nasıl kurulduğunu ve birbirine nasıl bağlandığını yol haritası gösterir. Bu belgeleri istek üzerine paylaşırız.

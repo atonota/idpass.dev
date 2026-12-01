@@ -16,7 +16,7 @@ Viele Teams bauen dafür eine eigene Anmeldung. Sie speichern Passwörter, pfleg
 
 ## Unser empfohlener Ansatz
 
-1. **Anbindung per OIDC:** Ihre Anwendung bindet {{PRODUCT_NAME}} als gewöhnlicher OIDC-Client an. Keycloak übernimmt Anmeldung, Anmeldeverfahren und Sitzungen.
+1. **Anbindung per OIDC:** Ihre Anwendung bindet {{PRODUCT_NAME}} als gewöhnlicher OIDC-Client an. Die Identitätsschicht übernimmt Anmeldung, Anmeldeverfahren und Sitzungen.
 2. **Organisationen getrennt halten:** Mit [{{PRODUCT_NAME}} Organisations](product:organisations) hat jede Person in jeder Organisation eine eigene Mitgliedschaft und Rolle.
 3. **Berechtigung getrennt prüfen:** Jede Aktion wird einzeln entschieden. Eine Anmeldung allein öffnet keine Aktion.
 4. **Firmenanmeldung anbieten:** Kunden mit eigenem Identitätsanbieter können ihn für ihre Organisation vorschreiben.

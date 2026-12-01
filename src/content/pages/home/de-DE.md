@@ -1,7 +1,7 @@
 ---
 title: "Eine Anmeldung für alle Ihre Anwendungen"
 nav: "Startseite"
-summary: "{{PRODUCT_NAME}} ist die gemeinsame Anmeldung auf Basis von Keycloak. Sie klärt, wer jemand ist, und lässt jede Aktion gesondert prüfen: Wer hereinkommt, darf noch lange nicht alles."
+summary: "{{PRODUCT_NAME}} ist die gemeinsame Anmeldung auf Basis einer quelloffenen Identitäts- und Zugriffsverwaltung (IAM). Sie klärt, wer jemand ist, und lässt jede Aktion gesondert prüfen: Wer hereinkommt, darf noch lange nicht alles."
 path: ""
 status: "published"
 demo: true
@@ -11,7 +11,7 @@ demo: true
 
 Wer sich anmeldet, hat bewiesen, wer er ist. Mehr nicht. Ein Ausweis an der Pforte öffnet auch nicht jede Tür im Haus, und genauso darf eine angemeldete Person nicht automatisch jede Aktion ausführen. Ohne Mitgliedschaft in einer Organisation kann sie dort zum Beispiel keine Bestellung aufgeben.
 
-{{PRODUCT_NAME}} beantwortet deshalb zwei Fragen getrennt. Keycloak klärt, wer eine Person ist. Der Frappe-Teil klärt, ob diese Person eine bestimmte Aktion ausführen darf. Diese Trennung ist kein Detail der Technik, sie ist das Herz des Produkts. Mehr dazu im Leitfaden [Anmeldung ist keine Berechtigung](resource:signing-in-not-permission).
+{{PRODUCT_NAME}} beantwortet deshalb zwei Fragen getrennt. Die Identitätsschicht klärt, wer eine Person ist. Die Anwendungsschicht klärt, ob diese Person eine bestimmte Aktion ausführen darf. Diese Trennung ist kein Detail der Technik, sie ist das Herz des Produkts. Mehr dazu im Leitfaden [Anmeldung ist keine Berechtigung](resource:signing-in-not-permission).
 
 <h2 id="steps">In vier Schritten angemeldet</h2>
 

@@ -16,7 +16,7 @@ Salı sabahı, saat dokuzu biraz geçiyor. Bir çalışan giriş yaptı, panel a
 
 Birçok uygulama bu sorunun yanıtını belirteçteki rolden okur. Belirteç, girişten sonra uygulamaya taşınan kısa bir kayıttır. Ne var ki o rol giriş anında yazılmıştır ve çoktan eskimiş olabilir. Belki de kişi daha dün başka bir bölüme geçmiştir.
 
-{{PRODUCT_NAME}} Organisations bu soruyu her işlemde yeniden sorar. Ürünün Frappe tarafı, kişinin her kuruluştaki üyeliğini ve oradaki rolünü bilir. Üyelik yoksa işlem kapalı kalır. Belirleyici olan, belirteçteki eski bir mühür değil, işlem anındaki gerçek durumdur.
+{{PRODUCT_NAME}} Organisations bu soruyu her işlemde yeniden sorar. Ürünün uygulama katmanı, kişinin her kuruluştaki üyeliğini ve oradaki rolünü bilir. Üyelik yoksa işlem kapalı kalır. Belirleyici olan, belirteçteki eski bir mühür değil, işlem anındaki gerçek durumdur.
 
 <div data-embed="capabilities"></div>
 
@@ -28,7 +28,7 @@ Modül her işlemden önce, hep aynı sırayla üç soru sorar:
 2. Geçerliyse zorunlu mu?
 3. Güncel kanıt ne söylüyor?
 
-Kanıtı sunucu kendi kayıtlarından toplar. Tarayıcının yanında getirdiği rollere ve kanıtlara hiç bakmaz. Bitiş zamanı olmayan kanıt geçerli sayılmaz. Bir kural henüz boşsa sonuç “yapılandırma gerekiyor” olur. Frappe bu durumda “System Manager” rolü için bir görev açar. Böylece kurallardaki bir boşluk açık bir kapıya değil, birinin masasındaki bir göreve dönüşür.
+Kanıtı sunucu kendi kayıtlarından toplar. Tarayıcının yanında getirdiği rollere ve kanıtlara hiç bakmaz. Bitiş zamanı olmayan kanıt geçerli sayılmaz. Bir kural henüz boşsa sonuç “yapılandırma gerekiyor” olur. Uygulama katmanı bu durumda yönetici rolü için bir görev açar. Böylece kurallardaki bir boşluk açık bir kapıya değil, birinin masasındaki bir göreve dönüşür.
 
 Bu ayrımın ardındaki düşünceyi [Giriş yetki değildir](resource:signing-in-not-permission) yazısı anlatır.
 
@@ -47,7 +47,7 @@ Organisations modülü bir {{PRODUCT_NAME}} planının üzerine eklenir. Bütün
 <details>
 <summary>Organisations modülünü bugün kullanabilir miyim?</summary>
 
-Henüz değil. {{PRODUCT_NAME}} canlıya geçmedi. İşlem kararı Frappe tarafına bağlandı ve yerel testlerden geçti. Ama canlı bir sunucuda henüz denenmedi.
+Henüz değil. {{PRODUCT_NAME}} canlıya geçmedi. İşlem kararı uygulama katmanına bağlandı ve yerel testlerden geçti. Ama canlı bir sunucuda henüz denenmedi.
 
 </details>
 

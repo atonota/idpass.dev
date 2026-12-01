@@ -31,8 +31,8 @@ export function identityHost(kind, environment) {
 export const LOGIN_HOST = identityHost('login');
 export const API_HOST = identityHost('api');
 
-/** Keycloak realm named in the project documents. */
-export const REALM = 'platform';
+/** Tenant (sign-in area) named in the project documents. */
+export const TENANT = 'platform';
 
 /**
  * Where this site is served. Production runs at the root of its own domain (owner's decision,
@@ -68,8 +68,6 @@ export const GITHUB_ORG = 'atonota';
 export const REPOS = {
   // The product's own repository. On 30 Nov 2026 it was public, empty, with issues switched on.
   product: { name: `${GITHUB_ORG}/idpass`, url: `${GITHUB}/${GITHUB_ORG}/idpass` },
-  // Where the product code lives today: the identity folder of the platform backend.
-  current: { name: 'metafrappe/backend', path: 'identity', url: `${GITHUB}/metafrappe/backend/tree/main/identity` },
   corecore: { name: `${GITHUB_ORG}/corecore`, url: `${GITHUB}/${GITHUB_ORG}/corecore` },
   site: { name: `${GITHUB_ORG}/idpass.dev`, url: `${GITHUB}/${GITHUB_ORG}/idpass.dev` },
 };
@@ -84,21 +82,6 @@ export const SECURITY_REPORT_URL = `${REPOS.product.url}/security/advisories/new
  * reports it as disabled again; the note then returns.
  */
 export const SECURITY_REPORTING_OPEN = true;
-
-/** The project's guideline site (Turkish): requirements, decisions and roadmap. */
-const GUIDE = 'https://karacaismail.github.io/frappesetup/';
-export const GUIDELINE = {
-  url: GUIDE,
-  productPage: `${GUIDE}atonota-login/`,
-  promoDraft: `${GUIDE}atonota-login-tanitim/`,
-  requirements: `${GUIDE}gereksinimler/`,
-  roadmap: `${GUIDE}yol-haritasi/`,
-  keycloak: `${GUIDE}rail-4-keycloak/`,
-  decisions: `${GUIDE}kararlar/`,
-};
-
-/** Address of one requirement row on the guideline's requirements page. */
-export const requirementUrl = (id) => `${GUIDELINE.requirements}#req-${id}`;
 
 /** Sibling sites of the corecore SDK. */
 export const CORECORE = {
@@ -160,26 +143,17 @@ export const PLACEHOLDERS = {
   IDENTITY_DOMAIN,
   LOGIN_HOST,
   API_HOST,
-  REALM,
+  TENANT,
   PRODUCT_REPO: REPOS.product.name,
-  CURRENT_REPO: REPOS.current.name,
   CORECORE_REPO: REPOS.corecore.name,
   HOSTING_NAME: HOSTING.name,
 };
 
 /** Outside addresses the Markdown bodies may link as ext:<key>. */
 export const EXTERNAL_LINKS = {
-  guideline: GUIDELINE.url,
-  guidelineProduct: GUIDELINE.productPage,
-  guidelinePromo: GUIDELINE.promoDraft,
-  guidelineRequirements: GUIDELINE.requirements,
-  guidelineRoadmap: GUIDELINE.roadmap,
-  guidelineKeycloak: GUIDELINE.keycloak,
-  guidelineDecisions: GUIDELINE.decisions,
   productRepo: REPOS.product.url,
   productIssues: CONTACT_CHANNELS.technical_issues_url,
   siteIssues: CONTACT_CHANNELS.site_issues_url,
-  currentRepo: REPOS.current.url,
   corecoreRepo: REPOS.corecore.url,
   corecoreDev: CORECORE.dev.url,
   corecoreApp: CORECORE.app.url,

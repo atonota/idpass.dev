@@ -6,5 +6,5 @@
   "order": 3,
   "parent": "company",
   "demo": true,
-  "demo_note": "Onboarding steps, requirements, payment terms and the invoice address are demo content. Real: platform servers at Hetzner."
+  "demo_note": "Onboarding steps, requirements, payment terms and the invoice address are demo content. Real: platform servers in data centres in Germany (EU)."
 }

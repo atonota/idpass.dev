@@ -31,7 +31,7 @@ Giriş, insanların her gün, çoğu zaman birkaç kez ve genellikle aceleyle ba
 
 {{PRODUCT_NAME}} ürününün kendi kodu MIT lisansı altındadır. Herkes bu kodu okuyabilir, denetleyebilir ve yeniden kullanabilir. Ürünün herkese açık, kendine ait bir [deposu](ext:productRepo) vardır.
 
-Ürünümüzü Keycloak (Apache-2.0) ve Frappe (MIT) üzerine kurarız. Kodlarını ne kopyalarız ne de değiştiririz. Bu projelerde bir hata bulduğumuzda, onu herkes için düzeltilebileceği yere, yani projenin kendisine bildiririz. Açık yazılımdan ekmeğini kazanan, ona bir şeyler de geri vermelidir. Bu yüzden ekipteki herkesin açık kaynak projelere kendi katkıları için yılda beş iş günü vardır.
+Ürünümüzü, kendi lisanslarını taşıyan açık kaynak projeler üzerine kurarız. Projelerin tam listesini istek üzerine paylaşırız. Kodlarını ne kopyalarız ne de değiştiririz. Bu projelerde bir hata bulduğumuzda, onu herkes için düzeltilebileceği yere, yani projenin kendisine bildiririz. Açık yazılımdan ekmeğini kazanan, ona bir şeyler de geri vermelidir. Bu yüzden ekipteki herkesin açık kaynak projelere kendi katkıları için yılda beş iş günü vardır.
 
 ## Erişilebilirlik
 

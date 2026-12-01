@@ -17,7 +17,7 @@ Girişi anlatmak kolaydır. Asıl zorluk girişten sonra başlar. Yeni bir çal�
 
 - Kuruluşlar, üyelikler ve roller için yönetim ekranları geliştirirsiniz. Ön yüzde TypeScript, arka yüzde Python kullanırsınız.
 - Hesaplar için self servis ekranları kurarsınız: parola, geçiş anahtarları, ikinci adım ve oturumu açık cihazlar.
-- Arayüzü, açık ve sınanmış API'lerle Frappe tarafına bağlarsınız.
+- Arayüzü, açık ve sınanmış API'lerle uygulama katmanına bağlarsınız.
 - Önce testi, ardından kodu yazarsınız. Bu kural tarayıcıda da sunucuda da geçerlidir.
 - Her ekranın erişilebilir olmasını ve 320 piksel genişliğindeki bir ekranda çalışmasını sağlarsınız.
 
@@ -25,8 +25,8 @@ Girişi anlatmak kolaydır. Asıl zorluk girişten sonra başlar. Yeni bir çal�
 
 - Full-stack geliştirici olarak iki ile dört yıl arası deneyim
 - Ön yüzde TypeScript ve React ile rahat çalışmak
-- Arka yüzde Python deneyimi. Frappe bilmeniz büyük bir artıdır.
-- Keycloak, OIDC ya da benzer bir kimlik sistemi hakkında temel bilgi değerlidir.
+- Arka yüzde Python deneyimi. Bir Python uygulama çatısını ya da ERP sistemlerini bilmeniz büyük bir artıdır.
+- Kimlik ve erişim yönetimi (IAM) ya da OIDC hakkında temel bilgi değerlidir.
 - Çok iyi İngilizce. Almanca ya da Türkçe bilmeniz artı puandır.
 
 ## Size sunduklarımız

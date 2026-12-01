@@ -1,6 +1,6 @@
 {
   "meta": {
-    "description": "{product} is a sign-in product built on Keycloak. This site describes the product, its solutions and its development status.",
+    "description": "{product} is a sign-in product for identity and access management. This site describes the product, its solutions and its development status.",
     "languageName": "English (UK)",
     "published": "Published on {date}",
     "eventDate": "Date: {date}",
@@ -118,14 +118,14 @@
     "businessText": "Find out which problem {product} solves and how your organisation keeps sign-in firmly in its own hands.",
     "developersTitle": "For development teams",
     "developersText": "Find out how to connect an application over OIDC and which parts are already available today.",
-    "docsCentre": "Technical documentation (in Turkish)",
+    "docsCentre": "Technical documentation on request",
     "storyTitle": "An ordinary Monday, only quieter",
     "storyIntro": "This is how signing in is meant to feel once {product} is live: three scenes from a perfectly ordinary working day."
   },
   "listing": {
     "docsTitle": "Technical documentation",
-    "docsText": "Requirements, decisions and the detailed development status are on the project's guideline site. That site is in Turkish.",
-    "docsLink": "Open the guideline site (in Turkish)",
+    "docsText": "We send the requirements, decisions and the detailed development status on request. These documents are in Turkish.",
+    "docsLink": "Ask for the documents",
     "empty": "There are no published entries here yet."
   },
   "product": {
@@ -144,7 +144,7 @@
     "evidence": "Evidence: {file}",
     "why": "Why not yet: {reason}",
     "requirementsTitle": "Requirements G-157 to G-167",
-    "requirementsText": "Each requirement leads to its row on the guideline site. That site is in Turkish."
+    "requirementsText": "The numbers match our internal list of requirements. We send that list on request; it is in Turkish."
   },
   "trust": {
     "reportingClosed": "Private reporting through GitHub is not yet switched on for this repository. Until then you cannot send a confidential report there. Please do not publish a vulnerability as a public issue.",
@@ -371,7 +371,7 @@
     },
     "product": {
       "title": "Get to know {product}",
-      "text": "Built on Keycloak, {product} is to give you one sign-in for all your applications. The product page shows which features are planned and how far each one has come.",
+      "text": "{product} is to give you one sign-in for all your applications. The product page shows which features are planned and how far each one has come.",
       "action": "View the product"
     },
     "careers": {

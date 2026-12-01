@@ -11,7 +11,7 @@ Eine Anmeldung fällt selten zur Bürozeit aus. Sie streikt am Sonntagabend, wei
 ## Was Sie erhalten
 
 - Überwachung von Anmeldungen, Fehlerquoten und Zertifikaten an 365 Tagen im Jahr.
-- Updates von Keycloak und den Erweiterungen von {{PRODUCT_NAME}}, jedes erst nach Abstimmung mit Ihnen.
+- Updates der Identitätsschicht und der Erweiterungen von {{PRODUCT_NAME}}, jedes erst nach Abstimmung mit Ihnen.
 - Hilfe bei Störungen mit festen Reaktionszeiten.
 - Einen Monatsbericht mit Kennzahlen, Vorfällen und konkreten Empfehlungen.
 
@@ -41,7 +41,7 @@ Der Vertrag läuft zwölf Monate und verlängert sich danach um jeweils ein Jahr
 <details>
 <summary>Wo laufen die Server?</summary>
 
-Die Plattform läuft auf Servern von Hetzner. Ein externer Prüfanbieter speichert seine Daten getrennt davon.
+Die Plattform läuft auf Servern in Rechenzentren in Deutschland (EU). Ein externer Prüfanbieter speichert seine Daten getrennt davon.
 
 </details>
 

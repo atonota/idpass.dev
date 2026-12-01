@@ -1,6 +1,6 @@
 ---
 title: "Mid-level Identity and Access Management (IAM) Engineer"
-summary: "You run and extend Keycloak as the core of {{PRODUCT_NAME}}: sign-in methods, sessions and the connection over OIDC, without ever touching Keycloak's own code."
+summary: "You run and extend the identity layer at the core of {{PRODUCT_NAME}}: sign-in methods, sessions and the connection over OIDC, without ever touching the upstream code beneath it."
 slug: "mid-level-iam-engineer"
 status: "published"
 demo: true
@@ -11,20 +11,20 @@ employment: "Full-time"
 
 ## About the role
 
-Keycloak is the heart of {{PRODUCT_NAME}}. It handles sign-in, sign-in methods and sessions. You make sure that this heart beats steadily and securely and stays easy to extend. One rule has no exceptions: we do not change Keycloak's code. We extend Keycloak only in the ways it provides. That is sometimes the longer road, but it is the one that keeps every new version from becoming a nail-biter.
+The identity and access management (IAM) layer is the heart of {{PRODUCT_NAME}}. It handles sign-in, sign-in methods and sessions. You make sure that this heart beats steadily and securely and stays easy to extend. One rule has no exceptions: we do not change the upstream code of the open-source IAM software we build on. We extend it only in the ways it provides. That is sometimes the longer road, but it is the one that keeps every new version from becoming a nail-biter.
 
 ## Your tasks
 
 - You set up sign-in flows, for example with Google, Apple and LinkedIn.
 - You take forward the sign-in methods that are still in development: the email link and the second step with a passkey.
-- You write extensions for Keycloak without changing Keycloak's code.
-- You work with the front-end team on the sign-in screens that are to be built with Keycloakify.
+- You write extensions for the identity layer without changing its upstream code.
+- You work with the front-end team on the sign-in screens we plan to build.
 - You check every change with tests and take part in security reviews.
 
 ## Your profile
 
 - Two to four years of experience in identity and access management (IAM)
-- Hands-on experience with Keycloak; a comparable identity system is welcome too
+- Hands-on experience running and extending an open-source IAM server
 - Solid knowledge of OIDC, OAuth 2.0 and PKCE
 - Experience with Java for extensions
 - Experience with containers and Linux servers

@@ -11,7 +11,7 @@ Giriş sistemleri mesai saatinde pek çökmez. Bir pazar akşamı süresi dolan 
 ## Paketin içinde neler var?
 
 - Girişleri, hata oranlarını ve sertifikaları yılın 365 günü izleriz.
-- Keycloak'ı ve {{PRODUCT_NAME}} eklentilerini güncel tutarız. Her güncellemeyi önce sizinle konuşur, onayınızı alırız.
+- Kimlik ve erişim yönetimi (IAM) katmanını ve {{PRODUCT_NAME}} eklentilerini güncel tutarız. Her güncellemeyi önce sizinle konuşur, onayınızı alırız.
 - Arıza anında, önceden belirlenmiş yanıt süreleri içinde yanınızda oluruz.
 - Her ay temel ölçümleri, yaşanan olayları ve somut önerileri bir araya getiren bir rapor alırsınız.
 
@@ -41,7 +41,7 @@ Sözleşme on iki ay sürer, ardından her yıl kendiliğinden bir yıl daha uza
 <details>
 <summary>Sunucular nerede çalışır?</summary>
 
-Platform Hetzner sunucularında çalışır. Dış doğrulama sağlayıcısı kendi verilerini bunlardan ayrı tutar.
+Platform Almanya'daki veri merkezlerinde (AB) çalışır. Dış doğrulama sağlayıcısı kendi verilerini bunlardan ayrı tutar.
 
 </details>
 

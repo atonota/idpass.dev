@@ -4,6 +4,7 @@ import { fileURLToPath } from 'node:url';
 import { defineConfig } from 'astro/config';
 import { SITE_BASE, SITE_URL } from './src/site.config.mjs';
 import { sitemapIntegration } from './src/integrations/sitemap.ts';
+import denyGuard from './src/integrations/deny-guard.mjs';
 
 // Addresses never end in a slash (owner's information architecture): every page is built as a file
 // (de/produkte.html) and GitHub Pages serves it at /de/produkte. sitemap.xml and sitemap.txt are written
@@ -56,7 +57,7 @@ export default defineConfig({
   // Pages are plain documents: no client router and no prefetching of other pages.
   prefetch: false,
   devToolbar: { enabled: false },
-  integrations: [folderIndexCopies, sitemapIntegration()],
+  integrations: [folderIndexCopies, sitemapIntegration(), denyGuard()],
   // Code blocks keep the site's tokens; no inline colours from a highlighter.
   markdown: { syntaxHighlight: false },
   vite: {

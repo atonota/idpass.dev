@@ -16,7 +16,7 @@ Many teams build their own sign-in for this. They store passwords, keep roles in
 
 ## Our recommended approach
 
-1. **Connect over OIDC:** your application connects to {{PRODUCT_NAME}} as an ordinary OIDC client. Keycloak handles sign-in, sign-in methods and sessions.
+1. **Connect over OIDC:** your application connects to {{PRODUCT_NAME}} as an ordinary OIDC client. The identity layer handles sign-in, sign-in methods and sessions.
 2. **Keep organisations apart:** with [{{PRODUCT_NAME}} Organisations](product:organisations), each person has a separate membership and role in each organisation.
 3. **Check permission separately:** every action is decided on its own. Signing in alone never opens an action.
 4. **Offer company sign-in:** customers with their own identity provider can require it for their organisation.

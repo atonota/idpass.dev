@@ -24,14 +24,14 @@ Your organisation requires its own company sign-in in {{PRODUCT_NAME}}. Your sta
 
 1. If the platform does not report a confirmed email address, the system rejects the sign-in.
 2. If no account with that email address exists yet, a new one is opened. The person cannot type in the address themselves.
-3. If an account already exists, Keycloak asks. The person confirms the link.
+3. If an account already exists, the identity layer asks. The person confirms the link.
 4. The person then signs in again with the password of the existing account.
 
 An email link never links accounts either. Knowing your address puts no key in anyone's hand.
 
 ### Exceptions only with a second person
 
-The company provider must report confirmed email addresses. Without that confirmation, the provider needs an exception record in Frappe. One person requests the record and a second person approves it. An approved record is never changed or deleted: every change creates a new record, so the history stays legible. Social platforms never receive an exception. The domain in the record must belong to the organisation.
+The company provider must report confirmed email addresses. Without that confirmation, the provider needs an exception record in the application layer. One person requests the record and a second person approves it. An approved record is never changed or deleted: every change creates a new record, so the history stays legible. Social platforms never receive an exception. The domain in the record must belong to the organisation.
 
 ## Capabilities this solution uses
 

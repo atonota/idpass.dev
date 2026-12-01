@@ -13,7 +13,7 @@ Für einige Aufgaben setzen wir spezialisierte Dienstleister ein. Sie verarbeite
 
 | Name | Zweck | Standort |
 |---|---|---|
-| Hetzner Online GmbH | Hosting der Plattform | Deutschland |
+| Rechenzentrumsbetreiber in Deutschland (EU) | Hosting der Plattform | Deutschland |
 | Kranichpost Mailversand GmbH | Versand von E-Mails, zum Beispiel Anmeldelinks | Deutschland |
 | Fernhill Support Systems Ltd. | Werkzeug für Supportanfragen | Irland |
 | Kuura Backup Oy | Speicher für verschlüsselte Sicherungen | Finnland |

@@ -29,7 +29,7 @@ Bugün bildiğimiz sınırlar şunlardır:
 
 - Siteyi henüz gerçek cihazlarda denemedik. Ekran okuyucuyla yapılacak denemeler de hâlâ sırada bekliyor. Ekran okuyucu, ekrandaki yazıyı sesli okuyan programdır.
 - Ana sayfadaki logo hareket eder. Hareketi bir düğmeyle durdurabilirsiniz. Sisteminiz az hareket isterse logo kıpırdamadan durur.
-- Teknik belgeler [yönerge sitesinde](ext:guideline) durur ve yalnızca Türkçedir. Türkçe bilmeyen okurlar için bu bir sınırdır.
+- Teknik belgeleri istek üzerine paylaşırız. Bu belgeler yalnızca Türkçedir. Türkçe bilmeyen okurlar için bu bir sınırdır.
 
 ## Bir engeli bize bildirin
 

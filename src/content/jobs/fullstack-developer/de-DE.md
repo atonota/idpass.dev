@@ -17,7 +17,7 @@ Eine Anmeldung ist schnell erklärt. Schwieriger wird es danach: Wer lädt neue 
 
 - Sie entwickeln Verwaltungsseiten für Organisationen, Mitgliedschaften und Rollen, mit TypeScript im Frontend und Python im Backend.
 - Sie bauen die Selbstbedienung für Konten: Passwort, Passkeys, zweiter Schritt und angemeldete Geräte.
-- Sie verbinden Oberfläche und Frappe-Teil über klare, geprüfte Schnittstellen.
+- Sie verbinden Oberfläche und Anwendungsschicht über klare, geprüfte Schnittstellen.
 - Sie schreiben zuerst den Test und danach den Code, im Browser ebenso wie auf dem Server.
 - Sie achten darauf, dass jede Seite barrierefrei ist und auf einem Bildschirm von 320 Pixeln Breite funktioniert.
 
@@ -25,8 +25,8 @@ Eine Anmeldung ist schnell erklärt. Schwieriger wird es danach: Wer lädt neue 
 
 - Zwei bis vier Jahre Erfahrung als Full-Stack-Entwicklerin oder Full-Stack-Entwickler
 - Sicherer Umgang mit TypeScript und React im Frontend
-- Erfahrung mit Python im Backend, Kenntnisse in Frappe sind ein großes Plus
-- Grundwissen über Keycloak, OIDC oder vergleichbare Identitätssysteme ist willkommen
+- Erfahrung mit Python im Backend, Kenntnisse eines Python-Webframeworks sind ein großes Plus
+- Grundwissen über Identitäts- und Zugriffsverwaltung (IAM) und OIDC ist willkommen
 - Sehr gutes Englisch; Deutsch oder Türkisch ist ein Plus
 
 ## Was wir bieten

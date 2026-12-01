@@ -41,7 +41,7 @@ Bağımsız bir denetim şirketi yıllık hesapları her yıl denetler. Kurallar
 
 ## Şeffaflık
 
-Ürünle ilgili önemli kararları yazıya geçiririz. Bu kararlar herkese açık [yönerge sitesinin kararlar bölümünde](ext:guidelineDecisions) durur. Böylece herkes, yıllar sonra bile, neye ve neden karar verdiğimizi okuyabilir.
+Ürünle ilgili önemli kararları yazıya geçiririz. Bu kararları yönerge belgelerinin kararlar bölümünde toplarız. Belgeleri istek üzerine paylaşırız. Böylece herkes, yıllar sonra bile, neye ve neden karar verdiğimizi okuyabilir.
 
 ## Kural ihlalini bildirme
 

@@ -11,11 +11,11 @@ employment: "Tam zamanlı"
 
 ## Görev hakkında
 
-Giriş ekranı, insanların {{PRODUCT_NAME}} ürününden gördüğü ilk şeydir. Bir şey takıldığında akıllarında kalan da odur. Bu ekranları Keycloakify ile React'te yazmayı planlıyoruz. Böylece ekranları yine Keycloak sunacak ve güvenlik akışlarını o yönetecek, ama ekranlar Keycloak'a benzemeyecek. Bu ekranların açık, hızlı ve herkes için kullanılabilir olmasından siz sorumlusunuz.
+Giriş ekranı, insanların {{PRODUCT_NAME}} ürününden gördüğü ilk şeydir. Bir şey takıldığında akıllarında kalan da odur. Bu ekranları React'te, giriş sayfalarını tasarlamaya yarayan bir araçla yazmayı planlıyoruz. Ekranları yine kimlik ve erişim yönetimi (IAM) katmanı sunacak. Güvenlik akışlarını da bu katman yönetecek. Ama ekranlar katmanın hazır görünümüne benzemeyecek. Bu ekranların açık, hızlı ve herkes için kullanılabilir olmasından siz sorumlusunuz.
 
 ## Görevleriniz
 
-- Giriş ekranlarını React, TypeScript ve Keycloakify ile geliştirirsiniz.
+- Giriş ekranlarını React ve TypeScript ile geliştirirsiniz.
 - Önce 320 piksel genişliğindeki ekranlar için tasarlar, büyük ekranlara ancak sonra geçersiniz.
 - Her ekranın WCAG 2.2 kurallarının AA düzeyini karşılamasını sağlarsınız.
 - Her ekranı Chromium ve WebKit üzerinde fareyle, dokunmayla ve klavyeyle otomatik olarak sınarsınız.
@@ -24,7 +24,7 @@ Giriş ekranı, insanların {{PRODUCT_NAME}} ürününden gördüğü ilk şeydi
 ## Sizden beklediklerimiz
 
 - React ve TypeScript ile ilk iş deneyimi. Bir ile iki yıl arası deneyim ya da bize gösterebileceğiniz kendi projeleriniz yeterlidir.
-- Keycloakify deneyimi artıdır. Bilmiyorsanız size seve seve öğretiriz.
+- Giriş sayfalarını tasarlamaya yarayan araçlarla deneyim artıdır. Bilmiyorsanız size seve seve öğretiriz.
 - Erişilebilir arayüzler konusunda sağlam bilgi
 - Tarayıcıda otomatik test deneyimi, örneğin Playwright ile
 - Temiz CSS'e ve tasarım sistemlerine düşkünlük

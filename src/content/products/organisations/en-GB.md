@@ -16,7 +16,7 @@ Tuesday, just after nine. An employee has signed in, the dashboard is open, the 
 
 Many applications read the answer from a role in the sign-in token. The catch: that role was issued at sign-in and may have gone stale long ago, perhaps because the person moved to another department yesterday.
 
-{{PRODUCT_NAME}} Organisations asks the question afresh for every action. The product's Frappe part knows a person's membership of each organisation and their role there. Without a membership, the action stays closed. What counts is not an old stamp in a token but the state of things at the moment of the action.
+{{PRODUCT_NAME}} Organisations asks the question afresh for every action. The product's application layer knows a person's membership of each organisation and their role there. Without a membership, the action stays closed. What counts is not an old stamp in a token but the state of things at the moment of the action.
 
 <div data-embed="capabilities"></div>
 
@@ -28,7 +28,7 @@ Before every action the module asks three questions, always in the same order:
 2. If it does, is it mandatory?
 3. What does the current evidence say?
 
-The server gathers the evidence from its own records. Roles and evidence sent along by the browser are never even read. Evidence without an expiry time does not count. If a rule is still empty, the result is “configuration required”. Frappe then opens a task for the “System Manager” role. A gap in the rules thus becomes a task on someone's desk rather than an open door.
+The server gathers the evidence from its own records. Roles and evidence sent along by the browser are never even read. Evidence without an expiry time does not count. If a rule is still empty, the result is “configuration required”. The application layer then opens a task for the administrator role. A gap in the rules thus becomes a task on someone's desk rather than an open door.
 
 The article [Signing in is not permission](resource:signing-in-not-permission) explains the idea behind it.
 
@@ -47,7 +47,7 @@ Organisations is an add-on to a {{PRODUCT_NAME}} plan. All prices are per month 
 <details>
 <summary>Can I use Organisations today?</summary>
 
-Not yet. {{PRODUCT_NAME}} is not live. The action decision is already connected to Frappe and has passed the local tests. It has not yet had to prove itself on a live server.
+Not yet. {{PRODUCT_NAME}} is not live. The action decision is already connected to the application layer and has passed the local tests. It has not yet had to prove itself on a live server.
 
 </details>
 

@@ -41,7 +41,7 @@ Eine unabhängige Wirtschaftsprüfungsgesellschaft prüft jedes Jahr den Jahresa
 
 ## Transparenz
 
-Wichtige Produktentscheidungen halten wir schriftlich fest. Sie stehen öffentlich im [Entscheidungsprotokoll auf unserer Leitfaden-Website](ext:guidelineDecisions). So kann jede Person nachlesen, was wir entschieden haben und warum, auch Jahre später noch.
+Wichtige Produktentscheidungen halten wir schriftlich in einem Entscheidungsprotokoll fest. Das Protokoll erhalten Sie auf Anfrage. So lässt sich nachlesen, was wir entschieden haben und warum, auch Jahre später noch.
 
 ## Hinweise auf Verstöße
 

@@ -17,11 +17,11 @@ Fachleute nennen diesen Angriff „Pre-Account Takeover“. Er beginnt leise. Ei
 
 ## Die fünf Regeln
 
-Keycloak setzt die Regel in einem eigenen Anmeldeablauf um. Fünf Regeln bestimmen, was dort geschieht:
+Die Identitätsschicht setzt die Regel in einem eigenen Anmeldeablauf um. Fünf Regeln bestimmen, was dort geschieht:
 
 1. Die Plattform muss melden, dass die E-Mail-Adresse bestätigt ist. Fehlt diese Meldung, lehnt das System die Anmeldung ab und legt kein Konto an.
 2. Gibt es noch kein Konto mit dieser E-Mail-Adresse, entsteht ein neues. Die Person kann die E-Mail-Adresse dabei nicht selbst eintippen.
-3. Gibt es bereits ein Konto mit dieser E-Mail-Adresse, fragt Keycloak nach. Die Person bestätigt die Verknüpfung.
+3. Gibt es bereits ein Konto mit dieser E-Mail-Adresse, fragt das System nach. Die Person bestätigt die Verknüpfung.
 4. Danach meldet sich die Person erneut an, mit dem Passwort des bestehenden Kontos.
 5. Dieselbe E-Mail-Adresse allein schafft nie eine Verknüpfung. Auch ein Link per E-Mail schafft keine.
 

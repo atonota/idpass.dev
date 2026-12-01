@@ -13,7 +13,7 @@ You will look in vain for dates or durations here, and that is deliberate. The o
 
 ## What the order depends on
 
-The product belongs to phase P7 of the platform. P7 opens only once P1 and P2 are complete. P1 lays the foundation: the platform's Keycloak sign-in, on which {{PRODUCT_NAME}} builds. P2 brings billing, because the product is a paid one. The product's Frappe part will be completed with the corecore SDK.
+The product belongs to phase P7 of the platform. P7 opens only once P1 and P2 are complete. P1 lays the foundation: the platform's sign-in on the identity and access management (IAM) layer, on which {{PRODUCT_NAME}} builds. P2 brings billing, because the product is a paid one. The product's application layer will be completed with the corecore SDK.
 
 Development has already started. The early start does not move the product, though: it stays in phase P7.
 
@@ -29,4 +29,4 @@ The product's requirements carry the IDs G-157 to G-167. Only G-157 is available
 
 <div data-embed="requirements"></div>
 
-You will find the full text of every requirement on the [guideline site](ext:guidelineRequirements). The [roadmap](ext:guidelineRoadmap) shows how the phases build on and depend on one another.
+The full text of every requirement is available on request. So is the roadmap, which shows how the phases build on and depend on one another.

@@ -13,7 +13,7 @@ We use specialist service providers for some tasks. They process personal data o
 
 | Name | Purpose | Location |
 |---|---|---|
-| Hetzner Online GmbH | Platform hosting | Germany |
+| Hosting provider with data centres in Germany (EU) | Platform hosting | Germany |
 | Kranichpost Mailversand GmbH | Sending emails, such as sign-in links | Germany |
 | Fernhill Support Systems Ltd | Support desk tool | Ireland |
 | Kuura Backup Oy | Storage for encrypted backups | Finland |

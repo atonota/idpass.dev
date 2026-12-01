@@ -1,7 +1,7 @@
 ---
 title: "One sign-in for all your applications"
 nav: "Home"
-summary: "{{PRODUCT_NAME}} is the shared sign-in built on Keycloak. It establishes who someone is and checks every action separately: getting in does not mean being allowed to do everything."
+summary: "{{PRODUCT_NAME}} is the shared sign-in built on an open-source identity layer. It establishes who someone is and checks every action separately: getting in does not mean being allowed to do everything."
 path: ""
 status: "published"
 demo: true
@@ -11,7 +11,7 @@ demo: true
 
 Signing in proves who you are. Nothing more. A pass at the front desk does not open every door in the building either, and in the same way a signed-in person is not automatically allowed to carry out every action. Without membership of an organisation, for example, they cannot place an order there.
 
-So {{PRODUCT_NAME}} answers two questions separately. Keycloak settles who a person is. The Frappe part settles whether that person may carry out a given action. This separation is no technical footnote. It is the heart of the product. Read more in the guide [Signing in is not permission](resource:signing-in-not-permission).
+So {{PRODUCT_NAME}} answers two questions separately. The identity layer settles who a person is. The application layer settles whether that person may carry out a given action. This separation is no technical footnote. It is the heart of the product. Read more in the guide [Signing in is not permission](resource:signing-in-not-permission).
 
 <h2 id="steps">Signed in, in four steps</h2>
 

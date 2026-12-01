@@ -69,8 +69,8 @@
         },
         {
           "icon": "code",
-          "title": { "de-DE": "Keine Eingriffe in Keycloak", "en-GB": "No changes inside Keycloak", "tr-TR": "Keycloak koduna dokunmadan" },
-          "text": { "de-DE": "Wir arbeiten an den vorgesehenen Erweiterungspunkten, nie im Keycloak-Code selbst.", "en-GB": "We work at the intended extension points, never inside the Keycloak code itself.", "tr-TR": "Yalnız öngörülen genişletme noktalarında çalışırız. Keycloak kodunun içine asla girmeyiz." }
+          "title": { "de-DE": "Keine Eingriffe in die Identitätsschicht", "en-GB": "No changes inside the identity layer", "tr-TR": "Kimlik katmanının koduna dokunmadan" },
+          "text": { "de-DE": "Wir arbeiten an den vorgesehenen Erweiterungspunkten, nie im Code der Identitäts- und Zugriffsverwaltung (IAM) selbst.", "en-GB": "We work at the intended extension points, never inside the code of the identity and access management (IAM) layer itself.", "tr-TR": "Yalnız öngörülen genişletme noktalarında çalışırız. Kimlik ve erişim yönetimi (IAM) katmanının kodunun içine asla girmeyiz." }
         }
       ]
     },

@@ -16,7 +16,7 @@ Freitagnachmittag, kurz vor Feierabend. Jemand will über ein Konto die Bankverb
 
 Manche Aktionen brauchen mehr als eine Anmeldung. Ein neuer Kunde eröffnet ein Konto. Eine Person ändert eine Bankverbindung. Ein Händler beantragt ein höheres Limit. In solchen Momenten wollen Sie wissen, wer wirklich vor dem Bildschirm sitzt.
 
-{{PRODUCT_NAME}} Verify wird diese Prüfung übernehmen. Ein externer Anbieter prüft dann das Ausweisdokument und gleicht das Gesicht ab. Der Frappe-Teil von {{PRODUCT_NAME}} bewertet das Ergebnis mit seinen eigenen Regeln. Erst dann gibt er die Aktion frei.
+{{PRODUCT_NAME}} Verify wird diese Prüfung übernehmen. Ein externer Anbieter prüft dann das Ausweisdokument und gleicht das Gesicht ab. Die Anwendungsschicht von {{PRODUCT_NAME}} bewertet das Ergebnis mit ihren eigenen Regeln. Erst dann gibt sie die Aktion frei.
 
 <div data-embed="capabilities"></div>
 
@@ -32,7 +32,7 @@ Startet die Kamera nicht, wechselt die Person auf ihr Telefon oder wählt einen 
 
 ## Datenschutz von Anfang an
 
-Rohdaten von Dokument und Gesicht landen nie im Entscheidungseintrag. Dort stehen nur das Ergebnis und sein Nachweis. Die Daten der Plattform liegen auf Servern von Hetzner. Die Daten des Prüfanbieters bleiben davon getrennt. Deren Region steht fest, sobald ein Anbieter gewählt ist.
+Rohdaten von Dokument und Gesicht landen nie im Entscheidungseintrag. Dort stehen nur das Ergebnis und sein Nachweis. Die Daten der Plattform liegen in Rechenzentren in Deutschland (EU). Die Daten des Prüfanbieters bleiben davon getrennt. Deren Region steht fest, sobald ein Anbieter gewählt ist.
 
 ## Preise
 
@@ -52,7 +52,7 @@ Nein. Verify ist geplant. Ein Prüfanbieter ist noch nicht gewählt, und der Cod
 <details>
 <summary>Was ist heute schon gebaut?</summary>
 
-Der Empfang für Prüfmeldungen steht bereits in Frappe. Er weist jede Meldung mit ungültiger Signatur ab und verarbeitet dieselbe Meldung nie zweimal. Solange kein Anbieter gewählt ist, weist er jede Meldung ab.
+Der Empfang für Prüfmeldungen steht bereits in der Anwendungsschicht. Er weist jede Meldung mit ungültiger Signatur ab und verarbeitet dieselbe Meldung nie zweimal. Solange kein Anbieter gewählt ist, weist er jede Meldung ab.
 
 </details>
 

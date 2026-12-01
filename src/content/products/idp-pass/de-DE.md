@@ -1,6 +1,6 @@
 ---
 title: "{{PRODUCT_NAME}}"
-summary: "Eine Anmeldung für alle Ihre Anwendungen, gebaut auf Keycloak. {{PRODUCT_NAME}} klärt getrennt, wer sich anmeldet und was diese Person danach tun darf."
+summary: "Eine Anmeldung für alle Ihre Anwendungen, gebaut auf einer quelloffenen Identitäts- und Zugriffsverwaltung (IAM). {{PRODUCT_NAME}} klärt getrennt, wer sich anmeldet und was diese Person danach tun darf."
 slug: "idp-pass"
 status: "published"
 demo: true
@@ -8,7 +8,7 @@ demo: true
 
 ## Was ist {{PRODUCT_NAME}}?
 
-{{PRODUCT_NAME}} ist eine gemeinsame Anmeldung für Anwendungen, gebaut auf Keycloak und als SaaS betrieben. Keycloak klärt, wer eine Person ist, und der Frappe-Teil entscheidet, ob sie eine bestimmte Aktion ausführen darf. Das Produkt ist noch nicht in Betrieb.
+{{PRODUCT_NAME}} ist eine gemeinsame Anmeldung für Anwendungen, gebaut auf einer quelloffenen Identitäts- und Zugriffsverwaltung (IAM) und als SaaS betrieben. Die IAM-Schicht klärt, wer eine Person ist, und die Anwendungsschicht entscheidet, ob sie eine bestimmte Aktion ausführen darf. Das Produkt ist noch nicht in Betrieb.
 
 ## Welches Problem löst {{PRODUCT_NAME}}?
 
@@ -16,15 +16,15 @@ Das Kundenportal hat sein eigenes Passwortfeld. Das Händlerportal hat ein zweit
 
 {{PRODUCT_NAME}} ersetzt dieses Nebeneinander durch eine gemeinsame Anmeldung. Eine Person meldet sich einmal an und arbeitet danach in mehreren Anwendungen. Wir betreiben das Produkt als SaaS. Andere Unternehmen sollen es gegen Gebühr für ihre eigenen Anwendungen nutzen können.
 
-Der eigentliche Kniff ist eine klare Trennung. Keycloak klärt, wer eine Person ist. Der Frappe-Teil des Produkts entscheidet, ob diese Person eine bestimmte Aktion ausführen darf. Eine gelungene Anmeldung öffnet also noch keine Tür von selbst: Jede Aktion bekommt ihre eigene Antwort.
+Der eigentliche Kniff ist eine klare Trennung. Die IAM-Schicht klärt, wer eine Person ist. Die Anwendungsschicht des Produkts entscheidet, ob diese Person eine bestimmte Aktion ausführen darf. Eine gelungene Anmeldung öffnet also noch keine Tür von selbst: Jede Aktion bekommt ihre eigene Antwort.
 
 <div data-embed="capabilities"></div>
 
 ## Anbindung und Zusammenspiel
 
 - **OIDC:** Ihre Anwendung bindet {{PRODUCT_NAME}} als gewöhnlicher OIDC-Client an. OIDC ist der offene Standard, mit dem Anwendungen eine Anmeldung prüfen.
-- **Keycloak:** Keycloak übernimmt Anmeldung, Anmeldeverfahren und Sitzungen. Sein Code bleibt dabei unverändert.
-- **Frappe:** Der Frappe-Teil verwaltet Mitgliedschaften und entscheidet über Aktionen. Er wird mit dem corecore-SDK vervollständigt.
+- **Identitätsschicht:** Die Identitäts- und Zugriffsverwaltung (IAM) übernimmt Anmeldung, Anmeldeverfahren und Sitzungen. Deren Code bleibt dabei unverändert.
+- **Anwendungsschicht:** Diese Schicht verwaltet Mitgliedschaften und entscheidet über Aktionen. Sie wird mit dem corecore-SDK vervollständigt.
 - **corecore:** corecore nutzt {{PRODUCT_NAME}} standardmäßig für die Anmeldung. Der Anbieter bleibt austauschbar. Mehr dazu auf [corecore.dev](ext:corecoreDev).
 - **Adressen:** Die Anmeldeseite wird unter `{{LOGIN_HOST}}` laufen, das API-Gateway unter `{{API_HOST}}`. Beide Adressen stammen aus der Konfiguration. Der DNS-Eintrag fehlt noch.
 
@@ -71,21 +71,21 @@ Nein. Eine E-Mail-Adresse allein verknüpft keine Konten. Für eine Verknüpfung
 <details>
 <summary>Wo liegen unsere Daten?</summary>
 
-Die Daten der Plattform liegen auf Servern von Hetzner. Die Daten eines externen Prüfanbieters bleiben davon getrennt. Deren Region steht fest, sobald ein Anbieter gewählt ist.
+Die Daten der Plattform liegen in Rechenzentren in Deutschland (EU). Die Daten eines externen Prüfanbieters bleiben davon getrennt. Deren Region steht fest, sobald ein Anbieter gewählt ist.
 
 </details>
 
 <details>
 <summary>Ist der Code offen?</summary>
 
-Ja. Unser eigener Code steht unter der MIT-Lizenz, Keycloak unter Apache-2.0.
+Ja. Unser eigener Code steht unter der MIT-Lizenz. Die Open-Source-Komponenten, auf denen wir aufbauen, stehen unter ihren eigenen Lizenzen. Die vollständige Liste der Komponenten erhalten Sie auf Anfrage.
 
 </details>
 
 <details>
 <summary>Wie hängt {{PRODUCT_NAME}} mit corecore zusammen?</summary>
 
-Die Verbindung läuft in beide Richtungen. corecore bezieht seine Anmeldung von {{PRODUCT_NAME}}. Der Frappe-Teil von {{PRODUCT_NAME}} wird wiederum mit dem corecore-SDK gebaut. Die beiden Produkte hängen also bewusst voneinander ab.
+Die Verbindung läuft in beide Richtungen. corecore bezieht seine Anmeldung von {{PRODUCT_NAME}}. Die Anwendungsschicht von {{PRODUCT_NAME}} wird wiederum mit dem corecore-SDK gebaut. Die beiden Produkte hängen also bewusst voneinander ab.
 
 </details>
 

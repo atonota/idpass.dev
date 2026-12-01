@@ -31,7 +31,7 @@ Eine Anmeldung ist die Türklinke, die Menschen jeden Tag drücken, oft mehrmals
 
 Der eigene Code von {{PRODUCT_NAME}} steht unter der MIT-Lizenz. Jede Person kann ihn lesen, prüfen und weiterverwenden. Das Produkt hat ein eigenes öffentliches [Repository](ext:productRepo).
 
-Wir bauen auf Keycloak (Apache-2.0) und Frappe (MIT) auf. Wir kopieren ihren Code nicht und verändern ihn nicht. Finden wir dort einen Fehler, melden wir ihn dort, wo er für alle behoben werden kann. Wer von offener Software lebt, sollte ihr auch etwas zurückgeben: Jede Person im Team hat fünf Arbeitstage im Jahr für eigene Beiträge zu Open-Source-Projekten.
+Wir bauen auf Open-Source-Komponenten auf, die unter ihren eigenen Lizenzen stehen. Wir kopieren ihren Code nicht und verändern ihn nicht. Finden wir dort einen Fehler, melden wir ihn dort, wo er für alle behoben werden kann. Wer von offener Software lebt, sollte ihr auch etwas zurückgeben: Jede Person im Team hat fünf Arbeitstage im Jahr für eigene Beiträge zu Open-Source-Projekten.
 
 ## Barrierefreiheit
 

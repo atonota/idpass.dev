@@ -9,7 +9,7 @@ demo: true
 
 ## Begleitung vom ersten Tag an
 
-Eine neue Anmeldung betrifft jede Person, die Ihre Anwendung nutzt: die Kundin am Monatsende, den Administrator um Mitternacht, den neuen Kollegen an seinem ersten Morgen. Deshalb überlassen wir keinen Schritt dem Zufall und führen Sie mit einem klaren Plan hindurch. Unsere Fachleute kennen Keycloak, Frappe und die Regeln von {{PRODUCT_NAME}} aus erster Hand.
+Eine neue Anmeldung betrifft jede Person, die Ihre Anwendung nutzt: die Kundin am Monatsende, den Administrator um Mitternacht, den neuen Kollegen an seinem ersten Morgen. Deshalb überlassen wir keinen Schritt dem Zufall und führen Sie mit einem klaren Plan hindurch. Unsere Fachleute kennen die Identitätsschicht, die Anwendungsschicht und die Regeln von {{PRODUCT_NAME}} aus erster Hand.
 
 ## Vier Pakete, die aufeinander aufbauen
 

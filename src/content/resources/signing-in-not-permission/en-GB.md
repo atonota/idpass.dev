@@ -9,29 +9,29 @@ status: "published"
 
 Every application has to answer two questions. The first is: who is this person? The second: may this person carry out this action now? Many systems lump both questions together. Then a sign-in soon turns into a master key that opens every door.
 
-{{PRODUCT_NAME}} keeps the questions apart. Keycloak answers the first, the product's Frappe part the second. Keycloak is an open-source sign-in server. Frappe is the platform's application framework.
+{{PRODUCT_NAME}} keeps the questions apart. The identity layer answers the first, the product's application layer the second. The identity layer is built on an open-source identity and access management (IAM) server. The application layer is where memberships, permissions and data live.
 
 ## Who does what
 
 | Task | Handled by |
 | --- | --- |
-| Sign-in, sign-in methods and sessions | Keycloak |
-| Sign-in through platforms such as Google | Keycloak |
-| Membership and role | Frappe |
-| Decision on an action | Frappe |
-| Record of attempts and decisions | Frappe |
+| Sign-in, sign-in methods and sessions | Identity layer |
+| Sign-in through platforms such as Google | Identity layer |
+| Membership and role | Application layer |
+| Decision on an action | Application layer |
+| Record of attempts and decisions | Application layer |
 
 ## Everyday examples
 
 - A person has signed in but is not a member of the organisation. They cannot place an order there.
 - A guest may submit a public form. Starting a trial, however, takes a confirmed account.
-- Company sign-in is complete, but the membership has not been reported yet. Frappe records this in-between state as “waiting for the service result”.
+- Company sign-in is complete, but the membership has not been reported yet. The application layer records this in-between state as “waiting for the service result”.
 - A limited right is used only once. The last licence seat cannot be given away twice through two requests.
 - A rule changes while an action is under way. An earlier “ready” result is then no longer valid.
 
 ## Three questions for every action
 
-For every action, Frappe works through the same three questions:
+For every action, the application layer works through the same three questions:
 
 1. Does this check apply to this action?
 2. If it does, is the check mandatory?
@@ -45,6 +45,6 @@ The server trusts only what it knows itself. It collects evidence from its own r
 
 ## Status
 
-The decision is connected to Frappe. The Frappe part has two endpoints for it. An endpoint is an address that other software calls. The first endpoint says whether an action is allowed now. The second opens a paid plan. Both have passed the local tests. They have not yet been tried on a live server.
+The decision is wired into the application layer, which has two endpoints for it. An endpoint is an address that other software calls. The first endpoint says whether an action is allowed now. The second opens a paid plan. Both have passed the local tests. They have not yet been tried on a live server.
 
 <div data-embed="capabilities"></div>

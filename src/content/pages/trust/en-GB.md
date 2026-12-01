@@ -11,7 +11,7 @@ Trust cannot simply be claimed. It grows from rules that anyone can check. This 
 
 ## Our approach to information security
 
-The security rules come from the product analysis in the [guideline](ext:guidelineProduct). The [product page](product:idp-pass) shows where every capability stands today.
+The security rules come from our product analysis, which is available on request. The [product page](product:idp-pass) shows where every capability stands today.
 
 - **The email link never reveals an account.** Whoever asks for a link always reads the same sentence: “Check your email.” So nobody learns whether an account lies behind the address.
 - **Administrators use strong sign-in.** They need a passkey or a hardware key. Before sensitive actions they confirm their identity again.
@@ -30,7 +30,7 @@ If you have come across a vulnerability, please report it in confidence and not 
 
 ## Data protection
 
-Platform data is kept on Hetzner servers. Raw document and face data never makes its way into the decision record. An external verification provider keeps its data apart. The region where it stores that data will be known once a provider is chosen.
+Platform data is kept in data centres in Germany (EU). Raw document and face data never makes its way into the decision record. An external verification provider keeps its data apart. The region where it stores that data will be known once a provider is chosen.
 
 The [data processing agreement](page:data_processing) summarises how we process data on behalf of our customers. The list of [sub-processors](page:subprocessors) names every service provider involved.
 
@@ -62,8 +62,8 @@ Customers can request audit reports, protected by a non-disclosure agreement.
 | Component | Licence |
 |---|---|
 | Our own {{PRODUCT_NAME}} code | MIT |
-| Keycloak | Apache-2.0 |
+| Open-source components the product builds on | Their own licences |
 | Forks of other projects | The licence of that project |
 | Outfit and JetBrains Mono fonts | SIL Open Font License 1.1 |
 
-Keycloak's code is neither copied nor changed. {{PRODUCT_NAME}} plugs into Keycloak's extension points. A fork is an independent copy of another project that develops on its own path, and it always keeps its own licence. One example is an event extension that is an Apache-2.0 fork. This website uses the Outfit and JetBrains Mono fonts.
+{{PRODUCT_NAME}} builds on open-source components, each under its own licence. The full list of components is available on request. Their code is neither copied nor changed: {{PRODUCT_NAME}} plugs into the extension points they provide. A fork is an independent copy of another project that develops on its own path, and it always keeps its own licence. This website uses the Outfit and JetBrains Mono fonts.

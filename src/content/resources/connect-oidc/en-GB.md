@@ -23,7 +23,7 @@ Two rules guard this path:
 
 ## The path of a sign-in
 
-The diagram follows a sign-in with Google, from the button in your application to the decision in the Frappe part. Other platforms take the same path.
+The diagram follows a sign-in with Google, from the button in your application to the decision in the application layer. Other platforms take the same path.
 
 <div data-embed="flow"></div>
 
@@ -53,10 +53,10 @@ const provider = await fetch(discoveryUrl).then((response) => response.json())
 The environment variable looks like this:
 
 ```sh
-OIDC_ISSUER=https://{{LOGIN_HOST}}/realms/{{REALM}}
+OIDC_ISSUER=https://{{LOGIN_HOST}}/t/{{TENANT}}
 ```
 
-This address does not work yet, because the DNS records and live addresses are still missing. `{{REALM}}` in the path is the realm name. A realm is a set of people and settings in Keycloak.
+This address does not work yet, because the DNS records and live addresses are still missing. `{{TENANT}}` in the path is the tenant name. A tenant is a set of people and settings that belong together in the identity layer.
 
 ## What exists and what is open
 
@@ -64,7 +64,7 @@ These parts are written and have passed the local tests:
 
 - The list of sign-in platforms comes from data files.
 - The account-linking rule: an email address alone never links accounts.
-- The Frappe part decides on actions.
+- The application layer decides on actions.
 - The email sign-in link works only once.
 - The sign-in flow has a second step.
 
@@ -74,13 +74,13 @@ These items are still open:
 - Real accounts on platforms such as Google.
 - Public routes on the API.
 - A documented way for external applications to register as clients.
-- Sign-in screens built with Keycloakify.
+- Our own sign-in screens, built with a tool for designing the sign-in pages.
 
 None of these parts has been tried on a live server so far.
 
 ## Repositories and how we work
 
-Today the code lives in the `identity` folder of [{{CURRENT_REPO}}](ext:currentRepo). The product's own repository [{{PRODUCT_REPO}}](ext:productRepo) exists but is still waiting for its contents. corecore lives in [{{CORECORE_REPO}}](ext:corecoreRepo).
+Today the code lives in a folder of the platform's backend repository. We show it on request. The product's own repository [{{PRODUCT_REPO}}](ext:productRepo) exists but is still waiting for its contents. corecore lives in [{{CORECORE_REPO}}](ext:corecoreRepo).
 
 We work in a fixed order: every new feature starts with a test, and only then is the code written. The product's own code is MIT licensed.
 

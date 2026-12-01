@@ -1,6 +1,6 @@
 {
   "meta": {
-    "description": "{product} Keycloak üzerine kurulan bir giriş ürünüdür. Bu site ürünü, çözümleri ve geliştirme durumunu anlatır.",
+    "description": "{product}, kimlik ve erişim yönetimi için bir giriş ürünüdür. Bu site ürünü, çözümleri ve geliştirme durumunu anlatır.",
     "languageName": "Türkçe",
     "published": "Yayın tarihi: {date}",
     "eventDate": "Tarih: {date}",
@@ -118,14 +118,14 @@
     "businessText": "{product} ürününün hangi sorunu çözdüğünü ve şirketinizin girişi nasıl sıkıca elinde tutacağını okuyun.",
     "developersTitle": "Geliştirici ekipler için",
     "developersText": "Bir uygulamayı OIDC ile nasıl bağlayacağınızı ve hangi parçaların bugün hazır olduğunu okuyun.",
-    "docsCentre": "Teknik belgeler (yönerge sitesi)",
+    "docsCentre": "Teknik belgeler istek üzerine",
     "storyTitle": "Sıradan bir pazartesi, yalnızca daha sakin",
     "storyIntro": "{product} çalışmaya başladığında giriş işte böyle olacak: sıradan bir iş gününden üç sahne."
   },
   "listing": {
     "docsTitle": "Teknik belgeler",
-    "docsText": "Gereksinimler, kararlar ve ayrıntılı geliştirme durumu projenin yönerge sitesindedir.",
-    "docsLink": "Yönerge sitesini aç",
+    "docsText": "Gereksinimleri, kararları ve ayrıntılı geliştirme durumunu istek üzerine gönderiyoruz.",
+    "docsLink": "Belgeleri isteyin",
     "empty": "Burada henüz yayımlanmış bir kayıt yok."
   },
   "product": {
@@ -144,7 +144,7 @@
     "evidence": "Kanıt dosyası: {file}",
     "why": "Neden henüz yok? {reason}",
     "requirementsTitle": "G-157 ile G-167 arasındaki gereksinimler",
-    "requirementsText": "Her gereksinim yönerge sitesindeki kendi satırına gider."
+    "requirementsText": "Numaralar iç gereksinim listemizdeki numaralardır. Bu listeyi istek üzerine gönderiyoruz."
   },
   "trust": {
     "reportingClosed": "GitHub üzerinden gizli bildirim bu depoda henüz açılmadı. Bu yüzden şimdilik oradan gizli bildirim gönderemezsiniz. Lütfen açığı herkese açık bir konu olarak yazmayın.",
@@ -371,7 +371,7 @@
     },
     "product": {
       "title": "{product} ürününü tanıyın",
-      "text": "Keycloak üzerine kurulan {product}, bütün uygulamalarınız için tek bir giriş sunacak. Ürün sayfası planlanan özellikleri ve her özelliğin ne kadar ilerlediğini gösterir.",
+      "text": "{product} bütün uygulamalarınız için tek bir giriş sunacak. Ürün sayfası planlanan özellikleri gösterir. Her özelliğin ne kadar ilerlediğini de gösterir.",
       "action": "Ürün sayfasına git"
     },
     "careers": {
