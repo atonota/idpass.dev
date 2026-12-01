@@ -132,6 +132,9 @@
   --dur: 240ms;
   /* Letters and blocks that enter one after another are this much apart. */
   --stagger: 60ms;
+  /* Scrim behind every open overlay (HAREKET.md section 8): blur and a black layer over the page. */
+  --scrim-blur: 2px;
+  --scrim-color: rgb(0 0 0 / 0.2);
   /* Named exception (HAREKET.md): scroll-linked progress maps to the scroll position, not to time, so
      parallax moves linearly with the scroll. Nothing else may use it. */
   --ease-scroll: linear;
