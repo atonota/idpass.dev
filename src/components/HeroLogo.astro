@@ -88,6 +88,14 @@ const name = t(locale, 'logo.name', { product: PRODUCT_NAME });
     aspect-ratio: 420 / 160;
   }
 
+  /* The page may use the dark colour scheme while the embedded SVG document keeps the default (light)
+     one. When the two differ, Chromium paints an opaque white backdrop behind the embedded document.
+     The <object> element alone takes the SVG's scheme, so the backdrop stays transparent and the navy
+     ground shows through. The brand file itself is never changed. */
+  .logo-box :global(object) {
+    color-scheme: light;
+  }
+
   .logo-toggle {
     display: inline-flex;
     align-items: center;

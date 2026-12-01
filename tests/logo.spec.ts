@@ -14,6 +14,57 @@ const logoState = (page: Page) =>
 
 const waitForLogo = (page: Page) => expect(page.locator('.logo-toggle')).toHaveAttribute('data-ready', 'true');
 
+/** Colours at the four inner corners of the logo box (outside the letters), read from a screenshot. */
+async function cornerColours(page: Page) {
+  const box = (await page.locator('.hero-logo object').boundingBox())!;
+  const png = await page.screenshot({ clip: { x: box.x, y: box.y, width: box.width, height: box.height } });
+  return page.evaluate(async (b64) => {
+    const img = new Image();
+    img.src = `data:image/png;base64,${b64}`;
+    await img.decode();
+    const canvas = document.createElement('canvas');
+    canvas.width = img.width;
+    canvas.height = img.height;
+    const ctx = canvas.getContext('2d')!;
+    ctx.drawImage(img, 0, 0);
+    const at = (x: number, y: number) => Array.from(ctx.getImageData(x, y, 1, 1).data.slice(0, 3));
+    const w = img.width;
+    const h = img.height;
+    return [at(4, 4), at(w - 5, 4), at(4, h - 5), at(w - 5, h - 5)];
+  }, png.toString('base64'));
+}
+
+async function expectNavyAroundLetters(page: Page, where: string) {
+  const ground = await page.evaluate(() => getComputedStyle(document.querySelector('.hero-logo')!).backgroundColor);
+  const [r, g, b] = ground.match(/\d+/g)!.map(Number);
+  for (const [i, c] of (await cornerColours(page)).entries()) {
+    const off = Math.max(Math.abs(c[0] - r), Math.abs(c[1] - g), Math.abs(c[2] - b));
+    expect(off, `${where}: corner ${i + 1} is rgb(${c.join(', ')}), hero ground is ${ground}`).toBeLessThanOrEqual(3);
+  }
+}
+
+test.describe('the logo box is see-through in every theme', () => {
+  const cases = [
+    { name: 'light', scheme: 'light' as const, stored: null },
+    { name: 'dark', scheme: 'dark' as const, stored: null },
+    { name: 'stored dark theme', scheme: 'light' as const, stored: 'dark' },
+  ];
+  for (const c of cases) {
+    for (const motion of ['no-preference', 'reduce'] as const) {
+      test(`${c.name}, motion ${motion}: no backdrop behind the logo, playing and paused`, async ({ page }) => {
+        await page.setViewportSize({ width: 1366, height: 900 });
+        await page.emulateMedia({ colorScheme: c.scheme, reducedMotion: motion });
+        if (c.stored) await page.addInitScript((value) => localStorage.setItem('idpass-theme', value), c.stored);
+        await open(page, 'de');
+        await waitForLogo(page);
+        await expectNavyAroundLetters(page, `${c.name} ${motion} first state`);
+        await page.locator('.logo-toggle').click();
+        await expectNavyAroundLetters(page, `${c.name} ${motion} after toggle`);
+      });
+    }
+  }
+});
+
 test.describe('moving logo on the home page', () => {
   for (const l of LOCALES) {
     test(`${l.code}: the pause button stops and restarts the motion with labels from the message file`, async ({ page }) => {
