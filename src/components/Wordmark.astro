@@ -1,30 +1,85 @@
 ---
-// Text wordmark letters in the logo's resting colours: "id" red, "p" green, "pass" cyan. The parent
-// element draws the navy pill. The still logo image is too small to read at 320 px header size (its
-// letters would be about 12 px tall) and would add the 19 KB logo file to every page.
-import { PRODUCT_NAME } from '../site.config.mjs';
+// The idp pass wordmark as a light inline SVG for the header and the footer (HAREKET.md section 7).
+// Letter outlines and resting colours come from the official logo file (Outfit outlines, SIL OFL 1.1):
+// "id" red, "p" green, "pass" cyan, drawn for the navy pill around it. On page load the letters rise
+// into place one after another once (well under 5 seconds), and they do it again when the logo link
+// is hovered or focused. Reduced motion or no script: the still wordmark. The SVG is decorative; the
+// link around it carries the name. Each copy needs its own id prefix (uid), so ids never repeat.
+interface Props {
+  uid: string;
+}
 
-const [first, second] = PRODUCT_NAME.split(' ');
-const head = first.slice(0, -1);
-const tail = first.slice(-1);
+const { uid } = Astro.props;
 ---
 
-<span class="wm"><span class="wm-red">{head}</span><span class="wm-green">{tail}</span> <span class="wm-cyan">{second}</span></span>
+<svg class="wm" viewBox="-192 -50 384 100" aria-hidden="true" focusable="false">
+  <defs>
+    <path id={`${uid}-i`} d="M5.4 0L5.4 -48.6L20.8 -48.6L20.8 0ZM13.1 -55.2Q9.6 -55.2 7.2 -57.7Q4.8 -60.2 4.8 -63.7Q4.8 -67.3 7.2 -69.7Q9.6 -72.1 13.1 -72.1Q16.8 -72.1 19.05 -69.7Q21.3 -67.3 21.3 -63.7Q21.3 -60.2 19.05 -57.7Q16.8 -55.2 13.1 -55.2Z" />
+    <path id={`${uid}-d`} d="M26.1 1Q19.2 1 13.85 -2.3Q8.5 -5.6 5.45 -11.3Q2.4 -17 2.4 -24.3Q2.4 -31.6 5.45 -37.3Q8.5 -43 13.85 -46.3Q19.2 -49.6 26.1 -49.6Q31.1 -49.6 35.15 -47.75Q39.2 -45.9 41.85 -42.55Q44.5 -39.2 44.8 -34.8L44.8 -14.3Q44.4 -10 41.8 -6.55Q39.2 -3.1 35.15 -1.05Q31.1 1 26.1 1ZM28.8 -12.9Q32.1 -12.9 34.5 -14.3Q36.9 -15.7 38.3 -18.35Q39.7 -21 39.7 -24.4Q39.7 -27.7 38.3 -30.25Q36.9 -32.8 34.5 -34.3Q32.1 -35.8 28.9 -35.8Q25.7 -35.8 23.25 -34.3Q20.8 -32.8 19.4 -30.2Q18 -27.6 18 -24.3Q18 -21 19.35 -18.4Q20.7 -15.8 23.2 -14.35Q25.7 -12.9 28.8 -12.9ZM54.1 0L39.1 0L39.1 -13.1L41.3 -25L38.8 -36.7L38.8 -72.6L54.1 -72.6Z" />
+    <path id={`${uid}-p`} d="M33.4 -49.7Q40.3 -49.7 45.65 -46.4Q51 -43.1 54.05 -37.4Q57.1 -31.7 57.1 -24.4Q57.1 -17.1 54.05 -11.4Q51 -5.7 45.65 -2.4Q40.3 0.9 33.4 0.9Q28.4 0.9 24.35 -0.95Q20.3 -2.8 17.65 -6.15Q15 -9.5 14.7 -13.9L14.7 -34.4Q15.1 -38.7 17.7 -42.15Q20.3 -45.6 24.35 -47.65Q28.4 -49.7 33.4 -49.7ZM30.7 -35.8Q27.4 -35.8 25 -34.4Q22.6 -33 21.2 -30.35Q19.8 -27.7 19.8 -24.3Q19.8 -21 21.2 -18.45Q22.6 -15.9 25 -14.4Q27.4 -12.9 30.6 -12.9Q33.8 -12.9 36.25 -14.4Q38.7 -15.9 40.1 -18.5Q41.5 -21.1 41.5 -24.4Q41.5 -27.7 40.15 -30.3Q38.8 -32.9 36.3 -34.35Q33.8 -35.8 30.7 -35.8ZM5.4 -48.7L20.4 -48.7L20.4 -35.6L18.2 -23.7L20.7 -12L20.7 23.9L5.4 23.9Z" />
+    <path id={`${uid}-a`} d="M25.6 1Q19 1 13.7 -2.35Q8.4 -5.7 5.35 -11.35Q2.3 -17 2.3 -24.3Q2.3 -31.6 5.35 -37.35Q8.4 -43.1 13.65 -46.35Q18.9 -49.6 25.6 -49.6Q30.5 -49.6 34.45 -47.7Q38.4 -45.8 40.9 -42.45Q43.4 -39.1 43.7 -34.8L43.7 -13.8Q43.4 -9.5 40.95 -6.15Q38.5 -2.8 34.55 -0.9Q30.6 1 25.6 1ZM28.8 -12.9Q33.7 -12.9 36.65 -16.1Q39.6 -19.3 39.6 -24.4Q39.6 -27.7 38.3 -30.25Q37 -32.8 34.5 -34.25Q32 -35.7 28.8 -35.7Q25.7 -35.7 23.25 -34.25Q20.8 -32.8 19.35 -30.2Q17.9 -27.6 17.9 -24.3Q17.9 -21 19.35 -18.4Q20.8 -15.8 23.25 -14.35Q25.7 -12.9 28.8 -12.9ZM39 0L39 -13.1L41.3 -25L39 -36.7L39 -48.6L54.1 -48.6L54.1 0Z" />
+    <path id={`${uid}-s`} d="M23.1 1.3Q18.8 1.3 14.6 0.15Q10.4 -1 6.9 -3.05Q3.4 -5.1 0.8 -7.8L9.6 -16.6Q12.1 -14 15.35 -12.55Q18.6 -11.1 22.6 -11.1Q25.1 -11.1 26.55 -11.9Q28 -12.7 28 -14.2Q28 -16 26.3 -16.85Q24.6 -17.7 21.85 -18.45Q19.1 -19.2 16.1 -20.15Q13.1 -21.1 10.4 -22.7Q7.7 -24.3 6 -27.1Q4.3 -29.9 4.3 -34.4Q4.3 -39.1 6.7 -42.55Q9.1 -46 13.5 -48Q17.9 -50 24 -50Q30.1 -50 35.4 -47.85Q40.7 -45.7 43.9 -41.5L35.2 -32.6Q32.9 -35.3 30.05 -36.45Q27.2 -37.6 24.5 -37.6Q21.9 -37.6 20.6 -36.8Q19.3 -36 19.3 -34.7Q19.3 -33.2 21.05 -32.3Q22.8 -31.4 25.45 -30.7Q28.1 -30 31.1 -29.05Q34.1 -28.1 36.8 -26.35Q39.5 -24.6 41.2 -21.75Q42.9 -18.9 42.9 -14.3Q42.9 -7.2 37.55 -2.95Q32.2 1.3 23.1 1.3Z" />
+  </defs>
+  <g transform="translate(-195.775 24.35)"><g class="wm-l wm-red" style="--i: 0"><use href={`#${uid}-i`} /></g></g>
+  <g transform="translate(-168.175 24.35)"><g class="wm-l wm-red" style="--i: 1"><use href={`#${uid}-d`} /></g></g>
+  <g transform="translate(-107.175 24.35)"><g class="wm-l wm-green" style="--i: 2"><use href={`#${uid}-p`} /></g></g>
+  <g transform="translate(-22.175 24.35)"><g class="wm-l wm-cyan" style="--i: 3"><use href={`#${uid}-p`} /></g></g>
+  <g transform="translate(38.825 24.35)"><g class="wm-l wm-cyan" style="--i: 4"><use href={`#${uid}-a`} /></g></g>
+  <g transform="translate(99.825 24.35)"><g class="wm-l wm-cyan" style="--i: 5"><use href={`#${uid}-s`} /></g></g>
+  <g transform="translate(147.075 24.35)"><g class="wm-l wm-cyan" style="--i: 6"><use href={`#${uid}-s`} /></g></g>
+</svg>
 
 <style>
   .wm {
-    white-space: nowrap;
+    display: block;
+    block-size: 1.25em;
+    inline-size: auto;
+    aspect-ratio: 384 / 100;
+    overflow: visible;
   }
 
   .wm-red {
-    color: var(--c-pastel-red);
+    fill: var(--c-pastel-red);
   }
 
   .wm-green {
-    color: var(--c-pastel-green);
+    fill: var(--c-pastel-green);
   }
 
   .wm-cyan {
-    color: var(--c-pastel-cyan);
+    fill: var(--c-pastel-cyan);
+  }
+
+  .wm-l {
+    transform-box: fill-box;
+    transform-origin: 50% 100%;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    :global(:root.js) .wm-l {
+      animation: wm-rise var(--dur) var(--ease) both;
+      animation-delay: calc(var(--i) * var(--stagger));
+    }
+
+    /* Hover or keyboard focus on the logo link plays the entrance again (a new name restarts it). */
+    :global(:root.js) :global(a:is(:hover, :focus-visible)) .wm-l {
+      animation-name: wm-rise-again;
+    }
+  }
+
+  @keyframes wm-rise {
+    from {
+      opacity: 0;
+      translate: 0 var(--wm-rise);
+      scale: 0.9;
+    }
+  }
+
+  @keyframes wm-rise-again {
+    from {
+      opacity: 0;
+      translate: 0 var(--wm-rise);
+      scale: 0.9;
+    }
   }
 </style>

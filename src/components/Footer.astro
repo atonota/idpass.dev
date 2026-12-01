@@ -70,7 +70,7 @@ const year = new Date().getUTCFullYear();
       )
     }
     <div class="notes">
-      <span class="pill" aria-hidden="true"><Wordmark /></span>
+      <span class="pill" aria-hidden="true"><Wordmark uid="wm-foot" /></span>
       {companyLines.length > 0 && <p>{companyLines.join(', ')}</p>}
       {COMPANY.legal_company_name && <p>{t(locale, 'footer.copyright', { year, company: COMPANY.legal_company_name })}</p>}
       <p>{t(locale, 'footer.notLive', { product: PRODUCT_NAME })}</p>

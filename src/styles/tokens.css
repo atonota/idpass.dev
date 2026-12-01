@@ -130,6 +130,10 @@
   --ease: cubic-bezier(0.65, 0, 0.35, 1);
   --dur-fast: 160ms;
   --dur: 240ms;
+  /* Letters and blocks that enter one after another are this much apart. */
+  --stagger: 60ms;
+  /* The wordmark letters rise this far (SVG user units of the 100-unit-high wordmark). */
+  --wm-rise: 24px;
   /* Named exception (HAREKET.md): scroll-linked progress maps to the scroll position, not to time, so
      parallax moves linearly with the scroll. Nothing else may use it. */
   --ease-scroll: linear;
