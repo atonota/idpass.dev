@@ -1574,12 +1574,12 @@ thead th {
 }
 
 .band .lead {
-  max-inline-size: var(--text-max);
+  max-inline-size: min(100%, var(--text-max));
 }
 
 /* Band layouts (HAREKET.md 6): text left (default), text right, centred, and split with a figure. */
 .band-text {
-  max-inline-size: var(--text-max);
+  max-inline-size: min(100%, var(--text-max));
 }
 
 .band--right .band-inner {
