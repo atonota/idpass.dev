@@ -9,7 +9,7 @@ demo: true
 
 ## Vom Problem zur passenden Anmeldung
 
-Eine Bank stellt an eine Anmeldung ganz andere Fragen als ein Softwarehaus. Jede Branche hat ihre eigenen. Ein Finanzdienstleister braucht eine zusätzliche Prüfung, bevor Geld bewegt wird: einen zweiten Blick vor jeder Freigabe. Ein SaaS-Anbieter braucht getrennte Organisationen für seine Kunden, für jeden Kunden eine eigene.
+Eine Bank stellt an eine Anmeldung ganz andere Fragen als ein Softwarehaus. Jede Branche hat ihre eigenen. Ein Finanzdienstleister braucht eine zusätzliche Prüfung, bevor Geld bewegt wird: einen zweiten Blick vor jeder Freigabe. Ein SaaS-Anbieter braucht für jeden seiner Kunden eine eigene, getrennte Organisation.
 
 Unsere Lösungen beginnen deshalb bei Ihrem Problem, nicht bei unserem Produkt. Jede Lösung beschreibt einen empfohlenen Ansatz. Sie zeigt, welche Funktionen, Module und Dienstleistungen wir dafür kombinieren.
 

@@ -7,7 +7,7 @@ demo: true
 date: "2026-07-14"
 ---
 
-Musterstadt, {{date:2026-07-14}}. Die Holding AtonotA beteiligt sich mit 4,8 Mio. € an {{PRODUCT_NAME}}. Sie ist damit an beiden Produkten beteiligt, die gemeinsam eine Lücke schließen sollen: corecore als offenes SDK für SaaS-Anwendungen auf Frappe und {{PRODUCT_NAME}} als Anmeldung, die jede dieser Anwendungen und jede andere nutzen kann.
+Musterstadt, {{date:2026-07-14}}. Die Holding AtonotA beteiligt sich mit 4,8 Mio. € an {{PRODUCT_NAME}}. Damit hält sie Anteile an beiden Produkten, die gemeinsam eine Lücke schließen sollen: corecore als offenes SDK für SaaS-Anwendungen auf Frappe und {{PRODUCT_NAME}} als Anmeldung, die jede dieser Anwendungen und jede andere nutzen kann.
 
 ## Wofür wir das Kapital einsetzen
 

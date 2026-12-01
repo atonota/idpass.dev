@@ -21,7 +21,7 @@ Four rules shape our days, and none of them exists only on paper.
 
 - **Open code:** the product's own code is MIT licensed. Anyone may read it, check it and reuse it without asking us first.
 - **Test first, then code:** every new feature begins with a test that fails. The test spells out what the feature must do. Only then do we write the code that makes it pass.
-- **Documents in Turkish first:** requirements, decisions and the roadmap are written in Turkish first. They are public in the [project guideline](ext:guideline) for anyone to read.
+- **Documents in Turkish first:** requirements, decisions and the roadmap are written in Turkish first. They are public on the [project's guideline site](ext:guideline) for anyone to read.
 - **Keycloak and Frappe stay unchanged:** we neither copy their code nor tamper with it. We extend both only in the ways these projects provide themselves, so new versions can be adopted without unpicking changes of our own.
 
 ## Our team

@@ -172,7 +172,7 @@
       "general": "General question"
     },
     "intentText": {
-      "sales": "You would like to use {product} for your own applications later. The plan and price are not decided yet.",
+      "sales": "You would like to use {product} for your own applications later. The prices are provisional. The final price list has not been published yet.",
       "demo": "You would like to see the product. A demonstration is only possible once the product is live.",
       "partnership": "You would like to work with us. There is no partner model yet.",
       "supplier": "You would like to offer us something. There is no supplier process yet.",

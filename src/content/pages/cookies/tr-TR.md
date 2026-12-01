@@ -19,7 +19,7 @@ Bu site bugün tek bir çerez bile bırakmaz ve hiçbir ölçüm ya da reklam hi
 
 Bazı çerezler sitenin kendisine aittir. Bazıları ise sitenin içine yerleştirdiği hizmetlerin sağlayıcılarından gelir. Kimi çerez tarayıcıyı kapattığınız anda kaybolur, kimi aylarca, hatta yıllarca kalır. Her çerezin adını, amacını ve süresini bu yüzden tek tek yazıyoruz.
 
-## Üç tür kayıt kayıt
+## Üç tür kayıt
 
 - **Zorunlu kayıtlar:** Bu kayıtlar olmadan istediğiniz bir işlev çalışmaz. Örneğin tema seçiminiz ya da çerez kararınız hatırlanamaz. Bu kayıtlar her zaman açıktır ve onay gerektirmez.
 - **Ölçüm:** Bu hizmetler ziyaretleri sayar, hangi sayfaların okunduğunu gösterir ve siteyi daha anlaşılır kılmamıza yardım eder. Yalnız onayınızla çalışır.

@@ -9,7 +9,7 @@ demo: true
 
 ## What we buy
 
-We mainly buy server services, software, consulting and office equipment. For the platform we use Hetzner servers. A service provider with access to our systems inevitably becomes part of our security, like it or not. Every additional service can therefore affect the security of the product, which is why we choose suppliers carefully and review them regularly.
+We mainly buy server services, software, consulting and office equipment. For the platform, we plan to use Hetzner servers. A service provider with access to our systems inevitably becomes part of our security, like it or not. Every additional service can therefore affect the security of the product, which is why we choose suppliers carefully and review them regularly.
 
 ## Our requirements
 

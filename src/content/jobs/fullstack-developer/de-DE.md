@@ -1,5 +1,5 @@
 ---
-title: "Mid-Level Full-Stack-Entwickler (m/w/d) für TypeScript und Python"
+title: "Mid-Level Full-Stack-Entwickler (TypeScript, Python) (m/w/d)"
 summary: "Sie bauen die Verwaltungs- und Selbstbedienungsseiten rund um {{PRODUCT_NAME}}: dort, wo Unternehmen ihre Organisationen pflegen und Menschen ihr eigenes Konto in Ordnung halten."
 slug: "mid-level-full-stack-entwickler-typescript-python"
 status: "published"

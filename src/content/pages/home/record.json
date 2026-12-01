@@ -458,7 +458,7 @@
           },
           "a": {
             "de-DE": "Die Daten der Plattform sollen auf Servern von Hetzner liegen. Ein späterer Prüfanbieter für Ausweise hält seine Daten getrennt davon.",
-            "en-GB": "The platform’s data will be kept on Hetzner servers. A future ID-check provider will keep its data separately.",
+            "en-GB": "The platform's data will be kept on Hetzner servers. A future ID-check provider will keep its data separately.",
             "tr-TR": "Platformun verileri Hetzner sunucularında tutulacak. Kimlik belgelerini denetleyecek sağlayıcı ise kendi verilerini bunlardan ayrı saklayacak."
           }
         },

@@ -21,7 +21,7 @@ Vier Regeln bestimmen unseren Alltag, und keine davon steht nur auf dem Papier.
 
 - **Offener Code:** Der eigene Code von {{PRODUCT_NAME}} steht unter der MIT-Lizenz. Jede Person darf ihn lesen, prüfen und weiterverwenden, ohne uns vorher zu fragen.
 - **Erst der Test, dann der Code:** Jede neue Funktion beginnt mit einem Test, der zunächst scheitert. Er beschreibt, was die Funktion leisten soll. Erst danach schreiben wir den Code, der ihn bestehen lässt.
-- **Dokumente zuerst auf Türkisch:** Anforderungen, Entscheidungen und Fahrplan entstehen zuerst auf Türkisch. Sie liegen öffentlich im [Leitfaden des Projekts](ext:guideline), für alle lesbar.
+- **Dokumente zuerst auf Türkisch:** Anforderungen, Entscheidungen und Fahrplan entstehen zuerst auf Türkisch. Sie liegen öffentlich auf der [Leitfaden-Website des Projekts](ext:guideline), für alle lesbar.
 - **Keycloak und Frappe bleiben unverändert:** Wir kopieren ihren Code nicht und greifen nicht in ihn ein. Wir erweitern beide nur über die Wege, die diese Projekte selbst vorsehen. So lassen sich neue Versionen übernehmen, ohne eigene Eingriffe mühsam nachzuziehen.
 
 ## Unser Team

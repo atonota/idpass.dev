@@ -9,7 +9,7 @@ demo: true
 
 ## Neler satın alırız?
 
-Çoğunlukla sunucu hizmeti, yazılım, danışmanlık ve ofis donanımı satın alırız. Platform için Hetzner sunucularını kullanırız. Sistemlerimize erişen bir hizmet sağlayıcı, istese de istemese de güvenliğimizin bir parçası olur. Satın aldığımız her hizmet bu yüzden ürünün güvenliğine dokunabilir. Tedarikçilerimizi özenle seçmemizin ve düzenli olarak yeniden denetlememizin nedeni budur.
+Çoğunlukla sunucu hizmeti, yazılım, danışmanlık ve ofis donanımı satın alırız. Platform için Hetzner sunucularını kullanacağız. Sistemlerimize erişen bir hizmet sağlayıcı, istese de istemese de güvenliğimizin bir parçası olur. Satın aldığımız her hizmet bu yüzden ürünün güvenliğine dokunabilir. Tedarikçilerimizi özenle seçmemizin ve düzenli olarak yeniden denetlememizin nedeni budur.
 
 ## Tedarikçiden beklediklerimiz
 

@@ -39,7 +39,7 @@ Ihre Entscheidung speichert die Website mit Datum ausschließlich im lokalen Spe
 
 ## Formulare
 
-In dieser Version senden die Formulare keine Daten. Nach dem Absenden sehen Sie nur eine Bestätigungsseite. Sobald ein Empfänger für die Formulare eingerichtet ist, gehen Ihre Angaben ausschließlich an uns. Wir nutzen sie nur, um Ihre Anfrage zu beantworten. Sobald es so weit ist, passen wir auch diesen Hinweis an.
+In dieser Version senden die Formulare keine Daten. Nach dem Absenden sehen Sie nur eine Bestätigungsseite. Sobald ein Empfänger für die Formulare eingerichtet ist, gehen Ihre Angaben ausschließlich an uns. Wir nutzen sie nur, um Ihre Anfrage zu beantworten. Wenn es so weit ist, passen wir auch diesen Hinweis an.
 
 ## Links zu anderen Websites
 

@@ -1,5 +1,5 @@
 ---
-title: "Web semineri: geçiş anahtarları ve ikinci giriş adımı"
+title: "Web semineri: geçiş anahtarları ve ikinci adım"
 summary: "Parolasız giriş üzerine canlı bir web semineri: geçiş anahtarları, ikinci adım ve kaybolan bir hesabı kimin geri alacağı sorusu. {{PRODUCT_NAME}} ürününün bugünkü durumuna da açık yüreklilikle bakıyoruz."
 slug: "web-semineri-gecis-anahtari-ve-ikinci-adim"
 status: "published"

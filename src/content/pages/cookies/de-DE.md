@@ -114,7 +114,7 @@ Daten gehen in die Vereinigten Staaten und nach Israel. Für Israel besteht ein 
 
 Unbedingt erforderliche Einträge speichern wir nach § 25 Abs. 2 Nr. 2 TDDDG. Die damit verbundene Verarbeitung stützen wir auf unser berechtigtes Interesse an einer funktionierenden Website (Art. 6 Abs. 1 lit. f DSGVO).
 
-Alle Analyse- und Marketingdienste setzen Ihre Einwilligung voraus: für den Zugriff auf Ihr Gerät nach § 25 Abs. 1 TDDDG, für die anschließende Verarbeitung nach Art. 6 Abs. 1 lit. a DSGVO. Für Besucherinnen und Besucher aus der Türkei ist die Grundlage Ihre ausdrückliche Einwilligung nach Art. 5 Abs. 1 KVKK. Übermittlungen ins Ausland richten sich nach Art. 9 KVKK.
+Alle Analyse- und Marketingdienste setzen Ihre Einwilligung voraus: für den Zugriff auf Ihr Gerät nach § 25 Abs. 1 TDDDG, für die anschließende Verarbeitung nach Art. 6 Abs. 1 lit. a DSGVO. Rufen Sie die Website aus der Türkei auf, ist die Grundlage Ihre ausdrückliche Einwilligung nach Art. 5 Abs. 1 KVKK. Übermittlungen ins Ausland richten sich nach Art. 9 KVKK.
 
 ## Ihre Einwilligung geben und widerrufen
 

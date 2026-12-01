@@ -7,7 +7,7 @@ demo: true
 date: "2026-07-14"
 ---
 
-Musterstadt, {{date:2026-07-14}}. The holding company AtonotA is investing €4.8 million in {{PRODUCT_NAME}}. It now holds stakes in both products that are meant to close one gap together: corecore as an open SDK for SaaS applications on Frappe, and {{PRODUCT_NAME}} as the sign-in that any of those applications, and any other, can use.
+Musterstadt, {{date:2026-07-14}}. The holding company AtonotA is investing €4.8 million in {{PRODUCT_NAME}}. It now holds stakes in two products designed to close the same gap together: corecore as an open SDK for SaaS applications on Frappe, and {{PRODUCT_NAME}} as the sign-in that any of those applications, and any other, can use.
 
 ## How we will use the capital
 

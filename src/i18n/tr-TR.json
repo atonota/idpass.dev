@@ -161,7 +161,7 @@
     "technical": "Teknik sorularınızı {repo} deposunda konu açarak sorun.",
     "technicalLink": "{repo} deposundaki konulara git",
     "security": "Güvenlik açığını herkese açık yazmayın. Önce güven merkezi sayfasını okuyun.",
-    "securityLink": "Güven merkezine gidin",
+    "securityLink": "Güven merkezine git",
     "noChannel": "Müşteri talepleri için kanal henüz açılmadı. E-posta adresi, telefon ve form yoktur. Kanal açılınca bu sayfada duyuracağız.",
     "intent": {
       "sales": "Satış",
@@ -172,7 +172,7 @@
       "general": "Genel soru"
     },
     "intentText": {
-      "sales": "{product} ürününü ileride kendi uygulamalarınızda kullanmak istiyorsunuz. Plan ve fiyat henüz belli değil.",
+      "sales": "{product} ürününü ileride kendi uygulamalarınızda kullanmak istiyorsunuz. Fiyatlar geçicidir. Kesin fiyat listesi henüz yayımlanmadı.",
       "demo": "Ürünü görmek istiyorsunuz. Tanıtım ancak ürün canlıya çıkınca yapılabilir.",
       "partnership": "Bizimle birlikte çalışmak istiyorsunuz. Bir iş ortaklığı modeli henüz yok.",
       "supplier": "Bize bir şey sunmak istiyorsunuz. Tedarikçi süreci henüz yok.",
@@ -249,7 +249,7 @@
     "consent": "Gizlilik bildirimini okudum.",
     "consentLink": "Gizlilik bildirimini oku",
     "send": "Mesajı gönder",
-    "contactTitle": "Ekibimize mesaj gönderin gönderin",
+    "contactTitle": "Ekibimize mesaj gönderin",
     "supportTitle": "Destek iste",
     "speakUpTitle": "Bildirim yap",
     "applyTitle": "Hemen başvur",
@@ -278,7 +278,7 @@
   "consent": {
     "label": "Çerez onayı",
     "title": "Seçim sizin, veri sizin",
-    "text": "İleride anonim kullanım istatistikleri toplamak ve pazarlama hizmetlerinden yararlanmak istiyoruz. Bunu yalnız onayınızla yaparız. Bugün site bu hizmetlerin hiçbirini yüklemez. Reddetmek kabul etmek kadar kolaydır. Seçiminizi istediğiniz zaman değiştirebilirsiniz.",
+    "text": "İleride anonim kullanım istatistikleri toplamak ve pazarlama hizmetlerinden yararlanmak istiyoruz. Bunu yalnız onayınızla yaparız. Bugün sitemiz bu hizmetlerin hiçbirini yüklemiyor. Reddetmek kabul etmek kadar kolaydır. Seçiminizi istediğiniz zaman değiştirebilirsiniz.",
     "accept": "Tümünü kabul et",
     "reject": "Tümünü reddet",
     "settings": "Ayarlar",
@@ -286,11 +286,11 @@
     "necessary": "Zorunlu",
     "necessaryText": "Tema ve çerez seçiminizi cihazınızda saklar. Her zaman açıktır.",
     "always": "Her zaman açık",
-    "analytics": "İstatistik",
+    "analytics": "Ölçüm",
     "analyticsText": "Örneğin Google Analytics ya da Yandex Metrica. Hangi sayfaların işe yaradığını anlamamızı sağlar.",
     "marketing": "Pazarlama",
     "marketingText": "Örneğin Meta pikseli, Criteo, AdRoll ya da Taboola. Bu hizmetler reklamları size daha uygun hâle getirir.",
-    "policy": "Çerez politikasını okuyun",
+    "policy": "Çerez politikasını oku",
     "saved": "Seçiminiz kaydedildi."
   },
   "combo": {
@@ -299,7 +299,7 @@
   "card": {
     "more": "Ayrıntıları gör",
     "story": "Hikâyeyi oku",
-    "read": "Okumaya devam edin",
+    "read": "Okumaya devam et",
     "featured": "Öne çıkan",
     "latest": "En yeni haber"
   },

@@ -18,7 +18,7 @@ Musterstadt, {{date:2026-07-14}}. AtonotA holdingi {{PRODUCT_NAME}} şirketine 4
 
 ## Neler değişiyor, neler aynı kalıyor?
 
-AtonotA, üç kişilik danışma kurulumuzda bir sandalye ve geniş bilgi alma hakları elde ediyor. Yol haritasına, özelliklere ve fiyatlara yine yönetimimiz karar veriyor. {{PRODUCT_NAME}} hiçbir markaya bağlanmıyor ve corecore ile hiçbir ilgisi olmayanlar dâhil her uygulamaya açık kalıyor. Ürünün kendi kodu MIT lisanslı olmayı sürdürüyor. Keycloak ve Frappe'ye de dokunulmuyor. Değişmeyen bir şey daha var: {{PRODUCT_NAME}} henüz kullanıma açılmadı.
+AtonotA, üç kişilik danışma kurulumuzda bir sandalye ve geniş bilgi alma hakları elde ediyor. Yol haritasına, özelliklere ve fiyatlara yine yönetimimiz karar veriyor. {{PRODUCT_NAME}} tek bir markaya bağlanmıyor ve corecore ile ilgisi olmayanlar dâhil her uygulamaya açık kalıyor. Ürünün kendi kodu MIT lisanslı olmayı sürdürüyor. Keycloak ve Frappe'ye de dokunulmuyor. Değişmeyen bir şey daha var: {{PRODUCT_NAME}} henüz kullanıma açılmadı.
 
 ## Yatırım üzerine görüşler
 

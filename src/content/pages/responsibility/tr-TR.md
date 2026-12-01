@@ -9,7 +9,7 @@ demo: true
 
 ## Hedefimiz
 
-Giriş, insanların her gün, çoğu zaman birkaç kez ve çoğu zaman aceleyle bastığı bir kapı koludur. Kol sıkışırsa sinirler yıpranır. Kapı güvensizse başkaları tehlikeye girer. Bu yüzden giriş güvenli, anlaşılır ve herkes için erişilebilir olmalıdır. Kendimize somut hedefler koyarız ve nerede durduğumuzu açıkça anlatırız.
+Giriş, insanların her gün, çoğu zaman birkaç kez ve genellikle aceleyle bastığı bir kapı koludur. Kol sıkışırsa sinirler yıpranır. Kapı güvensizse başkaları tehlikeye girer. Bu yüzden giriş güvenli, anlaşılır ve herkes için erişilebilir olmalıdır. Kendimize somut hedefler koyarız ve nerede durduğumuzu açıkça anlatırız.
 
 <div data-embed="stats"></div>
 

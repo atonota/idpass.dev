@@ -172,7 +172,7 @@
       "general": "Allgemeine Frage"
     },
     "intentText": {
-      "sales": "Sie möchten {product} später für Ihre eigenen Anwendungen nutzen. Plan und Preis stehen noch nicht fest.",
+      "sales": "Sie möchten {product} später für Ihre eigenen Anwendungen nutzen. Die Preise sind vorläufig. Die endgültige Preisliste ist noch nicht veröffentlicht.",
       "demo": "Sie möchten das Produkt sehen. Eine Vorführung ist erst möglich, wenn das Produkt in Betrieb ist.",
       "partnership": "Sie möchten mit uns zusammenarbeiten. Ein Partnermodell gibt es noch nicht.",
       "supplier": "Sie möchten uns etwas anbieten. Ein Verfahren für Lieferanten gibt es noch nicht.",
@@ -286,7 +286,7 @@
     "necessary": "Notwendig",
     "necessaryText": "Speichert Ihre Design- und Cookie-Wahl auf Ihrem Gerät. Immer aktiv.",
     "always": "Immer aktiv",
-    "analytics": "Statistik",
+    "analytics": "Analyse",
     "analyticsText": "Zum Beispiel Google Analytics oder Yandex Metrica, um zu verstehen, welche Seiten helfen.",
     "marketing": "Marketing",
     "marketingText": "Zum Beispiel Meta Pixel, Criteo, AdRoll oder Taboola, um Werbung passender zu machen.",

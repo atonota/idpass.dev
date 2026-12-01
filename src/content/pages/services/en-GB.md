@@ -9,7 +9,7 @@ demo: true
 
 ## Support from the first day
 
-A new sign-in touches everyone who uses your application: the customer at month end, the administrator at midnight, the new colleague on their first morning. So we leave nothing to chance and guide you through each step with a clear plan. Our specialists know Keycloak, Frappe and the rules of {{PRODUCT_NAME}} first-hand.
+A new sign-in touches everyone who uses your application: the customer at month end, the administrator at midnight, the new colleague on their first morning. So we guide you through each step with a clear plan. Our specialists know Keycloak, Frappe and the rules of {{PRODUCT_NAME}} first-hand.
 
 ## Four packages that build on each other
 

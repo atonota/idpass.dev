@@ -1,5 +1,5 @@
 ---
-title: "Junior Frontend-Entwickler (m/w/d) für React und TypeScript"
+title: "Junior Frontend-Entwickler (React, TypeScript) (m/w/d)"
 summary: "Sie gestalten die Anmeldeseiten von {{PRODUCT_NAME}} mit React und TypeScript: klar, schnell und barrierefrei, auch auf einem Bildschirm von 320 Pixeln Breite."
 slug: "junior-frontend-entwickler-react-typescript"
 status: "published"
