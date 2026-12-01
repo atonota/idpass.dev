@@ -64,10 +64,11 @@ export const SECURITY_REPORT_URL = `${REPOS.product.url}/security/advisories/new
 
 /**
  * Whether private vulnerability reporting is switched on for the product repository.
- * On 30 Nov 2026 GitHub reported it as disabled. Set this to true after the owner enables it;
- * the trust centre then drops its "not open yet" note.
+ * It was switched on for the product and corecore repositories and checked (enabled=true) on
+ * 1 Dec 2026, so the trust centre shows no "not open yet" note. Set this to false only if GitHub
+ * reports it as disabled again; the note then returns.
  */
-export const SECURITY_REPORTING_OPEN = false;
+export const SECURITY_REPORTING_OPEN = true;
 
 /** The project's guideline site (Turkish): requirements, decisions and roadmap. */
 const GUIDE = 'https://karacaismail.github.io/frappesetup/';

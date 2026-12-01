@@ -2,7 +2,7 @@ import { readdirSync, readFileSync, statSync } from 'node:fs';
 import { extname, join } from 'node:path';
 import { expect, test } from '@playwright/test';
 import { LOCALES } from '../src/i18n/locales.mjs';
-import { PRODUCT_NAME } from '../src/site.config.mjs';
+import { PRODUCT_NAME, SECURITY_REPORT_URL, SECURITY_REPORTING_OPEN } from '../src/site.config.mjs';
 import { RECORDS, ROUTES, msg, open, pathOf } from './helpers';
 
 // Content rules read the built pages. The text does not depend on the engine: Chromium runs them.
@@ -189,3 +189,15 @@ test('Turkish pages join no ideas with a middle dot, slash or arrow', async ({ p
   }
   expect(problems).toEqual([]);
 });
+
+test('the trust centre offers private vulnerability reporting and says it is closed only while it is', async ({ page }) => {
+  // Private reporting was switched on and checked (enabled=true) on 1 Dec 2026.
+  expect(SECURITY_REPORTING_OPEN).toBe(true);
+  for (const route of ROUTES.filter((r) => r.key === 'page:trust')) {
+    await open(page, route.path);
+    await expect(page.locator('main a[href="' + SECURITY_REPORT_URL + '"]'), route.path).toHaveCount(1);
+    await expect(page.locator('main [data-reporting-closed]'), route.path).toHaveCount(0);
+    await expect(page.locator('main'), route.path).not.toContainText(msg(route.locale, 'trust.reportingClosed'));
+  }
+});
+
