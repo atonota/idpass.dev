@@ -6,6 +6,10 @@ status: "published"
 demo: true
 ---
 
+## What is {{PRODUCT_NAME}} Verify?
+
+{{PRODUCT_NAME}} Verify is a planned module for identity verification with an ID document and a face check. Its result is meant to feed straight into the decision on a sensitive action.
+
 ## Know who is really acting
 
 Friday afternoon, shortly before the weekend. An account asks for new bank details, and the sign-in behind the request was flawless. But is the account holder really at the other end? Or someone who merely knows her password?

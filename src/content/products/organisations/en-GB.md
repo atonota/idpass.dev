@@ -6,6 +6,10 @@ status: "published"
 demo: true
 ---
 
+## What is {{PRODUCT_NAME}} Organisations?
+
+{{PRODUCT_NAME}} Organisations is the module for memberships, roles and company sign-in in customer organisations. After sign-in, it decides on every single action.
+
 ## Signing in is not permission
 
 Tuesday, just after nine. An employee has signed in, the dashboard is open, the coffee is still steaming. May she now place an order? Invite a colleague? Approve an invoice that runs to five figures?

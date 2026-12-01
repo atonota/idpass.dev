@@ -5,7 +5,9 @@
     "published": "Veröffentlicht am {date}",
     "eventDate": "Termin: {date}",
     "location": "Ort: {value}",
-    "employment": "Art: {value}"
+    "employment": "Art: {value}",
+    "updated": "Aktualisiert am {date}",
+    "author": "Von der Redaktion von {product}"
   },
   "skip": "Zum Inhalt springen",
   "header": {
@@ -262,5 +264,9 @@
   },
   "gallery": {
     "label": "Einblicke in unseren Arbeitsalltag"
+  },
+  "seo": {
+    "rights": "Code: MIT-Lizenz. Texte und Fotos dieser Website: alle Rechte vorbehalten, nicht für das Training von KI-Modellen freigegeben. Fotos: Lizenz der jeweiligen Quelle laut Bildnachweis.",
+    "defaultImageAlt": "{product}: die Farben des Logos auf dunkelblauem Grund"
   }
 }

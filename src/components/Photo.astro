@@ -4,7 +4,7 @@
 // until it is near the viewport (loading="lazy", decoding="async") except the one first-view photo of a
 // page (priority: eager with fetchpriority="high"). The crop keeps the focal point of the manifest.
 import { getImage } from 'astro:assets';
-import { photo } from '../lib/photos';
+import { gravityOf, photo } from '../lib/photos';
 import type { Locale } from '../lib/content';
 
 type Variant = 'head' | 'card' | 'split' | 'band' | 'team' | 'avatar' | 'gallery';
@@ -41,10 +41,7 @@ const maxWidth = Math.min(p.image.width, Math.floor((p.image.height * v.ratio[0]
 const widths = [...new Set(v.widths.map((w) => Math.min(w, maxWidth)))];
 const width = widths[Math.min(1, widths.length - 1)];
 const height = Math.round((width * v.ratio[1]) / v.ratio[0]);
-// sharp crops with a named gravity; the manifest's focal point ("50% 30%") picks the nearest one.
-const [fx, fy] = p.focus.split(' ').map((n) => parseFloat(n));
-const gravity = [fy < 40 ? 'top' : fy > 60 ? 'bottom' : '', fx < 40 ? 'left' : fx > 60 ? 'right' : ''].filter(Boolean);
-const position = gravity.length === 2 ? `${gravity[1]} ${gravity[0]}` : gravity[0] ?? 'centre';
+const position = gravityOf(p.focus);
 
 const make = (format: 'avif' | 'webp' | 'jpg') =>
   getImage({ src: p.image, width, height, widths, fit: 'cover', position, format, quality: QUALITY[format] });

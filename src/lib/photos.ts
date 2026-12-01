@@ -16,6 +16,13 @@ export type PhotoEntry = {
 const files = import.meta.glob<{ default: ImageMetadata }>('../assets/images/*.jpg', { eager: true });
 const entries = new Map((manifest.photos as PhotoEntry[]).map((p) => [p.id, p]));
 
+/** sharp crops with a named gravity; a focal point such as "50% 30%" picks the nearest one. */
+export function gravityOf(focus: string) {
+  const [fx, fy] = focus.split(' ').map((n) => parseFloat(n));
+  const parts = [fy < 40 ? 'top' : fy > 60 ? 'bottom' : '', fx < 40 ? 'left' : fx > 60 ? 'right' : ''].filter(Boolean);
+  return parts.length === 2 ? `${parts[1]} ${parts[0]}` : parts[0] ?? 'centre';
+}
+
 /** The manifest entry and the imported image of a photo id. */
 export function photo(id: string): PhotoEntry & { image: ImageMetadata } {
   const entry = entries.get(id);

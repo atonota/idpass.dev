@@ -6,6 +6,10 @@ status: "published"
 demo: true
 ---
 
+## What is {{PRODUCT_NAME}} Strong Auth?
+
+{{PRODUCT_NAME}} Strong Auth is the module for stronger sign-in, with a second step, passkeys and hardware keys for administrators. It adds passwordless sign-in and account recovery with a review of its own.
+
 ## More protection where it counts
 
 A password is easily given away: phished by a fake e-mail, reused from an old data breach, scribbled on a note under the keyboard. Anyone who knows only the password should still be kept out.

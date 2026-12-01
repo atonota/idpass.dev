@@ -22,6 +22,8 @@ const locale = DEFAULT_LOCALE as Locale;
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="robots" content={robotsContent({ indexable: false, searchIndexing: SEARCH_INDEXING })} />
     <meta name="googlebot" content={robotsContent({ indexable: false, searchIndexing: SEARCH_INDEXING })} />
+    <meta name="tdm-reservation" content="1" />
+    <link rel="author" href={hrefOf('humans.txt')} />
     <meta http-equiv="refresh" content={`0; url=${hrefOf(target.route.path)}`} />
     <link rel="canonical" href={absoluteOf(target.route.path)} />
     <title>{`${PRODUCT_NAME}: ${t(locale, 'redirect.title')}`}</title>

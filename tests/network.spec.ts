@@ -10,10 +10,13 @@ const KB = 1024;
 const BUDGET = { js: 10 * KB, css: 30 * KB, font: 90 * KB, html: 40 * KB, logo: 21 * KB };
 const IMAGE_BUDGET = (width: number) => (width < 768 ? 200 : 400) * KB;
 const IMAGE_FILE_MAX = 250 * KB;
+const META_BUDGET = 16 * KB;
 
 function kindOf(url: string, type: string) {
   const path = new URL(url).pathname;
   if (path.endsWith('idp-pass-logo.svg')) return 'logo';
+  // The web app manifest and the brand icons it names (a browser may fetch them for the tab or install).
+  if (path.endsWith('.webmanifest') || type === 'manifest' || /\/brand\/[^/]+\.png$/.test(path)) return 'meta';
   if (type === 'document') return 'html';
   if (path.endsWith('.js') || type === 'script') return 'js';
   if (path.endsWith('.css') || type === 'stylesheet') return 'css';
@@ -52,7 +55,7 @@ async function measure(page: Page, path: string, isHome: boolean) {
     failed,
     hosts,
     images,
-    totals: { html: total('html'), js: total('js'), css: total('css'), font: total('font'), logo: total('logo'), other: total('other'), image: images.reduce((sum, r) => sum + r.bytes, 0) },
+    totals: { html: total('html'), js: total('js'), css: total('css'), font: total('font'), logo: total('logo'), meta: total('meta'), other: total('other'), image: images.reduce((sum, r) => sum + r.bytes, 0) },
   };
 }
 
@@ -80,7 +83,7 @@ test.describe('first-view network budget', () => {
         const logo = result.rows.filter((r) => r.kind === 'logo');
         expect(logo.length, 'the moving logo loads once, on home pages only').toBe(c.key === 'page:home' ? 1 : 0);
         const t = result.totals;
-        const line = `${info.project.name} ${width} ${c.key} ${c.locale}: html ${t.html} js ${t.js} css ${t.css} font ${t.font} logo ${t.logo} other ${t.other} (gzip bytes); images ${result.images.length} files ${t.image} bytes`;
+        const line = `${info.project.name} ${width} ${c.key} ${c.locale}: html ${t.html} js ${t.js} css ${t.css} font ${t.font} logo ${t.logo} meta ${t.meta} other ${t.other} (gzip bytes); images ${result.images.length} files ${t.image} bytes`;
         console.log(line);
         info.annotations.push({ type: 'network', description: line });
         expect(t.js, 'JS gzip').toBeLessThanOrEqual(BUDGET.js);
@@ -88,6 +91,7 @@ test.describe('first-view network budget', () => {
         expect(t.font, 'font bytes').toBeLessThanOrEqual(BUDGET.font);
         expect(t.html, 'HTML gzip').toBeLessThanOrEqual(BUDGET.html);
         expect(t.logo, 'logo gzip').toBeLessThanOrEqual(BUDGET.logo);
+        expect(t.meta, 'manifest and icons gzip').toBeLessThanOrEqual(META_BUDGET);
         expect(t.other, 'no other resource types').toBe(0);
         expect(t.image, `photo bytes in the first view at ${width}`).toBeLessThanOrEqual(IMAGE_BUDGET(width));
         for (const row of result.images) {

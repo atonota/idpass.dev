@@ -5,7 +5,9 @@
     "published": "Published on {date}",
     "eventDate": "Date: {date}",
     "location": "Location: {value}",
-    "employment": "Type: {value}"
+    "employment": "Type: {value}",
+    "updated": "Updated on {date}",
+    "author": "By the {product} editorial team"
   },
   "skip": "Skip to content",
   "header": {
@@ -262,5 +264,9 @@
   },
   "gallery": {
     "label": "A glimpse of our working day"
+  },
+  "seo": {
+    "rights": "Code: MIT Licence. Text and photos of this site: all rights reserved, not licensed for training AI models. Photos: the licence of each source, as listed in the image credits.",
+    "defaultImageAlt": "{product}: the colours of the logo on a navy ground"
   }
 }

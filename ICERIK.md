@@ -164,3 +164,21 @@ Siteyi arama motorlarına açmak için şu adımları izleyin:
 4. `npm run build` komutunu çalıştırın.
 
 Bundan sonra sayfalardaki `noindex, nofollow` işareti kalkar. Teşekkür sayfası ve bulunamadı sayfası yine dizine eklenmez.
+
+Ayar `true` olunca yayın akışı bir şey daha yapar. Akış, sayfa adreslerini IndexNow hizmetine gönderir. IndexNow, Bing ve Yandex gibi arama motorlarına yeni sayfaları haber verir. Ayar `false` iken akış hiçbir şey göndermez.
+
+## Yapay zekâ ve makine dosyaları
+
+Sahip 1 Aralık 2026 Salı günü şu kararı verdi: Site metinleri yapay zekâ modellerinin eğitiminde kullanılamaz. Arama botları siteyi okuyabilir.
+
+Bu karar beş dosyada yazılıdır:
+
+- `robots.txt` arama botlarına izin verir. Eğitim botlarına izin vermez.
+- `ai.txt` eğitim kullanımını yasaklar.
+- `/.well-known/tdmrep.json` metin ve veri madenciliği haklarını saklı tutar.
+- Her sayfadaki `tdm-reservation` etiketi aynı şeyi söyler.
+- `llms.txt` yapay zekâ araçlarına sitenin sayfalarını tanıtır. `llms-full.txt` sayfaların metnini taşır.
+
+Bu dosyaları elle düzenlemeyin. Site bu dosyaları her derlemede yeniden üretir. Bot listesi `src/lib/robots.mjs` dosyasındadır.
+
+Site haritası da her derlemede üretilir. Derleme biten siteyi tarar. Yalnız gerçekten var olan sayfaları `sitemap.xml` ve `sitemap.txt` dosyalarına yazar. Yayındaki bir sayfa derlemede yoksa derleme hata verir.

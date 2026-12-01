@@ -6,6 +6,10 @@ status: "published"
 demo: true
 ---
 
+## {{PRODUCT_NAME}} Organisations nedir?
+
+{{PRODUCT_NAME}} Organisations, müşteri kuruluşlarındaki üyelikleri, rolleri ve şirket girişini yöneten modüldür. Giriş yapıldıktan sonra her işlem için ayrı karar verir.
+
 ## Giriş yetki değildir
 
 Salı sabahı, saat dokuzu biraz geçiyor. Bir çalışan giriş yaptı, panel açık, kahvesinden hâlâ buhar yükseliyor. Şimdi sipariş verebilir mi? Bir iş arkadaşını davet edebilir mi? Tutarı beş haneli bir faturayı onaylayabilir mi?

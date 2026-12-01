@@ -6,6 +6,10 @@ status: "published"
 demo: true
 ---
 
+## Was ist {{PRODUCT_NAME}}?
+
+{{PRODUCT_NAME}} ist eine gemeinsame Anmeldung für Anwendungen, gebaut auf Keycloak und als SaaS betrieben. Keycloak klärt, wer eine Person ist, und der Frappe-Teil entscheidet, ob sie eine bestimmte Aktion ausführen darf. Das Produkt ist noch nicht in Betrieb.
+
 ## Welches Problem löst {{PRODUCT_NAME}}?
 
 Das Kundenportal hat sein eigenes Passwortfeld. Das Händlerportal hat ein zweites, die Verwaltung ein drittes. Jede Anwendung speichert eigene Passwörter, pflegt eigene Regeln und hat eigene blinde Flecken. Was als kleine Pflicht begann, wächst mit jeder neuen Anwendung: mehr Aufwand, mehr Angriffsfläche, mehr Türen, die niemand vollständig im Blick hat.
