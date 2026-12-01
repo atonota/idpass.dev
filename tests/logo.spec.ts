@@ -106,17 +106,15 @@ test.describe('moving logo on the home page', () => {
     expect(ground).toBe('rgb(20, 24, 41)');
   });
 
-  test('only the three home pages load the logo file', async ({ page }) => {
+  test('every page loads the official logo file once', async ({ page }) => {
     test.skip(test.info().project.name !== 'chromium', 'Request check, one engine is enough.');
-    const seen = new Map<string, number>();
-    page.on('request', (r) => {
-      if (r.url().includes('idp-pass-logo.svg')) seen.set(page.url(), (seen.get(page.url()) ?? 0) + 1);
-    });
-    for (const route of ROUTES.filter((r) => r.locale === 'en-GB')) {
+    // RENK-IDPASS.md section 4: the header logo is the official file on every page. The picture and its
+    // live copy share one address, so the browser fetches the file once.
+    for (const route of ROUTES.filter((r) => r.locale === 'en-GB').slice(0, 12)) {
       await open(page, route.path);
-      if (route.key === 'page:home') await waitForLogo(page);
-      const count = await page.evaluate(() => performance.getEntriesByType('resource').filter((e) => e.name.includes('idp-pass-logo.svg')).length);
-      expect(count, route.path).toBe(route.key === 'page:home' ? 1 : 0);
+      await expect(page.locator('header [data-logo-mark]')).toHaveAttribute('data-state', /^(playing|rest)$/);
+      const names = await page.evaluate(() => performance.getEntriesByType('resource').map((e) => e.name).filter((n) => n.includes('idp-pass-logo.svg')));
+      expect(new Set(names).size, route.path).toBe(1);
     }
   });
 

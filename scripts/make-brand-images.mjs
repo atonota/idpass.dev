@@ -1,37 +1,50 @@
-// Draws the brand icons and the default share image from the logo colours (no text in the images):
-// public/brand/icon-192.png, icon-512.png, apple-touch-icon.png (180 px) and og-default.png
-// (1200 x 630). Usage: node scripts/make-brand-images.mjs (run again only if the brand colours change).
-import { mkdirSync } from 'node:fs';
+// Draws the brand icons and the default share image from the still frame of the official logo
+// (public/brand/idp-pass-logo.svg, RENK-IDPASS.md section 4). Drawn as a picture, the file never runs
+// its script, so it shows its still brand view "idp pass". The file itself is only read, never changed.
+// Output in public/brand/: icon-192.png, icon-512.png, apple-touch-icon.png (180 px), favicon-48.png
+// and og-default.png (1200 x 630).
+// Usage: node scripts/make-brand-images.mjs (run again when the official logo file changes).
+import { mkdirSync, readFileSync } from 'node:fs';
 import sharp from 'sharp';
 
 const OUT = new URL('../public/brand/', import.meta.url);
 mkdirSync(OUT, { recursive: true });
-// Colours of the logo (idpass-ortak/tokens.css): navy ground and the soft pastels.
+const LOGO = readFileSync(new URL('idp-pass-logo.svg', OUT));
+// The logo is drawn for a dark surface: the navy ground of tokens.css (--c-logo-ground).
 const NAVY = '#141829';
-const PASTELS = ['#f7a8a2', '#f7e39a', '#aee5a0', '#9adde3', '#a9b8f5', '#e3aeeb'];
+// Canvas of the logo file: viewBox -210 -80 420 160.
+const CANVAS = { width: 420, height: 160 };
+// Ink box of the still frame inside that canvas, and the box of its first word "idp" alone
+// (used where the whole name would be too small to read, the 48 px favicon).
+const INK = { left: 14, top: 31, width: 392, height: 98 };
+const FIRST_WORD = { left: 14, top: 31, width: 151, height: 98 };
 
-// The favicon drawing: a rounded navy square with four pastel squares.
-const icon = (size, radius) => `<svg xmlns="http://www.w3.org/2000/svg" width="${size}" height="${size}" viewBox="0 0 32 32">
-  <rect width="32" height="32" rx="${radius}" fill="${NAVY}"/>
-  <rect x="7" y="7" width="8" height="8" rx="2" fill="${PASTELS[0]}"/>
-  <rect x="17" y="7" width="8" height="8" rx="2" fill="${PASTELS[2]}"/>
-  <rect x="7" y="17" width="8" height="8" rx="2" fill="${PASTELS[3]}"/>
-  <rect x="17" y="17" width="8" height="8" rx="2" fill="${PASTELS[5]}"/>
-</svg>`;
+// The still frame, cut to a box of the canvas and scaled to the wanted width.
+async function still(box, width) {
+  const scale = width / box.width;
+  const full = await sharp(LOGO, { density: 72 * scale * 2 })
+    .resize(Math.round(CANVAS.width * scale), Math.round(CANVAS.height * scale))
+    .png()
+    .toBuffer();
+  return sharp(full)
+    .extract({ left: Math.round(box.left * scale), top: Math.round(box.top * scale), width: Math.round(box.width * scale), height: Math.round(box.height * scale) })
+    .toBuffer();
+}
 
-// The share image: navy ground with the six pastel squares in a row, as in the site's hero.
-const share = () => {
-  const size = 96;
-  const gap = 28;
-  const total = PASTELS.length * size + (PASTELS.length - 1) * gap;
-  const x0 = (1200 - total) / 2;
-  const squares = PASTELS.map((c, i) => `<rect x="${x0 + i * (size + gap)}" y="${(630 - size) / 2}" width="${size}" height="${size}" rx="20" fill="${c}"/>`).join('');
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630"><rect width="1200" height="630" fill="${NAVY}"/>${squares}</svg>`;
-};
+// A navy square or rectangle with the logo in its middle, taking the given share of the width.
+async function draw(name, width, height, box, share) {
+  const art = await still(box, Math.round(width * share));
+  const meta = await sharp(art).metadata();
+  await sharp({ create: { width, height, channels: 4, background: NAVY } })
+    .composite([{ input: art, left: Math.round((width - meta.width) / 2), top: Math.round((height - meta.height) / 2) }])
+    .png({ compressionLevel: 9 })
+    .toFile(new URL(name, OUT).pathname);
+}
 
-const png = (svg, name) => sharp(Buffer.from(svg)).png({ compressionLevel: 9 }).toFile(new URL(name, OUT).pathname);
-await png(icon(192, 0), 'icon-192.png');
-await png(icon(512, 0), 'icon-512.png');
-await png(icon(180, 0), 'apple-touch-icon.png');
-await png(share(), 'og-default.png');
-console.log('Brand images written to public/brand/.');
+// App icons keep the whole name inside the safe zone of a maskable icon (the middle 80 %).
+await draw('icon-192.png', 192, 192, INK, 0.76);
+await draw('icon-512.png', 512, 512, INK, 0.76);
+await draw('apple-touch-icon.png', 180, 180, INK, 0.8);
+await draw('favicon-48.png', 48, 48, FIRST_WORD, 0.86);
+await draw('og-default.png', 1200, 630, INK, 0.66);
+console.log('Brand images written to public/brand/ from the still frame of idp-pass-logo.svg.');

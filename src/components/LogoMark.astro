@@ -1,21 +1,30 @@
 ---
-// A small copy of the official moving logo (public/brand/idp-pass-logo.svg, never edited) for the
-// header, the footer and the 404 page (RENK-IDPASS.md section 4). It is the same file with the same
-// geometry, colours and motion. Without script it is the still picture (pictures never run scripts);
-// with script (logo-mark.ts) the file plays its own first change once, faster, under 5 seconds, and
-// again when the logo link is hovered or focused. With reduced motion it stays the still picture.
-// The logo is decorative here: the link around it carries the name.
+// The small logo of the header, the footer and the 404 page (RENK-IDPASS.md section 4). It is the
+// official moving logo itself (public/brand/idp-pass-logo.svg, never edited): the same file, so the
+// same letter outlines, cuts, colour sequence and motion. Nothing is drawn here.
+// Without script, and with reduced motion, the file shows as a picture, which is its still brand
+// view (pictures never run scripts). With script, logo-mark.ts opens the file as a live document and
+// plays its last change once ("id" growing into "idp pass"), well under 5 seconds, and again when the
+// logo is hovered or focused. The logo is decorative here: the link around it carries the name.
 import { hrefOf } from '../lib/routes.mjs';
 
+interface Props {
+  /** Below the first view (footer): the picture loads lazily and the motion starts when it scrolls in. */
+  lazy?: boolean;
+}
+
+const { lazy = false } = Astro.props;
+// Canvas of the official file (viewBox -210 -80 420 160).
 const LOGO = { path: 'brand/idp-pass-logo.svg', width: 420, height: 160 };
 ---
 
-<span class="logo-mark" data-logo-mark data-src={hrefOf(LOGO.path)}>
-  <img src={hrefOf(LOGO.path)} alt="" width={LOGO.width} height={LOGO.height} decoding="async" />
+<span class="logo-mark" data-logo-mark data-src={hrefOf(LOGO.path)} data-state="still" aria-hidden="true">
+  <img src={hrefOf(LOGO.path)} alt="" width={LOGO.width} height={LOGO.height} decoding="async" loading={lazy ? 'lazy' : 'eager'} />
 </span>
 
 <style>
   .logo-mark {
+    position: relative;
     display: block;
     block-size: 1.9em;
     aspect-ratio: 420 / 160;
@@ -27,5 +36,26 @@ const LOGO = { path: 'brand/idp-pass-logo.svg', width: 420, height: 160 };
     inline-size: 100%;
     block-size: 100%;
     pointer-events: none;
+  }
+
+  /* The live copy sits exactly on the picture, so swapping them moves nothing. The <object> keeps the
+     SVG's own (light) colour scheme: otherwise Chromium paints an opaque backdrop behind it in the
+     dark theme and the navy pill would not show through. */
+  .logo-mark :global(object) {
+    position: absolute;
+    inset: 0;
+    opacity: 0;
+    color-scheme: light;
+    transition: opacity var(--dur-fast) var(--ease);
+  }
+
+  .logo-mark:is([data-state='playing'], [data-state='rest']) :global(object) {
+    opacity: 1;
+  }
+
+  /* "fading": a replay lets the resting logo fade out before it grows again from "id". While the
+     live copy loads the picture stays; if the copy never answers, the state returns to "still". */
+  .logo-mark:is([data-state='playing'], [data-state='rest'], [data-state='fading']) :global(img) {
+    visibility: hidden;
   }
 </style>

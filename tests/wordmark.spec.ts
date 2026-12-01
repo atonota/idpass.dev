@@ -1,65 +1,148 @@
-import { expect, test } from '@playwright/test';
-import { open, pathOf, tabKey } from './helpers';
+import { createHash } from 'node:crypto';
+import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs';
+import { join } from 'node:path';
+import { expect, test, type Locator, type Page } from '@playwright/test';
 import { PRODUCT_NAME } from '../src/site.config.mjs';
-import { msg } from './helpers';
+import { msg, open, pathOf, tabKey } from './helpers';
 
-// HAREKET.md section 7: the header and footer wordmark is an animated inline SVG. It plays once on load
-// within 5 seconds, replays on hover and focus, stays still with reduced motion or without script, and
+// RENK-IDPASS.md section 4 and HAREKET.md section 7: every small logo (header, footer, 404) is the
+// official moving logo file itself. It plays once, ends within 5 seconds, rests in the colours of its
+// still frame, plays again on hover and focus, stays still with reduced motion or without script, and
 // moves nothing around it.
 
-const timings = (page: import('@playwright/test').Page, scope: string) =>
-  page.locator(`${scope} svg.wm .wm-l`).evaluateAll((els) =>
-    els.map((el) => {
-      const s = getComputedStyle(el);
-      const sec = (v: string) => (v.endsWith('ms') ? parseFloat(v) / 1000 : parseFloat(v));
-      return { name: s.animationName, end: sec(s.animationDelay) + sec(s.animationDuration), count: s.animationIterationCount };
-    }),
-  );
+const ROOT = new URL('..', import.meta.url).pathname;
+const LOGO_PATH = 'brand/idp-pass-logo.svg';
+// The official file lives outside this repository; CI has only its pinned SHA-256.
+const OFFICIAL = join(ROOT, '../../logo-repo/idp-pass-logo.svg');
+const OFFICIAL_SHA256 = 'd3eeb6f5310df315c5c6a4acc62817196efbed3cef5a827b0c3948bca88f4b22';
+// Colours of the still frame (the file's fallback picture): "id" red, the added "p" green, "pass" cyan.
+const STILL_FILLS = { i: 'rgb(247, 168, 162)', d: 'rgb(247, 168, 162)', p1: 'rgb(174, 229, 160)', p2: 'rgb(154, 221, 227)', a: 'rgb(154, 221, 227)', s1: 'rgb(154, 221, 227)', s2: 'rgb(154, 221, 227)' };
 
-test('the header wordmark plays once on load and ends within 5 seconds, without moving the header', async ({ page }) => {
-  await page.emulateMedia({ reducedMotion: 'no-preference' });
-  await page.goto(pathOf('page:home', 'de-DE'));
-  const link = page.locator('header a.wordmark');
-  await expect(link).toHaveAttribute('aria-label', msg('de-DE', 'header.logoName').replace('{product}', PRODUCT_NAME));
-  await expect(link.locator('svg')).toHaveAttribute('aria-hidden', 'true');
-  const before = await link.boundingBox();
-  const rows = await timings(page, 'header');
-  expect(rows.length).toBe(7);
-  for (const r of rows) {
-    expect(r.name).toBe('wm-rise');
-    expect(r.count).toBe('1');
-    expect(r.end).toBeLessThanOrEqual(5);
-  }
-  await page.waitForTimeout(800);
-  expect(await link.boundingBox()).toEqual(before);
-  // Hover plays it again.
-  await link.hover();
-  expect((await timings(page, 'header'))[0].name).toBe('wm-rise-again');
+type LogoState = { view: string; busy: boolean; fills: string[] };
+const logoState = (mark: Locator) =>
+  mark.locator('object').evaluate((el: HTMLObjectElement) => {
+    const view = el.contentDocument?.defaultView as (Window & { logoDemo?: { state(): LogoState } }) | null;
+    return view?.logoDemo?.state() ?? null;
+  });
+const fillsOf = (s: LogoState | null) => Object.fromEntries((s?.fills ?? []).map((f) => f.split('=')));
+
+async function waitForRest(page: Page, mark: Locator, plays: number) {
+  await expect(mark).toHaveAttribute('data-plays', String(plays));
+  await expect(mark).toHaveAttribute('data-state', 'rest', { timeout: 5000 });
+}
+
+test.describe('static checks', () => {
+  test.beforeEach(({}, info) => test.skip(info.project.name !== 'chromium', 'Static check.'));
+
+  test('the logo file in the build is byte-identical to the official file', () => {
+    const built = readFileSync(join(ROOT, 'dist', LOGO_PATH));
+    expect(createHash('sha256').update(built).digest('hex')).toBe(OFFICIAL_SHA256);
+    if (existsSync(OFFICIAL)) expect(built.equals(readFileSync(OFFICIAL)), 'same bytes as logo-repo/idp-pass-logo.svg').toBe(true);
+  });
+
+  test('no page draws its own copy of the logo letters', () => {
+    // The outline of "d" from the official file. Only the file itself may hold it.
+    const glyph = 'M26.1 1Q19.2 1 13.85 -2.3';
+    const pages: string[] = [];
+    const walk = (dir: string) => {
+      for (const name of readdirSync(dir)) {
+        const path = join(dir, name);
+        if (statSync(path).isDirectory()) walk(path);
+        else if (/\.(html|css|js)$/.test(name)) pages.push(path);
+      }
+    };
+    walk(join(ROOT, 'dist'));
+    expect(pages.length).toBeGreaterThan(10);
+    const copies = pages.filter((p) => readFileSync(p, 'utf8').includes(glyph));
+    expect(copies, 'files with their own logo outlines').toEqual([]);
+  });
 });
 
-test('keyboard focus on the logo shows the bottom bar and replays the letters', async ({ page, browserName }) => {
+test('the header logo is the official file, plays once within 5 seconds and rests in the still colours', async ({ page }) => {
+  await page.setViewportSize({ width: 1366, height: 900 });
+  await page.emulateMedia({ reducedMotion: 'no-preference' });
+  await open(page, pathOf('product:idp-pass', 'de-DE'));
+  const link = page.locator('header a.wordmark');
+  await expect(link).toHaveAttribute('aria-label', msg('de-DE', 'header.logoName').replace('{product}', PRODUCT_NAME));
+  const mark = link.locator('[data-logo-mark]');
+  await expect(mark).toHaveAttribute('aria-hidden', 'true');
+  await expect(mark.locator('img')).toHaveAttribute('src', new RegExp(`${LOGO_PATH}$`));
+  const before = await link.boundingBox();
+  await expect(mark).toHaveAttribute('data-state', 'playing');
+  const started = Date.now();
+  await expect(mark.locator('object')).toHaveAttribute('data', new RegExp(`${LOGO_PATH}$`));
+  await expect(mark).toHaveAttribute('data-state', 'rest', { timeout: 5000 });
+  expect(Date.now() - started, 'one play lasts at most 5 seconds').toBeLessThanOrEqual(5000);
+  const rest = await logoState(mark);
+  expect(rest?.view).toBe('idp pass');
+  expect(rest?.busy).toBe(false);
+  expect(fillsOf(rest)).toEqual(STILL_FILLS);
+  expect(await link.boundingBox(), 'the header does not move while the logo plays').toEqual(before);
+  // It does not start again by itself.
+  await page.waitForTimeout(2500);
+  await expect(mark).toHaveAttribute('data-plays', '1');
+  await expect(mark).toHaveAttribute('data-state', 'rest');
+});
+
+test('hover and keyboard focus play the header logo again', async ({ page, browserName }) => {
+  await page.setViewportSize({ width: 1366, height: 900 });
+  await page.emulateMedia({ reducedMotion: 'no-preference' });
   await open(page, pathOf('page:home', 'en-GB'));
+  const link = page.locator('header a.wordmark');
+  const mark = link.locator('[data-logo-mark]');
+  await waitForRest(page, mark, 1);
+  await link.hover();
+  await waitForRest(page, mark, 2);
+  expect(fillsOf(await logoState(mark))).toEqual(STILL_FILLS);
+  await page.mouse.move(800, 600);
   await page.keyboard.press(tabKey(browserName));
   await page.keyboard.press(tabKey(browserName));
-  await expect(page.locator('header a.wordmark')).toBeFocused();
-  const shadow = await page.locator('header a.wordmark').evaluate((el) => getComputedStyle(el).boxShadow);
+  await expect(link).toBeFocused();
+  await waitForRest(page, mark, 3);
+  const shadow = await link.evaluate((el) => getComputedStyle(el).boxShadow);
   expect(shadow).toMatch(/inset/);
 });
 
-test('reduced motion shows the still wordmark', async ({ page }) => {
+test('the footer logo plays when it scrolls into view', async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.emulateMedia({ reducedMotion: 'no-preference' });
+  await open(page, pathOf('page:contact', 'tr-TR'));
+  const mark = page.locator('footer [data-logo-mark]');
+  await expect(mark).toHaveAttribute('data-state', 'still');
+  await expect(mark.locator('object')).toHaveCount(0);
+  await mark.scrollIntoViewIfNeeded();
+  await waitForRest(page, mark, 1);
+  expect(fillsOf(await logoState(mark))).toEqual(STILL_FILLS);
+});
+
+test('the 404 page uses the same moving logo', async ({ page }) => {
+  await page.emulateMedia({ reducedMotion: 'no-preference' });
+  await page.goto('en/gibt-es-nicht');
+  const mark = page.locator('header a.wordmark [data-logo-mark]');
+  await expect(mark.locator('img')).toHaveAttribute('src', new RegExp(`${LOGO_PATH}$`));
+  await waitForRest(page, mark, 1);
+  await expect(page.locator('footer [data-logo-mark] img')).toHaveAttribute('src', new RegExp(`${LOGO_PATH}$`));
+});
+
+test('reduced motion shows the still logo and loads no live copy', async ({ page }) => {
   await page.emulateMedia({ reducedMotion: 'reduce' });
   await open(page, pathOf('page:home', 'tr-TR'));
-  for (const r of await timings(page, 'header')) expect(r.name).toBe('none');
-  for (const r of await timings(page, 'footer')) expect(r.name).toBe('none');
+  await page.waitForTimeout(500);
+  for (const scope of ['header', 'footer']) {
+    const mark = page.locator(`${scope} [data-logo-mark]`);
+    await expect(mark).toHaveAttribute('data-state', 'still');
+    await expect(mark.locator('object')).toHaveCount(0);
+    await expect(mark.locator('img')).toBeVisible();
+  }
 });
 
 test.describe('without JavaScript', () => {
   test.use({ javaScriptEnabled: false });
-  test('the wordmark is complete and still', async ({ page }) => {
+  test('the logo shows complete and still', async ({ page }) => {
     await page.emulateMedia({ reducedMotion: 'no-preference' });
     await open(page, pathOf('page:home', 'de-DE'));
-    for (const r of await timings(page, 'header')) expect(r.name).toBe('none');
-    const opacity = await page.locator('header svg.wm .wm-l').first().evaluate((el) => getComputedStyle(el).opacity);
-    expect(opacity).toBe('1');
+    const img = page.locator('header [data-logo-mark] img');
+    await expect(img).toBeVisible();
+    expect(await img.evaluate((el: HTMLImageElement) => el.complete && el.naturalWidth > 0)).toBe(true);
   });
 });

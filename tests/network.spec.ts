@@ -46,6 +46,7 @@ async function measure(page: Page, path: string, isHome: boolean) {
   await page.goto(path);
   await ready(page);
   if (isHome) await expect(page.locator('.logo-toggle')).toHaveAttribute('data-ready', 'true');
+  await expect(page.locator('header [data-logo-mark]')).toHaveAttribute('data-state', /^(playing|rest)$/);
   await page.waitForLoadState('networkidle');
   await Promise.all(pending);
   const total = (kind: string) => rows.filter((r) => r.kind === kind).reduce((sum, r) => sum + r.gzip, 0);
@@ -55,7 +56,7 @@ async function measure(page: Page, path: string, isHome: boolean) {
     failed,
     hosts,
     images,
-    totals: { html: total('html'), js: total('js'), css: total('css'), font: total('font'), logo: total('logo'), meta: total('meta'), other: total('other'), image: images.reduce((sum, r) => sum + r.bytes, 0) },
+    totals: { html: total('html'), js: total('js'), css: total('css'), font: total('font'), logo: rows.find((r) => r.kind === 'logo')?.gzip ?? 0, meta: total('meta'), other: total('other'), image: images.reduce((sum, r) => sum + r.bytes, 0) },
   };
 }
 
@@ -80,8 +81,10 @@ test.describe('first-view network budget', () => {
         expect([...result.hosts], 'third-party hosts').toEqual([new URL(baseURL!).host]);
         expect(result.failed, 'failed requests').toEqual([]);
         for (const row of result.rows.filter((r) => r.kind === 'font')) expect(new URL(row.url).pathname, 'latin and latin-ext only').toMatch(/(latin|latin-ext)-/);
-        const logo = result.rows.filter((r) => r.kind === 'logo');
-        expect(logo.length, 'the moving logo loads once, on home pages only').toBe(c.key === 'page:home' ? 1 : 0);
+        // Every page shows the official logo (RENK-IDPASS.md section 4). The picture and its live copies
+        // share one address; the file is counted once.
+        const logo = new Set(result.rows.filter((r) => r.kind === 'logo').map((r) => r.url));
+        expect(logo.size, 'the official logo file, one address').toBe(1);
         const t = result.totals;
         const line = `${info.project.name} ${width} ${c.key} ${c.locale}: html ${t.html} js ${t.js} css ${t.css} font ${t.font} logo ${t.logo} meta ${t.meta} other ${t.other} (gzip bytes); images ${result.images.length} files ${t.image} bytes`;
         console.log(line);

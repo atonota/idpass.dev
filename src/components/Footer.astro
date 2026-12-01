@@ -5,7 +5,7 @@ import { formatDate, t } from '../i18n/index.mjs';
 import { COMPANY, CONTENT_AS_OF, PRODUCT_NAME } from '../site.config.mjs';
 import type { Locale, Site } from '../lib/content';
 import { footerModel } from '../lib/nav';
-import Wordmark from './Wordmark.astro';
+import LogoMark from './LogoMark.astro';
 
 interface Props {
   site: Site;
@@ -70,7 +70,7 @@ const year = new Date().getUTCFullYear();
       )
     }
     <div class="notes">
-      <span class="pill" aria-hidden="true"><Wordmark uid="wm-foot" /></span>
+      <span class="pill"><LogoMark lazy /></span>
       {companyLines.length > 0 && <p>{companyLines.join(', ')}</p>}
       {COMPANY.legal_company_name && <p>{t(locale, 'footer.copyright', { year, company: COMPANY.legal_company_name })}</p>}
       <p>{t(locale, 'footer.notLive', { product: PRODUCT_NAME })}</p>

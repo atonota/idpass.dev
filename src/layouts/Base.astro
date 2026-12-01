@@ -41,9 +41,8 @@ const record = routeKey ? site.byKey.get(routeKey) : undefined;
 const meta = await pageMeta(site, own, record, locale, pageTitle, description);
 // The brand navy of the logo ground; a browser colour cannot read a CSS variable.
 const THEME_COLOR = '#141829';
-// A tiny data URI icon avoids a request (and a 404 on hosts without a root favicon).
-const icon =
-  "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23141829'/%3E%3Crect x='7' y='7' width='8' height='8' rx='2' fill='%23f7a8a2'/%3E%3Crect x='17' y='7' width='8' height='8' rx='2' fill='%23aee5a0'/%3E%3Crect x='7' y='17' width='8' height='8' rx='2' fill='%239adde3'/%3E%3Crect x='17' y='17' width='8' height='8' rx='2' fill='%23e3aeeb'/%3E%3C/svg%3E";
+// The favicon is the first word of the official logo's still frame (scripts/make-brand-images.mjs).
+const icon = hrefOf('brand/favicon-48.png');
 ---
 
 <!doctype html>

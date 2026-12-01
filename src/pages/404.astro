@@ -8,7 +8,7 @@ import '../styles/fonts.css';
 import '../styles/global.css';
 import outfitLatin from '@fontsource-variable/outfit/files/outfit-latin-wght-normal.woff2?url';
 import HeadBoot from '../components/HeadBoot.astro';
-import Wordmark from '../components/Wordmark.astro';
+import LogoMark from '../components/LogoMark.astro';
 import { DEFAULT_LOCALE, LOCALES } from '../i18n/locales.mjs';
 import { t } from '../i18n/index.mjs';
 import { PRODUCT_NAME, SEARCH_INDEXING, SITE_BASE } from '../site.config.mjs';
@@ -30,8 +30,8 @@ const blocks = LOCALES.map((l) => ({
   languages: t(l.code, 'header.language'),
 }));
 const first = blocks.find((b) => b.code === DEFAULT_LOCALE)!;
-const icon =
-  "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23141829'/%3E%3Crect x='7' y='7' width='8' height='8' rx='2' fill='%23f7a8a2'/%3E%3Crect x='17' y='7' width='8' height='8' rx='2' fill='%23aee5a0'/%3E%3Crect x='7' y='17' width='8' height='8' rx='2' fill='%239adde3'/%3E%3Crect x='17' y='17' width='8' height='8' rx='2' fill='%23e3aeeb'/%3E%3C/svg%3E";
+// The favicon is the first word of the official logo's still frame (scripts/make-brand-images.mjs).
+const icon = hrefOf('brand/favicon-48.png');
 ---
 
 <!doctype html>
@@ -53,7 +53,7 @@ const icon =
     <a class="skip-link" href="#main" data-nf="skip">{first.skip}</a>
     <header class="site-header">
       <div class="wrap nf-bar">
-        <a class="wordmark" href={first.home} aria-label={first.logo} data-nf="logo"><Wordmark uid="wm-nf" /></a>
+        <a class="wordmark" href={first.home} aria-label={first.logo} data-nf="logo"><LogoMark /></a>
         <nav aria-label={first.languages} data-nf="languages">
           <ul class="nf-languages" role="list">
             {
@@ -95,7 +95,7 @@ const icon =
     </main>
     <footer class="site-footer">
       <div class="wrap nf-foot">
-        <span class="wordmark" aria-hidden="true"><Wordmark uid="wm-nf2" /></span>
+        <span class="wordmark"><LogoMark lazy /></span>
         <ul class="nf-languages" role="list">
           {
             blocks.map((b) => (
@@ -129,6 +129,10 @@ const icon =
         const own = grid && grid.querySelector(`[data-prefix="${b.prefix}"]`);
         if (own) grid.prepend(own);
       })();
+    </script>
+    <script>
+      import { setupLogoMarks } from '../scripts/logo-mark';
+      setupLogoMarks();
     </script>
   </body>
 </html>
