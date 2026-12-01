@@ -58,7 +58,17 @@ body {
   overflow-wrap: break-word;
   hyphens: auto;
   -webkit-hyphens: auto;
-  hyphenate-limit-chars: 10 4 4;
+  /* Only words of 12 letters or more are hyphenated, with at least 5 letters on each side. Chromium
+     and WebKit both read this property; the older -webkit-hyphenate-limit-* properties are left out
+     because in WebKit they widened long words instead of limiting breaks (probe of 1 Dec 2026). */
+  hyphenate-limit-chars: 12 5 5;
+}
+
+/* Grid and flex items keep min-width: auto, so their longest word piece would force overflow before
+   the last-resort break can act. Layout children may always shrink to their container. */
+body > *,
+:where(.card, .grid, .stack-page, .body, .rows, .timeline, .features, .quote, .quotes, .stats, .audience, .hero-grid, .page-head .wrap) > * {
+  min-inline-size: 0;
 }
 
 main {
@@ -903,6 +913,7 @@ thead th {
 
 .person {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   gap: var(--sp-3);
 }

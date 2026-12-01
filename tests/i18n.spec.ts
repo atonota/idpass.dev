@@ -31,6 +31,14 @@ test('placeholders match across languages', () => {
   }
 });
 
+test('the ready status uses the owner\'s words', () => {
+  // Orchestrator's decision of 1 Dec 2026, following the owner's information architecture.
+  expect([MESSAGES['de-DE'].status.ready, MESSAGES['en-GB'].status.ready, MESSAGES['tr-TR'].status.ready]).toEqual(['Verfügbar', 'Available', 'Hazır']);
+  const glossary = JSON.parse(readFileSync(new URL('../src/i18n/glossary.json', import.meta.url), 'utf8'));
+  const ready = glossary.terms.find((t: any) => t.id === 'ready');
+  expect([ready['de-DE'], ready['en-GB'], ready['tr-TR']]).toEqual(['Verfügbar', 'Available', 'Hazır']);
+});
+
 test('the glossary names every term in all three languages', () => {
   const glossary = JSON.parse(readFileSync(new URL('../src/i18n/glossary.json', import.meta.url), 'utf8'));
   expect(glossary.terms.length).toBeGreaterThan(10);

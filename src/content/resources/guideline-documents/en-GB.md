@@ -18,4 +18,3 @@ The guideline site collects the project's technical documents. It holds the deci
 - The [Keycloak plan](ext:guidelineKeycloak) describes the platform's identity and access.
 - The [decisions](ext:guidelineDecisions) list the project's fixed decisions.
 
-Address examples on the guideline site may be older. Configuration decides.

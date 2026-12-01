@@ -18,4 +18,3 @@ Die Leitfaden-Website sammelt die technischen Dokumente des Projekts. Dort stehe
 - Der [Keycloak-Plan](ext:guidelineKeycloak) beschreibt Identität und Zugriff der Plattform.
 - Die [Entscheidungen](ext:guidelineDecisions) listen die festen Entscheidungen des Projekts.
 
-Adressbeispiele auf der Leitfaden-Website können älter sein. Maßgeblich ist die Konfiguration.

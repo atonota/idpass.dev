@@ -20,6 +20,3 @@ Yönerge sitesi projenin teknik belgelerini toplar. Kararlar, gereksinimler ve y
 - [Keycloak planı](ext:guidelineKeycloak) platformun kimlik ve erişim planını anlatır.
 - [Kararlar sayfası](ext:guidelineDecisions) projenin sabit kararlarını listeler.
 
-## Adres örnekleri
-
-Yönerge sitesindeki adres örnekleri eski olabilir. Örneğin orada `api.login` ile başlayan adresler görünür. Doğru adresi her zaman ürünün ayarı belirler. Ayardaki giriş adresi `{{LOGIN_HOST}}` adresidir.

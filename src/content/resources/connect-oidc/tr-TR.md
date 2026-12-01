@@ -38,8 +38,6 @@ Aşağıdaki çizim Google ile girişi örnek alır. Öteki platformlar da aynı
 
 <div data-embed="environments"></div>
 
-Yönerge sitesindeki bazı adres örnekleri eski olabilir. Doğru adresi her zaman ayar belirler.
-
 ## Örnek: adresi ayardan okuyun
 
 Uygulamanız sağlayıcının adresini bir ortam değişkeninden okur. Bu adrese “issuer” denir. Uygulama bu adresle keşif adresini kurar. Keşif belgesi sağlayıcının öteki adreslerini listeler.

@@ -42,7 +42,7 @@
   },
   "status": {
     "label": "Status",
-    "ready": "Ready",
+    "ready": "Available",
     "progress": "In development",
     "planned": "Planned",
     "readyMeaning": "Code and tests exist. The tests have only run locally so far.",

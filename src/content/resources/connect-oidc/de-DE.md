@@ -38,8 +38,6 @@ Beide Adressen kommen aus der Konfiguration. Sie stehen nie fest im Code. Jede U
 
 <div data-embed="environments"></div>
 
-Die Leitfaden-Website zeigt teilweise ältere Adressbeispiele. Maßgeblich ist immer die Konfiguration.
-
 ## Beispiel: den Aussteller aus der Konfiguration lesen
 
 Ihre Anwendung liest die Adresse des Anbieters aus einer Umgebungsvariable. Diese Adresse heißt Aussteller (Issuer). Daraus baut die Anwendung die Discovery-Adresse. Das Discovery-Dokument nennt alle weiteren Adressen des Anbieters.

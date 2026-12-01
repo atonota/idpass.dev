@@ -38,8 +38,6 @@ Both addresses come from configuration. They are never written into code. Each e
 
 <div data-embed="environments"></div>
 
-The guideline site may still show older address examples. Configuration always decides.
-
 ## Example: read the issuer from configuration
 
 Your application reads the provider's address from an environment variable. This address is called the issuer. From it, the application builds the discovery address. The discovery document lists every other address of the provider.

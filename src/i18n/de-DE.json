@@ -42,7 +42,7 @@
   },
   "status": {
     "label": "Stand",
-    "ready": "Fertig",
+    "ready": "Verfügbar",
     "progress": "In Entwicklung",
     "planned": "Geplant",
     "readyMeaning": "Code und Tests sind vorhanden. Die Tests liefen bisher nur lokal.",

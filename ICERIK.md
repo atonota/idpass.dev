@@ -15,6 +15,34 @@ Bir kayıt klasöründe dört dosya vardır:
 
 Dil dosyasının başında bir bilgi bloğu vardır. Blok `---` satırıyla başlar ve biter. Blokta başlık, kısa açıklama ve durum yazar.
 
+## Klasörlerin düzeni
+
+`src/content` altında her kayıt türünün bir klasörü vardır. Her kaydın da kendi klasörü vardır. Örneğin ürün kaydı şöyle durur:
+
+```text
+src/content/
+  products/
+    idp-pass/
+      record.json
+      de-DE.md
+      en-GB.md
+      tr-TR.md
+```
+
+Kayıt türlerinin klasörleri şunlardır:
+
+- `pages` klasörü sabit sayfaları tutar. Örneğin ana sayfa ve iletişim sayfası buradadır.
+- `products` klasörü ürünleri tutar.
+- `services` klasörü hizmetleri tutar.
+- `solutions` klasörü çözümleri tutar.
+- `customer-stories` klasörü müşteri hikâyelerini tutar.
+- `resources` klasörü rehberleri, raporları, etkinlikleri ve haberleri tutar.
+- `jobs` klasörü iş ilanlarını tutar.
+
+Kayıt klasörünün adı kaydın kimliğidir. Bu adı değiştirmeyin. Başka kayıtlar bu adla bağlantı kurar.
+
+Yeni kayıt eklemek için var olan bir kayıt klasörünü kopyalayın. Sonra klasörün adını ve `record.json` dosyasındaki `id` değerini aynı yapın.
+
 ## Bir metni değiştirmek
 
 1. İlgili kayıt klasörünü açın.
@@ -39,6 +67,18 @@ Bugün iki kayıt bir dilde taslaktır:
 - Künye sayfası yalnız Almanca yayındadır.
 - Yönerge belgeleri rehberi yalnız Türkçe yayındadır.
 
+## Durum adları
+
+Her özellik bugünkü durumunu bir etiketle gösterir. Etiketler üç dilde şöyledir:
+
+- Hazır özelliğin etiketi “Verfügbar”, “Available” ve “Hazır” olur.
+- Süren işin etiketi “In Entwicklung”, “In development” ve “Geliştiriliyor” olur.
+- Planlanan işin etiketi “Geplant”, “Planned” ve “Planlandı” olur.
+
+Etiketler bu listede Almanca, İngilizce ve Türkçe sırasıyla yazar.
+
+Etiketler `src/i18n` klasöründeki dil dosyalarında durur. Etiketi değiştirirseniz `src/i18n/glossary.json` dosyasını da değiştirin.
+
 ## Örnek içeriği değiştirmek
 
 Sitedeki bazı içerikler örnektir. Örneğin müşteri hikâyeleri, fiyatlar ve ekip üyeleri örnektir. Bu kişiler ve şirketler gerçek değildir.
@@ -49,7 +89,7 @@ Sitedeki bazı içerikler örnektir. Örneğin müşteri hikâyeleri, fiyatlar v
 
 1. `npm run demo:report` komutunu çalıştırın.
 2. `DEMO-ICERIK-LISTESI.md` dosyasını açın.
-3. Listedeki her dosyada örnek metni gerçek metinle değiştirin.
+3. Listedeki her maddede örnek metni gerçek metinle değiştirin. Liste taslak çevirileri de gösterir.
 4. Metin gerçek olunca o dosyadaki `demo: true` satırını silin.
 5. Listede satır kalmayana kadar işi sürdürün.
 
