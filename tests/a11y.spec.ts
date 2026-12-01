@@ -6,6 +6,13 @@ import { ALL_PATHS, SAMPLE_PATHS, open, pathOf } from './helpers';
 const TAGS = ['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa', 'best-practice'];
 
 async function violations(page: Page) {
+  // Contrast is checked on the settled page: blocks still rising in (reveal on entering the view) are
+  // shown at once and their fade is allowed to finish, so axe never measures a half-faded colour.
+  await page.evaluate(async () => {
+    document.querySelectorAll('[data-reveal]').forEach((el) => el.classList.add('is-in'));
+    await new Promise((r) => requestAnimationFrame(r));
+    await Promise.all(document.getAnimations().filter((a) => !(a as any).timeline || (a as any).timeline === document.timeline).map((a) => a.finished.catch(() => undefined)));
+  });
   const result = await new AxeBuilder({ page }).withTags(TAGS).analyze();
   // Contrast failures carry the measured colours so the cause is visible in the report.
   const detail = (n: any) => {
