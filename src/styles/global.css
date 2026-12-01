@@ -1634,3 +1634,8 @@ thead th {
 main:has(> .band:last-child) + footer.site-footer {
   margin-block-start: 0;
 }
+
+/* Sticky header (header.ts): linked and focused content scrolls clear of the header's visible part. */
+:root.js:not(.header-tall) {
+  scroll-padding-top: calc(var(--header-h, 0px) - var(--header-tuck) + var(--sp-3));
+}

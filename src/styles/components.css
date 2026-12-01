@@ -1345,6 +1345,11 @@
     position: sticky;
     inset-block-start: var(--sp-5);
   }
+
+  /* Below the sticky header (header.ts measures it). */
+  :root.js:not(.header-tall) .doc-aside {
+    inset-block-start: calc(var(--header-h, 0px) - var(--header-tuck) + var(--sp-5));
+  }
 }
 
 .contents {
@@ -1388,4 +1393,23 @@
   .contents a:hover {
     color: var(--c-ink);
   }
+}
+
+/* Product summary beside the feature and plan lists (DocAside, HAREKET.md 5). */
+.doc-summary {
+  display: grid;
+  gap: var(--sp-2);
+  padding: var(--sp-4);
+  border-radius: var(--r-lg);
+  background: var(--c-surface);
+  box-shadow: var(--sh-1);
+}
+
+.doc-summary > * {
+  margin: 0;
+}
+
+.doc-summary-title {
+  font-weight: var(--fw-heavy);
+  font-size: var(--fs-lead);
 }

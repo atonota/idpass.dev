@@ -144,6 +144,8 @@
   /* Micro-interactions: a card photo zooms this much on hover and focus; a pressed button gives way. */
   --zoom: 1.04;
   --press: 0.97;
+  /* Sticky header: how far its top edge tucks away once the page scrolls (part of the bar padding). */
+  --header-tuck: var(--sp-2);
   /* Width of the side column of long reading pages (in-page contents). */
   --aside-w: 16rem;
 }

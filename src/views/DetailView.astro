@@ -46,8 +46,14 @@ const bands = bandsFor(site, record, locale, route.path, {
   used: [(record as any).image, ...relatedSections.flatMap((s) => s.items.map((r) => (r as any).image))],
 });
 // Long articles and job ads get the in-page contents beside the text and a reading-progress bar.
-const headings = ['resource', 'customer_story', 'job'].includes(record.type) ? headingsOf(site, record, locale) : [];
-const reading = isLong(headings);
+// Product pages keep a short product summary with the next step beside their long feature and plan
+// lists (HAREKET.md 5); it stays in view on wide screens.
+const isProduct = record.type === 'product';
+const headings = ['resource', 'customer_story', 'job', 'product'].includes(record.type) ? headingsOf(site, record, locale) : [];
+const reading = isLong(headings) || isProduct;
+const summary = isProduct
+  ? { title: tr.title, lines: [tr.summary].filter(Boolean), action: { href: `${site.mustHref('page:contact', locale)}?intent=demo&product_id=${record.id}`, label: t(locale, 'band.demo.action') } }
+  : undefined;
 const ctaQuery = ['product', 'service', 'solution'].includes(record.type) ? `intent=sales&${record.type}_id=${record.id}` : 'intent=general';
 ---
 
@@ -77,11 +83,11 @@ const ctaQuery = ['product', 'service', 'solution'].includes(record.type) ? `int
 
 <div class="section">
   <div class="wrap stack-page">
-    {reading && <div class="reading-progress" aria-hidden="true" />}
+    {reading && !isProduct && <div class="reading-progress" aria-hidden="true" />}
     {
       reading ? (
         <div class="doc-layout">
-          <DocAside locale={locale} headings={headings} />
+          <DocAside locale={locale} headings={headings} summary={summary} />
           <div class="doc-main">
             <Body record={record} locale={locale} site={site} />
           </div>

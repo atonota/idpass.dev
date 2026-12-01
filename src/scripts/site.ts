@@ -7,6 +7,7 @@ import { setupConsent } from './consent';
 import { setupLogoMarks } from './logo-mark';
 import { setupScrim } from './scrim';
 import { setupContents, setupReveal } from './reveal';
+import { setupStickyHeader } from './header';
 import { setupTabs } from './tabs';
 
 type Theme = 'auto' | 'light' | 'dark';
@@ -226,6 +227,7 @@ function setupBands() {
   bands.forEach((band) => observer.observe(band));
 }
 
+setupStickyHeader();
 setupTheme();
 setupBands();
 setupMenus();
