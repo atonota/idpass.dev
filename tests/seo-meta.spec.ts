@@ -175,7 +175,7 @@ test('guides, news and customer stories show their date and author', () => {
   for (const r of ROUTES.filter((x) => x.type === 'resource' || x.type === 'customer_story')) {
     const page = html(r.path);
     const head = /<section class="page-head[\s\S]*?<\/section>/.exec(page)?.[0] ?? '';
-    expect(head, `${r.path}: date`).toMatch(/<time datetime="\d{4}-\d{2}-\d{2}">/);
+    expect(head, `${r.path}: date`).toMatch(/<time datetime="\d{4}-\d{2}-\d{2}"[ >]/);
     expect(head, `${r.path}: author`).toContain('data-author');
   }
 });
