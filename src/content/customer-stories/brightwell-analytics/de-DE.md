@@ -13,15 +13,15 @@ Die Brightwell Analytics Ltd. aus Leeds entwickelt eine SaaS-Plattform für Verk
 
 ## Das Problem
 
-Wer sich so selten anmeldet, steht jedes Mal vor demselben leeren Passwortfeld. Fast ein Viertel aller Supportanfragen bei Brightwell drehte sich um Passwörter. Dazu kam eine Last im Hintergrund: Die eigene Anmeldung speicherte selbst Passwörter, und das Team musste sie absichern und pflegen. Und eine Bedingung stand von Anfang an fest: Brightwell wollte nicht verraten, welche E-Mail-Adressen überhaupt ein Konto haben.
+Wer sich so selten anmeldet, steht jedes Mal vor demselben leeren Passwortfeld. Fast ein Viertel aller Supportanfragen bei Brightwell drehte sich um Passwörter. Dazu kam eine Last im Hintergrund: Das hauseigene Anmeldesystem speicherte die Passwörter selbst, und das Team musste sie absichern und pflegen. Und eine Bedingung stand von Anfang an fest: Brightwell wollte nicht verraten, welche E-Mail-Adressen überhaupt ein Konto haben.
 
 ## Das Vorgehen
 
 Am {{date:2026-09-01}} startete Brightwell ein Pilotprojekt in einer Testumgebung. Zuerst zog die [Migration vom bisherigen Anmeldesystem](service:migration) 9.200 Konten der Pilotgruppe in zwei Wellen um. Kein einziges davon wurde allein über die E-Mail-Adresse verknüpft: Wer ein Google-Konto nutzte, bestätigte die Verknüpfung selbst.
 
-Dann kam der Wendepunkt: der Anmeldelink per E-Mail. Statt nach einem Passwort zu suchen, öffnen die Händler eine Nachricht und klicken. Der Link gilt nur einmal. Für die Administratoren der Händler kam mit [{{PRODUCT_NAME}} Strong Auth](product:strong-auth) ein Passkey als zweiter Schritt hinzu.
+Dann kam der Wendepunkt: der Anmeldelink per E-Mail. Statt nach einem Passwort zu suchen, öffnen die Händler eine Nachricht und klicken. Der Link gilt nur einmal. Für die Administratorinnen und Administratoren der Händler kam mit [{{PRODUCT_NAME}} Strong Auth](product:strong-auth) ein Passkey als zweiter Schritt hinzu.
 
-Zwei Bausteine fehlen noch: die gleiche Antwort für alle, die nicht verrät, ob ein Konto besteht, und die eigene Bestätigung auf dem Bildschirm nach dem Öffnen des Links. Beide sind noch nicht erprobt. Brightwell hat sie als Bedingung für den Livegang festgehalten.
+Zwei Bausteine fehlen noch: die gleiche Antwort für alle, die nicht verrät, ob ein Konto besteht, und die eigene Bestätigungsseite, die nach dem Öffnen des Links erscheint. Beide sind noch nicht erprobt. Brightwell hat sie als Bedingung für den Livegang festgehalten.
 
 ## Die Ergebnisse
 

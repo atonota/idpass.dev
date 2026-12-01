@@ -40,11 +40,12 @@ test('the ready status uses the owner\'s words', () => {
 });
 
 test('the theme button uses the same wording as corecore.dev', () => {
-  // The same strings on corecore.dev, corecore.app and idp pass (round 3: Turkish uses the "siz" form).
+  // The same strings on corecore.dev and idp pass. Voice cycle 1 (1 Dec 2026): a Turkish button that
+  // names the reader's own action uses the bare form.
   const expected: Record<string, string[]> = {
-    'de-DE': ['Helles Design verwenden', 'Dunkles Design verwenden', 'Design des Systems verwenden'],
+    'de-DE': ['Helles Design verwenden', 'Dunkles Design verwenden', 'Systemeinstellung verwenden'],
     'en-GB': ['Use the light theme', 'Use the dark theme', 'Use the system theme'],
-    'tr-TR': ['Açık temayı kullanın', 'Koyu temayı kullanın', 'Sistem temasını kullanın'],
+    'tr-TR': ['Açık temayı kullan', 'Koyu temayı kullan', 'Sistem temasını kullan'],
   };
   for (const [code, words] of Object.entries(expected)) {
     const theme = MESSAGES[code].theme;

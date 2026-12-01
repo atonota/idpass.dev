@@ -15,9 +15,9 @@
     { "name": "Prof. Dr. Henrike Albers", "portrait": "portrait-henrike-albers", "demo": true,
       "role": { "de-DE": "Vorsitzende des Beirats", "en-GB": "Chair of the Advisory Board", "tr-TR": "Danışma kurulu başkanı" } },
     { "name": "Alistair Penrose", "portrait": "portrait-alistair-penrose", "demo": true,
-      "role": { "de-DE": "Mitglied des Beirats und Vorsitz Prüfungsausschuss", "en-GB": "Advisory Board member and Chair of the Audit Committee", "tr-TR": "Danışma kurulu üyesi ve denetim komitesi başkanı" } },
+      "role": { "de-DE": "Mitglied des Beirats und Vorsitz im Prüfungsausschuss", "en-GB": "Advisory Board member and Chair of the Audit Committee", "tr-TR": "Danışma kurulu üyesi ve denetim komitesi başkanı" } },
     { "name": "Zeynep Korkmaz", "portrait": "portrait-zeynep-korkmaz", "demo": true,
-      "role": { "de-DE": "Mitglied des Beirats für Informationssicherheit", "en-GB": "Advisory Board member for information security", "tr-TR": "Bilgi güvenliğinden sorumlu kurul üyesi" } },
+      "role": { "de-DE": "Beiratsmitglied mit Schwerpunkt Informationssicherheit", "en-GB": "Advisory Board member for information security", "tr-TR": "Bilgi güvenliğinden sorumlu kurul üyesi" } },
     { "name": "Maren Sörensen", "portrait": "portrait-maren-sorensen", "demo": true,
       "role": { "de-DE": "Compliance-Beauftragte", "en-GB": "Compliance Officer", "tr-TR": "Kurallara uyum sorumlusu" } }
   ]

@@ -12,7 +12,7 @@ Hier finden Sie Leitfäden, Berichte und Veranstaltungen zu {{PRODUCT_NAME}}. Di
 
 {{PRODUCT_NAME}} ist noch nicht in Betrieb. Deshalb sagt jeder Beitrag offen, was gebaut und lokal getestet ist, und ebenso offen, was noch fehlt.
 
-## Wo Sie anfangen
+## Wo fange ich an?
 
 - Sie möchten eine Anwendung anbinden? Beginnen Sie mit dem Leitfaden [Anwendung per OIDC anbinden](resource:connect-oidc).
 - Sie fragen sich, wer was tun darf? Lesen Sie den Leitfaden [Anmeldung ist keine Berechtigung](resource:signing-in-not-permission).

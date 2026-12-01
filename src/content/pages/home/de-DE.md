@@ -17,7 +17,7 @@ Wer sich anmeldet, hat bewiesen, wer er ist. Mehr nicht. Ein Ausweis an der Pfor
 
 1. **Sie klicken auf die Schaltfläche.** In Ihrer Anwendung wählen Sie „Mit {{PRODUCT_NAME}} anmelden“.
 2. **Die Anmeldeseite öffnet sich.** In der Adresszeile steht `{{LOGIN_HOST}}`, eine Adresse, die Sie bald wiedererkennen werden.
-3. **Sie bestätigen, wer Sie sind.** Mit Ihrem Passwort, einem Link per E-Mail oder einem Konto, das Sie bereits kennen.
+3. **Sie bestätigen, wer Sie sind.** Mit Ihrem Passwort, einem Anmeldelink per E-Mail oder einem Konto, das Sie bereits nutzen.
 4. **Sie kehren zur Anwendung zurück.** Erst dort fällt die zweite Entscheidung: ob Sie die gewünschte Aktion ausführen dürfen.
 
 <div data-embed="stats"></div>

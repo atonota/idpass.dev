@@ -26,7 +26,7 @@
         },
         {
           "icon": "users",
-          "title": { "de-DE": "Feste Ansprechperson", "en-GB": "A named contact", "tr-TR": "Sabit bir muhatap" },
+          "title": { "de-DE": "Feste Ansprechperson", "en-GB": "A named contact", "tr-TR": "Size ayrılmış bir irtibat kişisi" },
           "text": { "de-DE": "Ab der Stufe „Zertifiziert“ kennt eine Person Ihr Geschäft.", "en-GB": "From the Certified tier upwards, one person knows your business.", "tr-TR": "“Sertifikalı” düzeyden itibaren işinizi tek bir kişi tanır." }
         },
         {
@@ -50,19 +50,19 @@
       "id": "join",
       "type": "steps",
       "demo": true,
-      "title": { "de-DE": "So werden Sie Partner", "en-GB": "How to become a partner", "tr-TR": "Nasıl iş ortağı olursunuz" },
+      "title": { "de-DE": "So werden Sie Partner", "en-GB": "How to become a partner", "tr-TR": "Nasıl iş ortağı oluruz?" },
       "items": [
         {
           "title": { "de-DE": "Anfrage senden", "en-GB": "Send an enquiry", "tr-TR": "Mesajınızı gönderin" },
           "text": { "de-DE": "Sie senden uns eine kurze Anfrage über das Kontaktformular für Partner.", "en-GB": "Send us a short enquiry through the partner contact form.", "tr-TR": "İş ortaklığı formuyla bize kısa bir mesaj gönderin." }
         },
         {
-          "title": { "de-DE": "Gespräch vereinbaren", "en-GB": "Arrange a call", "tr-TR": "Görüşme ayarlayın" },
-          "text": { "de-DE": "Wir melden uns innerhalb von fünf Werktagen und vereinbaren ein Gespräch.", "en-GB": "We reply within five working days and arrange a call.", "tr-TR": "Beş iş günü içinde size döner ve bir görüşme ayarlarız." }
+          "title": { "de-DE": "Gespräch vereinbaren", "en-GB": "Arrange a call", "tr-TR": "Görüşmeyi ayarlıyoruz" },
+          "text": { "de-DE": "Wir melden uns innerhalb von fünf Werktagen und vereinbaren ein Gespräch.", "en-GB": "We reply within five working days and arrange a call.", "tr-TR": "Beş iş günü içinde size yanıt verir ve bir görüşme ayarlarız." }
         },
         {
           "title": { "de-DE": "Stufe klären", "en-GB": "Agree the tier", "tr-TR": "Düzeyi belirleyin" },
-          "text": { "de-DE": "Im Gespräch klären wir Ihre Kundschaft, Ihre Erfahrung und die passende Stufe.", "en-GB": "In the call, we discuss your customers, your experience and the right tier.", "tr-TR": "Görüşmede müşterilerinizi, deneyiminizi ve size uygun düzeyi konuşuruz." }
+          "text": { "de-DE": "Im Gespräch sprechen wir über Ihre Kundschaft und Ihre Erfahrung und klären die passende Stufe.", "en-GB": "In the call, we discuss your customers, your experience and the right tier.", "tr-TR": "Görüşmede müşterilerinizi, deneyiminizi ve size uygun düzeyi konuşuruz." }
         },
         {
           "title": { "de-DE": "Starten", "en-GB": "Get started", "tr-TR": "Başlayın" },
@@ -75,7 +75,7 @@
       "type": "cta",
       "intent": "partnership",
       "demo": true,
-      "title": { "de-DE": "Werden Sie früher Partner", "en-GB": "Become an early partner", "tr-TR": "Erken iş ortağımız olun" },
+      "title": { "de-DE": "Werden Sie Partner der ersten Stunde", "en-GB": "Become an early partner", "tr-TR": "Erken iş ortağımız olun" },
       "lead": { "de-DE": "Frühe Partner sitzen von Anfang an mit am Tisch und erhalten Testumgebungen, sobald sie bereitstehen.", "en-GB": "Early partners have a seat at the table from the start and receive test environments as soon as they are ready.", "tr-TR": "Erken iş ortakları en baştan masada yer alır. Deneme ortamları hazır olur olmaz onlara açılır." },
       "action": { "de-DE": "Partner werden", "en-GB": "Become a partner", "tr-TR": "İş ortağı olun" }
     }

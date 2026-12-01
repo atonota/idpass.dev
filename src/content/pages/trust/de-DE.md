@@ -7,16 +7,16 @@ status: "published"
 demo: true
 ---
 
-Vertrauen lässt sich nicht behaupten. Es wächst aus Regeln, die jeder nachprüfen kann. Diese Seite legt offen, nach welchen Grundsätzen wir {{PRODUCT_NAME}} bauen und betreiben. Noch ist {{PRODUCT_NAME}} nicht in Betrieb. Die Regeln unten sind daher Anforderungen an das Produkt, keine Beschreibung eines laufenden Dienstes.
+Vertrauen lässt sich nicht behaupten. Es wächst aus Regeln, die alle nachprüfen können. Diese Seite legt offen, nach welchen Grundsätzen wir {{PRODUCT_NAME}} bauen und betreiben. Noch ist {{PRODUCT_NAME}} nicht in Betrieb. Die Regeln unten sind daher Anforderungen an das Produkt, keine Beschreibung eines laufenden Dienstes.
 
 ## Unser Ansatz für Informationssicherheit
 
 Die Sicherheitsregeln stammen aus der Produktanalyse im [Leitfaden](ext:guidelineProduct). Welchen Stand jede Funktion heute hat, zeigt die [Produktseite](product:idp-pass).
 
-- **Der Link per E-Mail verrät kein Konto.** Wer einen Link anfordert, liest immer denselben Satz: „Prüfen Sie Ihr E-Mail-Postfach.“ Ob hinter der Adresse ein Konto steht, erfährt so niemand.
-- **Administratoren melden sich stark an.** Sie brauchen einen Passkey oder einen Hardware-Schlüssel. Vor heiklen Aktionen bestätigen sie ihre Identität erneut.
+- **Der Anmeldelink per E-Mail verrät kein Konto.** Wer einen Link anfordert, liest immer denselben Satz: „Prüfen Sie Ihr E-Mail-Postfach.“ Ob hinter der Adresse ein Konto steht, erfährt so niemand.
+- **Administratorinnen und Administratoren melden sich besonders sicher an.** Sie brauchen einen Passkey oder einen Hardwareschlüssel. Vor heiklen Aktionen bestätigen sie ihre Identität erneut.
 - **Die Wiederherstellung ist eine eigene Prüfung.** Der Zugang zum E-Mail-Postfach allein stellt kein Konto wieder her. Auch ein Gesichtsabgleich allein genügt nicht.
-- **Ein registriertes Gerät ist kein Identitätsnachweis.** Wer ein Gerät vergisst, beendet damit alle Sitzungen auf diesem Gerät.
+- **Ein registriertes Gerät ist kein Identitätsnachweis.** Wer ein gespeichertes Gerät entfernt, beendet damit alle Sitzungen auf diesem Gerät.
 - **Ein Kontowechsel führt keine Identitäten zusammen.** Ein offener Tab kann nicht mit den Rechten des vorherigen Kontos weiterarbeiten.
 - **Der Support kann keine Pflichtbedingung überspringen.** Fehlt eine Bedingung, kann auch der Support den Status „bereit“ nicht vergeben, ganz gleich, wie dringend die Anfrage klingt.
 
@@ -30,7 +30,7 @@ Sie sind auf eine Schwachstelle gestoßen? Dann melden Sie sie bitte vertraulich
 
 ## Datenschutz
 
-Die Daten der Plattform liegen auf Servern von Hetzner. Rohdaten aus Ausweisdokumenten und Gesichtsaufnahmen gelangen nie in den Entscheidungsdatensatz. Ein externer Prüfanbieter hält seine Daten getrennt. In welcher Region er sie speichert, steht fest, sobald ein Anbieter gewählt ist.
+Die Daten der Plattform sollen auf Servern von Hetzner liegen. Rohdaten aus Ausweisdokumenten und Gesichtsaufnahmen gelangen nie in den Entscheidungsdatensatz. Ein externer Prüfanbieter hält seine Daten getrennt. In welcher Region er sie speichert, steht fest, sobald ein Anbieter gewählt ist.
 
 Wie wir Daten im Auftrag unserer Kunden verarbeiten, fasst der [Auftragsverarbeitungsvertrag](page:data_processing) zusammen. Welche Dienstleister daran mitwirken, nennt die Liste der [Unterauftragsverarbeiter](page:subprocessors).
 
@@ -49,11 +49,11 @@ Fragen zum Betrieb beantwortet unser [Support](page:support).
 
 ## Zertifikate und Prüfungen
 
-Unabhängige Stellen prüfen unser Sicherheitsmanagement regelmäßig.
+Unabhängige Stellen sollen unser Sicherheitsmanagement regelmäßig prüfen.
 
 - **ISO/IEC 27001 (Demo):** Managementsystem für Informationssicherheit
 - **ISO/IEC 27701 (Demo):** Managementsystem für Datenschutz
-- **Penetrationstest (Demo):** einmal im Jahr durch einen externen Prüfer
+- **Penetrationstest (Demo):** einmal im Jahr durch eine externe Prüfstelle
 
 Kunden erhalten Prüfberichte auf Anfrage, geschützt durch eine Vertraulichkeitsvereinbarung.
 

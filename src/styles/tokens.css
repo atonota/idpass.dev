@@ -87,6 +87,32 @@
   --sh-2: 0 6px 18px rgb(21 23 28 / 0.08);
   --sh-3: 0 -12px 40px rgb(21 23 28 / 0.28);
 
+  /* Icons, badges and markers */
+  --icon-xs: 1rem;
+  --icon-sm: 1.25rem;
+  --icon-md: 1.5rem;
+  --icon-lg: 2rem;
+  --icon-xl: 3rem;
+  --badge: 3rem;
+  --badge-sm: 2.75rem;
+  --dot: 0.625rem;
+
+  /* Layout measures for blocks: wide text, tables that scroll, list panels, logo tiles */
+  --measure-wide: 56rem;
+  --table-min: 44rem;
+  --list-max: 18rem;
+  --tile-min: 5rem;
+  --fs-figure: clamp(2rem, 1.6rem + 1.6vw, 2.75rem);
+  --fs-quote: clamp(1.375rem, 1.1rem + 1.2vw, 2rem);
+  /* The consent banner covers this share of the view (owner's brief: 30 to 45 percent). */
+  --consent-min: 30vh;
+  --consent-max: 45vh;
+
+  /* Form controls: check box and radio size, line width and corner radius. */
+  --control-box: 1.25rem;
+  --control-border: 2px;
+  --r-control: var(--r-sm);
+
   /* Interaction */
   --hit: 44px;
   --focus-bar: 3px;

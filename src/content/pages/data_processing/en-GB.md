@@ -11,7 +11,7 @@ When you use {{PRODUCT_NAME}}, we process personal data on your behalf. You rema
 
 ## 1. Subject matter of the processing
 
-We provide sign-in for your applications. To do so, we process names, e-mail addresses, sign-in logs, organisation memberships and device details. The people concerned are those who sign in to your applications. We process the data only on your documented instructions.
+We provide sign-in for your applications. To do so, we process names, email addresses, sign-in logs, organisation memberships and device details. The people concerned are those who sign in to your applications. We process the data only on your documented instructions.
 
 ## 2. Duration
 

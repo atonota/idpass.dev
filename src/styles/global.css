@@ -1229,23 +1229,114 @@ thead th {
   grid-template-columns: repeat(auto-fill, minmax(min(100%, var(--col-min-sm)), 1fr));
 }
 
+/* Branded check box and radio button: a styled native input (it works and submits without script).
+   The box sits on the first line of its label, a clear gap away from the text; the whole row is the
+   hit area. States: hover, checked (a drawn mark), disabled, invalid. Focus underlines the label text
+   (the owner's rule: no enclosing ring). Colours come in as control tokens, so a surface such as the
+   consent banner can swap them. */
 .choice {
   display: flex;
-  align-items: center;
+  align-items: flex-start;
   gap: var(--sp-3);
   min-block-size: var(--hit);
-  padding-inline: var(--sp-3);
+  padding: var(--sp-3);
   border-radius: var(--r-md);
   background: var(--c-bg);
   cursor: pointer;
+  --control-on: var(--c-accent);
+  --control-mark: var(--c-on-accent);
+  --control-line: var(--c-ink-2);
+  --control-ground: var(--c-surface);
 }
 
-.choice input {
+.choice input[type='checkbox'],
+.choice input[type='radio'] {
+  appearance: none;
+  -webkit-appearance: none;
   flex: none;
-  inline-size: 1.25rem;
-  block-size: 1.25rem;
-  margin: 0;
-  accent-color: var(--c-accent);
+  display: inline-grid;
+  place-content: center;
+  inline-size: var(--control-box);
+  block-size: var(--control-box);
+  /* Centres the box on the first line of the label text. */
+  margin: calc((var(--lh-body) * 1em - var(--control-box)) / 2) 0 0;
+  border: var(--control-border) solid var(--control-line);
+  border-radius: var(--r-control);
+  background: var(--control-ground);
+  cursor: pointer;
+  transition:
+    background-color var(--dur-fast) var(--ease),
+    border-color var(--dur-fast) var(--ease);
+}
+
+.choice input[type='radio'] {
+  border-radius: var(--r-pill);
+}
+
+.choice input[type='checkbox']::before,
+.choice input[type='radio']::before {
+  content: '';
+  transform: scale(0);
+  transition: transform var(--dur-fast) var(--ease);
+}
+
+/* The check mark is drawn: two borders of a narrow box, turned 45 degrees. */
+.choice input[type='checkbox']::before {
+  inline-size: calc(var(--control-box) * 0.28);
+  block-size: calc(var(--control-box) * 0.52);
+  margin-block-start: calc(var(--control-box) * -0.1);
+  border: solid var(--control-mark);
+  border-width: 0 var(--control-border) var(--control-border) 0;
+}
+
+.choice input[type='radio']::before {
+  inline-size: calc(var(--control-box) * 0.42);
+  block-size: calc(var(--control-box) * 0.42);
+  border-radius: var(--r-pill);
+  background: var(--control-mark);
+}
+
+.choice input:checked {
+  border-color: var(--control-on);
+  background: var(--control-on);
+}
+
+.choice input[type='checkbox']:checked::before {
+  transform: rotate(45deg) scale(1);
+}
+
+.choice input[type='radio']:checked::before {
+  transform: scale(1);
+}
+
+@media (hover: hover) {
+  .choice:hover input:not(:disabled) {
+    border-color: var(--control-on);
+  }
+}
+
+.choice input[aria-invalid='true'] {
+  border-color: var(--c-status-progress);
+}
+
+.choice:has(input:disabled) {
+  cursor: default;
+}
+
+.choice input:disabled {
+  border-color: var(--c-line);
+  background: var(--c-surface-2);
+  cursor: default;
+}
+
+.choice input:disabled:checked {
+  border-color: var(--c-ink-2);
+  background: var(--c-ink-2);
+}
+
+/* A field with a check box keeps clear space between its label and the link or error below. */
+.field:has(> .choice) {
+  gap: var(--sp-3);
 }
 
 .error-summary {

@@ -12,7 +12,7 @@
   "solution_ids": ["passwordless-access", "saas-providers"],
   "stats": [
     { "value": 9200, "format": "number", "demo": true,
-      "label": { "de-DE": "Konten im Pilot umgezogen, ohne Verknüpfung allein über die E-Mail-Adresse", "en-GB": "accounts moved in the pilot without linking by e-mail address alone", "tr-TR": "hesap taşındı, hiçbiri yalnız e-posta adresine bakılarak bağlanmadı" } },
+      "label": { "de-DE": "Konten im Pilot umgezogen, ohne Verknüpfung allein über die E-Mail-Adresse", "en-GB": "accounts moved in the pilot without linking by email address alone", "tr-TR": "hesap taşındı, hiçbiri yalnız e-posta adresine bakılarak bağlanmadı" } },
     { "value": 0.64, "format": "percent", "demo": true,
       "label": { "de-DE": "der Anmeldungen im Pilot kamen ohne Passwort aus", "en-GB": "of sign-ins in the pilot needed no password", "tr-TR": "girişte, pilot proje boyunca parola hiç sorulmadı" } },
     { "value": 0.52, "format": "percent", "demo": true,
@@ -21,7 +21,7 @@
   "testimonials": [
     { "demo": true, "name": "Oliver Bennett", "portrait": "portrait-oliver-bennett", "company": "Brightwell Analytics Ltd.",
       "role": { "de-DE": "Technischer Leiter", "en-GB": "Chief Technology Officer", "tr-TR": "Teknoloji yöneticisi" },
-      "quote": { "de-DE": "Unsere Kunden kommen zweimal im Monat vorbei. Dafür ist ein Passwort das falsche Werkzeug, denn man vergisst es zuverlässig. Seit dem Link per E-Mail haben sich die Passwort-Tickets im Pilot halbiert.", "en-GB": "Our customers drop by twice a month. A password is the wrong tool for that, because people reliably forget it. Since we switched to the e-mail link, password tickets have halved in the pilot.", "tr-TR": "Müşterilerimiz ayda iki kez uğruyor. Bu kadar seyrek ziyaret için parola yanlış bir araç, çünkü insan onu şaşmadan unutuyor. E-posta bağlantısına geçtiğimizden beri pilot projede parola talepleri yarı yarıya azaldı." } }
+      "quote": { "de-DE": "Unsere Kunden kommen zweimal im Monat vorbei. Dafür ist ein Passwort das falsche Werkzeug, denn man vergisst es zuverlässig. Seit dem Link per E-Mail haben sich die Passwort-Tickets im Pilot halbiert.", "en-GB": "Our customers drop by twice a month. A password is the wrong tool for that, because people reliably forget it. Since we switched to the email link, password tickets have halved in the pilot.", "tr-TR": "Müşterilerimiz ayda iki kez uğruyor. Bu kadar seyrek ziyaret için parola yanlış bir araç, çünkü insan onu şaşmadan unutuyor. E-posta bağlantısına geçtiğimizden beri pilot projede parolayla ilgili destek talepleri yarı yarıya azaldı." } }
   ],
   "sector": { "de-DE": "Datenanalyse", "en-GB": "Data analytics", "tr-TR": "Veri analitiği" },
   "metric": {

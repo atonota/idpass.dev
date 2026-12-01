@@ -14,9 +14,9 @@ demo: true
 
 Salı sabahı, saat dokuzu biraz geçiyor. Bir çalışan giriş yaptı, panel açık, kahvesinden hâlâ buhar yükseliyor. Şimdi sipariş verebilir mi? Bir iş arkadaşını davet edebilir mi? Tutarı beş haneli bir faturayı onaylayabilir mi?
 
-Birçok uygulama bu sorunun yanıtını giriş belgesindeki rolden okur. Giriş belgesi, girişten sonra uygulamaya taşınan kısa bir kayıttır. Ne var ki o rol giriş anında yazılmıştır ve çoktan eskimiş olabilir. Belki de kişi daha dün başka bir bölüme geçmiştir.
+Birçok uygulama bu sorunun yanıtını belirteçteki rolden okur. Belirteç, girişten sonra uygulamaya taşınan kısa bir kayıttır. Ne var ki o rol giriş anında yazılmıştır ve çoktan eskimiş olabilir. Belki de kişi daha dün başka bir bölüme geçmiştir.
 
-{{PRODUCT_NAME}} Organisations bu soruyu her işlemde yeniden sorar. Ürünün Frappe tarafı, kişinin her kuruluştaki üyeliğini ve oradaki rolünü bilir. Üyelik yoksa işlem kapalı kalır. Belirleyici olan, giriş belgesindeki eski bir mühür değil, işlem anındaki gerçek durumdur.
+{{PRODUCT_NAME}} Organisations bu soruyu her işlemde yeniden sorar. Ürünün Frappe tarafı, kişinin her kuruluştaki üyeliğini ve oradaki rolünü bilir. Üyelik yoksa işlem kapalı kalır. Belirleyici olan, belirteçteki eski bir mühür değil, işlem anındaki gerçek durumdur.
 
 <div data-embed="capabilities"></div>
 
@@ -34,7 +34,7 @@ Bu ayrımın ardındaki düşünceyi [Giriş yetki değildir](resource:signing-i
 
 ## Her kuruluş için şirket girişi
 
-Müşterileriniz kendi kuruluşları için şirket girişini zorunlu kılabilir. O zaman çalışanları kişisel hesaplarıyla giremez. Şirketin kimlik sağlayıcısı, e-posta adresinin doğrulandığını bildirmek zorundadır. Bu kural yoksa onaylanmış bir istisna kaydı gerekir. Burada dört göz ilkesi geçerlidir. Kaydı bir kişi ister, başka bir kişi onaylar. Ayrıntıları [Zorunlu şirket girişi](solution:company-enforced-sign-in) çözümünde okuyun.
+Müşterileriniz kendi kuruluşları için şirket girişini zorunlu kılabilir. O zaman çalışanları kişisel hesaplarıyla giremez. Şirketin kimlik sağlayıcısı, e-posta adresinin doğrulandığını bildirmek zorundadır. Sağlayıcı bunu bildirmiyorsa onaylanmış bir istisna kaydı gerekir. Burada dört göz ilkesi geçerlidir. Kaydı bir kişi ister, başka bir kişi onaylar. Ayrıntıları [Zorunlu şirket girişi](solution:company-enforced-sign-in) çözümünde okuyun.
 
 ## Fiyatlar
 
@@ -75,6 +75,6 @@ Daha önce verilmiş “hazır” sonucu o anda geçerliliğini yitirir. Modül 
 <details>
 <summary>Modül alan adının kuruluşa ait olduğunu denetler mi?</summary>
 
-Bu DNS denetimi planlandı. DNS, alan adlarının kayıtlarını tutan sistemdir. Denetimin kodu henüz yazılmadı. O güne kadar istisna kaydı bir kanıt ister. Herkese açık e-posta servisleri hiçbir zaman şirket alan adı olarak kabul edilmez.
+Bu DNS denetimi planlandı. DNS, alan adlarının kayıtlarını tutan sistemdir. Denetimin kodu henüz yazılmadı. O güne kadar istisna kaydı bir kanıt ister. Herkese açık e-posta servislerinin alan adları hiçbir zaman şirket alan adı sayılmaz.
 
 </details>

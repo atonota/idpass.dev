@@ -37,4 +37,4 @@ Giriş, insanların her gün, çoğu zaman birkaç kez ve çoğu zaman aceleyle 
 
 Sitelerimiz WCAG 2.2 kurallarının AA düzeyini karşılamayı hedefler. WCAG, erişilebilir web içeriği için konmuş uluslararası kurallardır. Önce dar telefon ekranları için tasarlar, her sayfayı klavyeyle deneriz. Metinlerimizi yalın bir dille yazarız, çünkü anlaşılmayan bir giriş de kilitli bir kapıdır.
 
-Ayrıntıları [erişilebilirlik bildirimimizde](page:accessibility) okuyabilirsiniz.
+Ayrıntıları [erişilebilirlik beyanımızda](page:accessibility) okuyabilirsiniz.

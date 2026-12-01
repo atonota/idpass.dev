@@ -17,12 +17,12 @@ The management runs the company. An Advisory Board of three independent members 
 
 <div data-embed="team"></div>
 
-| Area | Responsible |
+| Area | Who is responsible |
 |---|---|
 | Strategy and finance | Management |
 | Information security | Head of Identity and Security |
 | Data protection | External data protection officer |
-| Compliance and reports | Compliance Officer |
+| Compliance and reporting | Compliance Officer |
 
 ## Policies
 
@@ -35,13 +35,13 @@ The management runs the company. An Advisory Board of three independent members 
 
 ## Risk and compliance
 
-Risks do not disappear because nobody is looking. So every quarter the management assesses the most important of them: security, data protection, dependence on suppliers and funding. Every risk has a named owner and a measure. The Advisory Board receives the report.
+Risks do not disappear because nobody is looking. So every quarter the management assesses the most important of them: security, data protection, dependence on suppliers and funding. Every risk has a named owner and a planned response. The Advisory Board receives the report.
 
 An independent audit firm audits the annual accounts every year. The Compliance Officer trains all employees on our policies once a year.
 
 ## Transparency
 
-We record important product decisions in writing. They are public in the [guideline's decisions](ext:guidelineDecisions). So anyone can read what we decided and why, even years later.
+We record important product decisions in writing. They are published in the [decision log of the guideline](ext:guidelineDecisions). So anyone can read what we decided and why, even years later.
 
 ## Reporting misconduct
 

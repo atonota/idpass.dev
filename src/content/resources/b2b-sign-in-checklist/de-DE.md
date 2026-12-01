@@ -12,7 +12,7 @@ Ein Privatkunde will vor allem schnell hinein. Ein Geschäftskunde kommt mit ein
 
 ## Konten und Plattformen
 
-1. **Verknüpfen Sie Konten nie über die E-Mail-Adresse allein.** Sonst kann eine fremde Person, die die Adresse zuerst registriert, ein Konto übernehmen. Eine gleiche Adresse ist eben kein Ausweis. Die Hintergründe erklärt der Leitfaden [Warum eine E-Mail-Adresse allein keine Konten verknüpft](resource:email-linking).
+1. **Verknüpfen Sie Konten nie über die E-Mail-Adresse allein.** Sonst kann eine fremde Person, die die Adresse zuerst registriert, ein Konto übernehmen. Dieselbe Adresse ist eben kein Ausweis. Die Hintergründe erklärt der Leitfaden [Warum eine E-Mail-Adresse allein keine Konten verknüpft](resource:email-linking).
 2. **Lassen Sie nur Plattformen zu, die eine bestätigte E-Mail-Adresse melden.** Aus genau diesem Grund bleiben Facebook und X bei {{PRODUCT_NAME}} vorerst ausgeschaltet.
 3. **Pflegen Sie die Plattformliste als Daten, nicht als Code.** Eine neue Plattform sollte eine neue Datei brauchen, keinen Umbau.
 

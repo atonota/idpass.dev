@@ -25,7 +25,7 @@ demo: true
 
 ## Süre ve fiyat
 
-Paket genellikle on iş günü sürer. Tek bir uygulama için sabit fiyat 4.900 EUR, sonraki her uygulama için 1.900 EUR olur. KDV fiyatlara dahil değildir.
+Paket genellikle on iş günü sürer. Tek bir uygulama için sabit fiyat 4.900 avro, sonraki her uygulama için 1.900 avro olur. KDV fiyatlara dâhil değildir.
 
 {{PRODUCT_NAME}} henüz canlıda değil. O güne kadar paketi bir test ortamında pilot proje olarak yürütürüz. Temel bilgileri [Uygulamayı OIDC ile bağlayın](resource:connect-oidc) rehberinde bulabilirsiniz.
 

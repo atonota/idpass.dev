@@ -26,7 +26,7 @@ Eine Anmeldung fällt selten zur Bürozeit aus. Sie streikt am Sonntagabend, wei
 
 Wie schnell wir reagieren, hängt davon ab, wie viele Menschen eine Störung trifft.
 
-| Schwere | Beispiel | Reaktion |
+| Schweregrad | Beispiel | Reaktionszeit |
 | --- | --- | --- |
 | Kritisch | Niemand kann sich anmelden | 30 Minuten |
 | Hoch | Ein Anmeldeverfahren fällt aus | 2 Stunden |
@@ -34,7 +34,7 @@ Wie schnell wir reagieren, hängt davon ab, wie viele Menschen eine Störung tri
 
 ## Dauer und Preis
 
-Der Vertrag läuft zwölf Monate und verlängert sich danach um jeweils ein Jahr. Der Preis beträgt 1.450 EUR pro Monat, die Einrichtung kostet einmalig 2.900 EUR. Alle Preise verstehen sich zuzüglich Umsatzsteuer.
+Der Vertrag läuft zwölf Monate und verlängert sich danach um jeweils ein Jahr. Der Preis beträgt 1.450 € pro Monat, die Einrichtung kostet einmalig 2.900 €. Alle Preise verstehen sich zuzüglich Umsatzsteuer.
 
 ## Häufige Fragen
 
@@ -53,7 +53,7 @@ Jede geplante Änderung braucht die Freigabe Ihres Teams. Nur bei einem kritisch
 </details>
 
 <details>
-<summary>Kann ich den Dienst vor dem Livegang buchen?</summary>
+<summary>Kann ich den Dienst vor der Inbetriebnahme buchen?</summary>
 
 {{PRODUCT_NAME}} ist noch nicht in Betrieb. Bis es so weit ist, überwachen wir Pilotprojekte in einer Testumgebung. So lernen Ihr Team und unseres die Abläufe kennen, bevor echte Konten daran hängen.
 

@@ -1,6 +1,6 @@
 ---
 title: "Nordlicht Logistik: drei Portale, eine Firmenanmeldung"
-summary: "Drei Portale mit je eigenen Passwörtern und frühere Beschäftigte, die noch Zugang hatten: Nordlicht Logistik hat die Anmeldung im Pilot vereint. Die eigenen Leute melden sich nur noch über die Firmenanmeldung an."
+summary: "Drei Portale mit je eigenen Passwörtern und frühere Beschäftigte, die noch Zugang hatten: Nordlicht Logistik hat die Anmeldung im Pilot vereinheitlicht. Die eigenen Leute melden sich nur noch über die Firmenanmeldung an."
 slug: "nordlicht-logistik"
 status: "published"
 demo: true
@@ -19,7 +19,7 @@ Die Nordlicht Logistik GmbH organisiert Transporte und Lager für Händler in No
 
 Am {{date:2026-08-03}} startete Nordlicht ein Pilotprojekt in einer Testumgebung. Im [Integrations-Onboarding](service:onboarding) wurden die drei Portale als OIDC-Clients an {{PRODUCT_NAME}} angebunden. Für Kunden und Partner änderte sich wenig: Sie melden sich weiter mit Passwort oder einem bekannten Konto an.
 
-Für die eigenen Leute zog Nordlicht dagegen eine klare Linie. Mit [{{PRODUCT_NAME}} Organisations](product:organisations) schreibt das Unternehmen die Firmenanmeldung vor. Weil der Firmenanbieter von Nordlicht bestätigte E-Mail-Adressen meldet, war kein Ausnahmeeintrag nötig. Eine Lücke blieb: Die nötige Rolle vergab das Team im Pilot von Hand, weil der Code dafür noch fehlt. Zum Abschluss prüfte die [Konfigurations- und Sicherheitsprüfung](service:security-review) alle Clients und Regeln.
+Für die eigenen Leute zog Nordlicht dagegen eine klare Linie. Mit [{{PRODUCT_NAME}} Organisations](product:organisations) schreibt das Unternehmen die Firmenanmeldung vor. Weil der Identitätsanbieter von Nordlicht bestätigte E-Mail-Adressen meldet, war kein Ausnahmeeintrag nötig. Eine Lücke blieb: Die nötige Rolle vergab das Team im Pilot von Hand, weil der Code dafür noch fehlt. Zum Abschluss prüfte die [Konfigurations- und Sicherheitsprüfung](service:security-review) alle Clients und Regeln.
 
 ## Die Ergebnisse
 

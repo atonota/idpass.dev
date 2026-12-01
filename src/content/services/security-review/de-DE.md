@@ -1,6 +1,6 @@
 ---
 title: "Konfigurations- und Sicherheitsprüfung"
-summary: "Wir prüfen Ihre Einstellungen in {{PRODUCT_NAME}} gegen die Regeln des Produkts und gegen bekannte Angriffe. Sie erhalten einen Bericht, der jede Maßnahme nach Dringlichkeit ordnet."
+summary: "Wir prüfen Ihre Einstellungen in {{PRODUCT_NAME}} anhand der Regeln des Produkts und auf Anfälligkeit für bekannte Angriffe. Sie erhalten einen Bericht, der jede Maßnahme nach Dringlichkeit ordnet."
 slug: "sicherheitspruefung"
 status: "published"
 demo: true
@@ -25,9 +25,9 @@ Viele Lücken in einer Anmeldung stecken nicht im Code, sondern in einer einzige
 
 ## Dauer und Preis
 
-Die Prüfung dauert fünf Arbeitstage. Der Festpreis beträgt 6.500 EUR zuzüglich Umsatzsteuer, eine Nachprüfung innerhalb von 60 Tagen ist enthalten.
+Die Prüfung dauert fünf Arbeitstage. Der Festpreis beträgt 6.500 € zuzüglich Umsatzsteuer, eine Nachprüfung innerhalb von 60 Tagen ist enthalten.
 
-Wir empfehlen die Prüfung vor jedem Livegang und nach jeder größeren Änderung. Unsere Prüfer arbeiten nach ISO/IEC 27001 (Demo).
+Wir empfehlen die Prüfung vor jeder Inbetriebnahme und nach jeder größeren Änderung. Unser Prüfteam arbeitet nach ISO/IEC 27001 (Demo).
 
 ## Häufige Fragen
 

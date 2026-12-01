@@ -20,7 +20,7 @@ Der Vertrag gilt so lange wie Ihr Hauptvertrag über {{PRODUCT_NAME}}. Er endet 
 ## 3. Technische und organisatorische Maßnahmen
 
 - Alle Verbindungen sind verschlüsselt. Gespeicherte Daten sind ebenfalls verschlüsselt.
-- Administratoren melden sich mit einem Passkey oder einem Hardware-Schlüssel an.
+- Administratorinnen und Administratoren melden sich mit einem Passkey oder einem Hardwareschlüssel an.
 - Die Daten jeder Organisation sind logisch voneinander getrennt.
 - Rohdaten aus Ausweisdokumenten und Gesichtsaufnahmen gelangen nie in den Entscheidungsdatensatz.
 - Wir sichern die Daten täglich und bewahren jede Sicherung 30 Tage auf.

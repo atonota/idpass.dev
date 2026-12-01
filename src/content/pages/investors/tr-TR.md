@@ -29,7 +29,7 @@ Holdingin bakış açısını ve öteki ortaklıklarını [atonota.com](ext:aton
 
 ## Neden {{PRODUCT_NAME}}?
 
-- **Büyüyen bir ihtiyaç.** Her uygulamanın bir girişe ihtiyacı var. Giderek daha fazla şirket girişi kendisi kurup işletmek istemiyor, çünkü elde yapılmış her giriş bitmeyen bir şantiye olarak kalıyor.
+- **Büyüyen bir ihtiyaç.** Her uygulamanın bir girişe ihtiyacı var. Giderek daha fazla şirket girişi kendisi kurup işletmek istemiyor, çünkü kendi eliyle kurulan her giriş bitmeyen bir şantiye olarak kalıyor.
 - **Açık kod güven doğurur.** Ürünün kendi kodu MIT lisansı altındadır. Müşteriler bir vaade bel bağlamak yerine, karar vermeden önce kodu kendileri inceleyebilir.
 - **Sağlam bir temel.** Keycloak ve Frappe, kendini kanıtlamış açık kaynak projelerdir. Kodlarını değiştirmediğimiz için yeni sürümlere daha kolay geçebiliriz.
 - **Birbirini güçlendiren iki ürün.** corecore, varsayılan giriş olarak {{PRODUCT_NAME}} ürününü kullanır. Böylece corecore üzerinde kurulan her uygulama yeni bir kullanım getirebilir.

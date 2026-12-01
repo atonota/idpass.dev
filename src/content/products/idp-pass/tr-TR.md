@@ -26,7 +26,7 @@ Müşteri portalının kendine ait bir parola alanı var. Bayi portalında ikinc
 - **Keycloak.** Girişi, giriş yöntemlerini ve oturumları Keycloak yönetir. Keycloak'ın koduna dokunulmaz.
 - **Frappe.** Üyelikleri Frappe tarafı yönetir, işlemler hakkındaki kararı da o verir. Bu taraf corecore SDK ile tamamlanacak.
 - **corecore.** corecore, girişini varsayılan olarak {{PRODUCT_NAME}} ürününden alır. Sağlayıcı yine de değiştirilebilir. Ayrıntıları [corecore.dev](ext:corecoreDev) sitesinde bulursunuz.
-- **Adresler.** Giriş ekranı `{{LOGIN_HOST}}` adresinde, program kapısı ise `{{API_HOST}}` adresinde çalışacak. İki adres de ayardan gelir. DNS kaydı henüz yok.
+- **Adresler.** Giriş ekranı `{{LOGIN_HOST}}` adresinde, API ise `{{API_HOST}}` adresinde çalışacak. İki adres de ayardan gelir. DNS kaydı henüz yok.
 
 Bağlantının adım adım nasıl kurulduğunu [Uygulamayı OIDC ile bağlayın](resource:connect-oidc) rehberi gösterir.
 
@@ -69,7 +69,7 @@ Hayır. E-posta adresi tek başına hiçbir hesabı bağlamaz. Hesap bağlamak i
 </details>
 
 <details>
-<summary>Veriler nerede durur?</summary>
+<summary>Verilerimiz nerede durur?</summary>
 
 Platformun verileri Hetzner sunucularında saklanır. Dış doğrulama sağlayıcısının verileri bunlardan ayrı tutulur. Bu verilerin hangi bölgede duracağı, sağlayıcı seçildiğinde belli olacak.
 
@@ -85,7 +85,7 @@ Evet. Ürünün kendi kodu MIT lisanslıdır. Keycloak ise Apache-2.0 lisansın�
 <details>
 <summary>{{PRODUCT_NAME}} ile corecore arasında nasıl bir bağ var?</summary>
 
-Bağ iki yönlüdür. corecore girişini {{PRODUCT_NAME}} ürününden alır. {{PRODUCT_NAME}} ürününün Frappe tarafı da corecore SDK ile yazılır. İki ürün birbirine bilerek, isteyerek bağlanmıştır.
+Bağ iki yönlüdür. corecore girişini {{PRODUCT_NAME}} ürününden alır. {{PRODUCT_NAME}} ürününün Frappe tarafı da corecore SDK ile yazılır. İki ürünü birbirine bilerek, isteyerek bağladık.
 
 </details>
 

@@ -1,7 +1,7 @@
 ---
-title: "Frontend Engineer (m/w/d) React"
-summary: "Sie gestalten die Anmeldeseiten von {{PRODUCT_NAME}} mit React und Keycloakify: klar, schnell und barrierefrei, auch auf einem Bildschirm von 320 Pixeln Breite."
-slug: "frontend-engineer-react"
+title: "Junior Frontend-Entwickler (m/w/d) React, TypeScript"
+summary: "Sie gestalten die Anmeldeseiten von {{PRODUCT_NAME}} mit React und TypeScript: klar, schnell und barrierefrei, auch auf einem Bildschirm von 320 Pixeln Breite."
+slug: "junior-frontend-entwickler-react-typescript"
 status: "published"
 demo: true
 date: "2026-11-27"
@@ -11,7 +11,7 @@ employment: "Vollzeit"
 
 ## Über die Rolle
 
-Die Anmeldeseite ist das Erste, was Menschen von {{PRODUCT_NAME}} sehen, und das, woran sie sich erinnern, wenn etwas hakt. Wir planen, diese Seiten mit Keycloakify in React zu bauen. So werden sie nicht wie Keycloak aussehen, auch wenn Keycloak sie ausliefert und die Sicherheitsabläufe in der Hand behält. Sie verantworten, dass diese Seiten klar, schnell und für alle nutzbar sind.
+Die Anmeldeseite ist das Erste, was Menschen von {{PRODUCT_NAME}} sehen, und das, woran sie sich erinnern, wenn etwas hakt. Wir planen, diese Seiten mit Keycloakify in React zu bauen. So werden sie nicht wie Keycloak aussehen, auch wenn Keycloak sie ausliefert und die Sicherheitsabläufe in der Hand behält. Sie sorgen dafür, dass diese Seiten klar, schnell und für alle nutzbar sind.
 
 ## Ihre Aufgaben
 
@@ -23,7 +23,8 @@ Die Anmeldeseite ist das Erste, was Menschen von {{PRODUCT_NAME}} sehen, und das
 
 ## Ihr Profil
 
-- Mindestens drei Jahre Erfahrung mit React und TypeScript
+- Erste Berufserfahrung mit React und TypeScript, etwa ein bis zwei Jahre oder eigene Projekte, die Sie uns zeigen
+- Erfahrung mit Keycloakify ist ein Plus, wir arbeiten Sie gern ein
 - Fundiertes Wissen über barrierefreie Oberflächen
 - Erfahrung mit automatisierten Tests im Browser, zum Beispiel mit Playwright
 - Freude an sauberem CSS und an Designsystemen
@@ -31,4 +32,4 @@ Die Anmeldeseite ist das Erste, was Menschen von {{PRODUCT_NAME}} sehen, und das
 
 ## Was wir bieten
 
-Sie erhalten ein Jahresgehalt zwischen 65.000 und 80.000 EUR. Dazu kommen 30 Tage Urlaub, 2.000 EUR Lernbudget im Jahr und fünf Tage für Open-Source-Beiträge. Alle Vorteile lesen Sie auf der Seite [Karriere](page:careers).
+Sie erhalten ein Jahresgehalt zwischen 48.000 und 58.000 EUR. Dazu kommen 30 Tage Urlaub, 2.000 € Lernbudget im Jahr und fünf Tage für Open-Source-Beiträge. Alle Vorteile lesen Sie auf der Seite [Karriere](page:careers).

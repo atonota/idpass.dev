@@ -9,9 +9,9 @@ demo: true
 
 ## Who we are
 
-Almost every application has its own home-made lock on the door: its own password field, its own rules, its own weak spots. We are a software company for identity and access, and we want to replace all those locks with one that anyone can inspect. Our product {{PRODUCT_NAME}} gives applications one shared, secure sign-in. It is built on Keycloak and keeps apart two questions that are often blurred: who are you, and what may you do? Signing in is not yet permission to act.
+Almost every application has its own home-made lock on the door: its own password field, its own rules, its own weak spots. We are a software company for identity and access, and we want to replace all those locks with one that anyone can inspect. Our product {{PRODUCT_NAME}} gives applications one shared, secure sign-in. It is built on Keycloak and keeps apart two questions that are often blurred: who are you, and what may you do? Signing in alone does not grant permission to act.
 
-We are building {{PRODUCT_NAME}} for SaaS providers and for companies that run several applications. Those teams have better things to do than reinvent passwords, sign-in methods and rules in every application. {{PRODUCT_NAME}} is not live yet. The [product page](product:idp-pass) shows, without varnish, how far each capability has come.
+We are building {{PRODUCT_NAME}} for SaaS providers and for companies that run several applications. Those teams have better things to do than reinvent passwords, sign-in methods and rules in every application. {{PRODUCT_NAME}} is not live yet. The [product page](product:idp-pass) gives an unvarnished account of how far each capability has come.
 
 <div data-embed="section:mission"></div>
 
@@ -32,7 +32,7 @@ A small leadership team is responsible for product, engineering and operations. 
 
 ## Offices and regions
 
-We work from three offices: in Germany, the United Kingdom and Türkiye. Many colleagues also work from home, because where someone sits says little about how well they work. Platform data is kept on Hetzner servers.
+We work from three offices: in Germany, the United Kingdom and Türkiye. Many colleagues also work from home, because where someone sits says little about how well they work. Platform data will be kept on Hetzner servers.
 
 <div data-embed="offices"></div>
 
@@ -50,9 +50,9 @@ Development of {{PRODUCT_NAME}} began on {{date:2026-11-23}}. Since that day we 
 
 ## Our investor
 
-Since the summer of 2026 we have been backed by AtonotA, a holding that invests in open, European-built infrastructure and also holds corecore. AtonotA gives us capital and staying power. We still decide the roadmap, the features and the prices, and {{PRODUCT_NAME}} remains an independent, brand-neutral product for any application.
+Since the summer of 2026 we have been backed by AtonotA, a holding company that invests in open, European-built infrastructure and also holds corecore. AtonotA gives us capital and staying power. We still decide the roadmap, the features and the prices, and {{PRODUCT_NAME}} remains an independent, brand-neutral product for any application.
 
-Why AtonotA invested, what the money pays for and how governance is arranged are set out under [Investor relations](page:investors). The holding introduces itself at [atonota.com](ext:atonota).
+Why AtonotA invested, what the money pays for and how governance is arranged are set out under [Investor relations](page:investors). You can find out more about the holding company at [atonota.com](ext:atonota).
 
 ## {{PRODUCT_NAME}} and corecore
 

@@ -17,7 +17,7 @@ Uzmanlar bu saldırıya “önceden ele geçirme” der. Saldırı sessizce baş
 
 ## Beş kural
 
-Keycloak bu kuralı ayrı bir giriş akışında uygular. Orada olup bitenleri beş kural belirler:
+Keycloak bu ilkeyi ayrı bir giriş akışında uygular. Orada olup bitenleri beş kural belirler:
 
 1. Platform, e-posta adresinin doğrulandığını bildirmek zorundadır. Bu bildirim yoksa sistem girişi reddeder ve hesap açmaz.
 2. Bu e-posta adresiyle açılmış bir hesap yoksa yeni bir hesap açılır. Kişi bu sırada e-posta adresini kendisi yazamaz.
@@ -27,7 +27,7 @@ Keycloak bu kuralı ayrı bir giriş akışında uygular. Orada olup bitenleri b
 
 ## Parolası olmayan kişiler
 
-Parolası olmayan biri bu yoldan hesap bağlayamaz. Önce hesabına bir parola eklemesi gerekir. Bu bir gözden kaçma değil, bilinçli bir seçimdir. Nedeni 4. adımdır: bu adım var olan hesabın parolasını ister. Parola yoksa tam da bu kanıt eksik kalır.
+Parolası olmayan biri bu yoldan hesap bağlayamaz. Önce hesabına bir parola eklemesi gerekir. Bu bir dikkatsizlik değil, bilinçli bir seçimdir. Nedeni 4. kuraldır: bu kural var olan hesabın parolasını ister. Parola yoksa tam da bu kanıt eksik kalır.
 
 ## Şirket sağlayıcısı da bildirmelidir
 
@@ -45,6 +45,6 @@ Bir kuruluş şirket girişini zorunlu da kılabilir. Ayrıntıları [şirket gi
 
 ## Durum
 
-Hesap bağlama kuralı yerel testlerden geçti ama canlı bir sunucuda henüz denenmedi. Şirket sağlayıcılarının denetimi ve istisna kaydı yazıldı ve yerel ortamda test edildi. İki parça hâlâ eksik: şirket alan adının DNS ile denetlenmesi ve gerekli rolü veren üyelik kodu. Facebook ve X kapalı kalır, çünkü bu iki platform e-posta adresinin doğrulanıp doğrulanmadığını bildirmez.
+Hesap bağlama kuralı yerel testlerden geçti ama canlı bir sunucuda henüz denenmedi. Şirket sağlayıcılarının denetimi ve istisna kaydı yazıldı ve yerel ortamda test edildi. İki parça hâlâ eksik: şirket alan adının DNS ile denetlenmesi ve üyeliğe göre gerekli rolü veren kod. Facebook ve X kapalı kalır, çünkü bu iki platform e-posta adresinin doğrulanıp doğrulanmadığını bildirmez.
 
 <div data-embed="capabilities"></div>

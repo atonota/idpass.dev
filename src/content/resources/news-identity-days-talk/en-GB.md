@@ -13,7 +13,7 @@ Musterstadt, {{date:2026-10-21}}. Sophie Wagner, Head of Identity and Security, 
 
 - Signing in answers exactly one question: who is this person?
 - Whether that person may carry out a given action is a second, separate question.
-- An e-mail address alone must never link two accounts.
+- An email address alone must never link two accounts.
 - If a rule is missing, the system must stop the action rather than wave it through.
 
 “Many security gaps open up because an application simply allows everything once someone has signed in,” said Sophie Wagner. “Every action deserves its own decision.”

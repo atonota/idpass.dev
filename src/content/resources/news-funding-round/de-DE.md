@@ -1,5 +1,5 @@
 ---
-title: "AtonotA investiert 4,8 Mio. EUR in {{PRODUCT_NAME}}"
+title: "AtonotA investiert 4,8 Mio. € in {{PRODUCT_NAME}}"
 summary: "Die Holding AtonotA, die auch corecore hält, beteiligt sich mit 4,8 Mio. EUR an {{PRODUCT_NAME}}. Das Kapital fließt in das Produkt, unabhängige Sicherheitsprüfungen, ein größeres Team und drei Märkte."
 slug: "finanzierungsrunde-abgeschlossen"
 status: "published"
@@ -18,7 +18,7 @@ Musterstadt, {{date:2026-07-14}}. Die Holding AtonotA beteiligt sich mit 4,8 Mio
 
 ## Was sich ändert und was nicht
 
-AtonotA erhält einen Sitz in unserem dreiköpfigen Beirat und umfassende Informationsrechte. Über Fahrplan, Funktionen und Preise entscheidet weiterhin unsere Geschäftsführung. {{PRODUCT_NAME}} bleibt markenneutral und offen für jede Anwendung, auch für solche, die nichts mit corecore zu tun haben. Der eigene Code steht weiter unter der MIT-Lizenz, Keycloak und Frappe bleiben unverändert. Und eines bleibt ebenfalls, wie es ist: {{PRODUCT_NAME}} ist noch nicht in Betrieb.
+AtonotA erhält einen Sitz in unserem dreiköpfigen Beirat und umfassende Informationsrechte. Über Fahrplan, Funktionen und Preise entscheidet weiterhin unsere Geschäftsführung. {{PRODUCT_NAME}} bleibt markenneutral und offen für jede Anwendung, auch für solche, die nichts mit corecore zu tun haben. Unser eigener Code steht weiter unter der MIT-Lizenz, Keycloak und Frappe bleiben unverändert. Und eines bleibt ebenfalls, wie es ist: {{PRODUCT_NAME}} ist noch nicht in Betrieb.
 
 ## Stimmen zur Beteiligung
 

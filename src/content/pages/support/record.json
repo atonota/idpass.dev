@@ -15,10 +15,10 @@
       "items": [
         {
           "title": { "de-DE": "Anfrage senden", "en-GB": "Send a request", "tr-TR": "Talebinizi iletin" },
-          "text": { "de-DE": "Über den Kanal Ihres Plans: Issue, Formular, E-Mail oder Telefon.", "en-GB": "Through the channel of your plan: issue, form, e-mail or phone.", "tr-TR": "Planınızın kanalını kullanın. Bu kanal bir kayıt, form, e-posta ya da telefon olabilir." }
+          "text": { "de-DE": "Über den Kanal Ihres Plans: Issue, Formular, E-Mail oder Telefon.", "en-GB": "Through the channel of your plan: issue, form, email or phone.", "tr-TR": "Planınızın kanalını kullanın. Bu kanal depoda açılan bir konu, form, e-posta ya da telefon olabilir." }
         },
         {
-          "title": { "de-DE": "Einordnen", "en-GB": "Classify", "tr-TR": "Önceliği belirleyin" },
+          "title": { "de-DE": "Einordnen", "en-GB": "Classify", "tr-TR": "Önceliği birlikte belirleriz" },
           "text": { "de-DE": "Wir bestätigen den Eingang und legen gemeinsam mit Ihnen die Priorität fest.", "en-GB": "We confirm receipt and set the priority together with you.", "tr-TR": "Talebin geldiğini doğrular, önceliği sizinle birlikte belirleriz." }
         },
         {
@@ -39,15 +39,15 @@
       "items": [
         {
           "q": { "de-DE": "Wo stelle ich heute eine technische Frage?", "en-GB": "Where do I ask a technical question today?", "tr-TR": "Teknik bir soruyu bugün nereye sorarım?" },
-          "a": { "de-DE": "Als Issue im Repository des Produkts. Das Projektteam antwortet dort öffentlich, damit die Antwort auch anderen hilft.", "en-GB": "As an issue in the product repository. The project team answers there in public, so the answer helps others too.", "tr-TR": "Ürün deposunda bir kayıt açarak. Proje ekibi orada herkesin görebileceği biçimde yanıt verir, böylece yanıt başkalarına da yardım eder." }
+          "a": { "de-DE": "Als Issue im Repository des Produkts. Das Projektteam antwortet dort öffentlich, damit die Antwort auch anderen hilft.", "en-GB": "As an issue in the product repository. The project team answers there in public, so the answer helps others too.", "tr-TR": "Ürün deposunda bir konu açarak. Proje ekibi orada herkesin görebileceği biçimde yanıt verir, böylece yanıt başkalarına da yardım eder." }
         },
         {
-          "q": { "de-DE": "Was gehört nicht in ein Issue?", "en-GB": "What does not belong in an issue?", "tr-TR": "Bir kayda neler yazılmamalı?" },
-          "a": { "de-DE": "Passwörter, Codes, Ausweisdaten und Sicherheitslücken. Lücken melden Sie vertraulich im Trust Center.", "en-GB": "Passwords, codes, ID data and vulnerabilities. Report vulnerabilities confidentially in the trust centre.", "tr-TR": "Parolalar, kodlar, kimlik bilgileri ve güvenlik açıkları. Açıkları güven merkezinde gizlice bildirin." }
+          "q": { "de-DE": "Was schreibe ich besser nicht in ein Issue?", "en-GB": "What should I leave out of an issue?", "tr-TR": "Bir kayda neleri yazmamalıyım?" },
+          "a": { "de-DE": "Passwörter, Codes, Ausweisdaten und Sicherheitslücken. Lücken melden Sie vertraulich im Trust Center.", "en-GB": "Passwords, codes, ID data and vulnerabilities. Report vulnerabilities confidentially in the trust centre.", "tr-TR": "Parolalar, kodlar, kimlik bilgileri ve güvenlik açıkları. Açıkları güven merkezindeki gizli kanaldan bildirin." }
         },
         {
           "q": { "de-DE": "Ab wann läuft die Reaktionszeit?", "en-GB": "When does the response time start?", "tr-TR": "Yanıt süresi ne zaman başlar?" },
-          "a": { "de-DE": "Ab dem Eingang Ihrer Anfrage. Wie schnell wir reagieren, hängt von der Priorität ab.", "en-GB": "From the moment your request arrives. How fast we respond depends on the priority.", "tr-TR": "Talebiniz bize ulaştığı anda. Ne kadar hızlı döneceğimiz önceliğe bağlıdır." }
+          "a": { "de-DE": "Ab dem Eingang Ihrer Anfrage. Wie schnell wir reagieren, hängt von der Priorität ab.", "en-GB": "From the moment your request arrives. How fast we respond depends on the priority.", "tr-TR": "Talebiniz bize ulaştığı anda. Ne kadar hızlı yanıt vereceğimiz önceliğe bağlıdır." }
         },
         {
           "q": { "de-DE": "Wer legt die Priorität fest?", "en-GB": "Who sets the priority?", "tr-TR": "Önceliği kim belirler?" },
@@ -55,7 +55,7 @@
         },
         {
           "q": { "de-DE": "Gibt es Support am Wochenende?", "en-GB": "Is there support at weekends?", "tr-TR": "Hafta sonu destek var mı?" },
-          "a": { "de-DE": "Im Plan Enterprise bei kritischen Störungen rund um die Uhr. Die anderen Pläne antworten am nächsten Werktag.", "en-GB": "In the Enterprise plan, around the clock for critical incidents. The other plans reply on the next working day.", "tr-TR": "Kurumsal planda kritik arızalar için günün her saatinde. Diğer planlar bir sonraki iş günü yanıt verir." }
+          "a": { "de-DE": "Im Plan Enterprise bei kritischen Störungen rund um die Uhr. In den anderen Plänen antworten wir am nächsten Werktag.", "en-GB": "On the Enterprise plan, around the clock for critical incidents. On the other plans, we reply on the next working day.", "tr-TR": "Kurumsal planda kritik arızalar için günün her saatinde. Diğer planlar bir sonraki iş günü yanıt verir." }
         }
       ]
     }

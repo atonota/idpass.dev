@@ -1,6 +1,6 @@
 ---
 title: "Migration from your existing sign-in"
-summary: "We move the accounts from your existing sign-in system to {{PRODUCT_NAME}} group by group, with a trial run, a fallback plan and no risky linking by e-mail address."
+summary: "We move the accounts from your existing sign-in system to {{PRODUCT_NAME}} group by group, with a trial run, a fallback plan and no risky linking by email address."
 slug: "migration"
 status: "published"
 demo: true
@@ -15,21 +15,21 @@ Moving sign-in is like moving house while the family still lives there: nobody s
 - A trial run in a test environment, with a report on every deviation.
 - A fallback plan in case a step fails.
 
-## How it runs
+## How it works
 
-1. We read out your existing system and count accounts, methods and roles.
+1. We analyse your existing system and count accounts, methods and roles.
 2. We decide how each group of accounts will move.
 3. We rehearse the move with pseudonymised data.
 4. We review the result with you and fix every deviation.
 5. We move the accounts in waves and watch each wave closely.
 
-## No linking by e-mail address
+## No linking by email address
 
-{{PRODUCT_NAME}} links an external account by the platform's name and its unchanging user number. An e-mail address alone never links accounts. This keeps a well-known trap shut: nobody can open an account with someone else's e-mail address in advance and take it over later. For the migration, it means that each person confirms their own link. Read the background in [Why an e-mail address never links accounts](resource:email-linking).
+{{PRODUCT_NAME}} links an external account by the platform's name and its permanent user ID. An e-mail address alone never links accounts. This keeps a well-known trap shut: nobody can open an account with someone else's e-mail address in advance and take it over later. For the migration, it means that each person confirms their own link. Read the background in [Why an email address alone never links accounts](resource:email-linking).
 
 ## Duration and price
 
-A project takes four to eight weeks, depending on how many accounts and methods have to move. The fixed price starts at EUR 9,800 excluding VAT for up to 25,000 accounts.
+A project takes four to eight weeks, depending on how many accounts and methods have to move. The fixed price starts at €9,800 excluding VAT for up to 25,000 accounts.
 
 ## Frequently asked questions
 

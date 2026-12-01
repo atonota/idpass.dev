@@ -7,7 +7,7 @@ status: "draft"
 
 ## The guideline site
 
-The guideline site is the project's memory. It collects the technical documents: the decisions, the requirements and the roadmap. Anyone who wants to understand how the product is decided and planned starts there. The documents are written in Turkish.
+The guideline site is the project's memory. It collects the technical documents: the decisions, the requirements and the roadmap. Anyone who wants to understand how decisions about the product are made and planned should start there. The documents are written in Turkish.
 
 ## The documents
 

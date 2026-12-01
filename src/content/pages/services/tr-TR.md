@@ -15,7 +15,7 @@ Yeni bir giriş sistemi, uygulamanızı kullanan herkese dokunur: ay sonunda ace
 
 1. **[Bağlantı kurulumu](service:onboarding).** İlk uygulamanız girişini {{PRODUCT_NAME}} ürününden alır.
 2. **[Eski giriş sisteminden geçiş](service:migration).** Hesaplarınız güvenle ve planlı dalgalar hâlinde taşınır.
-3. **[Ayar ve güvenlik incelemesi](service:security-review).** Ayarlarınızı ürünün kurallarına karşı sınarız.
+3. **[Ayar ve güvenlik incelemesi](service:security-review).** Ayarlarınızı ürünün kurallarına göre sınarız.
 4. **[İşletim ve izleme](service:managed-operations).** Giriş sisteminizi gözümüzün önünde tutar, arıza anında devreye gireriz.
 
 Her paketi tek başına da alabilirsiniz.

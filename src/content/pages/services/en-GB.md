@@ -16,7 +16,7 @@ A new sign-in touches everyone who uses your application: the customer at month 
 1. **[Integration onboarding](service:onboarding):** your first application gets its sign-in from {{PRODUCT_NAME}}.
 2. **[Migration from your existing sign-in](service:migration):** your accounts move safely and in planned waves.
 3. **[Configuration and security review](service:security-review):** we check your settings against the product's rules.
-4. **[Managed operations and monitoring](service:managed-operations):** we keep watch over your sign-in and step in on incidents.
+4. **[Managed operations and monitoring](service:managed-operations):** we keep watch over your sign-in and step in when incidents occur.
 
 You can also book each package on its own.
 

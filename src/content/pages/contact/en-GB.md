@@ -6,6 +6,6 @@ path: "/contact"
 status: "published"
 ---
 
-We look forward to hearing from you. Choose below what your message is about. The form adjusts to your topic and asks only for what we really need, not a field more.
+We look forward to hearing from you. Choose below what your message is about. The form adjusts to your topic and asks only for what we really need – not one field more.
 
 For technical questions, the [support page](page:support) is the quickest route. Please report a vulnerability in confidence through the [trust centre](page:trust#report).

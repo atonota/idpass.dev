@@ -5,7 +5,7 @@
     "published": "Veröffentlicht am {date}",
     "eventDate": "Termin: {date}",
     "location": "Ort: {value}",
-    "employment": "Art: {value}",
+    "employment": "Anstellungsart: {value}",
     "updated": "Aktualisiert am {date}",
     "author": "Von der Redaktion von {product}"
   },
@@ -27,7 +27,7 @@
   "theme": {
     "toLight": "Helles Design verwenden",
     "toDark": "Dunkles Design verwenden",
-    "toAuto": "Design des Systems verwenden"
+    "toAuto": "Systemeinstellung verwenden"
   },
   "footer": {
     "label": "Fußzeile",
@@ -79,7 +79,7 @@
     "services": "Passende Dienstleistungen",
     "stories": "Kundengeschichten",
     "jobs": "Offene Stellen",
-    "cta": "Haben Sie Fragen dazu? Unser Team hilft Ihnen weiter."
+    "cta": "Fragen an unser Team stellen"
   },
   "kind": {
     "guide": "Leitfaden",
@@ -139,8 +139,8 @@
   },
   "report": {
     "ready": "Verfügbar",
-    "progress": "In Arbeit",
-    "planned": "Noch nicht begonnen",
+    "progress": "In Entwicklung",
+    "planned": "Geplant",
     "evidence": "Nachweis: {file}",
     "why": "Warum noch nicht: {reason}",
     "requirementsTitle": "Anforderungen G-157 bis G-167",
@@ -162,7 +162,7 @@
     "technicalLink": "Issues von {repo} öffnen",
     "security": "Sicherheitslücken melden Sie bitte nicht öffentlich. Lesen Sie zuerst das Trust Center.",
     "securityLink": "Zum Trust Center",
-    "noChannel": "Für Kundenanfragen gibt es noch keinen Kanal. Es gibt noch keine E-Mail-Adresse, kein Telefon und kein Formular. Sobald ein Kanal bereitsteht, steht er auf dieser Seite.",
+    "noChannel": "Für Kundenanfragen gibt es noch keinen Kanal. Es gibt noch keine E-Mail-Adresse, kein Telefon und kein Formular. Sobald ein Kanal bereitsteht, nennen wir ihn auf dieser Seite.",
     "intent": {
       "sales": "Vertrieb",
       "demo": "Vorführung",
@@ -220,7 +220,7 @@
     "caption": "Adressen je Umgebung",
     "environment": "Umgebung",
     "login": "Anmeldeseite",
-    "api": "Programm-Gateway",
+    "api": "API-Gateway",
     "production": "Produktion"
   },
   "logos": {
@@ -315,7 +315,16 @@
     "role": "Stelle",
     "location": "Ort",
     "employment": "Anstellung",
-    "open": "Stelle ansehen"
+    "open": "Stelle ansehen",
+    "level": "Stufe",
+    "levelFilter": "Nach Stufe filtern",
+    "levelAll": "Alle Stufen",
+    "levels": {
+      "junior": "Junior",
+      "mid": "Mid-Level",
+      "senior": "Senior",
+      "lead": "Lead"
+    }
   },
   "news": {
     "all": "Alle Meldungen"
@@ -331,7 +340,7 @@
     },
     "company": {
       "title": "Unternehmen",
-      "text": "Wer wir sind, wie wir arbeiten und wie Sie mit uns arbeiten."
+      "text": "Wer wir sind, wie wir arbeiten und wie Sie mit uns zusammenarbeiten."
     },
     "trust": {
       "title": "Vertrauen und Recht",
@@ -341,5 +350,10 @@
       "title": "Service",
       "text": "Startseite, Kontakt, Hilfe und diese Übersicht."
     }
+  },
+  "moved": {
+    "title": "Diese Seite ist umgezogen",
+    "text": "Die Stellenanzeige hat eine neue Adresse.",
+    "link": "Zur neuen Adresse"
   }
 }

@@ -15,14 +15,14 @@ Sign-in is the front door to every application. If it sticks, nobody gets in. If
 
 ## Our culture
 
-- **Care before speed:** we write the test first, then the code. We would rather catch a fault in a test than in production in the middle of the night.
+- **Care before speed:** we write the test first, then the code. We would rather catch a bug in a test than in production in the middle of the night.
 - **Working in the open:** decisions are written down in the public [guideline](ext:guideline). Anyone who wants to know why we built something a certain way can look it up instead of guessing.
 - **Clear language:** we write so that people without specialist knowledge understand us. That goes for documents as much as for screens.
 - **Three languages, one team:** we work together in German, English and Turkish.
-- **Diversity:** we welcome every application, regardless of gender, origin, age, religion, disability or sexual identity.
+- **Diversity:** we welcome every application, regardless of gender, origin, age, religion, disability or sexual orientation.
 
 <div data-embed="gallery"></div>
 
-## Your role is not listed?
+## Can't see your role listed?
 
 Introduce yourself through the [contact form](page:contact?intent=general). Some of the best conversations start without an advert.

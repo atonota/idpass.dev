@@ -16,7 +16,7 @@ Tuesday, just after nine. An employee has signed in, the dashboard is open, the 
 
 Many applications read the answer from a role in the sign-in token. The catch: that role was issued at sign-in and may have gone stale long ago, perhaps because the person moved to another department yesterday.
 
-{{PRODUCT_NAME}} Organisations asks the question afresh for every action. The product's Frappe part knows a person's membership in each organisation and their role there. Without a membership, the action stays closed. What counts is not an old stamp in a token but the state of things at the moment of the action.
+{{PRODUCT_NAME}} Organisations asks the question afresh for every action. The product's Frappe part knows a person's membership of each organisation and their role there. Without a membership, the action stays closed. What counts is not an old stamp in a token but the state of things at the moment of the action.
 
 <div data-embed="capabilities"></div>
 
@@ -34,11 +34,11 @@ The article [Signing in is not permission](resource:signing-in-not-permission) e
 
 ## Company sign-in per organisation
 
-Your customers can require their own company sign-in for their organisation. Their staff then no longer sign in with a personal account. The company provider must confirm that an e-mail address has been verified. Without that rule it needs an approved exception record, and the four-eyes principle applies: one person requests the record, a second person approves it. Read more in the solution [Company-enforced sign-in](solution:company-enforced-sign-in).
+Your customers can require their own company sign-in for their organisation. Their staff then no longer sign in with a personal account. The company provider must confirm that an e-mail address has been verified. Without that confirmation, the provider needs an approved exception record, and the four-eyes principle applies: one person requests the record, a second person approves it. Read more in the solution [Company-enforced sign-in](solution:company-enforced-sign-in).
 
 ## Pricing
 
-Organisations adds to a {{PRODUCT_NAME}} plan. All prices are per month in euros, excluding VAT.
+Organisations is an add-on to a {{PRODUCT_NAME}} plan. All prices are per month in euros, excluding VAT.
 
 <div data-embed="pricing"></div>
 
@@ -68,13 +68,13 @@ No. A limited right is used up exactly once. If two requests arrive at the same 
 <details>
 <summary>What happens if a rule changes during an action?</summary>
 
-An earlier “ready” result then loses its validity. The module checks the action again against the new rule.
+An earlier “ready” result is then no longer valid. The module checks the action again against the new rule.
 
 </details>
 
 <details>
 <summary>Does the module check that a domain belongs to the organisation?</summary>
 
-This DNS check is planned. Its code has not been written yet. Until then, an exception record requires evidence. Public e-mail services are never accepted as a company domain.
+This DNS check is planned. Its code has not been written yet. Until then, an exception record requires evidence. Public email services are never accepted as a company domain.
 
 </details>

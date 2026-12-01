@@ -1,7 +1,7 @@
 ---
 title: "Erişilebilirlik beyanı"
 nav: "Erişilebilirlik"
-summary: "Bu site herkes için rahatça kullanılabilir olmalı. Bu beyan, siteyi nasıl sınadığımızı, hangi sınırların hâlâ durduğunu ve bize bir engeli nasıl bildirebileceğinizi anlatır."
+summary: "Bu site herkes için rahatça kullanılabilir olmalı. Bu beyan, siteyi nasıl sınadığımızı, hâlâ hangi sınırlar bulunduğunu ve bize bir engeli nasıl bildirebileceğinizi anlatır."
 path: "/erisilebilirlik"
 status: "published"
 ---
@@ -29,7 +29,7 @@ Bugün bildiğimiz sınırlar şunlardır:
 
 - Siteyi henüz gerçek cihazlarda denemedik. Ekran okuyucuyla yapılacak denemeler de hâlâ sırada bekliyor. Ekran okuyucu, ekrandaki yazıyı sesli okuyan programdır.
 - Ana sayfadaki logo hareket eder. Hareketi bir düğmeyle durdurabilirsiniz. Sisteminiz az hareket isterse logo kıpırdamadan durur.
-- Teknik belgeler [rehber sitesinde](ext:guideline) durur ve yalnızca Türkçedir. Türkçe bilmeyen okurlar için bu bir sınırdır.
+- Teknik belgeler [yönerge sitesinde](ext:guideline) durur ve yalnızca Türkçedir. Türkçe bilmeyen okurlar için bu bir sınırdır.
 
 ## Engel bildirin
 

@@ -21,7 +21,7 @@ Günlerimize dört kural yön verir. Hiçbiri kâğıt üzerinde kalmaz.
 
 - **Kodumuz açık.** {{PRODUCT_NAME}} ürününün kendi kodu MIT lisansı altındadır. Herkes bu kodu okuyabilir, denetleyebilir ve bize sormadan yeniden kullanabilir.
 - **Önce test, sonra kod.** Her yeni özellik, önce başarısız olan bir testle başlar. Bu test, özelliğin ne yapması gerektiğini tarif eder. Testi geçiren kodu ancak ondan sonra yazarız.
-- **Belgeler önce Türkçe doğar.** Gereksinimler, kararlar ve yol haritası ilk önce Türkçe yazılır. Hepsi herkese açık [proje rehberinde](ext:guideline) durur, isteyen herkes okuyabilir.
+- **Belgeler önce Türkçe doğar.** Gereksinimler, kararlar ve yol haritası ilk önce Türkçe yazılır. Hepsi herkese açık [yönerge sitesinde](ext:guideline) durur, isteyen herkes okuyabilir.
 - **Keycloak ve Frappe olduğu gibi kalır.** Kodlarını kopyalamayız, kodlarına el de sürmeyiz. İkisini yalnızca bu projelerin kendi açtığı yollardan genişletiriz. Böylece yeni sürümleri, kendi müdahalelerimizi tek tek söküp yeniden takmak zorunda kalmadan alabiliriz.
 
 ## Ekibimiz
@@ -32,7 +32,7 @@ Günlerimize dört kural yön verir. Hiçbiri kâğıt üzerinde kalmaz.
 
 ## Ofisler ve bölgeler
 
-Üç ofisten çalışırız: Almanya, Birleşik Krallık ve Türkiye. Birçok çalışma arkadaşımız bunun yanında evden de çalışır. Bir insanın nerede oturduğu, işini ne kadar iyi yaptığı hakkında pek az şey söyler. Platformun verileri Hetzner sunucularında durur.
+Üç ofisten çalışırız: Almanya, Birleşik Krallık ve Türkiye. Birçok çalışma arkadaşımız bunun yanında evden de çalışır. Bir insanın nerede oturduğu, işini ne kadar iyi yaptığı hakkında pek az şey söyler. Platformun verileri Hetzner sunucularında tutulacak.
 
 <div data-embed="offices"></div>
 

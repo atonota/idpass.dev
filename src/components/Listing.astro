@@ -33,6 +33,9 @@ if (page === 'products') lead = items.find((r) => r.id === 'idp-pass');
 if (page === 'resources') lead = items.find((r) => (r as any).featured);
 if (page === 'news') lead = items[0];
 const rest = lead ? items.filter((r) => r !== lead) : items;
+// Careers: the levels present, in career order, for the level filter.
+const LEVELS = ['junior', 'mid', 'senior', 'lead'];
+const levels = LEVELS.filter((l) => items.some((r) => (r as any).level === l));
 const restGroups = groups.map((g) => ({ ...g, items: g.items.filter((r) => r !== lead) })).filter((g) => g.items.length);
 ---
 
@@ -92,20 +95,38 @@ const restGroups = groups.map((g) => ({ ...g, items: g.items.filter((r) => r !==
         </section>
       )
     ) : page === 'careers' ? (
-      <section aria-labelledby="roles-title">
+      <section class="roles-block" aria-labelledby="roles-title">
         <h2 id="roles-title">{t(locale, 'jobs.title')}</h2>
+        {levels.length > 1 && (
+          <fieldset class="level-filter">
+            <legend>{t(locale, 'jobs.levelFilter')}</legend>
+            <div class="chips">
+              <label class="chip chip-choice">
+                <input type="radio" name="level-filter" value="" checked />
+                <span>{t(locale, 'jobs.levelAll')}</span>
+              </label>
+              {levels.map((l) => (
+                <label class="chip chip-choice">
+                  <input type="radio" name="level-filter" value={l} data-level-filter={l} />
+                  <span>{t(locale, `jobs.levels.${l}`)}</span>
+                </label>
+              ))}
+            </div>
+          </fieldset>
+        )}
         <div class="table-wrap roles" tabindex="0" data-scroll-box role="region" aria-label={`${t(locale, 'jobs.title')}, ${t(locale, 'body.table')}`}>
           <table>
             <thead>
               <tr>
                 <th scope="col">{t(locale, 'jobs.role')}</th>
+                <th scope="col">{t(locale, 'jobs.level')}</th>
                 <th scope="col">{t(locale, 'jobs.location')}</th>
                 <th scope="col">{t(locale, 'jobs.employment')}</th>
               </tr>
             </thead>
             <tbody>
               {items.map((r) => (
-                <tr data-record={`${r.type}:${r.id}`}>
+                <tr data-record={`${r.type}:${r.id}`} data-level={(r as any).level}>
                   <th scope="row">
                     <div class="role-cell">
                       <a class="hit-link role-link" href={href(r)}>
@@ -114,6 +135,7 @@ const restGroups = groups.map((g) => ({ ...g, items: g.items.filter((r) => r !==
                       <span class="muted role-summary">{r.t[locale].summary}</span>
                     </div>
                   </th>
+                  <td>{(r as any).level && <span class="chip">{t(locale, `jobs.levels.${(r as any).level}`)}</span>}</td>
                   <td>{r.t[locale].location}</td>
                   <td>{r.t[locale].employment}</td>
                 </tr>

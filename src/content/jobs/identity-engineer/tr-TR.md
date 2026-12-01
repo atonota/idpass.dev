@@ -1,7 +1,7 @@
 ---
-title: "Kimlik Mühendisi (Keycloak)"
+title: "Mid-Level IAM Mühendisi"
 summary: "Keycloak'ı {{PRODUCT_NAME}} ürününün kalbi olarak işletir ve genişletirsiniz. Giriş yöntemlerini, oturumları ve OIDC bağlantısını, Keycloak'ın koduna hiç dokunmadan geliştirirsiniz."
-slug: "kimlik-muhendisi-keycloak"
+slug: "mid-level-iam-muhendisi"
 status: "published"
 demo: true
 date: "2026-11-26"
@@ -23,7 +23,8 @@ Keycloak, {{PRODUCT_NAME}} ürününün kalbidir. Girişi, giriş yöntemlerini 
 
 ## Sizden beklediklerimiz
 
-- Keycloak ya da benzer bir kimlik sistemiyle en az üç yıllık deneyim
+- Kimlik ve erişim yönetimi (IAM) alanında iki ile dört yıl arası deneyim
+- Keycloak ile uygulamalı deneyim. Benzer bir kimlik sistemi bilmeniz de değerlidir.
 - OIDC, OAuth 2.0 ve PKCE konusunda sağlam bilgi
 - Eklenti yazmak için Java deneyimi
 - Konteyner ve Linux sunucu deneyimi

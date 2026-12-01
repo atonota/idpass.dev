@@ -12,7 +12,7 @@ Yeni ve büyük bir müşteri perşembe günü sözleşmeyi imzalıyor. Cuma sab
 
 Siz işletmelere bir SaaS uygulaması sunuyorsunuz. SaaS, internet üzerinden kiralanan yazılımdır. Her müşteri kendi kuruluşunu ve kendi rollerini beraberinde getirir. Kimi müşteri kendi şirket girişini kullanmak ister, kimi Google, Apple ya da LinkedIn ile girer.
 
-Birçok ekip bunun için kendi giriş sistemini yazar. Parolaları saklar, rolleri giriş belgesinde tutar ve her rolün güncel kalmasını umar. Sonra müşterinin her yeni isteği haftalara mal olur.
+Birçok ekip bunun için kendi giriş sistemini yazar. Parolaları saklar, rolleri belirteçte tutar ve her rolün güncel kalmasını umar. Sonra müşterinin her yeni isteği haftalara mal olur.
 
 ## Önerdiğimiz yol
 
@@ -20,7 +20,7 @@ Birçok ekip bunun için kendi giriş sistemini yazar. Parolaları saklar, rolle
 2. **Kuruluşları birbirinden ayırın.** [{{PRODUCT_NAME}} Organisations](product:organisations) modülüyle her kişinin her kuruluşta ayrı bir üyeliği ve ayrı bir rolü olur.
 3. **Yetkiyi ayrıca denetleyin.** Her işlem kendi başına karara bağlanır. Giriş tek başına hiçbir işlemi açmaz.
 4. **Şirket girişi sunun.** Kendi kimlik sağlayıcısı olan müşteri, bu sağlayıcıyı kendi kuruluşu için zorunlu kılabilir.
-5. **Sabit bir adres kullanın.** Giriş ekranı ürünün kendi adresinde, `{{LOGIN_HOST}}` adresinde çalışacak. Adres ayardan gelir.
+5. **Sabit bir adres kullanın.** Giriş ekranı ürünün kendi adresinde, yani `{{LOGIN_HOST}}` üzerinde çalışacak. Adres ayardan gelir.
 
 Bu ayrımın neden bu kadar önemli olduğunu [Giriş yetki değildir](resource:signing-in-not-permission) yazısı anlatır.
 

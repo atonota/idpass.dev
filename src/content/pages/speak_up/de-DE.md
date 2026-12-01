@@ -15,7 +15,7 @@ Missstände wachsen dort, wo niemand hinsieht. Oft bemerkt jemand sie früh, sch
 
 - Betrug, Bestechung und Korruption
 - Verstöße gegen Datenschutz und Informationssicherheit
-- Verstöße gegen Wettbewerbsrecht, Steuerrecht oder Sanktionen
+- Verstöße gegen Wettbewerbsrecht, Steuerrecht oder Sanktionsvorschriften
 - Diskriminierung, Belästigung und Mobbing
 - Gefahren für Gesundheit, Sicherheit und Umwelt
 - Verstöße gegen unseren Verhaltenskodex oder unsere Anforderungen an [Lieferanten](page:suppliers)

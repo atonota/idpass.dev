@@ -15,7 +15,7 @@ demo: true
 
 - **[{{PRODUCT_NAME}} Organisations](product:organisations).** Üyelikler, roller ve müşterilerinizin zorunlu kılabileceği bir şirket girişi.
 - **[{{PRODUCT_NAME}} Strong Auth](product:strong-auth).** İkinci adım, geçiş anahtarı, yöneticiler için donanım anahtarı ve hesap kurtarma. Geçiş anahtarı, cihazınızda duran ve parolanın yerini alan bir anahtardır.
-- **[{{PRODUCT_NAME}} Verify](product:verify).** Kimlik belgesi ve yüz incelemesiyle kimlik doğrulama.
+- **[{{PRODUCT_NAME}} Verify](product:verify).** Kimlik belgesi ve yüz eşleştirmesiyle kimlik doğrulama.
 
 ## Büyük söz yerine gerçek durum
 

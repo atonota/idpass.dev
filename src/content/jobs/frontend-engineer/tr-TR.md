@@ -1,7 +1,7 @@
 ---
-title: "Ön Yüz Mühendisi (React)"
-summary: "{{PRODUCT_NAME}} ürününün giriş ekranlarına React ve Keycloakify ile siz biçim verirsiniz: açık, hızlı ve erişilebilir, 320 piksel genişliğindeki bir ekranda bile."
-slug: "on-yuz-muhendisi-react"
+title: "Junior Frontend Geliştirici (React, TypeScript)"
+summary: "{{PRODUCT_NAME}} ürününün giriş ekranlarına React ve TypeScript ile siz biçim verirsiniz: açık, hızlı ve erişilebilir, 320 piksel genişliğindeki bir ekranda bile."
+slug: "junior-frontend-gelistirici-react-typescript"
 status: "published"
 demo: true
 date: "2026-11-27"
@@ -19,11 +19,12 @@ Giriş ekranı, insanların {{PRODUCT_NAME}} ürününden gördüğü ilk şeydi
 - Önce 320 piksel genişliğindeki ekranlar için tasarlar, büyük ekranlara ancak sonra geçersiniz.
 - Her ekranın WCAG 2.2 kurallarının AA düzeyini karşılamasını sağlarsınız.
 - Her ekranı Chromium ve WebKit üzerinde fareyle, dokunmayla ve klavyeyle otomatik olarak sınarsınız.
-- Bütün metinleri Almanca, İngilizce ve Türkçe için hazırlarsınız. “<span lang="de-DE">Datenschutzeinstellungen</span>” gibi yirmi dört harflik Almanca sözcükleri de hesaba katarsınız.
+- Bütün metinleri Almanca, İngilizce ve Türkçe için hazırlarsınız. “<span lang="de-DE">Datenschutzeinstellungen</span>” gibi yirmi dört harfli Almanca sözcükleri de hesaba katarsınız.
 
 ## Sizden beklediklerimiz
 
-- React ve TypeScript ile en az üç yıllık deneyim
+- React ve TypeScript ile ilk iş deneyimi. Bir ile iki yıl arası deneyim ya da bize gösterebileceğiniz kendi projeleriniz yeterlidir.
+- Keycloakify deneyimi artıdır. Bilmiyorsanız size seve seve öğretiriz.
 - Erişilebilir arayüzler konusunda sağlam bilgi
 - Tarayıcıda otomatik test deneyimi, örneğin Playwright ile
 - Temiz CSS'e ve tasarım sistemlerine düşkünlük
@@ -31,4 +32,4 @@ Giriş ekranı, insanların {{PRODUCT_NAME}} ürününden gördüğü ilk şeydi
 
 ## Size sunduklarımız
 
-Yıllık maaşınız 65.000 ile 80.000 avro arasında olur. Buna yılda 30 gün izin, yılda 2.000 avro öğrenme bütçesi ve açık kaynak katkıları için beş gün eklenir. Bütün olanakları [Kariyer](page:careers) sayfasında bulabilirsiniz.
+Yıllık maaşınız 48.000 ile 58.000 avro arasında olur. Buna yılda 30 gün izin, yılda 2.000 avro öğrenme bütçesi ve açık kaynak katkıları için beş gün eklenir. Bütün olanakları [Kariyer](page:careers) sayfasında bulabilirsiniz.

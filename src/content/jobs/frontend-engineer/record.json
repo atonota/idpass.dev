@@ -5,5 +5,11 @@
   "order": 3,
   "date": "2026-11-27",
   "demo": true,
-  "demo_note": "The job advert, location, salary and benefits are demo content. Real: sign-in screens are planned with Keycloakify and React, the WCAG 2.2 AA target, three languages."
+  "demo_note": "The job advert, location, salary and benefits are demo content. Real: sign-in screens are planned with Keycloakify and React, the WCAG 2.2 AA target, three languages.",
+  "level": "junior",
+  "old_slugs": {
+    "de-DE": "frontend-engineer-react",
+    "en-GB": "frontend-engineer-react",
+    "tr-TR": "on-yuz-muhendisi-react"
+  }
 }

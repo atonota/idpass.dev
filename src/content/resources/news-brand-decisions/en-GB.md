@@ -1,6 +1,6 @@
 ---
 title: "The brand is settled: name, domain, logo and three languages"
-summary: "The product is called {{PRODUCT_NAME}}. It gets the domain {{IDENTITY_DOMAIN}}, a moving logo and a website in German, English and Turkish. An overview of the decisions."
+summary: "The product is called {{PRODUCT_NAME}}. It gets the domain {{IDENTITY_DOMAIN}}, an animated logo and a website in German, English and Turkish. An overview of the decisions."
 slug: "brand-decisions"
 status: "published"
 date: "2026-11-30"
@@ -14,7 +14,7 @@ The product is called {{PRODUCT_NAME}}. We always write the name in lower case, 
 
 ## The domain
 
-The product's own domain is {{IDENTITY_DOMAIN}}. The sign-in screen will run at `{{LOGIN_HOST}}`. The programme gateway will run at `{{API_HOST}}`. Both addresses come from configuration. The DNS record and a test of the live address are still outstanding.
+The product's own domain is {{IDENTITY_DOMAIN}}. The sign-in screen will run at `{{LOGIN_HOST}}`. The API will run at `{{API_HOST}}`. Both addresses come from configuration. The DNS record and a test of the live address are still outstanding.
 
 ## The logo
 

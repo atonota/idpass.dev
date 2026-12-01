@@ -21,4 +21,4 @@ Teknoloji yöneticimiz Emre Yıldız şöyle diyor: “Ofis bizim için birlikte
 
 ## Yeni çalışma arkadaşları arıyoruz
 
-Örnekkent ofisi için yeni çalışma arkadaşları arıyoruz, örneğin bir [Kıdemli Backend Mühendisi](job:senior-backend-engineer). Bütün açık pozisyonları [Kariyer](page:careers) sayfasında bulabilirsiniz.
+Örnekkent ofisi için yeni çalışma arkadaşları arıyoruz, örneğin bir [Kıdemli Python Backend Geliştirici](job:senior-backend-engineer). Bütün açık pozisyonları [Kariyer](page:careers) sayfasında bulabilirsiniz.

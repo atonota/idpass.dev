@@ -1,7 +1,7 @@
 ---
 title: "Cookie policy"
 nav: "Cookie policy"
-summary: "Which cookies this website could set only with your consent, what they are for, how long they last and how to withdraw your choice at any time. Today the website sets none at all."
+summary: "Which cookies this website could set only with your consent, what they are for, how long they last and how to withdraw your choice at any time. At present, the website sets none at all."
 path: "/legal/cookies"
 status: "published"
 demo: true
@@ -11,7 +11,7 @@ This policy explains how this website handles cookies and similar technologies u
 
 ## Where things stand today
 
-This website sets no cookies at all today and loads no analytics or advertising service, whatever you choose in the banner. We describe the services below so that you know, here and now, what you would be deciding on should we ever switch one of them on after asking for your consent. Without your express yes, that never happens.
+This website sets no cookies at all today and loads no analytics or advertising service, whatever you choose in the banner. We describe the services below so that you know, here and now, what you would be deciding on should we ever switch one of them on after asking for your consent. That never happens without your express consent.
 
 ## What cookies and similar technologies are
 
@@ -118,7 +118,7 @@ Every analytics and marketing service requires your consent: for access to your 
 
 ## Giving and withdrawing your consent
 
-On your first visit, a banner appears at the bottom of the screen. It offers you three equal paths:
+On your first visit, a banner appears at the bottom of the screen. It offers you three equal options:
 
 1. “Accept all” allows analytics and marketing.
 2. “Reject all” allows only the strictly necessary entries.

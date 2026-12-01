@@ -1,7 +1,7 @@
 ---
 title: "Cookie-Richtlinie"
 nav: "Cookie-Richtlinie"
-summary: "Welche Cookies diese Website nur mit Ihrer Einwilligung setzen dürfte, wofür sie dienen, wie lange sie bleiben und wie Sie Ihre Wahl jederzeit widerrufen. Heute setzt die Website kein einziges."
+summary: "Welche Cookies diese Website nur mit Ihrer Einwilligung setzen dürfte, wozu sie dienen, wie lange sie bleiben und wie Sie Ihre Wahl jederzeit widerrufen. Heute setzt die Website kein einziges."
 path: "/rechtliches/cookies"
 status: "published"
 demo: true
@@ -38,7 +38,7 @@ Diese beiden Einträge liegen ausschließlich im lokalen Speicher Ihres Browsers
 
 ### Yandex Metrica
 
-Yandex Metrica zählt Besuche, zeigt Wege durch die Website und kann Mausbewegungen anonymisiert als Sitzungsaufzeichnung (Webvisor) darstellen. Anbieter ist die Yandex LLC, Moskau, Russland. Für Nutzende in der Europäischen Union tritt die Yandex Oy, Helsinki, Finnland, auf.
+Yandex Metrica zählt Besuche, zeigt Wege durch die Website und kann Mausbewegungen anonymisiert als Sitzungsaufzeichnung (Webvisor) darstellen. Anbieter ist die Yandex LLC, Moskau, Russland. Für Nutzende in der Europäischen Union tritt die Yandex Oy, Helsinki, Finnland, als Anbieterin auf.
 
 | Cookie | Zweck | Laufzeit | Anbieter |
 | --- | --- | --- | --- |
@@ -144,6 +144,6 @@ Verantwortlich ist die Musterfirma GmbH, Musterstraße 1, 12345 Musterstadt, Deu
 
 ## Änderungen
 
-Schalten wir einen Dienst ein, ändern einen Anbieter oder eine Laufzeit, passen wir diese Richtlinie vorher an. Ändert sich etwas Wesentliches, fragen wir Sie erneut nach Ihrer Einwilligung.
+Bevor wir einen Dienst einschalten oder einen Anbieter oder eine Laufzeit ändern, passen wir diese Richtlinie an. Ändert sich etwas Wesentliches, fragen wir Sie erneut nach Ihrer Einwilligung.
 
 Stand: {{date:2026-12-01}}

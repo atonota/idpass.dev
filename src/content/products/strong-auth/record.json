@@ -20,6 +20,6 @@
     { "id": "strong-enterprise", "price": null, "demo": true,
       "name": { "de-DE": "Enterprise", "en-GB": "Enterprise", "tr-TR": "Kurumsal" },
       "description": { "de-DE": "Für Unternehmen, die ihre Prüfungen nach eigenen Vorgaben führen.", "en-GB": "For companies that run their audits by their own rules.", "tr-TR": "Denetimlerini kendi kurallarıyla yürüten şirketler için." },
-      "features": { "de-DE": ["Unbegrenzt viele Administratoren", "Regeln zur Wiederherstellung nach Ihren Vorgaben", "Berichte für Ihre Prüferinnen und Prüfer", "Eine feste Ansprechperson"], "en-GB": ["Unlimited administrators", "Recovery rules set by you", "Reports for your auditors", "A named contact person"], "tr-TR": ["Sınırsız yönetici", "Kurallarınıza göre hesap kurtarma", "Denetçileriniz için raporlar", "Size ayrılmış sabit bir muhatap"] } }
+      "features": { "de-DE": ["Unbegrenzt viele Administratoren", "Regeln zur Wiederherstellung nach Ihren Vorgaben", "Berichte für Ihre Prüferinnen und Prüfer", "Eine feste Ansprechperson"], "en-GB": ["Unlimited administrators", "Recovery rules set by you", "Reports for your auditors", "A named contact person"], "tr-TR": ["Sınırsız yönetici", "Kurallarınıza göre hesap kurtarma", "Denetçileriniz için raporlar", "Size özel bir muhatap"] } }
   ]
 }

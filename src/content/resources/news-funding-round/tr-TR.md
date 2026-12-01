@@ -11,14 +11,14 @@ Musterstadt, {{date:2026-07-14}}. AtonotA holdingi {{PRODUCT_NAME}} şirketine 4
 
 ## Sermayeyi nereye harcayacağız?
 
-- **Ürün.** Organizasyonlar, güçlü giriş ve Keycloakify ile yazılan kendi giriş ekranlarımız.
-- **Güvenlik.** Bağımsız uzmanlar yazılımımızı kullanıma açılmadan önce ve sonrasında düzenli olarak denetleyecek.
+- **Ürün.** Organisations modülü, güçlü giriş ve Keycloakify ile yazılan kendi giriş ekranlarımız.
+- **Güvenlik.** Bağımsız uzmanlar yazılımımızı kullanıma açılmadan önce ve açıldıktan sonra düzenli olarak denetleyecek.
 - **Ekip.** Ekibimizi 24 kişiye çıkarıyor ve Türkiye'de, Örnekkent'te bir ofis daha açıyoruz.
-- **Pazarlar.** Almanya, Avusturya ve İsviçre, Birleşik Krallık ve Türkiye. Bu pazarlara üç dilde özenle yazılmış metinlerle gidiyoruz.
+- **Pazarlar.** Almanya, Avusturya, İsviçre, Birleşik Krallık ve Türkiye. Bu pazarlara üç dilde özenle yazılmış metinlerle gidiyoruz.
 
 ## Neler değişiyor, neler aynı kalıyor?
 
-AtonotA, üç kişilik danışma kurulumuzda bir sandalye ve geniş bilgi alma hakları elde ediyor. Yol haritasına, özelliklere ve fiyatlara yine yönetimimiz karar veriyor. {{PRODUCT_NAME}} hiçbir markaya bağlanmıyor ve corecore ile hiçbir ilgisi olmayanlar dahil her uygulamaya açık kalıyor. Ürünün kendi kodu MIT lisansı altında kalıyor. Keycloak ve Frappe da olduğu gibi kalıyor. Değişmeyen bir şey daha var: {{PRODUCT_NAME}} henüz kullanıma açılmadı.
+AtonotA, üç kişilik danışma kurulumuzda bir sandalye ve geniş bilgi alma hakları elde ediyor. Yol haritasına, özelliklere ve fiyatlara yine yönetimimiz karar veriyor. {{PRODUCT_NAME}} hiçbir markaya bağlanmıyor ve corecore ile hiçbir ilgisi olmayanlar dâhil her uygulamaya açık kalıyor. Ürünün kendi kodu MIT lisansı altında kalıyor. Keycloak ve Frappe da olduğu gibi kalıyor. Değişmeyen bir şey daha var: {{PRODUCT_NAME}} henüz kullanıma açılmadı.
 
 ## Yatırım üzerine görüşler
 

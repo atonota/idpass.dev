@@ -20,7 +20,7 @@ Wrongdoing grows where nobody looks. Often someone notices it early but keeps qu
 - Risks to health, safety and the environment
 - Breaches of our code of conduct or of our requirements for [suppliers](page:suppliers)
 
-Not every one of these topics is covered by statutory whistle-blower protection. We follow up every concern with the same care regardless.
+Not every one of these topics is covered by statutory whistleblower protection. We follow up every concern with the same care regardless.
 
 Please do not report software security vulnerabilities here. Use the [Trust centre](page:trust#report) instead, where they go straight to the people who can fix them. [Support](page:support) answers questions about the product.
 

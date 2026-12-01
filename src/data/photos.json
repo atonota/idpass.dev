@@ -15,7 +15,7 @@
       "focus": "50% 50%",
       "alt": {
         "de-DE": "Eine Frau arbeitet konzentriert am Laptop in einem ruhigen Bereich des Büros.",
-        "en-GB": "A woman works with focus on her laptop in a quiet corner of the office.",
+        "en-GB": "A woman works intently on her laptop in a quiet corner of the office.",
         "tr-TR": "Bir kadın ofisin sakin bir köşesinde dizüstü bilgisayarında çalışıyor."
       },
       "demo": true
@@ -358,7 +358,7 @@
       "alt": {
         "de-DE": "Ein Zahlenschloss mit Schlüsseln liegt auf einer Computertastatur.",
         "en-GB": "A combination padlock and keys rest on a computer keyboard.",
-        "tr-TR": "Bir şifreli asma kilit ve anahtarlar klavyenin üstünde duruyor."
+        "tr-TR": "Şifreli bir asma kilit ve anahtarlar klavyenin üstünde duruyor."
       },
       "demo": true
     },
@@ -395,7 +395,7 @@
       "focus": "60% 50%",
       "alt": {
         "de-DE": "Zwei Entwickler arbeiten konzentriert an ihren Bildschirmen in einem hellen Büro.",
-        "en-GB": "Two developers work with focus at their screens in a bright office.",
+        "en-GB": "Two developers concentrate on their screens in a bright office.",
         "tr-TR": "İki yazılımcı aydınlık bir ofiste ekranlarında çalışıyor."
       },
       "demo": true
@@ -433,7 +433,7 @@
       "focus": "50% 50%",
       "alt": {
         "de-DE": "Zwei Entwicklerinnen sehen sich gemeinsam Programmcode auf einem Laptop an.",
-        "en-GB": "Two developers look at program code together on a laptop.",
+        "en-GB": "Two developers look at code together on a laptop.",
         "tr-TR": "İki yazılımcı kadın dizüstü bilgisayarda birlikte koda bakıyor."
       },
       "demo": true
@@ -1080,7 +1080,7 @@
       "alt": {
         "de-DE": "Eine offene Hand hält Schlüssel vor einer Wohnungstür.",
         "en-GB": "An open hand holds keys in front of a front door.",
-        "tr-TR": "Açık bir el kapının önünde anahtarları tutuyor."
+        "tr-TR": "Bir el, kapının önünde avucunda anahtarları tutuyor."
       },
       "demo": true
     },
@@ -1289,7 +1289,7 @@
       "alt": {
         "de-DE": "Ein Mann zeigt zwei Kollegen Diagramme auf einem hochkant gestellten Bildschirm.",
         "en-GB": "A man shows two colleagues charts on an upright monitor.",
-        "tr-TR": "Bir adam iki iş arkadaşına dik duran ekranda grafikleri gösteriyor."
+        "tr-TR": "Bir adam, dik duran bir ekranda iki iş arkadaşına grafikleri gösteriyor."
       },
       "demo": true
     },
@@ -1308,7 +1308,7 @@
       "alt": {
         "de-DE": "Zwei Frauen gehen mit Klemmbrett und Scanner durch einen Lagergang.",
         "en-GB": "Two women walk down a warehouse aisle with a clipboard and a scanner.",
-        "tr-TR": "İki kadın elinde dosya ve okuyucuyla depo koridorunda yürüyor."
+        "tr-TR": "İki kadın ellerinde dosya ve barkod okuyucuyla depo koridorunda yürüyor."
       },
       "demo": true
     }

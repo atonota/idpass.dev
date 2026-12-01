@@ -1,6 +1,6 @@
 ---
 title: "Ayar ve güvenlik incelemesi"
-summary: "{{PRODUCT_NAME}} ayarlarınızı ürünün kendi kurallarına ve bilinen saldırılara karşı sınarız. Elinize, her önlemi aciliyetine göre sıralayan bir rapor geçer."
+summary: "{{PRODUCT_NAME}} ayarlarınızı ürünün kendi kurallarına ve bilinen saldırılara karşı sınarız. Elinize her önlemi aciliyetine göre sıralayan bir rapor geçer."
 slug: "guvenlik-incelemesi"
 status: "published"
 demo: true
@@ -25,7 +25,7 @@ Bir giriş sistemindeki açıkların çoğu kodda değil, tek bir ayarda saklan�
 
 ## Süre ve fiyat
 
-İnceleme beş iş günü sürer. Sabit fiyat 6.500 EUR olur ve KDV bu fiyata dahil değildir. 60 gün içinde yapılacak bir ek inceleme fiyata dahildir.
+İnceleme beş iş günü sürer. Sabit fiyat 6.500 avrodur ve KDV bu fiyata dâhil değildir. 60 gün içinde yapılacak bir ek inceleme fiyata dâhildir.
 
 Bu incelemeyi her canlıya geçişten önce ve her büyük değişiklikten sonra öneririz. Uzmanlarımız ISO/IEC 27001 (Demo) kurallarına göre çalışır.
 

@@ -5,5 +5,11 @@
   "order": 4,
   "date": "2026-11-27",
   "demo": true,
-  "demo_note": "The job advert, location, salary and benefits are demo content. Real: the product is not live yet, sign-in and permission are separate."
+  "demo_note": "The job advert, location, salary and benefits are demo content. Real: the product is not live yet, sign-in and permission are separate.",
+  "level": "senior",
+  "old_slugs": {
+    "de-DE": "customer-success-manager",
+    "en-GB": "customer-success-manager",
+    "tr-TR": "musteri-basarisi-yoneticisi"
+  }
 }

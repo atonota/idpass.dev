@@ -14,16 +14,16 @@ Das Produkt heißt {{PRODUCT_NAME}}. Wir schreiben den Namen immer klein und mit
 
 ## Die Domain
 
-Die eigene Domain des Produkts ist {{IDENTITY_DOMAIN}}. Die Anmeldeseite wird unter `{{LOGIN_HOST}}` laufen. Das Programm-Gateway wird unter `{{API_HOST}}` laufen. Beide Adressen stammen aus der Konfiguration. Noch fehlen der DNS-Eintrag und ein Test der Live-Adresse.
+Die eigene Domain des Produkts ist {{IDENTITY_DOMAIN}}. Die Anmeldeseite wird unter `{{LOGIN_HOST}}` laufen. Das API-Gateway wird unter `{{API_HOST}}` laufen. Beide Adressen stammen aus der Konfiguration. Noch fehlen der DNS-Eintrag und ein Test der Live-Adresse.
 
 ## Das Logo
 
-Das Logo zeigt sechs sanfte Pastellfarben auf dunklem Marineblau. Auf der Startseite ist es in Bewegung. Eine sichtbare Taste hält die Bewegung an und startet sie wieder. Ist Ihr Gerät auf weniger Bewegung eingestellt, bleibt das Logo still.
+Das Logo zeigt sechs sanfte Pastellfarben auf dunklem Marineblau. Auf der Startseite ist es in Bewegung. Eine sichtbare Schaltfläche hält die Bewegung an und startet sie wieder. Ist Ihr Gerät auf weniger Bewegung eingestellt, bleibt das Logo still.
 
 ## Drei Sprachen
 
-Die Website entsteht auf Deutsch, Englisch und Türkisch, Deutsch zuerst. Jede Sprache bekommt eine eigene Übersetzung und keinen bloßen Austausch von Wörtern. Namen wie {{PRODUCT_NAME}}, corecore, Keycloak und Frappe bleiben in allen Sprachen gleich.
+Die Website entsteht auf Deutsch, Englisch und Türkisch, Deutsch zuerst. Jede Sprachfassung ist eine eigene Übersetzung und kein bloßer Austausch von Wörtern. Namen wie {{PRODUCT_NAME}}, corecore, Keycloak und Frappe bleiben in allen Sprachen gleich.
 
 ## Was gleich bleibt
 
-{{PRODUCT_NAME}} ist noch nicht in Betrieb. Der eigene Code steht weiterhin unter der MIT-Lizenz, Keycloak unter Apache-2.0. Fragen zum Produkt stellen Sie im öffentlichen Repository {{PRODUCT_REPO}} als [Issue auf GitHub](ext:productIssues).
+{{PRODUCT_NAME}} ist noch nicht in Betrieb. Unser eigener Code steht weiterhin unter der MIT-Lizenz, Keycloak unter Apache-2.0. Fragen zum Produkt stellen Sie im öffentlichen Repository {{PRODUCT_REPO}} als [Issue auf GitHub](ext:productIssues).

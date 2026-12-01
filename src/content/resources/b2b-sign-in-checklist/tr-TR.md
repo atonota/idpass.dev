@@ -1,5 +1,5 @@
 ---
-title: "Kontrol listesi: B2B SaaS uygulamalarında giriş"
+title: "B2B SaaS uygulamalarında giriş için kontrol listesi"
 summary: "İlk şirket müşteriniz kapıyı çaldığında elinizin altında olsun diye on iki madde: hesaplar, şirket girişi, yetki ve koruma. Her biri kısa, her biri işaretlemeye hazır."
 slug: "kontrol-listesi-b2b-saas-girisi"
 status: "published"
@@ -18,8 +18,8 @@ Bireysel bir kullanıcı çoğu zaman tek bir şey ister: hızla içeri girmek. 
 
 ## Kuruluşlar ve şirket girişi
 
-4. **Her müşteri kuruluşa şirket girişini zorunlu kılma hakkı tanıyın.** Böylece hiçbir çalışan kişisel hesabıyla içeri giremez.
-5. **Bir alan adının gerçekten o kuruluşa ait olduğunu doğrulayın.** Herkese açık bir e-posta servisi, adres kulağa ne kadar ciddi gelirse gelsin, şirket alan adı sayılmaz.
+4. **Her müşteri kuruluşuna şirket girişini zorunlu kılma hakkı tanıyın.** Böylece hiçbir çalışan kişisel hesabıyla içeri giremez.
+5. **Bir alan adının gerçekten o kuruluşa ait olduğunu doğrulayın.** Herkese açık bir e-posta servisinin alan adı, kulağa ne kadar ciddi gelirse gelsin, şirket alan adı sayılmaz.
 6. **“Giriş tamam, üyelik bekliyor” durumunu ayrı tutun.** Böylece üyelik kesinleşmeden hiçbir kapı aralanmaz.
 
 ## Yetki

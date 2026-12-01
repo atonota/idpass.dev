@@ -21,4 +21,4 @@ Das Büro bietet Platz für 20 Personen. Es gibt ruhige Arbeitsplätze, zwei Bes
 
 ## Wir stellen ein
 
-Für Örnekkent suchen wir Verstärkung, zum Beispiel als [Senior Backend Engineer](job:senior-backend-engineer). Alle offenen Stellen finden Sie unter [Karriere](page:careers).
+Für Örnekkent suchen wir Verstärkung, zum Beispiel als [Senior Python-Backend-Entwickler (m/w/d)](job:senior-backend-engineer). Alle offenen Stellen finden Sie unter [Karriere](page:careers).

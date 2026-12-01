@@ -1,0 +1,10 @@
+{
+  "id": "fullstack-developer",
+  "type": "job",
+  "owner": "people",
+  "order": 5,
+  "date": "2026-11-28",
+  "demo": true,
+  "demo_note": "The job advert, location, salary and benefits are demo content. Real: sign-in and permission are separate, the Frappe part is built with the corecore SDK, sign-in screens are planned with Keycloakify and React, three languages.",
+  "level": "mid"
+}

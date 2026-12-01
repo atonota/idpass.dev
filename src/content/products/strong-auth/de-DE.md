@@ -8,7 +8,7 @@ demo: true
 
 ## Was ist {{PRODUCT_NAME}} Strong Auth?
 
-{{PRODUCT_NAME}} Strong Auth ist das Modul für eine stärkere Anmeldung mit zweitem Schritt, Passkeys und Hardwareschlüsseln für Administratoren. Dazu kommen eine Anmeldung ohne Passwort und eine Kontowiederherstellung mit eigener Prüfung.
+{{PRODUCT_NAME}} Strong Auth ist das Modul für eine stärkere Anmeldung mit zweitem Schritt, Passkeys und Hardwareschlüsseln für Administratorinnen und Administratoren. Dazu kommen eine Anmeldung ohne Passwort und eine Kontowiederherstellung mit eigener Prüfung.
 
 ## Mehr Schutz, wo er zählt
 
@@ -16,19 +16,19 @@ Ein Passwort ist schnell verraten: abgefischt mit einer gefälschten E-Mail, wie
 
 {{PRODUCT_NAME}} Strong Auth ergänzt die Anmeldung deshalb um einen zweiten Schritt. Personen bestätigen ihre Anmeldung mit einem Passkey oder einem Code auf dem Telefon. Ein Passkey ist ein digitaler Schlüssel, der sicher auf Ihrem Gerät liegt und ein Passwort ersetzt.
 
-Für Administratoren gelten strengere Regeln: Sie nutzen einen Passkey oder einen Hardwareschlüssel. Vor einer sensiblen Aktion fragt das System erneut nach dem zweiten Schritt, genau in dem Moment, in dem es darauf ankommt.
+Für Administratorinnen und Administratoren gelten strengere Regeln: Sie nutzen einen Passkey oder einen Hardwareschlüssel. Vor einer sensiblen Aktion fragt das System erneut nach dem zweiten Schritt, genau in dem Moment, in dem es darauf ankommt.
 
 <div data-embed="capabilities"></div>
 
 ## Anmeldung ohne Passwort
 
-Wer kein Passwort möchte, erhält einen Anmeldelink per E-Mail. Der Link gilt nur einmal. Geplant ist außerdem eine gleiche Antwort für alle: „Prüfen Sie Ihr E-Mail-Postfach.“ So verrät das System nicht, ob zu einer Adresse ein Konto besteht. Mehr dazu in der Lösung [Anmeldung ohne Passwort](solution:passwordless-access).
+Wer kein Passwort möchte, erhält einen Anmeldelink per E-Mail. Der Link gilt nur einmal. Geplant ist außerdem eine einheitliche Antwort für alle: „Prüfen Sie Ihr E-Mail-Postfach.“ So verrät das System nicht, ob zu einer Adresse ein Konto besteht. Mehr dazu in der Lösung [Anmeldung ohne Passwort](solution:passwordless-access).
 
 ## Wiederherstellung und Geräte
 
-Die Kontowiederherstellung wird eine eigene Prüfung. Der Zugriff auf das E-Mail-Postfach allein stellt kein Konto wieder her, ein Gesichtsabgleich allein ebenso wenig. Wer ein Konto zurückholen will, muss mehr vorweisen als einen einzigen Beleg.
+Die Kontowiederherstellung erhält eine eigene Prüfung. Der Zugriff auf das E-Mail-Postfach allein stellt kein Konto wieder her, ein Gesichtsabgleich allein ebenso wenig. Wer ein Konto zurückholen will, muss mehr vorweisen als einen einzigen Beleg.
 
-Ein gespeichertes Gerät ist kein Identitätsnachweis. Vergessen Sie ein Gerät, enden alle Sitzungen dieses Geräts. Bei der Abmeldung wählen Sie den Umfang: diese Sitzung, eine andere Sitzung oder alle Geräte. Diese Abläufe sind noch geplant.
+Ein gespeichertes Gerät ist kein Identitätsnachweis. Entfernen Sie ein gespeichertes Gerät, enden alle Sitzungen dieses Geräts. Bei der Abmeldung wählen Sie den Umfang: diese Sitzung, eine andere Sitzung oder alle Geräte. Diese Abläufe sind noch geplant.
 
 ## Preise
 
@@ -46,9 +46,9 @@ Noch nicht. {{PRODUCT_NAME}} ist noch nicht in Betrieb. Den zweiten Schritt gibt
 </details>
 
 <details>
-<summary>Welche zweiten Schritte gibt es?</summary>
+<summary>Welche Verfahren gibt es für den zweiten Schritt?</summary>
 
-Einen Passkey oder einen Code auf dem Telefon. Administratoren nutzen einen Passkey oder einen Hardwareschlüssel.
+Einen Passkey oder einen Code auf dem Telefon. Administratorinnen und Administratoren nutzen einen Passkey oder einen Hardwareschlüssel.
 
 </details>
 
@@ -62,7 +62,7 @@ Dann beginnt eine eigene Prüfung zur Wiederherstellung. Der Zugriff auf Ihr E-M
 <details>
 <summary>Ist der Anmeldelink per E-Mail sicher?</summary>
 
-Der Link gilt nur einmal. Geplant ist eine eigene Bestätigung auf dem Bildschirm, nachdem Sie den Link geöffnet haben. Und ein Link verknüpft nie zwei Konten.
+Der Link gilt nur einmal. Geplant ist eine zusätzliche Bestätigung auf dem Bildschirm, nachdem Sie den Link geöffnet haben. Und ein Link verknüpft nie zwei Konten.
 
 </details>
 

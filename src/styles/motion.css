@@ -1,0 +1,145 @@
+/*
+ * Motion design (owner's brief HAREKET.md, 1 December 2026): image parallax inside fixed masks, reveal
+ * on entering the view, micro-interactions and a reading-progress bar. Every timed change uses the
+ * motion tokens (--ease, --dur-fast, --dur, --stagger). One named exception: scroll-linked progress
+ * (parallax and reading progress) maps to the scroll position, so it uses --ease-scroll (linear); time
+ * plays no part there. Only transform-family properties (translate, scale) and opacity animate, so
+ * nothing shifts the layout. With reduced motion, or without support, everything stays still and
+ * fully visible.
+ */
+
+/* ---------- Image parallax inside fixed masks ---------- */
+
+/* The photo frame is the mask: it keeps its size and radius, the picture moves inside it. */
+:is(.card-photo, .head-photo, .split-photo, .tl-photo, .gallery .photo) {
+  overflow: hidden;
+  border-radius: var(--r-md);
+}
+
+.head-photo,
+.split-photo {
+  border-radius: var(--r-lg);
+}
+
+.card--tile .card-photo {
+  border-radius: 0;
+}
+
+:is(.card-photo, .head-photo, .split-photo, .tl-photo, .gallery .photo) img {
+  scale: var(--img-scale, 1);
+  transition: scale var(--dur) var(--ease);
+}
+
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    :root {
+      --img-scale: var(--parallax-scale);
+    }
+
+    :is(.card-photo, .head-photo, .split-photo, .tl-photo, .gallery .photo) img {
+      animation: parallax var(--ease-scroll) both;
+      animation-timeline: view();
+      animation-range: cover;
+    }
+  }
+}
+
+@keyframes parallax {
+  from {
+    translate: 0 var(--parallax-shift);
+  }
+
+  to {
+    translate: 0 calc(-1 * var(--parallax-shift));
+  }
+}
+
+/* ---------- Micro-interactions ---------- */
+
+@media (prefers-reduced-motion: no-preference) {
+  /* Cards lift a little on hover and keyboard focus; the photo zooms gently inside its mask. */
+  .card:has(.card-link) {
+    transition:
+      box-shadow var(--dur) var(--ease),
+      translate var(--dur) var(--ease);
+  }
+
+  .card:has(.card-link):focus-within {
+    translate: 0 calc(-1 * var(--sp-1));
+    box-shadow: var(--sh-2);
+  }
+
+  .card:has(.card-link):focus-within .card-photo img {
+    scale: calc(var(--img-scale, 1) * var(--zoom));
+  }
+
+  @media (hover: hover) {
+    .card:has(.card-link):hover {
+      translate: 0 calc(-1 * var(--sp-1));
+    }
+
+    .card:has(.card-link):hover .card-photo img {
+      scale: calc(var(--img-scale, 1) * var(--zoom));
+    }
+  }
+
+  /* Buttons give way when pressed and spring back on release. */
+  .btn {
+    transition:
+      background-color var(--dur-fast) var(--ease),
+      color var(--dur-fast) var(--ease),
+      scale var(--dur-fast) var(--ease);
+  }
+
+  .btn:active {
+    scale: var(--press);
+  }
+}
+
+/* ---------- Reveal on entering the view ---------- */
+
+/* Content is visible by default. Only when the script has marked the page (html.reveal, which needs
+   IntersectionObserver and no reduced-motion wish) do blocks below the first view wait, then rise and
+   fade in once. Keyboard focus inside a waiting block shows it at once. */
+:root.reveal [data-reveal]:not(.is-in, :focus-within) {
+  opacity: 0;
+  translate: 0 var(--sp-3);
+}
+
+:root.reveal [data-reveal] {
+  transition:
+    opacity var(--dur) var(--ease),
+    translate var(--dur) var(--ease),
+    box-shadow var(--dur) var(--ease);
+  transition-delay: calc(var(--reveal-i, 0) * var(--stagger));
+}
+
+/* ---------- Reading progress ---------- */
+
+.reading-progress {
+  display: none;
+}
+
+@supports (animation-timeline: scroll()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .reading-progress {
+      display: block;
+      position: fixed;
+      inset-block-start: 0;
+      inset-inline: 0;
+      z-index: 40;
+      block-size: var(--focus-bar);
+      background: var(--c-accent);
+      transform-origin: left center;
+      scale: 0 1;
+      animation: reading var(--ease-scroll) both;
+      animation-timeline: scroll(root);
+    }
+  }
+}
+
+@keyframes reading {
+  to {
+    scale: 1 1;
+  }
+}

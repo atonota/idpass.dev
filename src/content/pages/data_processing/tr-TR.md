@@ -1,7 +1,7 @@
 ---
 title: "Veri işleme sözleşmesi"
 nav: "Veri işleme sözleşmesi"
-summary: "Veri işleme sözleşmemizin temel kurallarını özetler. Sözleşme GDPR'ın 28. maddesine dayanır."
+summary: "Bu sayfa veri işleme sözleşmemizin temel kurallarını özetler. Sözleşme GDPR'ın 28. maddesine dayanır."
 path: "/yasal/veri-isleme-sozlesmesi"
 status: "published"
 demo: true
@@ -17,7 +17,7 @@ Uygulamalarınız için giriş hizmeti veririz. Bunun için bazı verileri işle
 
 ## 2. Süre
 
-Sözleşme, {{PRODUCT_NAME}} için yaptığınız ana sözleşme kadar sürer. Ana sözleşme bitince bu sözleşme de kendiliğinden biter. Silme ve gizlilik görevleri bundan sonra da sürer.
+Sözleşme, {{PRODUCT_NAME}} için yaptığınız ana sözleşme kadar sürer. Ana sözleşme bitince bu sözleşme de kendiliğinden biter. Silme ve gizlilik yükümlülükleri bundan sonra da sürer.
 
 ## 3. Teknik ve idari önlemler
 
@@ -30,7 +30,7 @@ Sözleşme, {{PRODUCT_NAME}} için yaptığınız ana sözleşme kadar sürer. A
 
 ## 4. Alt veri işleyenler
 
-Yalnız [alt veri işleyenler](page:subprocessors) listesindeki şirketlerle çalışırız. Alt veri işleyen, bizim adımıza veri işleyen başka bir şirkettir. Yeni bir şirketi 30 gün önceden duyururuz. Bu süre içinde itiraz edebilirsiniz. Her şirket bizimle aynı görevlere bağlıdır.
+Yalnız [alt veri işleyenler](page:subprocessors) listesindeki şirketlerle çalışırız. Alt veri işleyen, bizim adımıza veri işleyen başka bir şirkettir. Yeni bir şirketi 30 gün önceden duyururuz. Bu süre içinde itiraz edebilirsiniz. Her şirket bizimle aynı yükümlülüklere bağlıdır.
 
 ## 5. Denetim
 

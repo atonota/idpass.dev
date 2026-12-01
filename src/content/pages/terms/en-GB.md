@@ -1,7 +1,7 @@
 ---
 title: "Terms of use"
 nav: "Terms of use"
-summary: "The rules for using this website. It is for information only and is not a contract offer."
+summary: "The rules for using this website. It is for information only and is not an offer to enter into a contract."
 path: "/legal/terms"
 status: "published"
 demo: true
@@ -13,7 +13,7 @@ These terms apply to the use of this website. The operator is Musterfirma GmbH, 
 
 ## 2. Information only, no offer
 
-The content of this website informs you about {{PRODUCT_NAME}}. It is not a binding offer. Prices, plans and features may change until a contract is concluded. A contract comes about only through a separate agreement.
+The content of this website informs you about {{PRODUCT_NAME}}. It is not a binding offer. Prices, plans and features may change until a contract is concluded. A contract is formed only by a separate agreement.
 
 ## 3. The product is not live yet
 
@@ -29,7 +29,7 @@ The source code of this website is licensed under the MIT licence. You may use, 
 
 ## 6. Links to other websites
 
-This website links to other websites, for example to GitHub. Their operators alone are responsible for their content. We found no legal violations when we set the links. If we learn of a violation, we will remove the link.
+This website links to other websites, for example to GitHub. Their operators alone are responsible for their content. We found no legal violations when we added the links. If we learn of a violation, we will remove the link.
 
 ## 7. Changes to these terms
 

@@ -12,4 +12,4 @@ Her duyuru, yayımlandığı günün durumunu kayda geçirir. Bir özelliğin bu
 
 ## Basın
 
-Basın soruları için lütfen [basın iletişim formunu](page:contact?intent=media) kullanın. Size en kısa sürede dönüş yaparız.
+Basın soruları için lütfen [basın iletişim formunu](page:contact?intent=media) kullanın. Size en kısa sürede yanıt veririz.

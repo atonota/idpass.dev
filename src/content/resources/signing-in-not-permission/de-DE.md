@@ -25,8 +25,8 @@ Jede Anwendung muss zwei Fragen beantworten. Die erste lautet: Wer ist diese Per
 
 - Eine Person ist angemeldet, aber nicht Mitglied der Organisation. Eine Bestellung kann sie dort nicht aufgeben.
 - Ein Gast darf ein offenes Formular absenden. Eine Testphase starten darf dagegen nur ein bestätigtes Konto.
-- Die Firmenanmeldung ist abgeschlossen, die Mitgliedschaft aber noch nicht gemeldet. Frappe führt diesen Zwischenzustand als „Ergebnis des Dienstes wird erwartet“.
-- Ein begrenztes Recht wird nur einmal verbraucht. Der letzte Lizenzplatz kann nicht über zwei Anfragen zweimal vergeben werden.
+- Die Firmenanmeldung ist abgeschlossen, die Mitgliedschaft aber noch nicht gemeldet. Frappe führt diesen Zwischenzustand als „Dienstergebnis ausstehend“.
+- Ein begrenztes Recht wird nur einmal verbraucht. Zwei gleichzeitige Anfragen können den letzten Lizenzplatz nicht doppelt belegen.
 - Eine Regel ändert sich, während eine Aktion läuft. Dann verliert ein altes „bereit“ seine Gültigkeit.
 
 ## Drei Fragen bei jeder Aktion

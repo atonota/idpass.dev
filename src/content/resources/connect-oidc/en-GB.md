@@ -32,7 +32,7 @@ The diagram follows a sign-in with Google, from the button in your application t
 {{PRODUCT_NAME}} works with two addresses, and each has exactly one job:
 
 - `{{LOGIN_HOST}}` is the sign-in screen. Your application sends people here.
-- `{{API_HOST}}` is the programme gateway, the address that software talks to. It has no public routes yet.
+- `{{API_HOST}}` is the API, the address that software talks to. It has no public routes yet.
 
 Both addresses come from configuration and are never written into code. That way each environment carries its own addresses:
 
@@ -63,25 +63,25 @@ This address does not work yet, because the DNS records and live addresses are s
 These parts are written and have passed the local tests:
 
 - The list of sign-in platforms comes from data files.
-- The account-linking rule: an e-mail address alone never links accounts.
-- The Frappe part decides about actions.
-- The e-mail sign-in link works only once.
+- The account-linking rule: an email address alone never links accounts.
+- The Frappe part decides on actions.
+- The email sign-in link works only once.
 - The sign-in flow has a second step.
 
 These items are still open:
 
 - DNS records and live addresses.
 - Real accounts on platforms such as Google.
-- Public routes on the programme gateway.
-- A documented way for outside applications to register as clients.
+- Public routes on the API.
+- A documented way for external applications to register as clients.
 - Sign-in screens built with Keycloakify.
 
 None of these parts has been tried on a live server so far.
 
-## Repositories and way of working
+## Repositories and how we work
 
 Today the code lives in the `identity` folder of [{{CURRENT_REPO}}](ext:currentRepo). The product's own repository [{{PRODUCT_REPO}}](ext:productRepo) exists but is still waiting for its contents. corecore lives in [{{CORECORE_REPO}}](ext:corecoreRepo).
 
-The way of working follows a fixed order: every new feature starts with a test, and only then is the code written. The product's own code is MIT licensed.
+We work in a fixed order: every new feature starts with a test, and only then is the code written. The product's own code is MIT licensed.
 
 Read the status of every requirement in the [development status](resource:development-status) report.

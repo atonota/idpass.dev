@@ -7,7 +7,7 @@ demo: true
 date: "2026-09-08"
 ---
 
-Örnekkent, {{date:2026-09-08}}. We have opened our third office, in Örnekkent, Türkiye. At the start, eight people from development and quality assurance work here.
+Örnekkent, {{date:2026-09-08}}. We have opened our third office, in Örnekkent, Türkiye. To begin with, eight people from development and quality assurance are working here.
 
 ## Why Örnekkent?
 
@@ -21,4 +21,4 @@ The office has room for 20 people. It offers quiet desks, two meeting rooms and 
 
 ## We are hiring
 
-We are looking for new colleagues for the Örnekkent office, for example as a [Senior Backend Engineer](job:senior-backend-engineer). You will find all open positions under [Careers](page:careers).
+We are looking for new colleagues for the Örnekkent office, for example as a [Senior Python Backend Developer](job:senior-backend-engineer). You will find all open positions on our [Careers](page:careers) page.

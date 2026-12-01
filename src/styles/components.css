@@ -2,7 +2,9 @@
  * Round 4 building blocks: listings with a character per page type, content sections, the sitemap,
  * the topic combobox and the consent banner. Every value comes from tokens.css. Grids answer to the
  * width of their own container (container queries), so a block looks right wherever it is placed:
- * one column on phones, two on tablets, three on wide screens.
+ * one column on phones, two on tablets, three on wide screens. Container conditions cannot read custom
+ * properties, so the three breakpoints are written out and shared by every block: 40rem (two columns),
+ * 46 to 48rem (side by side) and 62rem (three columns).
  */
 
 .cq,
@@ -122,8 +124,8 @@
 }
 
 .card-more .icon {
-  inline-size: 1.125rem;
-  block-size: 1.125rem;
+  inline-size: var(--icon-sm);
+  block-size: var(--icon-sm);
   flex: none;
   transition: transform var(--dur) var(--ease);
 }
@@ -134,7 +136,7 @@
   }
 
   .card:hover .card-more .icon {
-    transform: translateX(0.25rem);
+    transform: translateX(var(--sp-1));
   }
 }
 
@@ -269,7 +271,7 @@
 
 .card--story .figure-value {
   color: var(--c-accent);
-  font-size: clamp(2rem, 1.6rem + 1.6vw, 2.75rem);
+  font-size: var(--fs-figure);
 }
 
 .card--story .figure-label {
@@ -297,8 +299,8 @@
 
 .group-title .icon {
   flex: none;
-  inline-size: 1.75rem;
-  block-size: 1.75rem;
+  inline-size: var(--icon-md);
+  block-size: var(--icon-md);
   color: var(--c-accent);
 }
 
@@ -342,8 +344,8 @@
   position: absolute;
   inset-inline-start: calc(-1 * var(--sp-5) - 0.5rem - 1px);
   inset-block-start: 0.3rem;
-  inline-size: 1rem;
-  block-size: 1rem;
+  inline-size: var(--icon-xs);
+  block-size: var(--icon-xs);
   border-radius: var(--r-pill);
   background: var(--c-pastel-blue);
 }
@@ -371,7 +373,7 @@
 
 @container (min-width: 40rem) {
   .tl-card {
-    grid-template-columns: minmax(0, 14rem) minmax(0, 1fr);
+    grid-template-columns: minmax(0, var(--col-min-sm)) minmax(0, 1fr);
     align-items: center;
   }
 }
@@ -381,9 +383,71 @@
   gap: var(--sp-5);
 }
 
-/* Careers: open roles as a table. */
+/* Careers: open roles as a table, with a level filter made of radio chips (works without script). */
+.roles-block {
+  display: grid;
+  gap: var(--sp-4);
+}
+
+.level-filter {
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.level-filter legend {
+  margin-block-end: var(--sp-2);
+  padding: 0;
+  font-weight: var(--fw-strong);
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-2);
+}
+
+.chip-choice {
+  position: relative;
+  min-block-size: var(--hit);
+  padding-inline: var(--sp-4);
+  cursor: pointer;
+  transition: background-color var(--dur-fast) var(--ease);
+}
+
+/* The radio stays a real, focusable control; it sits invisibly over the whole chip. */
+.chip-choice input {
+  position: absolute;
+  inset: 0;
+  inline-size: 100%;
+  block-size: 100%;
+  margin: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.chip-choice:has(input:checked) {
+  background: var(--c-logo-ground);
+  color: var(--on-ground);
+}
+
+:root:not(.js) .chip-choice:has(input:focus-visible) > span,
+:root[data-kbd] .chip-choice:has(input:focus-visible) > span {
+  text-decoration-line: underline;
+  text-decoration-thickness: var(--focus-bar);
+  text-decoration-color: currentColor;
+  text-underline-offset: 0.25em;
+}
+
+.roles-block:has([data-level-filter='junior']:checked) tbody tr:not([data-level='junior']),
+.roles-block:has([data-level-filter='mid']:checked) tbody tr:not([data-level='mid']),
+.roles-block:has([data-level-filter='senior']:checked) tbody tr:not([data-level='senior']),
+.roles-block:has([data-level-filter='lead']:checked) tbody tr:not([data-level='lead']) {
+  display: none;
+}
+
 .roles table {
-  min-inline-size: 40rem;
+  min-inline-size: calc(var(--table-min) + var(--sp-5));
 }
 
 .roles th[scope='row'] {
@@ -423,15 +487,15 @@
 
 .icon {
   display: block;
-  inline-size: 1.5rem;
-  block-size: 1.5rem;
+  inline-size: var(--icon-md);
+  block-size: var(--icon-md);
 }
 
 .icon-badge {
   display: inline-grid;
   place-items: center;
-  inline-size: 3rem;
-  block-size: 3rem;
+  inline-size: var(--badge);
+  block-size: var(--badge);
   border-radius: var(--r-md);
   background: var(--c-pastel-yellow);
   color: var(--c-logo-ground);
@@ -507,8 +571,8 @@
 .step-no {
   display: inline-grid;
   place-items: center;
-  inline-size: 2.75rem;
-  block-size: 2.75rem;
+  inline-size: var(--badge-sm);
+  block-size: var(--badge-sm);
   border-radius: var(--r-pill);
   background: var(--c-logo-ground);
   color: var(--c-pastel-yellow);
@@ -524,14 +588,14 @@
 
 @container (min-width: 62rem) {
   .steps {
-    grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(var(--col-min-sm), 1fr));
   }
 }
 
 /* FAQ accordion */
 .faq {
   display: grid;
-  max-inline-size: 52rem;
+  max-inline-size: var(--measure-wide);
   border-block-start: 1px solid var(--c-line);
 }
 
@@ -588,8 +652,8 @@
   flex: none;
   display: inline-grid;
   place-items: center;
-  inline-size: 2rem;
-  block-size: 2rem;
+  inline-size: var(--icon-lg);
+  block-size: var(--icon-lg);
   border-radius: var(--r-pill);
   background: var(--c-accent-soft);
   color: var(--c-accent);
@@ -661,7 +725,7 @@
 
 /* Comparison table */
 .compare table {
-  min-inline-size: 44rem;
+  min-inline-size: var(--table-min);
 }
 
 .compare thead th {
@@ -683,8 +747,8 @@
 }
 
 .mark .icon {
-  inline-size: 1.25rem;
-  block-size: 1.25rem;
+  inline-size: var(--icon-sm);
+  block-size: var(--icon-sm);
 }
 
 .mark.yes {
@@ -826,7 +890,7 @@
 
 .ticks .icon {
   flex: none;
-  margin-block-start: 0.125rem;
+  margin-block-start: calc((var(--lh-body) * 1em - var(--icon-md)) / 2);
   color: var(--c-status-ready);
 }
 
@@ -834,13 +898,13 @@
 .pullquote {
   display: grid;
   gap: var(--sp-4);
-  max-inline-size: 56rem;
+  max-inline-size: var(--measure-wide);
   margin: 0;
 }
 
 .pq-mark {
-  inline-size: 3rem;
-  block-size: 3rem;
+  inline-size: var(--icon-xl);
+  block-size: var(--icon-xl);
   color: var(--c-accent);
 }
 
@@ -849,7 +913,7 @@
 }
 
 .pullquote blockquote p {
-  font-size: clamp(1.375rem, 1.1rem + 1.2vw, 2rem);
+  font-size: var(--fs-quote);
   font-weight: var(--fw-medium);
   line-height: 1.3;
   max-inline-size: none;
@@ -877,13 +941,13 @@
 .logo-wall {
   display: grid;
   gap: var(--sp-3);
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 11rem), 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, var(--col-min-sm)), 1fr));
 }
 
 .logo-wall li {
   display: grid;
   place-items: center;
-  min-block-size: 5rem;
+  min-block-size: var(--tile-min);
   padding: var(--sp-4);
   border-radius: var(--r-md);
   background: var(--c-surface);
@@ -1018,8 +1082,8 @@
 
 .combo-input svg {
   flex: none;
-  inline-size: 1.25rem;
-  block-size: 1.25rem;
+  inline-size: var(--icon-sm);
+  block-size: var(--icon-sm);
   transition: transform var(--dur-fast) var(--ease);
 }
 
@@ -1040,7 +1104,7 @@
   inset-inline: 0;
   inset-block-start: calc(100% + var(--sp-1));
   z-index: 30;
-  max-block-size: 18rem;
+  max-block-size: var(--list-max);
   overflow-y: auto;
   padding: var(--sp-2);
   border-radius: var(--r-md);
@@ -1065,8 +1129,8 @@
   content: '';
   flex: none;
   margin-inline-start: auto;
-  inline-size: 0.625rem;
-  block-size: 0.625rem;
+  inline-size: var(--dot);
+  block-size: var(--dot);
   border-radius: var(--r-pill);
   background: var(--c-accent);
 }
@@ -1090,8 +1154,8 @@
   z-index: 60;
   display: flex;
   flex-direction: column;
-  min-block-size: 30vh;
-  max-block-size: 45vh;
+  min-block-size: var(--consent-min);
+  max-block-size: var(--consent-max);
   overflow-y: auto;
   overscroll-behavior: contain;
   border-start-start-radius: var(--r-lg);
@@ -1109,9 +1173,9 @@
 }
 
 @supports (height: 1dvh) {
-  .consent {
-    min-block-size: 30dvh;
-    max-block-size: 45dvh;
+  :root {
+    --consent-min: 30dvh;
+    --consent-max: 45dvh;
   }
 }
 
@@ -1160,8 +1224,21 @@
   gap: var(--sp-1);
 }
 
-.consent-cat input {
-  accent-color: var(--c-inverse-accent);
+.consent .choice {
+  background: var(--c-inverse-soft);
+  --control-on: var(--c-inverse-accent);
+  --control-mark: var(--c-inverse-on-accent);
+  --control-line: var(--c-inverse-ink-2);
+  --control-ground: var(--c-inverse);
+}
+
+.consent .choice-text {
+  color: var(--c-inverse-ink);
+}
+
+.consent .choice input:disabled:checked {
+  border-color: var(--c-inverse-ink-2);
+  background: var(--c-inverse-ink-2);
 }
 
 /* The two answers stay in view at the banner's lower edge, even while its text scrolls. */
@@ -1176,7 +1253,7 @@
 }
 
 .consent-actions .btn {
-  flex: 1 1 11rem;
+  flex: 1 1 var(--col-min-sm);
 }
 
 .btn-consent {

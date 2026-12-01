@@ -15,10 +15,10 @@ Sign-in rarely fails during office hours. It falls over on a Sunday evening beca
 - Help with incidents within fixed response times.
 - A monthly report with key figures, incidents and concrete recommendations.
 
-## How it runs
+## How it works
 
 1. Together we decide which flows and key figures we keep an eye on.
-2. We set up alerts and trigger them with you as a test.
+2. We set up alerts and test them with you by triggering each one.
 3. We then take over day-to-day operations and log every change we make.
 4. Once a month we sit down together and go through the report.
 
@@ -34,7 +34,7 @@ How quickly we respond depends on how many people an incident affects.
 
 ## Duration and price
 
-The contract runs for twelve months and then renews year by year. The price is EUR 1,450 per month, with a one-off set-up fee of EUR 2,900. All prices exclude VAT.
+The contract runs for twelve months and then renews annually. The price is €1,450 per month, with a one-off set-up fee of €2,900. All prices exclude VAT.
 
 ## Frequently asked questions
 

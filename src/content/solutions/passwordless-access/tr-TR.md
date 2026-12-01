@@ -1,6 +1,6 @@
 ---
 title: "Parolasız giriş"
-summary: "Kullanıcılarınız e-postayla gelen ve yalnız bir kez çalışan bir bağlantıyla girer. Sistemin, bir adrese ait hesap olup olmadığını hiçbir zaman ele vermemesi hedefleniyor."
+summary: "Kullanıcılarınız e-postayla gelen ve yalnız bir kez çalışan bir bağlantıyla girer. Sistemin bir adrese ait hesap olup olmadığını hiçbir zaman ele vermemesini hedefliyoruz."
 slug: "parolasiz-giris"
 status: "published"
 demo: true
@@ -8,7 +8,7 @@ demo: true
 
 ## Parola engele dönüştüğünde
 
-Üç ayda bir, bir müşteri faturasını indirmek için portala uğrar. Parola mı? Çoktan unutuldu. Ardından üç başarısız deneme, kilitlenen bir hesap ve kimsenin sevmediği bir destek talebi gelir.
+Bir müşteri, üç ayda bir faturasını indirmek için portala uğrar. Parola mı? Çoktan unutuldu. Ardından üç başarısız deneme, kilitlenen bir hesap ve kimsenin sevmediği bir destek talebi gelir.
 
 Parolalar unutulur, başka yerlerde yeniden kullanılır, çalınır. İnsanların arada bir açtığı uygulamalarda en büyük engel çoğu zaman paroladır. Unutulan her parola destek ekibinin önüne yeni bir talep koyar.
 

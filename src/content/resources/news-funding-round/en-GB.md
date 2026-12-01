@@ -1,13 +1,13 @@
 ---
-title: "AtonotA invests EUR 4.8 million in {{PRODUCT_NAME}}"
-summary: "AtonotA, the holding that also owns corecore, is investing EUR 4.8 million in {{PRODUCT_NAME}}. The capital goes into the product, independent security reviews, a larger team and three markets."
+title: "AtonotA invests €4.8 million in {{PRODUCT_NAME}}"
+summary: "AtonotA, the holding company that also owns corecore, is investing €4.8 million in {{PRODUCT_NAME}}. The capital goes into the product, independent security reviews, a larger team and three markets."
 slug: "funding-round-closed"
 status: "published"
 demo: true
 date: "2026-07-14"
 ---
 
-Musterstadt, {{date:2026-07-14}}. The holding AtonotA is investing EUR 4.8 million in {{PRODUCT_NAME}}. It now holds stakes in both products that are meant to close one gap together: corecore as an open SDK for SaaS applications on Frappe, and {{PRODUCT_NAME}} as the sign-in that any of those applications, and any other, can use.
+Musterstadt, {{date:2026-07-14}}. The holding company AtonotA is investing €4.8 million in {{PRODUCT_NAME}}. It now holds stakes in both products that are meant to close one gap together: corecore as an open SDK for SaaS applications on Frappe, and {{PRODUCT_NAME}} as the sign-in that any of those applications, and any other, can use.
 
 ## How we will use the capital
 
@@ -28,4 +28,4 @@ AtonotA takes one seat on our three-member advisory board and receives full info
 
 ## About AtonotA
 
-AtonotA is a holding based in Musterstadt. It takes stakes in software companies that build open, European-made infrastructure, and backs them with patient capital. Its portfolio includes corecore and {{PRODUCT_NAME}}. Find out more at [atonota.com](ext:atonota) and on our [investor relations](page:investors) page.
+AtonotA is a holding company based in Musterstadt. It takes stakes in software companies that build open, European-made infrastructure, and backs them with patient capital. Its portfolio includes corecore and {{PRODUCT_NAME}}. Find out more at [atonota.com](ext:atonota) and on our [investor relations](page:investors) page.

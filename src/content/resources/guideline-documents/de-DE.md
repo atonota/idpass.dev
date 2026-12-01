@@ -1,5 +1,5 @@
 ---
-title: "Technische Leitliniendokumente"
+title: "Technische Dokumente der Leitfaden-Website"
 summary: "Entscheidungen, Anforderungen und Fahrplan von {{PRODUCT_NAME}} stehen auf der Leitfaden-Website. Diese Seite führt durch die Dokumente und sagt, was in welchem steht."
 slug: "technische-leitliniendokumente"
 status: "draft"
@@ -7,7 +7,7 @@ status: "draft"
 
 ## Die Leitfaden-Website
 
-Die Leitfaden-Website ist das Gedächtnis des Projekts. Sie sammelt die technischen Dokumente: Entscheidungen, Anforderungen und den Fahrplan. Wer verstehen will, wie das Produkt entschieden und geplant wird, beginnt dort. Die Dokumente sind auf Türkisch geschrieben.
+Die Leitfaden-Website ist das Gedächtnis des Projekts. Sie sammelt die technischen Dokumente: Entscheidungen, Anforderungen und den Fahrplan. Wer verstehen will, wie über das Produkt entschieden und wie es geplant wird, beginnt dort. Die Dokumente sind auf Türkisch geschrieben.
 
 ## Die Dokumente
 

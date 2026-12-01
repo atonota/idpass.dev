@@ -9,12 +9,12 @@ demo: true
 
 ## Lessons from pilot projects
 
-{{PRODUCT_NAME}} is not live yet. So our first customers are trying out the product in pilot projects in a test environment. The stories below tell what worked, where things still catch and what the teams learnt along the way.
+{{PRODUCT_NAME}} is not live yet. That is why our first customers are trying out the product in pilot projects in a test environment. The stories below tell what worked, where things still snag and what the teams learnt along the way.
 
 ## Three companies, three tasks
 
 - **[Nordlicht Logistik GmbH](customer_story:nordlicht-logistik):** one company sign-in for 1,250 staff and three portals.
-- **[Brightwell Analytics Ltd.](customer_story:brightwell-analytics):** passwordless sign-in for a SaaS platform in retail.
+- **[Brightwell Analytics Ltd](customer_story:brightwell-analytics):** passwordless sign-in for a SaaS platform in retail.
 - **[Atlas Ölçüm A.Ş.](customer_story:atlas-olcum):** a second step before every sensitive approval in finance.
 
 ## Always the same structure

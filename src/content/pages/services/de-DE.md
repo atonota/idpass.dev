@@ -15,7 +15,7 @@ Eine neue Anmeldung betrifft jede Person, die Ihre Anwendung nutzt: die Kundin a
 
 1. **[Integrations-Onboarding](service:onboarding):** Ihre erste Anwendung bekommt ihre Anmeldung von {{PRODUCT_NAME}}.
 2. **[Migration vom bisherigen Anmeldesystem](service:migration):** Ihre Konten ziehen sicher und in geplanten Wellen um.
-3. **[Konfigurations- und Sicherheitsprüfung](service:security-review):** Wir prüfen Ihre Einstellungen gegen die Regeln des Produkts.
+3. **[Konfigurations- und Sicherheitsprüfung](service:security-review):** Wir prüfen Ihre Einstellungen anhand der Regeln des Produkts.
 4. **[Betrieb und Überwachung](service:managed-operations):** Wir behalten Ihre Anmeldung im Blick und greifen bei Störungen ein.
 
 Jedes Paket können Sie auch einzeln buchen.

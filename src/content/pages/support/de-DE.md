@@ -23,7 +23,7 @@ Nach dem Start bringt jeder Plan den passenden Support mit.
 | Business | Supportformular und E-Mail | Montag bis Freitag, 8 bis 18 Uhr |
 | Enterprise | Persönliche Ansprechperson und Telefon | rund um die Uhr bei kritischen Störungen |
 
-Alle Zeiten beziehen sich auf die deutsche Zeit.
+Alle Zeitangaben beziehen sich auf die deutsche Ortszeit (MEZ oder MESZ).
 
 ## Reaktionszeiten
 

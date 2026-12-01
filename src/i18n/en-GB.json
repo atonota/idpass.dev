@@ -79,7 +79,7 @@
     "services": "Related services",
     "stories": "Customer stories",
     "jobs": "Open positions",
-    "cta": "Do you have questions about this? Our team will help."
+    "cta": "Ask our team a question"
   },
   "kind": {
     "guide": "Guide",
@@ -115,9 +115,9 @@
     "valueIntro": "Seven promises, seven honest status labels. None of them can be used today, and every card tells you how far the work has come.",
     "audienceTitle": "Where would you like to continue?",
     "businessTitle": "For organisations",
-    "businessText": "Read which problem {product} solves and how your organisation keeps sign-in firmly in its own hands.",
+    "businessText": "Find out which problem {product} solves and how your organisation keeps sign-in firmly in its own hands.",
     "developersTitle": "For development teams",
-    "developersText": "Read how to connect an application over OIDC and which parts are already available today.",
+    "developersText": "Find out how to connect an application over OIDC and which parts are already available today.",
     "docsCentre": "Technical documentation (in Turkish)",
     "storyTitle": "An ordinary Monday, only quieter",
     "storyIntro": "This is how signing in is meant to feel once {product} is live: three scenes from a perfectly ordinary working day."
@@ -147,7 +147,7 @@
     "requirementsText": "Each requirement leads to its row on the guideline site. That site is in Turkish."
   },
   "trust": {
-    "reportingClosed": "Private reporting through GitHub is not yet switched on for this repository. Until then you cannot send a confidential report there. Please do not publish a vulnerability as an open issue.",
+    "reportingClosed": "Private reporting through GitHub is not yet switched on for this repository. Until then you cannot send a confidential report there. Please do not publish a vulnerability as a public issue.",
     "reportLink": "Report a vulnerability in confidence",
     "securityTxt": "Machine-readable details in security.txt",
     "statusPage": "Service status page",
@@ -156,13 +156,13 @@
   "contact": {
     "intentTitle": "What is your enquiry about?",
     "contextIntent": "Your enquiry: {intent}",
-    "contextTopic": "It is about: {topic}",
+    "contextTopic": "Topic: {topic}",
     "channelsTitle": "Channels that exist today",
     "technical": "Ask technical questions as an issue in the {repo} repository.",
-    "technicalLink": "Open the issues of {repo}",
+    "technicalLink": "View the issues in {repo}",
     "security": "Please do not report vulnerabilities in public. Read the trust centre first.",
     "securityLink": "Go to the trust centre",
-    "noChannel": "There is no channel for customer enquiries yet. There is no e-mail address, no telephone number and no form. When a channel is ready, it will appear on this page.",
+    "noChannel": "There is no channel for customer enquiries yet. There is no email address, no telephone number and no form. When a channel is ready, it will appear on this page.",
     "intent": {
       "sales": "Sales",
       "demo": "Demonstration",
@@ -220,11 +220,11 @@
     "caption": "Addresses per environment",
     "environment": "Environment",
     "login": "Sign-in screen",
-    "api": "Programme gateway",
+    "api": "API",
     "production": "Production"
   },
   "logos": {
-    "label": "Organisations trying {product}"
+    "label": "Organisations in the {product} pilot (Demo)"
   },
   "team": {
     "initials": "Initials of {name}"
@@ -232,13 +232,13 @@
   "form": {
     "required": "Required",
     "optional": "optional",
-    "errorsTitle": "Please check your details.",
+    "errorsTitle": "Please check your details",
     "errorRequired": "Please fill in “{field}”.",
-    "errorEmail": "Please enter a valid e-mail address.",
+    "errorEmail": "Please enter a valid email address.",
     "errorChoice": "Please choose an option for “{field}”.",
-    "errorConsent": "Please confirm the privacy notice.",
+    "errorConsent": "Please confirm that you have read the privacy notice.",
     "name": "Name",
-    "email": "E-mail address",
+    "email": "Email address",
     "company": "Company",
     "phone": "Telephone",
     "message": "Message",
@@ -257,20 +257,20 @@
     "categoryPrivacy": "Privacy or data security",
     "categoryOther": "Other misconduct",
     "anonymous": "I want to stay anonymous.",
-    "contactOptional": "Contact for follow-up questions",
+    "contactOptional": "Contact details for follow-up questions",
     "description": "Description",
     "size": "How many people will sign in?",
     "preferredDate": "Preferred date",
     "website": "Your company's website",
     "offer": "What would you like to offer?",
     "outlet": "Publication or newsroom",
-    "demoNote": "In this version the form sends nothing. After sending you only see the thank-you page."
+    "demoNote": "This version of the form does not send anything. After you submit it, you will only see the thank-you page."
   },
   "gallery": {
     "label": "A glimpse of our working day"
   },
   "seo": {
-    "rights": "Code: MIT Licence. Text and photos of this site: all rights reserved, not licensed for training AI models. Photos: the licence of each source, as listed in the image credits.",
+    "rights": "Code: MIT License. Text and photos on this site: all rights reserved, not licensed for training AI models. Photos: the licence of each source, as listed in the image credits.",
     "defaultImageAlt": "{product}: the colours of the logo on a navy ground"
   },
   "consent": {
@@ -285,7 +285,7 @@
     "necessaryText": "Keeps your theme and cookie choice on your device. Always on.",
     "always": "Always on",
     "analytics": "Analytics",
-    "analyticsText": "For example Google Analytics or Yandex Metrica, to learn which pages help.",
+    "analyticsText": "For example Google Analytics or Yandex Metrica, to learn which pages are useful.",
     "marketing": "Marketing",
     "marketingText": "For example Meta Pixel, Criteo, AdRoll or Taboola, to make advertising more relevant.",
     "policy": "Read the cookie policy",
@@ -295,7 +295,7 @@
     "choose": "Please choose"
   },
   "card": {
-    "more": "Learn more",
+    "more": "Read the details",
     "story": "Read the story",
     "read": "Read on",
     "featured": "Featured",
@@ -311,11 +311,20 @@
     "all": "All"
   },
   "jobs": {
-    "title": "Open roles",
+    "title": "Open positions",
     "role": "Role",
     "location": "Location",
-    "employment": "Employment",
-    "open": "View role"
+    "employment": "Employment type",
+    "open": "View role",
+    "level": "Level",
+    "levelFilter": "Filter by level",
+    "levelAll": "All levels",
+    "levels": {
+      "junior": "Junior",
+      "mid": "Mid-level",
+      "senior": "Senior",
+      "lead": "Lead"
+    }
   },
   "news": {
     "all": "All news"
@@ -323,7 +332,7 @@
   "sitemapGroups": {
     "offer": {
       "title": "What we offer",
-      "text": "Products, services, solutions and what our customers experienced."
+      "text": "Products, services, solutions and customer stories."
     },
     "knowledge": {
       "title": "Knowledge and news",
@@ -341,5 +350,10 @@
       "title": "Service",
       "text": "Home page, contact, help and this overview."
     }
+  },
+  "moved": {
+    "title": "This page has moved",
+    "text": "This job advert has a new address.",
+    "link": "Go to the new address"
   }
 }

@@ -27,7 +27,7 @@ The controller for this website is Musterfirma GmbH, Musterstraße 1, 12345 Must
 
 ## Storage in your browser
 
-You can choose a light theme, a dark theme or your system's theme. If you choose light or dark, the website stores that choice in your browser's local storage. If you choose your system's theme, it removes the entry again. The entry never leaves your device. You can delete it at any time in your browser settings. The [cookie policy](page:cookies) tells you more.
+You can choose a light theme, a dark theme or your system's theme. If you choose light or dark, the website stores that choice in your browser's local storage. If you choose your system's theme, it removes the entry. The entry never leaves your device. You can delete it at any time in your browser settings. The [cookie policy](page:cookies) tells you more.
 
 ## Cookies and your consent
 
@@ -35,7 +35,7 @@ On your first visit, a banner glides in at the bottom of the screen. There you d
 
 The website stores your decision, with its date, only in your browser's local storage, under the key `idpass-consent`. No cookie is created, and the entry never leaves your device. Today the website loads no analytics or advertising service whatsoever, whatever you decide.
 
-The “Cookie settings” link in the footer brings the banner back at any time, so you can change or withdraw your choice. The [cookie policy](page:cookies) explains, provider by provider, which services might come into question, which cookies they would set and how long those cookies would last.
+The “Cookie settings” link in the footer brings the banner back at any time, so you can change or withdraw your choice. The [cookie policy](page:cookies) explains, provider by provider, which services might be considered, which cookies they would set and how long those cookies would last.
 
 ## Forms
 

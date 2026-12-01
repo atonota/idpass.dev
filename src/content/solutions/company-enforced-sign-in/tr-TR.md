@@ -31,7 +31,7 @@ E-postaya gelen bir bağlantı da hesapları bağlamaz. Adresinizi bilmek kimsen
 
 ### İstisna yalnızca ikinci bir kişiyle
 
-Şirketin kimlik sağlayıcısı, e-posta adresinin doğrulandığını bildirmek zorundadır. Bu kural yoksa Frappe'de bir istisna kaydı gerekir. Kaydı bir kişi ister, başka bir kişi onaylar. Onaylanmış kayıt değiştirilmez ve silinmez. Her değişiklik yeni bir kayıt açar, böylece geçmiş okunaklı kalır. Sosyal platformlar hiçbir zaman istisna alamaz. Kayıttaki alan adı kuruluşa ait olmalıdır.
+Şirketin kimlik sağlayıcısı, e-posta adresinin doğrulandığını bildirmek zorundadır. Sağlayıcı bunu bildirmiyorsa Frappe'de bir istisna kaydı gerekir. Kaydı bir kişi ister, başka bir kişi onaylar. Onaylanmış kayıt değiştirilmez ve silinmez. Her değişiklik yeni bir kayıt açar, böylece geçmiş okunaklı kalır. Sosyal platformlar hiçbir zaman istisna alamaz. Kayıttaki alan adı kuruluşa ait olmalıdır.
 
 ## Bu çözümün kullandığı özellikler
 
@@ -39,4 +39,4 @@ E-postaya gelen bir bağlantı da hesapları bağlamaz. Adresinizi bilmek kimsen
 
 ## Henüz eksik olan
 
-Hedef açık: Şirketten ayrılan kişi uygulamalarınızdan da ayrılmalı. Oraya varmadan önce yapılacak işler var. Alan adının DNS ile denetlenmesi şimdilik yalnızca planlandı. DNS, alan adlarının kayıtlarını tutan sistemdir. Bu denetim gelene kadar istisna kaydı bir kanıt ister. Hesap bağlamanın arka planını [E-posta neden hesap bağlamaz?](resource:email-linking) yazısında okuyun.
+Hedef açık: Şirketten ayrılan kişi uygulamalarınızdan da ayrılmalı. Oraya varmadan önce yapılacak işler var. Alan adının DNS ile denetlenmesi şimdilik yalnızca planlandı. DNS, alan adlarının kayıtlarını tutan sistemdir. Bu denetim gelene kadar istisna kaydı bir kanıt ister. Hesap bağlamanın arka planını [E-posta adresi tek başına hesap bağlamaz](resource:email-linking) yazısında okuyun.

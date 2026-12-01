@@ -14,7 +14,7 @@
         {
           "icon": "mail",
           "title": { "de-DE": "Pressekontakt", "en-GB": "Press contact", "tr-TR": "Basın iletişimi" },
-          "text": { "de-DE": "Marlene Vogt beantwortet Ihre Fragen unter presse@example.com.", "en-GB": "Marlene Vogt answers your questions at presse@example.com.", "tr-TR": "Marlene Vogt sorularınızı presse@example.com adresinden yanıtlar." }
+          "text": { "de-DE": "Marlene Vogt beantwortet Ihre Fragen unter presse@example.com.", "en-GB": "Marlene Vogt answers your questions at presse@example.com.", "tr-TR": "Basın sorularınızı Marlene Vogt yanıtlar. Ona presse@example.com adresinden ulaşabilirsiniz." }
         },
         {
           "icon": "book",
@@ -39,7 +39,7 @@
       "intent": "media",
       "demo": true,
       "title": { "de-DE": "Sie schreiben über Identität und Sicherheit?", "en-GB": "Writing about identity and security?", "tr-TR": "Kimlik ve güvenlik üzerine mi yazıyorsunuz?" },
-      "lead": { "de-DE": "Wir erklären gern, warum eine Anmeldung noch keine Berechtigung ist, und vermitteln Ihnen Gesprächspartner aus Produkt und Technik.", "en-GB": "We are happy to explain why signing in is not yet permission, and to put you in touch with people from product and engineering.", "tr-TR": "Giriş yapmanın neden henüz yetki anlamına gelmediğini memnuniyetle anlatırız. Sizi ürün ve teknik ekiplerimizden konuşmacılarla da buluştururuz." },
+      "lead": { "de-DE": "Wir erklären gern, warum eine Anmeldung noch keine Berechtigung ist, und vermitteln Ihnen Gesprächspartnerinnen und -partner aus Produkt und Technik.", "en-GB": "We are happy to explain why signing in alone is not permission, and to put you in touch with people from product and engineering.", "tr-TR": "Giriş yapmanın neden tek başına yetki anlamına gelmediğini memnuniyetle anlatırız. Sizi ürün ve teknik ekiplerimizden konuşmacılarla da buluştururuz." },
       "action": { "de-DE": "Presseanfrage senden", "en-GB": "Send a press enquiry", "tr-TR": "Basın talebi gönderin" }
     }
   ]

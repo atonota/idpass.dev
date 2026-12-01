@@ -19,7 +19,7 @@ Over the years each portal had become a small island: its own accounts, its own 
 
 Nordlicht started a pilot project in a test environment on {{date:2026-08-03}}. During [Integration onboarding](service:onboarding), the three portals were connected to {{PRODUCT_NAME}} as OIDC clients. Little changed for customers and partners: they still sign in with a password or an account they already know.
 
-For its own people, however, Nordlicht drew a clear line. With [{{PRODUCT_NAME}} Organisations](product:organisations), the company requires company sign-in. Because Nordlicht's company provider reports confirmed e-mail addresses, no exception record was needed. One gap remained: in the pilot, the team granted the required role by hand, because the code for it is still missing. To finish, the [Configuration and security review](service:security-review) checked all clients and rules.
+For its own people, however, Nordlicht drew a clear line. With [{{PRODUCT_NAME}} Organisations](product:organisations), the company requires company sign-in. Because Nordlicht's company provider reports confirmed email addresses, no exception record was needed. One gap remained: in the pilot, the team granted the required role by hand, because the code for it is still missing. To finish, the [Configuration and security review](service:security-review) checked all clients and rules.
 
 ## The results
 
@@ -31,4 +31,4 @@ The figures come from eight weeks of the pilot.
 
 <div data-embed="testimonials"></div>
 
-Read more about this use case in the solution [Company-enforced sign-in](solution:company-enforced-sign-in).
+Read more about this use case on the [Company-enforced sign-in](solution:company-enforced-sign-in) solution page.

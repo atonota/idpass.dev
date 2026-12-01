@@ -1,7 +1,7 @@
 ---
-title: "Kıdemli Backend Mühendisi (Frappe ve Python)"
+title: "Kıdemli Python Backend Geliştirici"
 summary: "{{PRODUCT_NAME}} ürününün, giriş yapmış kişilerin neler yapabileceğine karar veren Frappe tarafını siz kurarsınız: üyelikler, işlem kararları ve güvenli API'ler."
-slug: "kidemli-backend-muhendisi-frappe-python"
+slug: "kidemli-python-backend-gelistirici"
 status: "published"
 demo: true
 date: "2026-11-25"
@@ -24,7 +24,7 @@ employment: "Tam zamanlı"
 ## Sizden beklediklerimiz
 
 - Backend tarafında Python ile en az beş yıllık deneyim
-- Frappe ya da benzer bir yazılım çatısı hakkında iyi bilgi
+- Frappe deneyimi büyük bir artıdır. Benzer bir Python yazılım çatısını bilmek de iyi bir başlangıçtır.
 - Veri tabanları, API'ler ve otomatik testlerle deneyim
 - Güvenlik, roller ve yetkiler konusunda keskin bir sezgi
 - Çok iyi İngilizce. Türkçe ya da Almanca bilmeniz artı puandır.

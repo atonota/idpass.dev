@@ -13,7 +13,7 @@ You will look in vain for dates or durations here, and that is deliberate. The o
 
 ## What the order depends on
 
-The product belongs to phase P7 of the platform. P7 opens only once P1 and P2 are complete. P1 lays the foundation: the platform's Keycloak sign-in, on which {{PRODUCT_NAME}} builds. P2 brings billing, because the product is paid for. The product's Frappe part will be completed with the corecore SDK.
+The product belongs to phase P7 of the platform. P7 opens only once P1 and P2 are complete. P1 lays the foundation: the platform's Keycloak sign-in, on which {{PRODUCT_NAME}} builds. P2 brings billing, because the product is a paid one. The product's Frappe part will be completed with the corecore SDK.
 
 Development has already started. The early start does not move the product, though: it stays in phase P7.
 

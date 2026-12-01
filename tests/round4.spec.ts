@@ -300,7 +300,7 @@ test.describe('listing pages', () => {
     expect(await page.locator('.timeline-list > li time').count()).toBeGreaterThanOrEqual(3);
     await open(page, pathOf('page:careers', 'de-DE'));
     expect(await page.locator('.roles tbody tr').count()).toBeGreaterThanOrEqual(4);
-    await expect(page.locator('.roles thead th')).toHaveCount(3);
+    await expect(page.locator('.roles thead th')).toHaveCount(4);
   });
 });
 

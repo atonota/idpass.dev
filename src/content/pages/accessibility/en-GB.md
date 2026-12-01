@@ -17,7 +17,7 @@ We test the website in several ways:
 - automated axe checks on every page, in the light and the dark theme
 - use with the keyboard alone
 - layout from a width of 320 CSS pixels, the width we design for first
-- text enlarged to 200 percent
+- text enlarged to 200 per cent
 - reduced motion when your system asks for it
 - the browser engines Chromium and WebKit
 
@@ -33,7 +33,7 @@ These are the limits we know of today:
 
 ## Report a barrier
 
-Have you come across a barrier? Then we would like to hear about it. Please report it as an issue in the [{{PRODUCT_REPO}}](ext:productIssues) repository. You need a GitHub account to do so. Describe the page, your device and what did not work. We review every report and reply in the issue.
+If you have come across a barrier, we would like to hear about it. Please report it as an issue in the [{{PRODUCT_REPO}}](ext:productIssues) repository. You need a GitHub account to do so. Describe the page, your device and what did not work. We review every report and reply in the issue.
 
 ## About this statement
 

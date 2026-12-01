@@ -13,8 +13,8 @@
       "format": "decimal",
       "demo": true,
       "suffix": {
-        "de-DE": " Mio. EUR",
-        "en-GB": " million EUR",
+        "de-DE": " Mio. €",
+        "en-GB": " million euros",
         "tr-TR": " milyon avro"
       },
       "label": {
@@ -66,7 +66,7 @@
       },
       "lead": {
         "de-DE": "Hinter {{PRODUCT_NAME}} steht AtonotA, eine Holding, die nicht in schnelle Ausstiege investiert, sondern in Fundamente. Sie hält auch corecore und verbindet beide Produkte durch eine Überzeugung: Infrastruktur, auf die sich andere verlassen, muss man lesen können.",
-        "en-GB": "Behind {{PRODUCT_NAME}} stands AtonotA, a holding that invests not in quick exits but in foundations. It also holds corecore, and it binds both products together with one conviction: infrastructure that others rely on must be readable.",
+        "en-GB": "Behind {{PRODUCT_NAME}} stands AtonotA, a holding company that invests not in quick exits but in foundations. It also holds corecore, and it binds both products together with one conviction: infrastructure that others rely on must be readable.",
         "tr-TR": "{{PRODUCT_NAME}} ürününün arkasında AtonotA durur. AtonotA hızlı çıkışlara değil, temellere yatırım yapan bir holdingdir. corecore de AtonotA çatısı altındadır. İki ürünü tek bir inanç birbirine bağlar: başkalarının güvendiği altyapı, okunabilir olmalıdır."
       },
       "items": [
@@ -81,7 +81,7 @@
           },
           "text": {
             "de-DE": "AtonotA ist eine Holding mit Sitz in Musterstadt. Sie beteiligt sich an Softwareunternehmen, die offene, in Europa gebaute Infrastruktur entwickeln, und begleitet sie mit geduldigem Kapital über viele Jahre statt über wenige Quartale.",
-            "en-GB": "AtonotA is a holding based in Musterstadt. It takes stakes in software companies that build open, European-made infrastructure, and it backs them with patient capital measured in years rather than quarters.",
+            "en-GB": "AtonotA is a holding company based in Musterstadt. It takes stakes in software companies that build open, European-made infrastructure, and it backs them with patient capital measured in years rather than quarters.",
             "tr-TR": "AtonotA, merkezi Musterstadt şehrinde bulunan bir holdingdir. Avrupa'da geliştirilen açık altyapı yazılımlarına ortak olur. Şirketlerin yanında birkaç çeyrek değil, uzun yıllar boyunca sabırlı bir sermayeyle durur."
           }
         },
@@ -105,14 +105,14 @@
           "tone": "surface",
           "icon": "code",
           "title": {
-            "de-DE": "Offener Code unter MIT",
+            "de-DE": "Offener Code unter MIT-Lizenz",
             "en-GB": "Open code under MIT",
             "tr-TR": "MIT lisanslı açık kod"
           },
           "text": {
             "de-DE": "Der eigene Code von {{PRODUCT_NAME}} steht unter der MIT-Lizenz. Kundschaft prüft, bevor sie vertraut, und AtonotA wollte genau das.",
             "en-GB": "The product's own code is MIT licensed. Customers check before they trust, and that is exactly what AtonotA wanted.",
-            "tr-TR": "{{PRODUCT_NAME}} ürününün kendi kodu MIT lisansı altındadır. Müşteriler güvenmeden önce inceler. AtonotA da tam olarak bunu istedi."
+            "tr-TR": "{{PRODUCT_NAME}} ürününün kendi kodu MIT lisansı altındadır. Müşteriler güvenmeden önce kodu inceleyebilir. AtonotA da tam olarak bunu istedi."
           }
         },
         {
@@ -122,7 +122,7 @@
           "title": {
             "de-DE": "Bewährtes bleibt unverändert",
             "en-GB": "Proven parts stay untouched",
-            "tr-TR": "Kanıtlanmış temel olduğu gibi kalır"
+            "tr-TR": "Kendini kanıtlamış temel olduğu gibi kalır"
           },
           "text": {
             "de-DE": "Keycloak (Apache-2.0) und Frappe werden nicht verändert, nur über ihre vorgesehenen Wege erweitert. Das macht neue Versionen planbar.",
@@ -192,7 +192,7 @@
           "text": {
             "de-DE": "Organisationen, starke Anmeldung und eigene Anmeldeseiten, gebaut mit Keycloakify, damit sie nicht nach Keycloak aussehen.",
             "en-GB": "Organisations, strong sign-in and our own sign-in screens, built with Keycloakify so they do not look like Keycloak.",
-            "tr-TR": "Organizasyonlar, güçlü giriş ve Keycloakify ile yazılan, Keycloak'a benzemeyen kendi giriş ekranlarımız."
+            "tr-TR": "Kuruluşlar, güçlü giriş ve Keycloakify ile yazılan, Keycloak'a benzemeyen kendi giriş ekranlarımız."
           }
         },
         {
@@ -204,7 +204,7 @@
           },
           "text": {
             "de-DE": "Regelmäßige Prüfungen durch unabhängige Fachleute, bevor {{PRODUCT_NAME}} in Betrieb geht, und danach in festem Rhythmus.",
-            "en-GB": "Regular reviews by independent experts before {{PRODUCT_NAME}} goes live, and on a fixed rhythm afterwards.",
+            "en-GB": "Regular reviews by independent experts before {{PRODUCT_NAME}} goes live, and on a fixed schedule afterwards.",
             "tr-TR": "{{PRODUCT_NAME}} kullanıma açılmadan önce ve sonrasında belirli aralıklarla bağımsız uzmanların yaptığı denetimler."
           }
         },
@@ -230,7 +230,7 @@
           },
           "text": {
             "de-DE": "Unser Heimatmarkt, in dem Datenschutz und nachvollziehbare Software keine Kür sind, sondern Pflicht.",
-            "en-GB": "Our home market, where data protection and traceable software are not an extra but a duty.",
+            "en-GB": "Our home market, where data protection and auditable software are not an extra but a duty.",
             "tr-TR": "Ana pazarımız. Bu pazarda veri koruma ve izlenebilir yazılım bir süs değil, bir zorunluluktur."
           }
         },
@@ -242,7 +242,7 @@
             "tr-TR": "Birleşik Krallık"
           },
           "text": {
-            "de-DE": "Ein dichter Markt für SaaS-Anbieter, die eine verlässliche Anmeldung für Firmenkundschaft brauchen.",
+            "de-DE": "Ein Markt mit vielen SaaS-Anbietern, die eine verlässliche Anmeldung für Firmenkundschaft brauchen.",
             "en-GB": "A dense market of SaaS providers that need a dependable sign-in for business customers.",
             "tr-TR": "Kurumsal müşterileri için güvenilir bir girişe ihtiyaç duyan SaaS sağlayıcılarının yoğun olduğu bir pazar."
           }
@@ -255,7 +255,7 @@
             "tr-TR": "Türkiye"
           },
           "text": {
-            "de-DE": "Ein wachsender Markt, dessen Sprache unsere Projektdokumente zuerst sprechen und in dem der KVKK den Takt vorgibt.",
+            "de-DE": "Ein wachsender Markt, dessen Sprache unsere Projektdokumente zuerst sprechen und in dem das KVKK den Takt vorgibt.",
             "en-GB": "A growing market whose language our project documents speak first, and where the KVKK sets the pace.",
             "tr-TR": "Büyüyen bir pazar. Proje belgelerimiz önce bu pazarın dilinde yazılır ve burada tempoyu KVKK belirler."
           }
@@ -286,7 +286,7 @@
           "text": {
             "de-DE": "Die Holding ist an corecore und an {{PRODUCT_NAME}} beteiligt. Sie sorgt für Kapital und Ausdauer, nicht für das Tagesgeschäft.",
             "en-GB": "The holding has stakes in corecore and in {{PRODUCT_NAME}}. It provides capital and staying power, not day-to-day management.",
-            "tr-TR": "Holding, hem corecore hem de {{PRODUCT_NAME}} şirketinde pay sahibidir. Sermaye ve dayanıklılık sağlar, günlük işleri yönetmez."
+            "tr-TR": "Holding, hem corecore hem de {{PRODUCT_NAME}} şirketinde pay sahibidir. Sermaye ve uzun soluklu destek sağlar, günlük işleri yönetmez."
           }
         },
         {
@@ -298,7 +298,7 @@
           "text": {
             "de-DE": "Die Anmeldung von corecore kommt von {{PRODUCT_NAME}}. Der Anbieter bleibt austauschbar, corecore ist also nicht an uns gekettet.",
             "en-GB": "corecore's sign-in comes from {{PRODUCT_NAME}}. The provider stays replaceable, so corecore is not chained to us.",
-            "tr-TR": "corecore girişini {{PRODUCT_NAME}} ürününden alır. Sağlayıcı değiştirilebilir kalır, yani corecore bize zincirli değildir."
+            "tr-TR": "corecore girişini {{PRODUCT_NAME}} ürününden alır. Sağlayıcı değiştirilebilir kalır, yani corecore bize bağımlı değildir."
           }
         },
         {
@@ -329,12 +329,12 @@
           "q": {
             "de-DE": "Welche Rechte hat AtonotA?",
             "en-GB": "What rights does AtonotA have?",
-            "tr-TR": "AtonotA hangi haklara sahiptir?"
+            "tr-TR": "AtonotA'nın hangi hakları var?"
           },
           "a": {
             "de-DE": "AtonotA besetzt einen von drei Sitzen in unserem Beirat und hat umfassende Informationsrechte. Dazu gehören Einsicht in Planung, Zahlen und Risiken, jederzeit und ohne Umweg.",
-            "en-GB": "AtonotA holds one of three seats on our advisory board and has full information rights. These include insight into plans, figures and risks, at any time and without detours.",
-            "tr-TR": "AtonotA, danışma kurulumuzdaki üç sandalyeden birine sahiptir. Geniş bilgi alma hakları da vardır. Planlarımızı, rakamlarımızı ve risklerimizi her zaman, dolaysız biçimde görebilir."
+            "en-GB": "AtonotA holds one of three seats on our advisory board and has full information rights. These include access to plans, figures and risks, at any time and directly.",
+            "tr-TR": "AtonotA, danışma kurulumuzdaki üç sandalyeden birinde temsil edilir. Geniş bilgi alma hakları da vardır. Planlarımızı, rakamlarımızı ve risklerimizi her zaman, dolaysız biçimde görebilir."
           }
         },
         {
@@ -344,16 +344,16 @@
             "tr-TR": "Ürün hakkında kim karar verir?"
           },
           "a": {
-            "de-DE": "Die Geschäftsführung. AtonotA stimmt nur bei wenigen, vorab festgelegten Fragen zu, etwa bei Kapitalmaßnahmen oder einem Verkauf von Unternehmensteilen. Fahrplan, Funktionen und Preise gehören nicht dazu.",
-            "en-GB": "The management team. AtonotA must consent only on a few matters agreed in advance, such as changes to capital or the sale of parts of the business. The roadmap, features and prices are not among them.",
+            "de-DE": "Die Geschäftsführung. Nur bei wenigen, vorab festgelegten Fragen braucht es die Zustimmung von AtonotA, etwa bei Kapitalmaßnahmen oder einem Verkauf von Unternehmensteilen. Fahrplan, Funktionen und Preise gehören nicht dazu.",
+            "en-GB": "The management team. AtonotA's consent is required only for a few matters agreed in advance, such as changes to capital or the sale of parts of the business. The roadmap, features and prices are not among them.",
             "tr-TR": "Ürün kararlarını yönetim verir. AtonotA yalnızca önceden belirlenmiş birkaç konuda onay verir. Sermaye değişiklikleri ve şirketin bir bölümünün satışı bu konulardandır. Yol haritası, özellikler ve fiyatlar bu listede yer almaz."
           }
         },
         {
           "q": {
-            "de-DE": "Wie oft berichten wir an AtonotA?",
-            "en-GB": "How often do we report to AtonotA?",
-            "tr-TR": "AtonotA'ya ne sıklıkla rapor veririz?"
+            "de-DE": "Wie oft berichten Sie an AtonotA?",
+            "en-GB": "How often do you report to AtonotA?",
+            "tr-TR": "AtonotA'ya ne sıklıkla rapor veriyorsunuz?"
           },
           "a": {
             "de-DE": "Jedes Quartal mit einem schriftlichen Bericht, einmal im Jahr mit dem Geschäftsbericht und sofort, wenn etwas Wesentliches geschieht, ob gut oder schlecht.",
@@ -365,7 +365,7 @@
           "q": {
             "de-DE": "Was geschieht, wenn corecore und {{PRODUCT_NAME}} unterschiedliche Interessen haben?",
             "en-GB": "What happens when corecore and {{PRODUCT_NAME}} have different interests?",
-            "tr-TR": "corecore ile {{PRODUCT_NAME}} farklı çıkarlara sahip olursa ne olur?"
+            "tr-TR": "corecore'un ve {{PRODUCT_NAME}} ürününün çıkarları çatışırsa ne olur?"
           },
           "a": {
             "de-DE": "Beide Gesellschaften arbeiten zu denselben Bedingungen zusammen, die auch für fremde Kundschaft gelten. Berührt eine Entscheidung beide Seiten, enthält sich das Beiratsmitglied von AtonotA, und der Vorgang wird schriftlich festgehalten.",

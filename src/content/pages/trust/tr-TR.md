@@ -14,7 +14,7 @@ Güven, iddia edilerek kazanılmaz. Herkesin denetleyebildiği kurallardan filiz
 Güvenlik kuralları, [rehberdeki ürün sayfasında](ext:guidelineProduct) yer alan ürün çözümlemesinden gelir. Her özelliğin bugün hangi aşamada olduğunu [ürün sayfası](product:idp-pass) gösterir.
 
 - **E-posta bağlantısı hesabı ele vermez.** Bağlantı isteyen herkes her seferinde aynı cümleyi okur: “E-postanızı kontrol edin.” Böylece kimse o adresin ardında bir hesap olup olmadığını öğrenemez.
-- **Yöneticiler güçlü girişle girer.** Bunun için bir geçiş anahtarı ya da donanım anahtarı kullanırlar. Geçiş anahtarı, parolanın yerini alan dijital bir anahtardır. Hassas işlemlerden önce kimliklerini yeniden doğrularlar.
+- **Yöneticiler güçlü bir yöntemle giriş yapar.** Bunun için bir geçiş anahtarı ya da donanım anahtarı kullanırlar. Geçiş anahtarı, parolanın yerini alan dijital bir anahtardır. Hassas işlemlerden önce kimliklerini yeniden doğrularlar.
 - **Hesap kurtarma ayrı bir incelemedir.** E-posta kutusuna erişim tek başına hiçbir hesabı kurtarmaz. Yüz eşleştirmesi de tek başına yetmez.
 - **Kayıtlı bir cihaz kimlik kanıtı değildir.** Bir cihazı unutan kişi, o cihazdaki bütün oturumları da kapatmış olur.
 - **Hesap değiştirmek kimlikleri birleştirmez.** Açık kalan bir sekme, önceki hesabın yetkileriyle çalışmayı sürdüremez.
@@ -24,7 +24,7 @@ Bütün bunların altında teknik kurallardan örülmüş sağlam bir zemin yata
 
 <h2 id="report">Güvenlik açığı bildirin</h2>
 
-Bir zayıf nokta mı fark ettiniz? Lütfen onu herkese açık bir konu olarak değil, gizli yoldan bildirin. Böylece açığı başkaları duymadan kapatabiliriz. Gelen her bildirime teşekkür borçluyuz.
+Bir zayıf nokta mı fark ettiniz? Lütfen onu herkese açık bir konu olarak değil, gizli yoldan bildirin. Böylece açığı başkaları duymadan kapatabiliriz. Bildirim gönderen herkese teşekkür borçluyuz.
 
 <div data-embed="security-report"></div>
 
@@ -32,7 +32,7 @@ Bir zayıf nokta mı fark ettiniz? Lütfen onu herkese açık bir konu olarak de
 
 Platformun verileri Hetzner sunucularında durur. Kimlik belgelerinden ve yüz görüntülerinden gelen ham veriler karar kaydına asla girmez. Karar kaydı, doğrulamanın sonucunu tutan kayıttır. Dış doğrulama sağlayıcısı kendi verilerini ayrı tutar. Verilerin hangi bölgede saklanacağı, sağlayıcı seçildiğinde belli olacak.
 
-Müşterilerimiz adına veriyi nasıl işlediğimizi [veri işleme sözleşmesi](page:data_processing) özetler. Bu işe katkı veren hizmet sağlayıcıları [alt veri işleyenler](page:subprocessors) listesinde tek tek bulabilirsiniz.
+Müşterilerimiz adına veriyi nasıl işlediğimizi [veri işleme sözleşmesi](page:data_processing) özetler. Bu işe katkıda bulunan hizmet sağlayıcıları [alt veri işleyenler](page:subprocessors) listesinde tek tek bulabilirsiniz.
 
 ## İşletim ve destek
 
@@ -49,13 +49,13 @@ Her değişiklik dört ortamdan basamak basamak geçer: alpha, beta, rc ve en so
 
 ## Sertifikalar ve denetimler
 
-Bağımsız kuruluşlar güvenlik yönetimimizi düzenli olarak denetler.
+Ürün kullanıma açıldığında bağımsız kuruluşların güvenlik yönetimimizi düzenli olarak denetlemesini hedefliyoruz.
 
 - **ISO/IEC 27001 (Demo).** Bilgi güvenliği yönetim sistemi.
 - **ISO/IEC 27701 (Demo).** Kişisel verilerin korunmasına yönelik yönetim sistemi.
 - **Sızma testi (Demo).** Dış bir uzman, sistemi yılda bir kez saldırgan gözüyle sınar.
 
-Müşterilerimiz denetim raporlarını isteyebilir. Raporları gizlilik sözleşmesi imzalandıktan sonra paylaşırız.
+Denetimler başladığında müşterilerimiz denetim raporlarını isteyebilecek. Raporları gizlilik sözleşmesi imzalandıktan sonra paylaşırız.
 
 <h2 id="licences">Lisanslar</h2>
 

@@ -12,7 +12,7 @@
       "type": "logos",
       "place": "before",
       "demo": true,
-      "title": { "de-DE": "Unternehmen, die mit uns erprobt haben", "en-GB": "Companies that have piloted with us", "tr-TR": "Bizimle deneme yapan şirketler" },
+      "title": { "de-DE": "Unternehmen in unseren Pilotprojekten", "en-GB": "Companies that have piloted with us", "tr-TR": "Bizimle deneme yapan şirketler" },
       "items": [
         { "name": "Nordlicht Logistik" },
         { "name": "Brightwell Analytics" },
@@ -46,7 +46,7 @@
           "value": 2.5,
           "format": "decimal",
           "suffix": { "de-DE": " Tage", "en-GB": " days", "tr-TR": " gün" },
-          "label": { "de-DE": "bis zum Prüfnachweis statt neun", "en-GB": "to audit evidence instead of nine", "tr-TR": "içinde denetim kanıtı hazır, eskiden dokuz gündü" }
+          "label": { "de-DE": "bis zum Prüfnachweis statt neun", "en-GB": "until audit evidence is ready, instead of nine", "tr-TR": "içinde denetim kanıtı hazır, eskiden dokuz gündü" }
         }
       ]
     },
@@ -54,7 +54,7 @@
       "id": "quote",
       "type": "pullquote",
       "demo": true,
-      "title": { "de-DE": "Stimme aus dem Pilot", "en-GB": "A voice from the pilot", "tr-TR": "Pilot projeden bir ses" },
+      "title": { "de-DE": "Stimme aus dem Pilotprojekt", "en-GB": "A voice from the pilot", "tr-TR": "Pilot projeden bir ses" },
       "items": [
         {
           "name": "Lena Hoffmann",
@@ -69,7 +69,7 @@
       "intent": "sales",
       "demo": true,
       "title": { "de-DE": "Ihre Geschichte könnte die nächste sein", "en-GB": "Your story could be the next one", "tr-TR": "Sıradaki hikâye sizinki olabilir" },
-      "lead": { "de-DE": "Erzählen Sie uns, wo Ihre Anmeldung heute hakt. Wir sagen Ihnen ehrlich, was ein Pilot mit dem heutigen Stand leisten kann.", "en-GB": "Tell us where your sign-in snags today. We will tell you honestly what a pilot can achieve with today’s status.", "tr-TR": "Girişiniz bugün nerede takılıyor, bize anlatın. Bugünkü durumla bir pilot projenin neler başarabileceğini size dürüstçe söyleyelim." },
+      "lead": { "de-DE": "Erzählen Sie uns, wo Ihre Anmeldung heute hakt. Wir sagen Ihnen ehrlich, was ein Pilot mit dem heutigen Stand leisten kann.", "en-GB": "Tell us where your sign-in snags today. We will tell you honestly what a pilot can achieve at the current stage of development.", "tr-TR": "Girişiniz bugün nerede takılıyor, bize anlatın. Bugünkü durumla bir pilot projenin neler başarabileceğini size dürüstçe söyleyelim." },
       "action": { "de-DE": "Pilot besprechen", "en-GB": "Discuss a pilot", "tr-TR": "Pilot projeyi konuşalım" }
     }
   ]

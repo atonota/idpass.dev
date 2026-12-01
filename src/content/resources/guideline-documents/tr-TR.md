@@ -7,7 +7,7 @@ status: "published"
 
 ## Yönerge sitesi nedir?
 
-Yönerge sitesi projenin hafızasıdır. Teknik belgeleri, yani kararları, gereksinimleri ve yol haritasını tek çatı altında toplar. Ürünün nasıl karara bağlandığını ve nasıl planlandığını anlamak isteyen herkes oradan başlar. Belgeler Türkçe yazılır. Bu sitedeki ürün bilgileri de o belgelere dayanır.
+Yönerge sitesi projenin hafızasıdır. Teknik belgeleri, yani kararları, gereksinimleri ve yol haritasını tek çatı altında toplar. Ürünle ilgili kararların nasıl alındığını ve nasıl planlandığını anlamak isteyen herkes oradan başlar. Belgeler Türkçe yazılır. Bu sitedeki ürün bilgileri de o belgelere dayanır.
 
 {{PRODUCT_NAME}} henüz kullanıma açılmadı. Bu yüzden belgelerdeki kurallar şimdilik birer gereksinim olarak duruyor. Gereksinim, ürünün karşılaması gereken bir kuraldır.
 

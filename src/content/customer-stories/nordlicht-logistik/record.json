@@ -14,7 +14,7 @@
     { "value": 3, "format": "number", "demo": true,
       "label": { "de-DE": "Kundenportale mit einer gemeinsamen Anmeldung", "en-GB": "customer portals with one shared sign-in", "tr-TR": "müşteri portalı artık tek bir ortak girişi paylaşıyor" } },
     { "value": 1250, "format": "number", "demo": true,
-      "label": { "de-DE": "Beschäftigte melden sich im Pilot nur über die Firmenanmeldung an", "en-GB": "staff sign in only through company sign-in in the pilot", "tr-TR": "çalışan, pilot projede yalnız şirket girişiyle oturum açıyor" } },
+      "label": { "de-DE": "Beschäftigte melden sich im Pilot nur über die Firmenanmeldung an", "en-GB": "staff sign in only through company sign-in in the pilot", "tr-TR": "çalışan, pilot projede yalnız şirket girişini kullanıyor" } },
     { "value": 0.41, "format": "percent", "demo": true,
       "label": { "de-DE": "weniger Anfragen zum Zurücksetzen von Passwörtern in der Pilotgruppe", "en-GB": "fewer password reset requests in the pilot group", "tr-TR": "pilot grupta parola sıfırlama istekleri bu oranda azaldı" } }
   ],
@@ -26,7 +26,7 @@
   "sector": { "de-DE": "Logistik", "en-GB": "Logistics", "tr-TR": "Lojistik" },
   "metric": {
     "value": { "de-DE": "1.250", "en-GB": "1,250", "tr-TR": "1.250" },
-    "label": { "de-DE": "Beschäftigte nur noch mit Firmenanmeldung", "en-GB": "staff signing in only through company sign-in", "tr-TR": "çalışan yalnız şirket girişiyle oturum açıyor" },
+    "label": { "de-DE": "Beschäftigte nur noch mit Firmenanmeldung", "en-GB": "staff signing in only through company sign-in", "tr-TR": "çalışan yalnız şirket girişini kullanıyor" },
     "demo": true
   }
 }

@@ -23,13 +23,13 @@
         },
         {
           "icon": "code",
-          "title": { "de-DE": "Offen aus Überzeugung", "en-GB": "Open by conviction", "tr-TR": "İnançla açık" },
+          "title": { "de-DE": "Offen aus Überzeugung", "en-GB": "Open by conviction", "tr-TR": "İnandığımız için açığız" },
           "text": { "de-DE": "Unser Code steht unter der MIT-Lizenz. Wer will, kann jede Zeile prüfen.", "en-GB": "Our code is MIT-licensed. Anyone who wishes can examine every line.", "tr-TR": "Kodumuz MIT lisanslıdır. İsteyen her satırını inceleyebilir." }
         },
         {
           "icon": "eye",
-          "title": { "de-DE": "Ehrlich über den Stand", "en-GB": "Honest about status", "tr-TR": "Durum konusunda dürüst" },
-          "text": { "de-DE": "Wir nennen „geplant“, was geplant ist, auch wenn „fertig“ schöner klänge.", "en-GB": "We call “planned” what is planned, even when “done” would sound nicer.", "tr-TR": "Planlanan işe “planlandı” deriz, “bitti” kulağa daha hoş gelse bile." }
+          "title": { "de-DE": "Ehrlich über den Stand", "en-GB": "Honest about status", "tr-TR": "Durumu olduğu gibi söyleriz" },
+          "text": { "de-DE": "Wir nennen „geplant“, was geplant ist, auch wenn „fertig“ schöner klänge.", "en-GB": "If something is planned, we call it “planned”, even when “done” would sound nicer.", "tr-TR": "Planlanan işe “planlandı” deriz, “bitti” kulağa daha hoş gelse bile." }
         },
         {
           "icon": "globe",
@@ -48,7 +48,7 @@
         {
           "icon": "euro",
           "title": { "de-DE": "Faires Gehalt, offen genannt", "en-GB": "Fair pay, stated openly", "tr-TR": "Açıkça yazılan adil maaş" },
-          "text": { "de-DE": "Jahresgehälter zwischen 58.000 und 92.000 EUR, die Spanne steht in jeder Stellenanzeige.", "en-GB": "Annual salaries between EUR 58,000 and 92,000, with the range stated in every vacancy.", "tr-TR": "Yıllık maaşlar 58.000 ile 92.000 EUR arasındadır. Aralık her ilanda açıkça yazar." }
+          "text": { "de-DE": "Jahresgehälter zwischen 58.000 und 92.000 €, die Spanne steht in jeder Stellenanzeige.", "en-GB": "Annual salaries of between €58,000 and €92,000, with the range stated in every vacancy.", "tr-TR": "Yıllık maaşlar 58.000 ile 92.000 avro arasındadır. Maaş aralığı her ilanda açıkça yazar." }
         },
         {
           "icon": "globe",
@@ -57,7 +57,7 @@
         },
         {
           "icon": "book",
-          "title": { "de-DE": "2.000 EUR Lernbudget", "en-GB": "EUR 2,000 learning budget", "tr-TR": "2.000 EUR öğrenme bütçesi" },
+          "title": { "de-DE": "2.000 € Lernbudget", "en-GB": "€2,000 learning budget", "tr-TR": "2.000 avro öğrenme bütçesi" },
           "text": { "de-DE": "Jedes Jahr für Kurse, Bücher und Konferenzen.", "en-GB": "Every year, for courses, books and conferences.", "tr-TR": "Her yıl kurslar, kitaplar ve konferanslar için." }
         },
         {
@@ -73,7 +73,7 @@
         {
           "icon": "heart",
           "title": { "de-DE": "Vorsorge und Mobilität", "en-GB": "Pension and travel", "tr-TR": "Emeklilik ve ulaşım" },
-          "text": { "de-DE": "Zuschuss zur betrieblichen Altersvorsorge und zum Nahverkehr.", "en-GB": "Contributions to your workplace pension and to public transport.", "tr-TR": "Emeklilik birikiminize ve toplu taşımaya katkı." }
+          "text": { "de-DE": "Zuschuss zur betrieblichen Altersvorsorge und zum Nahverkehr.", "en-GB": "Contributions towards your workplace pension and public transport.", "tr-TR": "Emeklilik birikiminize ve toplu taşımaya katkı." }
         }
       ]
     },

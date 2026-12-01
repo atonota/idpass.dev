@@ -8,9 +8,9 @@ demo: true
 
 ## Gone, but not locked out
 
-Friday is her last day. IT disables the company account, the laptop goes back, the building pass is left at reception. On Monday she signs in all the same: with the personal Google account she signed up with months ago. IT has no hold over that account.
+Friday is her last day. IT disables the company account, the laptop goes back, the building pass is left at reception. On Monday she signs in all the same: with the personal Google account she signed up with months ago. IT has no control over that account.
 
-Every company that wants to control how its staff sign in knows this gap. Then there is a quieter risk: the takeover of accounts opened in advance. Someone opens an account with your e-mail address before you do. If a system links accounts by e-mail address alone, that person will later be sitting inside your account.
+Every company that wants to control how its staff sign in knows this gap. Then there is a quieter risk: the takeover of accounts opened in advance. Someone opens an account with your email address before you do. If a system links accounts by email address alone, that person will later be sitting inside your account.
 
 ## Our recommended approach
 
@@ -18,20 +18,20 @@ Every company that wants to control how its staff sign in knows this gap. Then t
 
 Your organisation requires its own company sign-in in {{PRODUCT_NAME}}. Your staff then cannot sign in with a personal social account. Once IT disables a company account, that should close the last way in. The rule depends on a role. The code that grants this role from the membership is still missing.
 
-### Never link accounts by e-mail address
+### Never link accounts by email address
 
-{{PRODUCT_NAME}} links an external account by the platform's name and its unchanging user number, never by e-mail address. The rule works in four steps:
+{{PRODUCT_NAME}} links an external account by the platform's name and its unchanging user number, never by email address. The rule works in four steps:
 
-1. If the platform does not report a confirmed e-mail address, the system rejects the sign-in.
-2. If no account with that e-mail address exists yet, a new one is opened. The person cannot type in the address themselves.
+1. If the platform does not report a confirmed email address, the system rejects the sign-in.
+2. If no account with that email address exists yet, a new one is opened. The person cannot type in the address themselves.
 3. If an account already exists, Keycloak asks. The person confirms the link.
 4. The person then signs in again with the password of the existing account.
 
-An e-mail link never links accounts either. Knowing your address puts no key in anyone's hand.
+An email link never links accounts either. Knowing your address puts no key in anyone's hand.
 
 ### Exceptions only with a second person
 
-The company provider must report confirmed e-mail addresses. Without that rule it needs an exception record in Frappe. One person requests the record and a second person approves it. An approved record is never changed or deleted: every change creates a new record, so the history stays legible. Social platforms never receive an exception. The domain in the record must belong to the organisation.
+The company provider must report confirmed e-mail addresses. Without that confirmation, the provider needs an exception record in Frappe. One person requests the record and a second person approves it. An approved record is never changed or deleted: every change creates a new record, so the history stays legible. Social platforms never receive an exception. The domain in the record must belong to the organisation.
 
 ## Capabilities this solution uses
 
@@ -39,4 +39,4 @@ The company provider must report confirmed e-mail addresses. Without that rule i
 
 ## What is still missing
 
-The goal is clear: whoever leaves the company also leaves your applications. There is still work to do before then. The DNS check of the domain is still planned. Until it exists, an exception record requires evidence. Read the background on linking in [Why an e-mail address never links accounts](resource:email-linking).
+The goal is clear: whoever leaves the company also leaves your applications. There is still work to do before then. The DNS check of the domain is still planned. Until it exists, an exception record requires evidence. Read the background on linking in [Why an email address alone never links accounts](resource:email-linking).

@@ -2,31 +2,73 @@
 // Builds every published page of every locale from the content records.
 import Base from '../layouts/Base.astro';
 import { PRODUCT_NAME } from '../site.config.mjs';
+import { t } from '../i18n/index.mjs';
 import { loadSite, type Locale, type Route } from '../lib/content';
+import { robotsContent } from '../lib/robots.mjs';
+import { absoluteOf, hrefOf, movedRoutes } from '../lib/routes.mjs';
+import { SEARCH_INDEXING } from '../site.config.mjs';
 import DetailView from '../views/DetailView.astro';
 import HomeView from '../views/HomeView.astro';
 import PageView from '../views/PageView.astro';
 
 export async function getStaticPaths() {
   const site = await loadSite();
-  return site.routes.map((route: Route) => ({ params: { route: route.path }, props: { route } }));
+  const pages = site.routes.map((route: Route) => ({ params: { route: route.path }, props: { route, moved: null } }));
+  // Old addresses of renamed records send visitors on (GitHub Pages cannot answer with a 301).
+  const moved = movedRoutes(site.records, site.routes).map((m: any) => ({ params: { route: m.path }, props: { route: null, moved: m } }));
+  return [...pages, ...moved];
 }
 
 interface Props {
-  route: Route;
+  route: Route | null;
+  moved: { path: string; locale: Locale; to: string } | null;
 }
 
-const { route } = Astro.props;
+const { moved } = Astro.props;
+const route = Astro.props.route as Route;
 const site = await loadSite();
-const record = site.byKey.get(route.key)!;
-const locale = route.locale as Locale;
-const tr = record.t[locale];
-const isHome = route.key === 'page:home';
-const indexable = route.key !== 'page:thank_you';
+const robots = robotsContent({ indexable: false, searchIndexing: SEARCH_INDEXING });
+const record = moved ? null : site.byKey.get(route.key)!;
+const locale = (moved ? moved.locale : route.locale) as Locale;
+const tr = record?.t[locale];
+const isHome = !moved && route.key === 'page:home';
+const indexable = !moved && route.key !== 'page:thank_you';
 ---
 
+{
+  moved && (
+    <html lang={locale}>
+      <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta name="robots" content={robots} />
+        <meta name="googlebot" content={robots} />
+        <meta name="tdm-reservation" content="1" />
+        <link rel="author" href={hrefOf('humans.txt')} />
+        <meta http-equiv="refresh" content={`0; url=${hrefOf(moved.to)}`} />
+        <link rel="canonical" href={absoluteOf(moved.to)} />
+        <title>{t(locale, 'moved.title')}</title>
+        <style is:inline>
+          body { margin: 0; padding: 1.5rem; font: 1rem/1.5 system-ui, sans-serif; }
+          a { display: inline-flex; align-items: center; min-height: 44px; }
+        </style>
+      </head>
+      <body>
+        <main>
+          <h1>{t(locale, 'moved.title')}</h1>
+          <p>{t(locale, 'moved.text')}</p>
+          <p><a href={hrefOf(moved.to)}>{t(locale, 'moved.link')}</a></p>
+        </main>
+      </body>
+    </html>
+  )
+}
+{
+  !moved && record && tr && (
 <Base locale={locale} title={isHome ? `${PRODUCT_NAME}: ${tr.title}` : tr.title} fullTitle={isHome} description={tr.summary} routeKey={route.key} indexable={indexable}>
   {isHome && <HomeView site={site} record={record} locale={locale} />}
   {!isHome && route.type === 'page' && <PageView site={site} record={record} route={route} />}
   {route.type !== 'page' && <DetailView site={site} record={record} route={route} />}
 </Base>
+  )
+}

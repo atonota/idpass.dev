@@ -192,6 +192,14 @@ Liste sayfaları geniş ekranda üç sütun gösterir. Tablette iki sütun, tele
 - Haberler sayfasında en yeni haber öne çıkar. Diğer haberler tarih çizgisinde durur.
 - Kariyer sayfası açık pozisyonları tabloda gösterir.
 
+## İş ilanları
+
+İlan adı üç parçadan oluşur: düzey, teknoloji ya da alan ve rol. Örneğin “Kıdemli Python Backend Geliştirici” yazın. Frappe ve Keycloak gibi ürün adları başlıkta yer almaz. Bu adları ilanın aranan nitelikler bölümüne yazın.
+
+Her ilanın `record.json` dosyasında `level` alanı vardır. Değer şu dördünden biridir: `junior`, `mid`, `senior` ya da `lead`. Kariyer sayfası düzeyi tabloda gösterir. Ziyaretçi ilanları düzeye göre süzebilir.
+
+İlan adı değişince adresi de değişir. Eski adres çalışmaya devam etmelidir. Bunun için eski adres parçasını `old_slugs` alanına yazın. Site eski adreste küçük bir yönlendirme sayfası üretir. Bu sayfa ziyaretçiyi yeni adrese gönderir.
+
 ## Çerez bildirimi
 
 Site ilk ziyarette ekranın altında bir çerez bildirimi gösterir. Bildirimde üç düğme vardır: “Tümünü kabul et”, “Tümünü reddet” ve “Ayarlar”. Kabul ve ret düğmeleri aynı görünür. Kurallar bunu ister.

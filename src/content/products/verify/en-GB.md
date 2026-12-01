@@ -16,7 +16,7 @@ Friday afternoon, shortly before the weekend. An account asks for new bank detai
 
 Some actions need more than a sign-in. A new customer opens an account. A person changes their bank details. A merchant applies for a higher limit. At moments like these you want to know who is really in front of the screen.
 
-{{PRODUCT_NAME}} Verify will take on this check. An external provider will then check the ID document and compare the face. The Frappe part of {{PRODUCT_NAME}} assesses the result against its own rules. Only then does it allow the action.
+{{PRODUCT_NAME}} Verify will take on this check. An external provider will then check the ID document and compare the face. The Frappe part of {{PRODUCT_NAME}} will assess the result against its own rules. Only then will it allow the action.
 
 <div data-embed="capabilities"></div>
 
@@ -36,7 +36,7 @@ Raw document and face data never reach the decision record. It holds only the re
 
 ## Pricing
 
-Verify adds to a {{PRODUCT_NAME}} plan. All prices are per month in euros, excluding VAT.
+Verify is an add-on to a {{PRODUCT_NAME}} plan. All prices are per month in euros, excluding VAT.
 
 <div data-embed="pricing"></div>
 
@@ -73,6 +73,6 @@ The decision record holds no raw document or face data. It keeps only the result
 <details>
 <summary>Is a face check enough to recover an account?</summary>
 
-No. A face check alone is not enough. Recovery will be a separate review in [{{PRODUCT_NAME}} Strong Auth](product:strong-auth).
+No. A face check alone is not enough. Recovery will go through a separate review in [{{PRODUCT_NAME}} Strong Auth](product:strong-auth).
 
 </details>

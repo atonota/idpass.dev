@@ -25,11 +25,11 @@ Giriş sistemini taşımak, aile hâlâ içinde otururken ev taşımaya benzer. 
 
 ## E-posta ile hesap bağlama yok
 
-{{PRODUCT_NAME}} dış bir hesabı, platformun adına ve o platformdaki değişmeyen kullanıcı numarasına bakarak bağlar. E-posta adresi tek başına hiçbir zaman hesap bağlamaz. Böylece iyi bilinen bir tuzak kapalı kalır: kimse başkasının e-posta adresiyle önceden hesap açıp o hesabı sonradan ele geçiremez. Geçişte bunun anlamı açık: herkes kendi hesap bağlamasını kendisi onaylar. Arka planı [E-posta adresi neden tek başına hesap bağlamaz](resource:email-linking) yazısında okuyabilirsiniz.
+{{PRODUCT_NAME}} dış bir hesabı, platformun adına ve o platformdaki değişmeyen kullanıcı numarasına bakarak bağlar. E-posta adresi tek başına hiçbir zaman hesap bağlamaz. Böylece iyi bilinen bir tuzak kapalı kalır: kimse başkasının e-posta adresiyle önceden hesap açıp o hesabı sonradan ele geçiremez. Geçişte bunun anlamı açık: herkes kendi hesap bağlamasını kendisi onaylar. Arka planı [E-posta adresi tek başına hesap bağlamaz](resource:email-linking) yazısında okuyabilirsiniz.
 
 ## Süre ve fiyat
 
-Bir proje, taşınacak hesap ve yöntem sayısına göre dört ile sekiz hafta sürer. 25.000 hesaba kadar sabit fiyat 9.800 EUR ile başlar. KDV fiyata dahil değildir.
+Bir proje, taşınacak hesap ve yöntem sayısına göre dört ile sekiz hafta sürer. 25.000 hesaba kadar sabit fiyatlar 9.800 avrodan başlar. KDV fiyata dâhil değildir.
 
 ## Sık sorulan sorular
 

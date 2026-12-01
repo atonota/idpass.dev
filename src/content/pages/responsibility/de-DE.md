@@ -9,7 +9,7 @@ demo: true
 
 ## Unser Anspruch
 
-Eine Anmeldung ist die Türklinke, die Menschen jeden Tag drücken, oft mehrmals und oft in Eile. Klemmt sie, kostet das Nerven. Ist sie unsicher, gefährdet das andere. Deshalb muss sie sicher, verständlich und für alle zugänglich sein. Wir setzen uns konkrete Ziele und berichten offen, wo wir stehen.
+Eine Anmeldung ist die Türklinke, die Menschen jeden Tag drücken, oft mehrmals und oft in Eile. Klemmt sie, kostet das Nerven. Ist sie unsicher, gefährdet sie andere Menschen. Deshalb muss sie sicher, verständlich und für alle zugänglich sein. Wir setzen uns konkrete Ziele und berichten offen, wo wir stehen.
 
 <div data-embed="stats"></div>
 
@@ -23,7 +23,7 @@ Eine Anmeldung ist die Türklinke, die Menschen jeden Tag drücken, oft mehrmals
 ## Menschen
 
 - Wir zahlen nach offenen Gehaltsbändern. Jede Person kennt das Band ihrer Rolle, und das Gehalt wird nicht zum Pokerspiel.
-- Jede Person erhält 2.000 EUR Lernbudget pro Jahr.
+- Jede Person erhält 2.000 € Lernbudget pro Jahr.
 - Wir fördern Frauen in technischen Rollen, zum Beispiel mit Mentoring und Praktika.
 - Wer einen Verstoß bemerkt, kann ihn sicher über unser [Hinweisgebersystem](page:speak_up) melden.
 

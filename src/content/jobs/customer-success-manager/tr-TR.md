@@ -1,7 +1,7 @@
 ---
-title: "Müşteri Başarısı Yöneticisi"
+title: "Kıdemli Müşteri Başarısı Yöneticisi"
 summary: "{{PRODUCT_NAME}} ürününü ilk kullanacak şirketlere, ilk görüşmeden girişin artık kimsenin aklına gelmediği güne kadar siz eşlik edersiniz."
-slug: "musteri-basarisi-yoneticisi"
+slug: "kidemli-musteri-basarisi-yoneticisi"
 status: "published"
 demo: true
 date: "2026-11-27"
@@ -23,7 +23,7 @@ employment: "Tam zamanlı"
 
 ## Sizden beklediklerimiz
 
-- Şirketlere yönelik SaaS ürünlerinde en az üç yıllık müşteri başarısı deneyimi
+- Şirketlere yönelik SaaS ürünlerinde en az beş yıllık müşteri başarısı deneyimi. Bu yılların bir kısmında büyük şirket müşterilerini kendiniz yönetmiş olmanız tercih sebebidir.
 - Giriş ve kimlik konusunda temel bilgi, örneğin tek oturum açma ya da OIDC
 - Teknik konuları herkesin anlayacağı biçimde anlatmaktan keyif almak
 - Atölyelerde, teknik ekiplerin karşısında bile kendinden emin bir duruş
@@ -31,4 +31,4 @@ employment: "Tam zamanlı"
 
 ## Size sunduklarımız
 
-Yıllık maaşınız 58.000 ile 70.000 avro arasında olur. Buna yılda 30 gün izin, yılda 2.000 avro öğrenme bütçesi ve açık kaynak katkıları için beş gün eklenir. Bütün olanakları [Kariyer](page:careers) sayfasında bulabilirsiniz.
+Yıllık maaşınız 68.000 ile 80.000 avro arasında olur. Buna yılda 30 gün izin, yılda 2.000 avro öğrenme bütçesi ve açık kaynak katkıları için beş gün eklenir. Bütün olanakları [Kariyer](page:careers) sayfasında bulabilirsiniz.

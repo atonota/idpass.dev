@@ -6,7 +6,7 @@ Sitede örnek içerik vardır. Örnek içerik gerçek değildir. Yayından önce
 
 Bu liste bir yayın engeli değildir. Liste, gerçek bilgiyle değiştirmeniz gereken içeriği gösterir.
 
-Listede 259 madde var.
+Listede 263 madde var.
 
 ## Ayarlar
 
@@ -124,6 +124,13 @@ Fotoğrafların kaynakları `GORSEL-KAYNAKLARI.md` dosyasındadır. Fotoğrafı 
 - [ ] Almanca metin (yayında): `src/content/jobs/frontend-engineer/de-DE.md`
 - [ ] İngilizce metin (yayında): `src/content/jobs/frontend-engineer/en-GB.md`
 - [ ] Türkçe metin (yayında): `src/content/jobs/frontend-engineer/tr-TR.md`
+
+### jobs/fullstack-developer
+
+- [ ] Kayıt verisi: `src/content/jobs/fullstack-developer/record.json`. İçinde 3 demo liste öğesi var. Not: The job advert, location, salary and benefits are demo content. Real: sign-in and permission are separate, the Frappe part is built with the corecore SDK, sign-in screens are planned with Keycloakify and React, three languages.
+- [ ] Almanca metin (yayında): `src/content/jobs/fullstack-developer/de-DE.md`
+- [ ] İngilizce metin (yayında): `src/content/jobs/fullstack-developer/en-GB.md`
+- [ ] Türkçe metin (yayında): `src/content/jobs/fullstack-developer/tr-TR.md`
 
 ### jobs/identity-engineer
 

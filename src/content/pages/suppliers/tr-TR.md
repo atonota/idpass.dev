@@ -1,7 +1,7 @@
 ---
 title: "Tedarikçiler"
 nav: "Tedarikçiler"
-summary: "Bize tedarik sağlayan, güvenliğimizin de bir parçası olur. Güvenliği, kişisel verileri ve adil çalışmayı ciddiye alan tedarikçilerle çalışırız. İş birliğinin nasıl başladığını burada okuyun."
+summary: "Bize ürün ya da hizmet sağlayan, güvenliğimizin de bir parçası olur. Güvenliği, kişisel verileri ve adil çalışmayı ciddiye alan tedarikçilerle çalışırız. İş birliğinin nasıl başladığını burada okuyun."
 path: "/sirket/tedarikciler"
 status: "published"
 demo: true
@@ -18,7 +18,7 @@ demo: true
 - **Adil çalışma.** İnsan haklarına saygı gösterir, adil ücret öder, çocuk işçiliğine ve zorla çalıştırmaya göz yummazsınız.
 - **Dürüstlük.** Rüşveti reddeder, çıkar çatışmalarını açıkça bildirirsiniz.
 - **Çevre.** Enerjiyi ve malzemeyi tutumlu kullanırsınız.
-- **Ulaşılabilirlik.** Güvenlik olayları için sabit bir muhatap bildirirsiniz. Bir şey ters gittiğinde kimi arayacağımızı o an biliriz.
+- **Ulaşılabilirlik.** Güvenlik olayları için adı belli bir muhatap bildirirsiniz. Bir şey ters gittiğinde kimi arayacağımızı o an biliriz.
 
 ## Birlikte çalışmaya giden yol
 

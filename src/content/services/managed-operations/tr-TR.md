@@ -34,7 +34,7 @@ Ne kadar hızlı devreye gireceğimiz, arızanın kaç kişiyi etkilediğine ba�
 
 ## Süre ve fiyat
 
-Sözleşme on iki ay sürer, ardından her yıl kendiliğinden bir yıl daha uzar. Aylık ücret 1.450 EUR tutar. Kurulum için bir kez 2.900 EUR ödersiniz. Fiyatlara KDV dahil değildir.
+Sözleşme on iki ay sürer, ardından her yıl kendiliğinden bir yıl daha uzar. Aylık ücret 1.450 avrodur. Kurulum için bir kez 2.900 avro ödersiniz. Fiyatlara KDV dâhil değildir.
 
 ## Sık sorulan sorular
 

@@ -65,6 +65,28 @@ export function buildRoutes(records) {
   return routes;
 }
 
+/**
+ * Old addresses of detail records whose slug changed (record field old_slugs: { [locale]: slug }).
+ * Each one gets a small page that sends visitors on to the current address.
+ * Returns { path, locale, to } with "to" the current route path.
+ */
+export function movedRoutes(records, routes) {
+  const taken = new Set(routes.map((r) => r.path));
+  const out = [];
+  for (const record of records) {
+    for (const [code, slug] of Object.entries(record.old_slugs ?? {})) {
+      const current = routes.find((r) => r.key === `${record.type}:${record.id}` && r.locale === code);
+      if (!current || !SLUG.test(slug)) continue;
+      const path = `${current.path.slice(0, current.path.lastIndexOf('/'))}/${slug}`;
+      if (path === current.path) continue;
+      if (taken.has(path)) throw new Error(`${record.type} ${record.id}: old address ${path} belongs to another page`);
+      taken.add(path);
+      out.push({ path, locale: code, to: current.path });
+    }
+  }
+  return out;
+}
+
 /** Index of routes by key and locale. */
 export function routeIndex(routes) {
   const map = new Map();

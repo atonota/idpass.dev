@@ -1,7 +1,7 @@
 ---
-title: "Imprint"
+title: "Legal notice"
 nav: "Imprint"
-summary: "Legal information about the provider of this website under § 5 of the German Digital Services Act (DDG)."
+summary: "Legal information about the provider of this website under § 5 of the German Digital Services Act (Digitale-Dienste-Gesetz, DDG)."
 path: "/imprint"
 status: "draft"
 demo: true
@@ -19,7 +19,7 @@ Germany
 ## Contact
 
 Phone: +49 30 1234567\
-E-mail: info@example.com
+Email: info@example.com
 
 ## Responsible for the content
 

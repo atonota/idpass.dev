@@ -11,7 +11,7 @@ demo: true
 
 Usulsüzlükler, kimsenin bakmadığı yerde büyür. Çoğu zaman biri onları erkenden fark eder, ama sonuçlarından çekindiği için susar. Bu çekinceyi ortadan kaldırmak istiyoruz. Bu yüzden çalışanlar, iş adayları, tedarikçiler, iş ortakları ve diğer herkes burada bildirimde bulunabilir. Süreç, Avrupa Birliğinin 2019/1937 sayılı Direktifini ve bu direktife dayanan ulusal yasaları izler. Bu yasalardan biri, Almanya'nın bildirimde bulunan kişileri koruyan kanunudur (HinSchG).
 
-## Neleri bildirebilirsiniz?
+## Neleri bildirebilirim?
 
 - Dolandırıcılık, rüşvet ve yolsuzluk
 - Kişisel verilerin korunmasına ve bilgi güvenliğine aykırılıklar

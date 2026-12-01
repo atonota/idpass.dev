@@ -11,12 +11,12 @@
   },
   "skip": "İçeriğe geç",
   "header": {
-    "logoName": "{product}, Ana sayfa",
+    "logoName": "{product}, ana sayfa",
     "menu": "Menü",
     "navLabel": "Ana menü",
     "language": "Dil",
     "languageButton": "Dil: {language}",
-    "notAvailable": "Henüz mevcut değil"
+    "notAvailable": "Henüz hazır değil"
   },
   "nav": {
     "offerings": "Ürün ve hizmetler",
@@ -25,9 +25,9 @@
     "primaryAction": "Ekibimizle görüşün"
   },
   "theme": {
-    "toLight": "Açık temayı kullanın",
-    "toDark": "Koyu temayı kullanın",
-    "toAuto": "Sistem temasını kullanın"
+    "toLight": "Açık temayı kullan",
+    "toDark": "Koyu temayı kullan",
+    "toAuto": "Sistem temasını kullan"
   },
   "footer": {
     "label": "Alt bilgi",
@@ -74,7 +74,7 @@
     "solutions": "İlgili çözümler",
     "resources": "İlgili kaynaklar",
     "capabilities": "Özellikler ve durumları",
-    "back": "“{page}” sayfasına dönün",
+    "back": "“{page}” sayfasına dön",
     "more": "Devamını okuyun: {title}",
     "services": "İlgili hizmetler",
     "stories": "Müşteri hikâyeleri",
@@ -109,23 +109,23 @@
     }
   },
   "home": {
-    "ctaProduct": "Ürünü inceleyin",
-    "ctaSolutions": "Çözümleri inceleyin",
+    "ctaProduct": "Ürünü incele",
+    "ctaSolutions": "Çözümleri incele",
     "valueTitle": "{product} size neler sunacak?",
     "valueIntro": "Yedi vaat, yedi dürüst durum etiketi. Bugün hiçbiri kullanıma açık değil. Her kart işin ne kadar ilerlediğini size açıkça söylüyor.",
     "audienceTitle": "Nereden devam etmek istersiniz?",
     "businessTitle": "Şirketler için",
-    "businessText": "{product} ürününün hangi sorunu çözdüğünü ve şirketinizin girişi nasıl sıkıca elinde tuttuğunu okuyun.",
+    "businessText": "{product} ürününün hangi sorunu çözdüğünü ve şirketinizin girişi nasıl sıkıca elinde tutacağını okuyun.",
     "developersTitle": "Geliştirici ekipler için",
     "developersText": "Bir uygulamayı OIDC ile nasıl bağlayacağınızı ve hangi parçaların bugün hazır olduğunu okuyun.",
     "docsCentre": "Teknik belgeler (yönerge sitesi)",
     "storyTitle": "Sıradan bir pazartesi, yalnızca daha sakin",
-    "storyIntro": "{product} çalışmaya başladığında giriş böyle hissettirecek: Sıradan bir iş gününden üç sahne."
+    "storyIntro": "{product} çalışmaya başladığında giriş işte böyle olacak: sıradan bir iş gününden üç sahne."
   },
   "listing": {
     "docsTitle": "Teknik belgeler",
     "docsText": "Gereksinimler, kararlar ve ayrıntılı geliştirme durumu projenin yönerge sitesindedir.",
-    "docsLink": "Yönerge sitesini açın",
+    "docsLink": "Yönerge sitesini aç",
     "empty": "Burada henüz yayımlanmış bir kayıt yok."
   },
   "product": {
@@ -148,7 +148,7 @@
   },
   "trust": {
     "reportingClosed": "GitHub üzerinden gizli bildirim bu depoda henüz açılmadı. Bu yüzden şimdilik oradan gizli bildirim gönderemezsiniz. Lütfen açığı herkese açık bir konu olarak yazmayın.",
-    "reportLink": "Güvenlik açığını gizli bildirin",
+    "reportLink": "Güvenlik açığını gizli bildir",
     "securityTxt": "security.txt dosyasındaki bilgiler",
     "statusPage": "Hizmet durum sayfası",
     "reportIntro": "Güvenlik açıklarını {repo} deposunda GitHub'ın gizli bildirim yoluyla bildirin."
@@ -159,10 +159,10 @@
     "contextTopic": "Konu: {topic}",
     "channelsTitle": "Bugün açık olan kanallar",
     "technical": "Teknik sorularınızı {repo} deposunda konu açarak sorun.",
-    "technicalLink": "{repo} deposunun konularını açın",
+    "technicalLink": "{repo} deposundaki konulara gidin",
     "security": "Güvenlik açığını herkese açık yazmayın. Önce güven merkezi sayfasını okuyun.",
     "securityLink": "Güven merkezine gidin",
-    "noChannel": "Müşteri talepleri için kanal henüz açılmadı. E-posta adresi, telefon ve form yoktur. Kanal açılınca bu sayfada yazacak.",
+    "noChannel": "Müşteri talepleri için kanal henüz açılmadı. E-posta adresi, telefon ve form yoktur. Kanal açılınca bu sayfada duyuracağız.",
     "intent": {
       "sales": "Satış",
       "demo": "Tanıtım",
@@ -179,21 +179,21 @@
       "media": "{product} hakkında yazıyorsunuz. Proje belgeleri herkese açıktır.",
       "general": "Başka bir sorunuz var. Teknik sorularınızı bugün konu açarak sorabilirsiniz."
     },
-    "formTitle": "Mesaj gönderin",
+    "formTitle": "Mesaj gönder",
     "formName": "Adınız",
     "formEmail": "E-posta adresiniz",
     "formMessage": "Mesajınız",
-    "formSend": "Gönderin"
+    "formSend": "Gönder"
   },
   "notFound": {
     "title": "Sayfa bulunamadı",
     "text": "Bu adres sitede yok. Sayfa taşınmış olabilir.",
-    "home": "Ana sayfaya dönün"
+    "home": "Ana sayfaya dön"
   },
   "redirect": {
     "title": "Ana sayfaya yönlendirme",
     "text": "Bu adres Almanca ana sayfaya gider.",
-    "link": "Almanca ana sayfaya geçin"
+    "link": "Almanca ana sayfaya geç"
   },
   "sitemap": {
     "intro": "Bu sayfa Türkçe yayımlanan bütün sayfaları gösterir."
@@ -206,9 +206,9 @@
     "perMonth": "aylık",
     "free": "Ücretsiz",
     "onRequest": "Teklif üzerine",
-    "popular": "En çok seçilen",
-    "cta": "Bu planı sorun",
-    "features": "Dahil olanlar"
+    "popular": "Önerilen",
+    "cta": "Bu plan hakkında bilgi alın",
+    "features": "Dâhil olanlar"
   },
   "capabilities": {
     "note": "{note}"
@@ -220,11 +220,11 @@
     "caption": "Ortamlara göre adresler",
     "environment": "Ortam",
     "login": "Giriş ekranı",
-    "api": "Program kapısı",
+    "api": "API adresi",
     "production": "Canlı ortam"
   },
   "logos": {
-    "label": "{product} ürününü deneyen kuruluşlar"
+    "label": "{product} ürününü deneyen örnek kuruluşlar"
   },
   "team": {
     "initials": "{name} adının baş harfleri"
@@ -232,10 +232,10 @@
   "form": {
     "required": "Zorunlu",
     "optional": "isteğe bağlı",
-    "errorsTitle": "Lütfen bilgilerinizi denetleyin.",
+    "errorsTitle": "Lütfen bilgilerinizi kontrol edin",
     "errorRequired": "Lütfen “{field}” alanını doldurun.",
     "errorEmail": "Lütfen geçerli bir e-posta adresi yazın.",
-    "errorChoice": "Lütfen “{field}” için bir seçenek seçin.",
+    "errorChoice": "Lütfen “{field}” için bir seçenek belirleyin.",
     "errorConsent": "Lütfen gizlilik bildirimini onaylayın.",
     "name": "Adınız",
     "email": "E-posta adresiniz",
@@ -245,12 +245,12 @@
     "subject": "Konu",
     "profile": "Profilinizin ya da özgeçmişinizin bağlantısı",
     "consent": "Gizlilik bildirimini okudum.",
-    "consentLink": "Gizlilik bildirimini okuyun",
-    "send": "Gönderin",
+    "consentLink": "Gizlilik bildirimini oku",
+    "send": "Gönder",
     "contactTitle": "Ekibimize mesaj",
-    "supportTitle": "Destek isteyin",
+    "supportTitle": "Destek iste",
     "speakUpTitle": "Bildirim yapın",
-    "applyTitle": "Hemen başvurun",
+    "applyTitle": "Hemen başvur",
     "category": "Bildirimin türü",
     "categoryCorruption": "Rüşvet ya da dolandırıcılık",
     "categoryDiscrimination": "Ayrımcılık ya da taciz",
@@ -270,13 +270,13 @@
     "label": "Çalışma günümüzden kareler"
   },
   "seo": {
-    "rights": "Kod MIT lisansıyla sunulur. Bu sitedeki metinlerin ve fotoğrafların bütün hakları saklıdır ve yapay zekâ modellerinin eğitiminde kullanılamaz. Fotoğraflar, görsel kaynakları listesindeki kendi lisanslarıyla kullanılır.",
+    "rights": "Kod MIT lisansıyla sunulur. Bu sitedeki metinlerin bütün hakları saklıdır ve yapay zekâ modellerinin eğitiminde kullanılamaz. Fotoğraflar, görsel kaynakları listesindeki kendi lisanslarıyla kullanılır.",
     "defaultImageAlt": "{product}: lacivert zemin üzerinde logonun renkleri"
   },
   "consent": {
     "label": "Çerez onayı",
     "title": "Seçim sizin, veri sizin",
-    "text": "İleride anonim kullanım istatistikleri ve pazarlama hizmetleri kullanmak istiyoruz. Bunu yalnız onayınızla yaparız. Bugün bu site bu hizmetlerin hiçbirini yüklemez. Reddetmek kabul etmek kadar kolaydır. Seçiminizi istediğiniz zaman değiştirebilirsiniz.",
+    "text": "İleride anonim kullanım istatistikleri toplamak ve pazarlama hizmetlerinden yararlanmak istiyoruz. Bunu yalnız onayınızla yaparız. Bugün bu site bu hizmetlerin hiçbirini yüklemez. Reddetmek kabul etmek kadar kolaydır. Seçiminizi istediğiniz zaman değiştirebilirsiniz.",
     "accept": "Tümünü kabul et",
     "reject": "Tümünü reddet",
     "settings": "Ayarlar",
@@ -287,16 +287,16 @@
     "analytics": "İstatistik",
     "analyticsText": "Örneğin Google Analytics ya da Yandex Metrica. Hangi sayfaların işe yaradığını anlamamızı sağlar.",
     "marketing": "Pazarlama",
-    "marketingText": "Örneğin Meta Pixel, Criteo, AdRoll ya da Taboola. Reklamları daha uygun hale getirir.",
+    "marketingText": "Örneğin Meta Pixel, Criteo, AdRoll ya da Taboola. Reklamları size daha uygun hâle getirir.",
     "policy": "Çerez politikasını okuyun",
     "saved": "Seçiminiz kaydedildi."
   },
   "combo": {
-    "choose": "Seçin"
+    "choose": "Seç"
   },
   "card": {
-    "more": "Ayrıntılar",
-    "story": "Hikâyeyi okuyun",
+    "more": "Ayrıntıları görün",
+    "story": "Hikâyeyi oku",
     "read": "Okumaya devam edin",
     "featured": "Öne çıkan",
     "latest": "En yeni haber"
@@ -307,7 +307,7 @@
     "feature": "Özellik"
   },
   "filter": {
-    "label": "Türe göre süzün",
+    "label": "Türe göre süz",
     "all": "Tümü"
   },
   "jobs": {
@@ -315,7 +315,16 @@
     "role": "Pozisyon",
     "location": "Yer",
     "employment": "Çalışma biçimi",
-    "open": "İlanı açın"
+    "open": "İlanı aç",
+    "level": "Düzey",
+    "levelFilter": "Düzeye göre süz",
+    "levelAll": "Tüm düzeyler",
+    "levels": {
+      "junior": "Junior",
+      "mid": "Mid-Level",
+      "senior": "Kıdemli",
+      "lead": "Lider"
+    }
   },
   "news": {
     "all": "Bütün haberler"
@@ -323,7 +332,7 @@
   "sitemapGroups": {
     "offer": {
       "title": "Sunduklarımız",
-      "text": "Ürünler, hizmetler, çözümler ve müşterilerimizin deneyimleri."
+      "text": "Ürünler, hizmetler, çözümler ve örnek müşteri hikâyeleri."
     },
     "knowledge": {
       "title": "Bilgi ve haberler",
@@ -341,5 +350,10 @@
       "title": "Hizmet",
       "text": "Ana sayfa, iletişim, destek ve bu genel bakış."
     }
+  },
+  "moved": {
+    "title": "Bu sayfa taşındı",
+    "text": "Bu iş ilanının adresi değişti.",
+    "link": "Yeni adrese gidin"
   }
 }

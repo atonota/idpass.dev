@@ -32,9 +32,9 @@ Das Bild folgt einer Anmeldung mit Google, von der Schaltfläche in Ihrer Anwend
 {{PRODUCT_NAME}} arbeitet mit zwei Adressen, und jede hat genau eine Aufgabe:
 
 - `{{LOGIN_HOST}}` ist die Anmeldeseite. Hierhin schickt Ihre Anwendung die Person.
-- `{{API_HOST}}` ist das Programm-Gateway, also die Adresse für Programme. Es hat noch keine öffentlichen Routen.
+- `{{API_HOST}}` ist das API-Gateway, also die Adresse für Programme. Es hat noch keine öffentlichen Routen.
 
-Beide Adressen kommen aus der Konfiguration und stehen nie fest im Code. So trägt jede Umgebung ihre eigenen Adressen:
+Beide Adressen kommen aus der Konfiguration und stehen nie fest im Code. So hat jede Umgebung ihre eigenen Adressen:
 
 <div data-embed="environments"></div>
 
@@ -72,7 +72,7 @@ Diese Punkte sind noch offen:
 
 - DNS-Einträge und Live-Adressen.
 - Echte Konten bei Plattformen wie Google.
-- Öffentliche Routen am Programm-Gateway.
+- Öffentliche Routen am API-Gateway.
 - Ein dokumentierter Weg, über den externe Anwendungen sich als Client registrieren.
 - Anmeldeseiten mit Keycloakify.
 
@@ -82,6 +82,6 @@ Keiner dieser Teile wurde bisher auf einem Live-Server geprüft.
 
 Der Code liegt heute im Ordner `identity` von [{{CURRENT_REPO}}](ext:currentRepo). Das eigene Repository [{{PRODUCT_REPO}}](ext:productRepo) ist angelegt, wartet aber noch auf seinen Inhalt. corecore liegt in [{{CORECORE_REPO}}](ext:corecoreRepo).
 
-Die Arbeitsweise folgt einer festen Reihenfolge: Jede neue Funktion beginnt mit einem Test, erst danach entsteht der Code. Der eigene Code steht unter der MIT-Lizenz.
+Die Arbeitsweise folgt einer festen Reihenfolge: Jede neue Funktion beginnt mit einem Test, erst danach entsteht der Code. Unser eigener Code steht unter der MIT-Lizenz.
 
 Den Stand jeder Anforderung lesen Sie im Bericht zum [Entwicklungsstand](resource:development-status).

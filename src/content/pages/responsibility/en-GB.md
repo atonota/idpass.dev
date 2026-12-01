@@ -23,15 +23,15 @@ A sign-in is the door handle people press every day, often several times and oft
 ## People
 
 - We pay according to open salary bands. Everyone knows the band for their role, so pay never turns into a game of poker.
-- Everyone receives a learning budget of EUR 2,000 a year.
+- Everyone receives a learning budget of €2,000 a year.
 - We support women in technical roles, for example with mentoring and internships.
-- Anyone who notices a breach can report it safely through [Speak up](page:speak_up).
+- Anyone who notices a breach of our rules can report it safely through [Speak up](page:speak_up).
 
 ## Open source
 
 The product's own code is MIT licensed. Anyone can read it, check it and reuse it. The product has its own public [repository](ext:productRepo).
 
-We build on Keycloak (Apache-2.0) and Frappe (MIT). We neither copy nor change their code. When we find a fault in these projects, we report it there, where it can be fixed for everyone. Anyone who lives off open software should give something back: everyone in the team has five working days a year for their own contributions to open-source projects.
+We build on Keycloak (Apache-2.0) and Frappe (MIT). We neither copy nor change their code. When we find a bug in these projects, we report it there, where it can be fixed for everyone. Anyone who lives off open software should give something back: everyone in the team has five working days a year for their own contributions to open-source projects.
 
 ## Accessibility
 

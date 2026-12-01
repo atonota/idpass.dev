@@ -1,7 +1,7 @@
 ---
 title: "Trust centre"
 nav: "Trust centre"
-summary: "How we approach security, data protection and operations for {{PRODUCT_NAME}}, set out in the open and checkable. You can also report a vulnerability here."
+summary: "How we approach security, data protection and operations for {{PRODUCT_NAME}}, set out openly so that anyone can check it. You can also report a vulnerability here."
 path: "/trust-centre"
 status: "published"
 demo: true
@@ -13,9 +13,9 @@ Trust cannot simply be claimed. It grows from rules that anyone can check. This 
 
 The security rules come from the product analysis in the [guideline](ext:guidelineProduct). The [product page](product:idp-pass) shows where every capability stands today.
 
-- **The e-mail link never reveals an account.** Whoever asks for a link always reads the same sentence: “Check your e-mail.” So nobody learns whether an account lies behind the address.
+- **The email link never reveals an account.** Whoever asks for a link always reads the same sentence: “Check your email.” So nobody learns whether an account lies behind the address.
 - **Administrators use strong sign-in.** They need a passkey or a hardware key. Before sensitive actions they confirm their identity again.
-- **Recovery is a separate review.** Access to the e-mail inbox alone never recovers an account. A face check alone is not enough either.
+- **Recovery is a separate review.** Access to the email inbox alone never recovers an account. A face check alone is not enough either.
 - **A registered device is not proof of identity.** Forgetting a device ends every session on that device.
 - **Switching accounts never merges identities.** An open tab cannot carry on with the rights of the previous account.
 - **Support cannot skip a mandatory condition.** If a condition is missing, support cannot mark the case as “ready” either, however urgent the request may sound.
@@ -24,7 +24,7 @@ Beneath these sits a foundation of technical ground rules. The session cookie is
 
 <h2 id="report">Report a vulnerability</h2>
 
-Have you come across a weakness? Then please report it in confidence and not as a public issue. That way we can close the gap before others learn about it. We are grateful for every report.
+If you have come across a vulnerability, please report it in confidence and not as a public issue. That way we can close the gap before others learn about it. We are grateful for every report.
 
 <div data-embed="security-report"></div>
 
@@ -47,9 +47,9 @@ Every change passes through four environments, one stage at a time: alpha, beta,
 
 Our [support](page:support) team answers questions about operations.
 
-## Certificates and audits
+## Certifications and audits
 
-Independent bodies audit our security management regularly.
+Independent bodies will audit our security management regularly (Demo).
 
 - **ISO/IEC 27001 (Demo):** information security management system
 - **ISO/IEC 27701 (Demo):** privacy information management system
@@ -61,7 +61,7 @@ Customers can request audit reports, protected by a non-disclosure agreement.
 
 | Component | Licence |
 |---|---|
-| {{PRODUCT_NAME}}'s own code | MIT |
+| Our own {{PRODUCT_NAME}} code | MIT |
 | Keycloak | Apache-2.0 |
 | Forks of other projects | The licence of that project |
 | Outfit and JetBrains Mono fonts | SIL Open Font License 1.1 |

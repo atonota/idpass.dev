@@ -1,7 +1,7 @@
 ---
-title: "Customer Success Manager (m/w/d)"
+title: "Senior Customer Success Manager (m/w/d)"
 summary: "Sie begleiten die ersten Unternehmen, die {{PRODUCT_NAME}} einführen, vom ersten Gespräch bis zu dem Tag, an dem die Anmeldung niemandem mehr auffällt."
-slug: "customer-success-manager"
+slug: "senior-customer-success-manager"
 status: "published"
 demo: true
 date: "2026-11-27"
@@ -23,7 +23,7 @@ employment: "Vollzeit"
 
 ## Ihr Profil
 
-- Mindestens drei Jahre Erfahrung im Customer Success für B2B-SaaS
+- Mindestens fünf Jahre Erfahrung im Customer Success für B2B-SaaS, davon gern einige mit eigener Kundschaft im Unternehmensumfeld
 - Grundwissen über Anmeldung und Identität, zum Beispiel Single Sign-on oder OIDC
 - Freude daran, Technik verständlich zu erklären
 - Sicheres Auftreten in Workshops, auch vor technischen Teams
@@ -31,4 +31,4 @@ employment: "Vollzeit"
 
 ## Was wir bieten
 
-Sie erhalten ein Jahresgehalt zwischen 58.000 und 70.000 EUR. Dazu kommen 30 Tage Urlaub, 2.000 EUR Lernbudget im Jahr und fünf Tage für Open-Source-Beiträge. Alle Vorteile lesen Sie auf der Seite [Karriere](page:careers).
+Sie erhalten ein Jahresgehalt zwischen 68.000 und 80.000 EUR. Dazu kommen 30 Tage Urlaub, 2.000 € Lernbudget im Jahr und fünf Tage für Open-Source-Beiträge. Alle Vorteile lesen Sie auf der Seite [Karriere](page:careers).

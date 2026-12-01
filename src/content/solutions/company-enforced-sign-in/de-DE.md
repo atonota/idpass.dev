@@ -31,7 +31,7 @@ Auch ein Link per E-Mail verknüpft keine Konten. Wer nur Ihre Adresse kennt, ha
 
 ### Ausnahmen nur mit zweiter Person
 
-Der Firmenanbieter muss bestätigte E-Mail-Adressen melden. Fehlt diese Regel, braucht er einen Ausnahmeeintrag in Frappe. Eine Person beantragt den Eintrag, eine zweite gibt ihn frei. Ein freigegebener Eintrag wird weder geändert noch gelöscht: Jede Änderung erzeugt einen neuen Eintrag, und die Geschichte bleibt lesbar. Social-Media-Plattformen erhalten nie eine Ausnahme. Die Domain im Eintrag muss der Organisation gehören.
+Der Firmenanbieter muss bestätigte E-Mail-Adressen melden. Fehlt diese Regel, braucht er einen Ausnahmeeintrag in Frappe. Eine Person beantragt den Eintrag, eine zweite gibt ihn frei. Ein freigegebener Eintrag wird weder geändert noch gelöscht: Jede Änderung erzeugt einen neuen Eintrag, und der Verlauf bleibt nachvollziehbar. Social-Media-Plattformen erhalten nie eine Ausnahme. Die Domain im Eintrag muss der Organisation gehören.
 
 ## Welche Funktionen diese Lösung nutzt
 
@@ -39,4 +39,4 @@ Der Firmenanbieter muss bestätigte E-Mail-Adressen melden. Fehlt diese Regel, b
 
 ## Was noch fehlt
 
-Das Ziel ist klar: Wer das Unternehmen verlässt, verlässt auch Ihre Anwendungen. Bis dahin ist noch Arbeit zu tun. Die DNS-Prüfung der Domain ist noch geplant. Bis sie steht, verlangt ein Ausnahmeeintrag einen Nachweis. Die Hintergründe zur Verknüpfung lesen Sie im Beitrag [Warum eine E-Mail-Adresse keine Konten verknüpft](resource:email-linking).
+Das Ziel ist klar: Wer das Unternehmen verlässt, verlässt auch Ihre Anwendungen. Bis dahin ist noch Arbeit zu tun. Die DNS-Prüfung der Domain ist noch geplant. Bis sie steht, verlangt ein Ausnahmeeintrag einen Nachweis. Die Hintergründe zur Verknüpfung lesen Sie im Beitrag [Warum eine E-Mail-Adresse allein keine Konten verknüpft](resource:email-linking).

@@ -21,11 +21,11 @@
         },
         {
           "q": { "de-DE": "Was geschieht mit meinen Angaben?", "en-GB": "What happens to my details?", "tr-TR": "Bilgilerime ne olur?" },
-          "a": { "de-DE": "Wir nutzen sie nur, um Ihre Anfrage zu beantworten. Heute sendet das Formular noch gar nichts, es führt nur zur Dankeseite.", "en-GB": "We use them only to answer your enquiry. Today the form sends nothing at all, it only leads to the thank-you page.", "tr-TR": "Bilgilerinizi yalnız sorunuzu yanıtlamak için kullanırız. Form bugün hiçbir şey göndermez, yalnız teşekkür sayfasını açar." }
+          "a": { "de-DE": "Wir nutzen sie nur, um Ihre Anfrage zu beantworten. Heute sendet das Formular noch gar nichts, es führt nur zur Dankeseite.", "en-GB": "We use them only to answer your enquiry. At present the form sends nothing at all. It only leads to the thank-you page.", "tr-TR": "Bilgilerinizi yalnız sorunuzu yanıtlamak için kullanırız. Form bugün hiçbir şey göndermez, yalnız teşekkür sayfasını açar." }
         },
         {
           "q": { "de-DE": "Kann ich einen Termin vereinbaren?", "en-GB": "Can I book a meeting?", "tr-TR": "Görüşme ayarlayabilir miyim?" },
-          "a": { "de-DE": "Ja. Wählen Sie im Formular Ihr Anliegen, und wir schlagen Ihnen passende Termine vor.", "en-GB": "Yes. Choose your topic in the form, and we will suggest suitable times.", "tr-TR": "Evet. Formda konunuzu seçin, size uygun saatler önerelim." }
+          "a": { "de-DE": "Ja. Wählen Sie im Formular Ihr Anliegen, und wir schlagen Ihnen passende Termine vor.", "en-GB": "Yes. Choose your topic in the form, and we will suggest suitable times.", "tr-TR": "Evet. Formda konunuzu seçin. Size uygun saatler önereceğiz." }
         }
       ]
     }

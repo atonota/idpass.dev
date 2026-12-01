@@ -155,8 +155,8 @@
       "date": "2026-07-14",
       "demo": true,
       "text": {
-        "de-DE": "AtonotA beteiligt sich mit 4,8 Mio. EUR. Der größte Teil fließt in die Entwicklung, der Rest in Team und Märkte.",
-        "en-GB": "AtonotA invests EUR 4.8 million. Most of it goes into development, the rest into the team and our markets.",
+        "de-DE": "AtonotA beteiligt sich mit 4,8 Mio. €. Der größte Teil fließt in die Entwicklung, der Rest in Team und Märkte.",
+        "en-GB": "AtonotA invests €4.8 million. Most of it goes into development, the rest into the team and our markets.",
         "tr-TR": "AtonotA 4,8 milyon avro yatırım yaptı. Paranın büyük kısmı geliştirmeye, kalanı ekibe ve pazarlara gidiyor."
       }
     },
@@ -180,9 +180,9 @@
     {
       "date": "2026-11-24",
       "text": {
-        "de-DE": "Der erste Statusbericht erscheint. Die Produktgrenze mit zwei getrennten Lizenzen ist umgesetzt.",
-        "en-GB": "The first status record is published. The product boundary with two separate licences is finished.",
-        "tr-TR": "İlk durum kaydı yazıldı. Ürün sınırı ve iki ayrı lisans tamamlandı."
+        "de-DE": "Der erste Statusbericht erscheint. Die Grenze zwischen den Produkten ist gezogen: Beide haben getrennte Lizenzen.",
+        "en-GB": "The first status record is published. The product boundary is drawn, with two separate licences.",
+        "tr-TR": "İlk durum kaydı yazıldı. Ürünün sınırları çizildi ve iki ayrı lisans belirlendi."
       }
     },
     {

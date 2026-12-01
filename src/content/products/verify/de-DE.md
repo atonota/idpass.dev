@@ -12,7 +12,7 @@ demo: true
 
 ## Wissen, wer wirklich handelt
 
-Freitagnachmittag, kurz vor Feierabend. Ein Konto verlangt eine neue Bankverbindung, und die Anmeldung dazu war einwandfrei. Doch sitzt am anderen Ende wirklich die Kontoinhaberin? Oder jemand, der bloß ihr Passwort kennt?
+Freitagnachmittag, kurz vor Feierabend. Jemand will über ein Konto die Bankverbindung ändern, und die Anmeldung dazu war einwandfrei. Doch sitzt am anderen Ende wirklich die Kontoinhaberin? Oder jemand, der bloß ihr Passwort kennt?
 
 Manche Aktionen brauchen mehr als eine Anmeldung. Ein neuer Kunde eröffnet ein Konto. Eine Person ändert eine Bankverbindung. Ein Händler beantragt ein höheres Limit. In solchen Momenten wollen Sie wissen, wer wirklich vor dem Bildschirm sitzt.
 
@@ -73,6 +73,6 @@ Der Entscheidungseintrag enthält keine Rohdaten von Dokument und Gesicht. Er h�
 <details>
 <summary>Reicht ein Gesichtsabgleich, um ein Konto wiederherzustellen?</summary>
 
-Nein. Ein Gesichtsabgleich allein reicht nicht. Die Wiederherstellung wird eine eigene Prüfung in [{{PRODUCT_NAME}} Strong Auth](product:strong-auth).
+Nein. Ein Gesichtsabgleich allein reicht nicht. Die Wiederherstellung erhält eine eigene Prüfung in [{{PRODUCT_NAME}} Strong Auth](product:strong-auth).
 
 </details>

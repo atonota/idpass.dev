@@ -1,6 +1,6 @@
 ---
 title: "Anmeldung ohne Passwort"
-summary: "Ihre Nutzer melden sich mit einem Link per E-Mail an, der nur einmal gilt. Und das System soll dabei nie verraten, ob zu einer Adresse ein Konto besteht."
+summary: "Ihre Nutzerinnen und Nutzer melden sich mit einem Link per E-Mail an, der nur einmal gilt. Und das System soll dabei nie verraten, ob zu einer Adresse ein Konto besteht."
 slug: "anmeldung-ohne-passwort"
 status: "published"
 demo: true
@@ -18,7 +18,7 @@ Gleichzeitig darf eine Anmeldung ohne Passwort keine neue Lücke öffnen. Sie da
 
 1. **Link statt Passwort:** Die Person gibt ihre E-Mail-Adresse ein und erhält einen Anmeldelink. Der Link gilt nur einmal.
 2. **Gleiche Antwort für alle:** Das System antwortet immer: „Prüfen Sie Ihr E-Mail-Postfach.“ So erfährt niemand, ob zu einer Adresse ein Konto besteht.
-3. **Eigene Bestätigung:** Nach dem Öffnen des Links bestätigt die Person die Anmeldung noch einmal auf dem Bildschirm. Das bloße Öffnen des Links meldet also niemanden an.
+3. **Zusätzliche Bestätigung:** Nach dem Öffnen des Links bestätigt die Person die Anmeldung noch einmal auf dem Bildschirm. Das bloße Öffnen des Links meldet also niemanden an.
 4. **Keine Verknüpfung über E-Mail:** Ein Link per E-Mail verknüpft nie zwei Konten.
 5. **Mehr Schutz bei Bedarf:** Mit [{{PRODUCT_NAME}} Strong Auth](product:strong-auth) fügen Sie einen Passkey als zweiten Schritt hinzu.
 
@@ -28,4 +28,4 @@ Gleichzeitig darf eine Anmeldung ohne Passwort keine neue Lücke öffnen. Sie da
 
 ## Ehrlicher Stand und nächster Schritt
 
-Das Ziel: ein Zugang, bei dem kein Passwort mehr vergessen werden kann und keine neue Lücke entsteht. Der Link gilt schon heute nur einmal. Die gleiche Antwort für alle und die eigene Bestätigung sind noch nicht erprobt. Haben Ihre Nutzer heute Passwörter, plant die [Migration](service:migration) den Umstieg. Für eine neue Anwendung beginnen Sie mit dem [Integrations-Onboarding](service:onboarding).
+Das Ziel: ein Zugang, bei dem kein Passwort mehr vergessen werden kann und keine neue Lücke entsteht. Der Link gilt schon heute nur einmal. Die gleiche Antwort für alle und die zusätzliche Bestätigung sind noch nicht erprobt. Haben Ihre Nutzerinnen und Nutzer heute Passwörter, plant die [Migration](service:migration) den Umstieg. Für eine neue Anwendung beginnen Sie mit dem [Integrations-Onboarding](service:onboarding).

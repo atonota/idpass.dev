@@ -25,7 +25,7 @@
           "values": ["progress", false, false, false]
         },
         {
-          "label": { "de-DE": "Keine Verknüpfung allein über die E-Mail-Adresse", "en-GB": "No linking by e-mail address alone", "tr-TR": "Yalnız e-posta adresiyle hesap bağlanmaz" },
+          "label": { "de-DE": "Keine Verknüpfung allein über die E-Mail-Adresse", "en-GB": "No linking by email address alone", "tr-TR": "Yalnız e-posta adresiyle hesap bağlanmaz" },
           "values": ["progress", "progress", false, false]
         },
         {
@@ -37,11 +37,11 @@
           "values": ["progress", "progress", false, false]
         },
         {
-          "label": { "de-DE": "Zweiter Schritt mit Passkey oder Code", "en-GB": "Second step with a passkey or code", "tr-TR": "Passkey ya da kodla ikinci adım" },
+          "label": { "de-DE": "Zweiter Schritt mit Passkey oder Code", "en-GB": "Second step with a passkey or code", "tr-TR": "Geçiş anahtarı ya da kodla ikinci adım" },
           "values": ["progress", false, "progress", false]
         },
         {
-          "label": { "de-DE": "Anmeldung per Link ohne Passwort", "en-GB": "Passwordless sign-in by link", "tr-TR": "Parolasız, bağlantıyla giriş" },
+          "label": { "de-DE": "Anmeldung ohne Passwort per Anmeldelink", "en-GB": "Passwordless sign-in by link", "tr-TR": "Parolasız, e-posta bağlantısıyla giriş" },
           "values": ["progress", false, "progress", false]
         },
         {
@@ -53,16 +53,16 @@
           "values": ["planned", false, false, "planned"]
         },
         {
-          "label": { "de-DE": "Anmeldeseite und E-Mails mit Produktnamen", "en-GB": "Sign-in screen and e-mails with the product name", "tr-TR": "Ürün adını taşıyan giriş ekranı ve e-postalar" },
+          "label": { "de-DE": "Anmeldeseite und E-Mails mit Produktnamen", "en-GB": "Sign-in screen and emails with the product name", "tr-TR": "Ürün adını taşıyan giriş ekranı ve e-postalar" },
           "values": ["ready", false, false, false]
         },
         {
           "label": { "de-DE": "Einstiegspreis pro Monat (vorläufig)", "en-GB": "Entry price per month (provisional)", "tr-TR": "Aylık başlangıç fiyatı (geçici)" },
           "values": [
-            { "de-DE": "0 EUR", "en-GB": "EUR 0", "tr-TR": "0 EUR" },
-            { "de-DE": "90 EUR", "en-GB": "EUR 90", "tr-TR": "90 EUR" },
-            { "de-DE": "60 EUR", "en-GB": "EUR 60", "tr-TR": "60 EUR" },
-            { "de-DE": "149 EUR", "en-GB": "EUR 149", "tr-TR": "149 EUR" }
+            { "de-DE": "0 €", "en-GB": "€0", "tr-TR": "0 avro" },
+            { "de-DE": "90 €", "en-GB": "€90", "tr-TR": "90 avro" },
+            { "de-DE": "60 €", "en-GB": "€60", "tr-TR": "60 avro" },
+            { "de-DE": "149 €", "en-GB": "€149", "tr-TR": "149 avro" }
           ]
         }
       ]
@@ -79,10 +79,10 @@
         },
         {
           "q": { "de-DE": "Kann ich ein Modul später ergänzen?", "en-GB": "Can I add a module later?", "tr-TR": "Bir modülü sonradan ekleyebilir miyim?" },
-          "a": { "de-DE": "Ja. Jedes Modul lässt sich zu einem bestehenden Plan hinzufügen und zum Monatsende wieder kündigen.", "en-GB": "Yes. Every module can be added to an existing plan and cancelled again at the end of a month.", "tr-TR": "Evet. Her modül mevcut bir plana eklenebilir ve ay sonunda yeniden bırakılabilir." }
+          "a": { "de-DE": "Ja. Jedes Modul lässt sich zu einem bestehenden Plan hinzufügen und zum Monatsende wieder kündigen.", "en-GB": "Yes. Every module can be added to an existing plan and cancelled at the end of any month.", "tr-TR": "Evet. Her modül mevcut bir plana eklenebilir ve ay sonunda iptal edilebilir." }
         },
         {
-          "q": { "de-DE": "Warum ist noch nichts verfügbar?", "en-GB": "Why is nothing available yet?", "tr-TR": "Neden henüz hiçbir şey hazır değil?" },
+          "q": { "de-DE": "Warum ist noch nichts verfügbar?", "en-GB": "Why is nothing available yet?", "tr-TR": "Neden henüz hiçbir şey canlıda değil?" },
           "a": { "de-DE": "Weil {{PRODUCT_NAME}} noch nicht in Betrieb ist. Wir zeigen lieber einen ehrlichen Stand als ein glänzendes Versprechen.", "en-GB": "Because {{PRODUCT_NAME}} is not live yet. We would rather show an honest status than a shiny promise.", "tr-TR": "Çünkü {{PRODUCT_NAME}} henüz canlıda değil. Parlak bir vaat yerine dürüst bir durum göstermeyi tercih ediyoruz." }
         },
         {
@@ -100,7 +100,7 @@
       "type": "cta",
       "intent": "sales",
       "demo": true,
-      "title": { "de-DE": "Welcher Zuschnitt passt zu Ihnen?", "en-GB": "Which set-up suits you?", "tr-TR": "Size hangi düzen uyar?" },
+      "title": { "de-DE": "Welcher Zuschnitt passt zu Ihnen?", "en-GB": "Which set-up suits me?", "tr-TR": "Bana hangi düzen uyar?" },
       "lead": { "de-DE": "Erzählen Sie uns, welche Anwendungen Sie anbinden wollen. Wir schlagen Ihnen den schlanksten Zuschnitt vor, nicht den teuersten.", "en-GB": "Tell us which applications you want to connect. We will suggest the leanest set-up, not the most expensive one.", "tr-TR": "Hangi uygulamaları bağlamak istediğinizi anlatın. Size en pahalı düzeni değil, en yalın olanı önerelim." },
       "action": { "de-DE": "Beratung anfragen", "en-GB": "Ask for advice", "tr-TR": "Danışmanlık isteyin" }
     }

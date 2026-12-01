@@ -14,7 +14,7 @@ date: "2026-11-30"
 
 ## Alan adı
 
-Alan adı, bir sitenin internetteki adıdır. Ürünün kendine ait alan adı {{IDENTITY_DOMAIN}} olacak. Giriş ekranı `{{LOGIN_HOST}}` adresinde çalışacak. Program kapısı da `{{API_HOST}}` adresinde çalışacak. Program kapısı, başka programların ürüne bağlanacağı adrestir. İki adres de ayarlardan gelir. DNS kaydı ve canlı adresin denenmesi ise henüz yapılmadı. DNS, alan adını doğru sunucuya yönlendiren sistemdir.
+Alan adı, bir sitenin internetteki adıdır. Ürünün kendine ait alan adı {{IDENTITY_DOMAIN}} olacak. Giriş ekranı `{{LOGIN_HOST}}` adresinde çalışacak. API adresi de `{{API_HOST}}` olacak. API, başka programların ürüne bağlandığı arayüzdür. İki adres de ayarlardan gelir. DNS kaydı ve canlı adresin denenmesi ise henüz yapılmadı. DNS, alan adını doğru sunucuya yönlendiren sistemdir.
 
 ## Logo
 

@@ -1,6 +1,6 @@
 ---
 title: "Warum eine E-Mail-Adresse allein keine Konten verknüpft"
-summary: "Eine gleiche E-Mail-Adresse ist kein Beweis. Der Leitfaden erklärt, wie die Übernahme vor der Kontoanlage abläuft und mit welchen fünf Regeln {{PRODUCT_NAME}} ihr den Weg versperrt."
+summary: "Dieselbe E-Mail-Adresse ist noch kein Beweis. Der Leitfaden erklärt, wie die Übernahme vor der Kontoanlage abläuft und mit welchen fünf Regeln {{PRODUCT_NAME}} ihr den Weg versperrt."
 slug: "warum-e-mail-allein-keine-konten-verknuepft"
 status: "published"
 ---
@@ -23,7 +23,7 @@ Keycloak setzt die Regel in einem eigenen Anmeldeablauf um. Fünf Regeln bestimm
 2. Gibt es noch kein Konto mit dieser E-Mail-Adresse, entsteht ein neues. Die Person kann die E-Mail-Adresse dabei nicht selbst eintippen.
 3. Gibt es bereits ein Konto mit dieser E-Mail-Adresse, fragt Keycloak nach. Die Person bestätigt die Verknüpfung.
 4. Danach meldet sich die Person erneut an, mit dem Passwort des bestehenden Kontos.
-5. Eine gleiche E-Mail-Adresse allein schafft nie eine Verknüpfung. Auch ein Link per E-Mail schafft keine.
+5. Dieselbe E-Mail-Adresse allein schafft nie eine Verknüpfung. Auch ein Link per E-Mail schafft keine.
 
 ## Personen ohne Passwort
 

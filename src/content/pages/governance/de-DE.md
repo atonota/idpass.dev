@@ -21,7 +21,7 @@ Die Geschäftsführung leitet das Unternehmen. Ein Beirat aus drei unabhängigen
 |---|---|
 | Strategie und Finanzen | Geschäftsführung |
 | Informationssicherheit | Leitung Identität und Sicherheit |
-| Datenschutz | Externe Datenschutzbeauftragte Person |
+| Datenschutz | Externe datenschutzbeauftragte Person |
 | Compliance und Hinweise | Compliance-Beauftragte |
 
 ## Richtlinien

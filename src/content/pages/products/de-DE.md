@@ -14,7 +14,7 @@ Eine gute Anmeldung fällt niemandem auf. Man tippt, bestätigt und arbeitet. Da
 {{PRODUCT_NAME}} ist die gemeinsame Anmeldung für Ihre Anwendungen. Das Produkt baut auf Keycloak auf und beantwortet beide Fragen getrennt. Um diesen Kern legen sich drei Module. Sie buchen nur, was Ihre Anwendung wirklich braucht, und lassen den Rest weg.
 
 - **[{{PRODUCT_NAME}} Organisations](product:organisations):** Mitgliedschaften, Rollen und eine Firmenanmeldung, die Ihre Kunden vorschreiben können.
-- **[{{PRODUCT_NAME}} Strong Auth](product:strong-auth):** zweiter Schritt, Passkeys, Hardwareschlüssel für Administratoren und die Wiederherstellung von Konten.
+- **[{{PRODUCT_NAME}} Strong Auth](product:strong-auth):** zweiter Schritt, Passkeys, Hardwareschlüssel für Administratorinnen und Administratoren und die Wiederherstellung von Konten.
 - **[{{PRODUCT_NAME}} Verify](product:verify):** Identitätsprüfung mit Ausweisdokument und Gesichtsabgleich.
 
 ## Ehrlicher Stand statt großer Versprechen

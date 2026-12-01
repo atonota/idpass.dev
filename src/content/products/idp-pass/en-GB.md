@@ -1,6 +1,6 @@
 ---
 title: "{{PRODUCT_NAME}}"
-summary: "One sign-in for all your applications, built on Keycloak. {{PRODUCT_NAME}} settles separately who is signing in and what that person may do next."
+summary: "One sign-in for all your applications, built on Keycloak. {{PRODUCT_NAME}} keeps two questions apart: who is signing in, and what that person may do next."
 slug: "idp-pass"
 status: "published"
 demo: true
@@ -8,7 +8,7 @@ demo: true
 
 ## What is {{PRODUCT_NAME}}?
 
-{{PRODUCT_NAME}} is a shared sign-in for applications, built on Keycloak and run as SaaS. Keycloak settles who a person is, and the Frappe part decides whether that person may carry out a given action. The product is not live yet.
+{{PRODUCT_NAME}} is a shared sign-in for applications, built on Keycloak and run as SaaS. Keycloak establishes who a person is, and the Frappe part decides whether that person may carry out a given action. The product is not live yet.
 
 ## What problem does {{PRODUCT_NAME}} solve?
 
@@ -26,7 +26,7 @@ The real trick is a clean separation. Keycloak settles who a person is. The prod
 - **Keycloak:** Keycloak handles sign-in, sign-in methods and sessions. Its code stays unchanged.
 - **Frappe:** the Frappe part manages memberships and decides on actions. It will be completed with the corecore SDK.
 - **corecore:** corecore uses {{PRODUCT_NAME}} as its default sign-in. The provider remains replaceable. Read more on [corecore.dev](ext:corecoreDev).
-- **Addresses:** the sign-in screen will run at `{{LOGIN_HOST}}` and the programme gateway at `{{API_HOST}}`. Both addresses come from configuration. The DNS record does not exist yet.
+- **Addresses:** the sign-in screen will run at `{{LOGIN_HOST}}` and the API at `{{API_HOST}}`. Both addresses come from configuration. The DNS record does not exist yet.
 
 The guide [Connect an application over OIDC](resource:connect-oidc) walks you through the connection step by step.
 
@@ -50,21 +50,21 @@ Not yet. The product is not live. That is why every capability on this page carr
 <details>
 <summary>Which accounts can I sign in with?</summary>
 
-Google, Apple and LinkedIn come first. Facebook and X stay switched off for now, until an extra check has been built. The reason: these two platforms do not report whether the e-mail address is confirmed.
+Google, Apple and LinkedIn come first. Facebook and X stay switched off for now, until an extra check has been built. The reason: these two platforms do not report whether the email address is confirmed.
 
 </details>
 
 <details>
-<summary>May everyone who has signed in do everything?</summary>
+<summary>Can anyone who has signed in do anything they like?</summary>
 
-No. Signing in is not permission. Without a membership in an organisation, a person cannot place an order there, for example, not even after a successful sign-in.
+No. Signing in is not permission. Without membership of an organisation, a person cannot place an order there, for example, not even after a successful sign-in.
 
 </details>
 
 <details>
-<summary>Can someone open an account with my e-mail address?</summary>
+<summary>Can someone open an account with my email address?</summary>
 
-No. An e-mail address alone never links accounts. Linking needs your confirmation and the password of your existing account.
+No. An email address alone never links accounts. Linking needs your confirmation and the password of your existing account.
 
 </details>
 

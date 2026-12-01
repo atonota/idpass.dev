@@ -75,6 +75,6 @@ Dann verliert ein älteres Ergebnis „bereit“ seine Gültigkeit. Das Modul pr
 <details>
 <summary>Prüft das Modul, ob eine Domain zur Organisation gehört?</summary>
 
-Diese DNS-Prüfung ist geplant, ihr Code ist noch nicht geschrieben. Bis dahin verlangt ein Ausnahmeeintrag einen Nachweis. Öffentliche E-Mail-Dienste akzeptiert das Modul nie als Firmendomain.
+Diese DNS-Prüfung ist geplant, ihr Code ist noch nicht geschrieben. Bis dahin verlangt ein Ausnahmeeintrag einen Nachweis. Domains öffentlicher E-Mail-Dienste akzeptiert das Modul nie als Firmendomain.
 
 </details>

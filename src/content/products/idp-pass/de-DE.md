@@ -22,11 +22,11 @@ Der eigentliche Kniff ist eine klare Trennung. Keycloak klärt, wer eine Person 
 
 ## Anbindung und Zusammenspiel
 
-- **OIDC:** Ihre Anwendung bindet {{PRODUCT_NAME}} als gewöhnlichen OIDC-Client an. OIDC ist der offene Standard, mit dem Anwendungen eine Anmeldung prüfen.
+- **OIDC:** Ihre Anwendung bindet {{PRODUCT_NAME}} als gewöhnlicher OIDC-Client an. OIDC ist der offene Standard, mit dem Anwendungen eine Anmeldung prüfen.
 - **Keycloak:** Keycloak übernimmt Anmeldung, Anmeldeverfahren und Sitzungen. Sein Code bleibt dabei unverändert.
 - **Frappe:** Der Frappe-Teil verwaltet Mitgliedschaften und entscheidet über Aktionen. Er wird mit dem corecore-SDK vervollständigt.
-- **corecore:** corecore nutzt {{PRODUCT_NAME}} als Standard für seine Anmeldung. Der Anbieter bleibt austauschbar. Mehr dazu auf [corecore.dev](ext:corecoreDev).
-- **Adressen:** Die Anmeldeseite wird unter `{{LOGIN_HOST}}` laufen, das Programm-Gateway unter `{{API_HOST}}`. Beide Adressen stammen aus der Konfiguration. Der DNS-Eintrag fehlt noch.
+- **corecore:** corecore nutzt {{PRODUCT_NAME}} standardmäßig für die Anmeldung. Der Anbieter bleibt austauschbar. Mehr dazu auf [corecore.dev](ext:corecoreDev).
+- **Adressen:** Die Anmeldeseite wird unter `{{LOGIN_HOST}}` laufen, das API-Gateway unter `{{API_HOST}}`. Beide Adressen stammen aus der Konfiguration. Der DNS-Eintrag fehlt noch.
 
 Wie die Anbindung Schritt für Schritt gelingt, zeigt der Leitfaden [Anwendung per OIDC anbinden](resource:connect-oidc).
 
@@ -43,7 +43,7 @@ Die Pläne wachsen mit Ihren Anwendungen: vom ersten Anschluss bis zur Plattform
 <details>
 <summary>Kann ich {{PRODUCT_NAME}} heute schon nutzen?</summary>
 
-Noch nicht. Das Produkt ist noch nicht in Betrieb. Deshalb trägt jede Funktion auf dieser Seite ihren aktuellen Stand, damit Sie genau wissen, woran Sie sind.
+Noch nicht. Das Produkt ist noch nicht in Betrieb. Deshalb steht bei jeder Funktion auf dieser Seite ihr aktueller Stand, damit Sie genau wissen, woran Sie sind.
 
 </details>
 
@@ -69,7 +69,7 @@ Nein. Eine E-Mail-Adresse allein verknüpft keine Konten. Für eine Verknüpfung
 </details>
 
 <details>
-<summary>Wo liegen die Daten?</summary>
+<summary>Wo liegen unsere Daten?</summary>
 
 Die Daten der Plattform liegen auf Servern von Hetzner. Die Daten eines externen Prüfanbieters bleiben davon getrennt. Deren Region steht fest, sobald ein Anbieter gewählt ist.
 
@@ -78,7 +78,7 @@ Die Daten der Plattform liegen auf Servern von Hetzner. Die Daten eines externen
 <details>
 <summary>Ist der Code offen?</summary>
 
-Ja. Der eigene Code steht unter der MIT-Lizenz, Keycloak unter Apache-2.0.
+Ja. Unser eigener Code steht unter der MIT-Lizenz, Keycloak unter Apache-2.0.
 
 </details>
 

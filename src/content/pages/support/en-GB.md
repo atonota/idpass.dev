@@ -20,10 +20,10 @@ Once the product is live, every plan comes with matching support.
 | Plan | Channel | Hours |
 |---|---|---|
 | Starter | Issues in the repository | No fixed hours |
-| Business | Support form and e-mail | Monday to Friday, 8:00 to 18:00 |
+| Business | Support form and e-mail | Monday to Friday, 8am to 6pm |
 | Enterprise | Named contact and phone | Around the clock for critical incidents |
 
-All times refer to German time.
+All times are German time.
 
 ## Response targets
 

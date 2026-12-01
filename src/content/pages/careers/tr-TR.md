@@ -7,16 +7,16 @@ status: "published"
 demo: true
 ---
 
-## Neden bizimle çalışmalısınız?
+## Neden sizinle çalışmalıyım?
 
 Giriş, her uygulamanın ön kapısıdır. Kapı sıkışırsa kimse içeri giremez. Kapıda bir aralık kalırsa yanlış kişiler girer. Bizde tam bu kapının başında çalışırsınız: giriş, yetki ve güvenlik. Yazdığınız kod herkese açıktır. Her değişiklik görünür kalır ve herkes onu denetleyebilir.
 
-{{PRODUCT_NAME}} genç bir ürün. Önümüzde verilecek pek çok karar var ve bu kararları siz de birlikte vereceksiniz. Burada başkalarının çoktan yazdığı bir kitaba yüzüncü bölümü eklemezsiniz. İlk bölümleri birlikte yazarız.
+{{PRODUCT_NAME}} genç bir ürün. Önümüzde verilecek pek çok karar var ve bu kararları sizinle birlikte vereceğiz. Burada başkalarının çoktan yazdığı bir kitaba yüzüncü bölümü eklemezsiniz. İlk bölümleri birlikte yazarız.
 
 ## Çalışma kültürümüz
 
 - **Hızdan önce özen.** Önce testi, sonra kodu yazarız. Bir hatayı gece yarısı canlı sistemde değil, testte yakalamayı yeğleriz.
-- **Açık çalışma.** Kararlarımız herkese açık [rehberde](ext:guideline) yazılıdır. Bir şeyi neden öyle kurduğumuzu merak eden, tahmin yürütmek yerine açıp okuyabilir.
+- **Açık çalışma.** Kararlarımız herkese açık [yönerge sitesinde](ext:guideline) yazılıdır. Bir şeyi neden öyle kurduğumuzu merak eden, tahmin yürütmek yerine açıp okuyabilir.
 - **Yalın dil.** Konunun uzmanı olmayan biri de bizi anlasın diye yazarız. Bu kural belgeler için de ekranlar için de geçerlidir.
 - **Üç dil, tek ekip.** Almanca, İngilizce ve Türkçe konuşarak birlikte çalışırız.
 - **Çeşitlilik.** Her başvuruyu sevinçle karşılarız. Cinsiyet, köken, yaş, din, engellilik ya da cinsel kimlik kararımızı etkilemez.

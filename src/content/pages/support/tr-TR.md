@@ -11,7 +11,7 @@ demo: true
 
 {{PRODUCT_NAME}} henüz kullanıma açılmadı, ama sorularınızı şimdiden bekliyoruz. Teknik sorularınızı [{{PRODUCT_REPO}}](ext:productIssues) deposunda bir konu olarak açın. Depo, projenin kodunun durduğu yerdir. Konu ise GitHub'da herkesin görebildiği bir kayıttır. Proje ekibi yanıtını orada, herkesin gözü önünde verir. Böylece her yanıt, aynı soruya takılacak bir sonraki kişinin de işine yarar.
 
-Bir güvenlik açığını ise asla herkese açık bir konu olarak yazmayın. Bunun için [güven merkezindeki](page:trust#report) gizli yolu kullanın.
+Bir güvenlik açığını ise asla herkese açık bir konu olarak yazmayın. Bunun için [güven merkezindeki](page:trust#report) gizli bildirim kanalını kullanın.
 
 ## Destek planları
 
@@ -54,7 +54,7 @@ Ekibimiz Almanca, İngilizce ve Türkçe yanıt verir.
 </details>
 
 <details>
-<summary>Destek fiyata dahil mi?</summary>
+<summary>Destek fiyata dâhil mi?</summary>
 
 Evet. Destek her planın parçasıdır. Kurumsal planda bunun yanında size özel sorumlu kişileri ve sabit saatleri birlikte belirleriz.
 

@@ -32,7 +32,7 @@ Bu yolu iki kural bekler:
 {{PRODUCT_NAME}} iki adresle çalışır ve her adresin tek bir görevi vardır:
 
 - `{{LOGIN_HOST}}` giriş ekranıdır. Uygulamanız kişiyi bu adrese gönderir.
-- `{{API_HOST}}` program kapısıdır, yani yazılımların konuştuğu adres. Bu kapının henüz herkese açık bir yolu yoktur.
+- `{{API_HOST}}` API adresidir. API, yazılımların birbiriyle konuştuğu arayüzdür. Bu kapının henüz herkese açık bir yolu yoktur.
 
 İki adres de ayardan gelir, hiçbiri koda gömülmez. Böylece her ortam kendi adreslerini taşır. Ortam, ürünün ayrı bir kurulumudur.
 
@@ -72,7 +72,7 @@ Bu adres henüz çalışmaz, çünkü DNS kayıtları ve canlı adresler daha or
 
 - DNS kayıtları ve canlı adresler.
 - Google gibi platformlarda gerçek hesaplar.
-- Program kapısında herkese açık yollar.
+- API'de herkese açık uç noktalar.
 - Dış uygulamaların kendilerini istemci olarak kaydettirebileceği, yazıya dökülmüş bir yol. İstemci, girişi kullanan uygulamadır.
 - Keycloakify ile hazırlanacak giriş ekranları.
 

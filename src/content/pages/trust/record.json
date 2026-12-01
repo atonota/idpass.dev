@@ -12,7 +12,7 @@
       "type": "statusboard",
       "demo": true,
       "title": { "de-DE": "Sicherheitsstand auf einen Blick", "en-GB": "Security status at a glance", "tr-TR": "Bir bakışta güvenlik durumu" },
-      "lead": { "de-DE": "Noch ist {{PRODUCT_NAME}} nicht in Betrieb. Die Tafel zeigt, wie weit jede Schutzmaßnahme im Code gediehen ist.", "en-GB": "{{PRODUCT_NAME}} is not live yet. The board shows how far each safeguard has come in the code.", "tr-TR": "{{PRODUCT_NAME}} henüz canlıda değil. Bu tablo, her korumanın kodda ne kadar ilerlediğini gösterir." },
+      "lead": { "de-DE": "Noch ist {{PRODUCT_NAME}} nicht in Betrieb. Die Übersicht zeigt, wie weit jede Schutzmaßnahme im Code gediehen ist.", "en-GB": "{{PRODUCT_NAME}} is not live yet. The board shows how far each safeguard has come in the code.", "tr-TR": "{{PRODUCT_NAME}} henüz canlıda değil. Bu tablo, her korumanın kodda ne kadar ilerlediğini gösterir." },
       "items": [
         {
           "state": "progress",
@@ -22,12 +22,12 @@
         {
           "state": "progress",
           "label": { "de-DE": "PKCE", "en-GB": "PKCE", "tr-TR": "PKCE" },
-          "text": { "de-DE": "Der Anmeldecode ist davor geschützt, unterwegs abgefangen zu werden.", "en-GB": "The sign-in code is protected against being intercepted on its way.", "tr-TR": "Giriş kodu yolda ele geçirilmeye karşı korunur." }
+          "text": { "de-DE": "Der Anmeldecode ist davor geschützt, unterwegs abgefangen zu werden.", "en-GB": "The sign-in code is protected against interception in transit.", "tr-TR": "Giriş kodu yolda ele geçirilmeye karşı korunur." }
         },
         {
           "state": "progress",
           "label": { "de-DE": "Sitzungscookie", "en-GB": "Session cookie", "tr-TR": "Oturum çerezi" },
-          "text": { "de-DE": "Für Skripte gesperrt und nur über verschlüsselte Verbindungen unterwegs.", "en-GB": "Closed to scripts and sent only over encrypted connections.", "tr-TR": "Betiklere kapalıdır ve yalnız şifreli bağlantılarla taşınır." }
+          "text": { "de-DE": "Für Skripte gesperrt und nur über verschlüsselte Verbindungen unterwegs.", "en-GB": "Not readable by scripts and sent only over encrypted connections.", "tr-TR": "Betiklere kapalıdır ve yalnız şifreli bağlantılarla taşınır." }
         },
         {
           "state": "progress",
@@ -37,17 +37,17 @@
         {
           "state": "progress",
           "label": { "de-DE": "Starke Anmeldung für Administratoren", "en-GB": "Strong sign-in for administrators", "tr-TR": "Yöneticiler için güçlü giriş" },
-          "text": { "de-DE": "Passkey oder Hardwareschlüssel, dazu eine erneute Bestätigung vor heiklen Aktionen.", "en-GB": "A passkey or hardware key, plus fresh confirmation before sensitive actions.", "tr-TR": "Passkey ya da donanım anahtarı, üstüne hassas işlemlerden önce yeniden onay." }
+          "text": { "de-DE": "Passkey oder Hardwareschlüssel, dazu eine erneute Bestätigung vor heiklen Aktionen.", "en-GB": "A passkey or hardware key, plus fresh confirmation before sensitive actions.", "tr-TR": "Geçiş anahtarı ya da donanım anahtarı, ayrıca hassas işlemlerden önce yeniden doğrulama." }
         },
         {
           "state": "planned",
           "label": { "de-DE": "Prüfprotokoll", "en-GB": "Audit log", "tr-TR": "Denetim kaydı" },
-          "text": { "de-DE": "Jede Entscheidung über eine Aktion soll samt Nachweis nachvollziehbar bleiben.", "en-GB": "Every decision on an action is to stay traceable together with its evidence.", "tr-TR": "Bir işlemle ilgili her karar, kanıtıyla birlikte izlenebilir kalacak." }
+          "text": { "de-DE": "Jede Entscheidung über eine Aktion soll samt Nachweis nachvollziehbar bleiben.", "en-GB": "Every decision on an action will stay traceable, together with its evidence.", "tr-TR": "Bir işlemle ilgili her karar, kanıtıyla birlikte izlenebilir kalacak." }
         },
         {
           "state": "planned",
           "label": { "de-DE": "Datensicherung", "en-GB": "Backups", "tr-TR": "Yedekleme" },
-          "text": { "de-DE": "Sicherungen nach den Zielwerten in der Tabelle unten, sobald der Betrieb beginnt.", "en-GB": "Backups following the targets in the table below, once operation begins.", "tr-TR": "İşletim başladığında yedekler aşağıdaki tablodaki hedeflere göre alınacak." }
+          "text": { "de-DE": "Sicherungen nach den Zielwerten in der Tabelle unten, sobald der Betrieb beginnt.", "en-GB": "Once we go live, backups will follow the targets in the table below.", "tr-TR": "İşletim başladığında yedekler aşağıdaki tablodaki hedeflere göre alınacak." }
         },
         {
           "state": "planned",
@@ -61,7 +61,7 @@
       "type": "certificates",
       "demo": true,
       "title": { "de-DE": "Zertifikate und Prüfungen", "en-GB": "Certificates and audits", "tr-TR": "Sertifikalar ve denetimler" },
-      "lead": { "de-DE": "Ziele, keine Trophäen: Jede Karte zeigt offen, wie weit der Weg noch ist.", "en-GB": "Goals, not trophies: each card shows openly how far there is still to go.", "tr-TR": "Bunlar ödül değil, hedef. Her kart yolun ne kadarının kaldığını açıkça gösterir." },
+      "lead": { "de-DE": "Ziele, keine Trophäen: Jede Karte zeigt offen, wie weit der Weg noch ist.", "en-GB": "Goals, not trophies: each card openly shows how far there is still to go.", "tr-TR": "Bunlar ödül değil, hedef. Her kart yolun ne kadarının kaldığını açıkça gösterir." },
       "items": [
         {
           "name": "ISO/IEC 27001 (Demo)",
@@ -76,12 +76,12 @@
         {
           "name": "BSI C5 (Demo)",
           "state": "planned",
-          "text": { "de-DE": "Kriterienkatalog für Cloud-Dienste, geplant für Kunden in Deutschland.", "en-GB": "Criteria catalogue for cloud services, planned for customers in Germany.", "tr-TR": "Bulut hizmetleri için ölçüt kataloğu. Almanya’daki müşteriler için planlandı." }
+          "text": { "de-DE": "Kriterienkatalog für Cloud-Dienste, geplant für Kunden in Deutschland.", "en-GB": "Criteria catalogue for cloud services, planned for customers in Germany.", "tr-TR": "Bulut hizmetleri için ölçüt kataloğu. Almanya'daki müşteriler için planlandı." }
         },
         {
           "name": "TISAX (Demo)",
           "state": "planned",
-          "text": { "de-DE": "Prüfung für die Automobilbranche, geplant auf Nachfrage.", "en-GB": "Assessment for the automotive industry, planned on demand.", "tr-TR": "Otomotiv sektörüne yönelik değerlendirme. Talep olursa planlanacak." }
+          "text": { "de-DE": "Prüfung für die Automobilbranche, geplant auf Nachfrage.", "en-GB": "Assessment for the automotive industry, planned if customers ask for it.", "tr-TR": "Otomotiv sektörüne yönelik değerlendirme. Talep olursa planlanacak." }
         }
       ]
     },
@@ -92,16 +92,16 @@
       "title": { "de-DE": "Fragen zur Sicherheit", "en-GB": "Questions about security", "tr-TR": "Güvenlikle ilgili sorular" },
       "items": [
         {
-          "q": { "de-DE": "Wo liegen die Daten?", "en-GB": "Where is the data kept?", "tr-TR": "Veriler nerede tutulur?" },
-          "a": { "de-DE": "Auf Servern von Hetzner. Ein späterer Prüfanbieter für Ausweise speichert seine Daten getrennt. Die Region steht fest, sobald er gewählt ist.", "en-GB": "On Hetzner servers. A future provider of ID checks stores its data separately. The region will be fixed once a provider is chosen.", "tr-TR": "Hetzner sunucularında. İleride kimlik denetimini yapacak sağlayıcı kendi verilerini ayrı saklar. Sağlayıcı seçildiğinde bölge de belli olur." }
+          "q": { "de-DE": "Wo liegen unsere Daten?", "en-GB": "Where is the data kept?", "tr-TR": "Verilerimiz nerede tutulur?" },
+          "a": { "de-DE": "Auf Servern von Hetzner. Ein künftiger Prüfanbieter für Ausweise wird seine Daten getrennt speichern. Die Region steht fest, sobald er gewählt ist.", "en-GB": "On Hetzner servers. A future ID-check provider will store its data separately. The region will be fixed once a provider is chosen.", "tr-TR": "Hetzner sunucularında. İleride kimlik denetimini yapacak sağlayıcı kendi verilerini ayrı saklar. Sağlayıcı seçildiğinde bölge de belli olur." }
         },
         {
           "q": { "de-DE": "Erhalte ich Prüfberichte?", "en-GB": "Can I receive audit reports?", "tr-TR": "Denetim raporlarını alabilir miyim?" },
-          "a": { "de-DE": "Ja, auf Anfrage und geschützt durch eine Vertraulichkeitsvereinbarung.", "en-GB": "Yes, on request and protected by a non-disclosure agreement.", "tr-TR": "Evet. İstek üzerine ve bir gizlilik sözleşmesiyle korunarak." }
+          "a": { "de-DE": "Ja, auf Anfrage und geschützt durch eine Vertraulichkeitsvereinbarung.", "en-GB": "Yes, on request and protected by a non-disclosure agreement.", "tr-TR": "Denetimler başladığında evet. Raporları istek üzerine, gizlilik sözleşmesi imzalandıktan sonra paylaşacağız." }
         },
         {
           "q": { "de-DE": "Wie melde ich eine Sicherheitslücke?", "en-GB": "How do I report a vulnerability?", "tr-TR": "Bir güvenlik açığını nasıl bildiririm?" },
-          "a": { "de-DE": "Vertraulich über den Meldeweg auf dieser Seite, bitte nie als öffentliches Issue.", "en-GB": "Confidentially, through the reporting route on this page, and never as a public issue.", "tr-TR": "Bu sayfadaki bildirim yolu üzerinden, gizlice. Lütfen asla herkese açık bir kayıt olarak değil." }
+          "a": { "de-DE": "Vertraulich über den Meldeweg auf dieser Seite, bitte nie als öffentliches Issue.", "en-GB": "Confidentially, through the reporting route on this page, and never as a public issue.", "tr-TR": "Açığı bu sayfadaki gizli bildirim yolundan bildirin. Lütfen açığı hiçbir zaman herkese açık bir konu olarak paylaşmayın." }
         },
         {
           "q": { "de-DE": "Kann der Support eine Sicherheitsregel überspringen?", "en-GB": "Can support skip a security rule?", "tr-TR": "Destek ekibi bir güvenlik kuralını atlayabilir mi?" },
@@ -120,7 +120,7 @@
       "demo": true,
       "title": { "de-DE": "Fragen Ihres Sicherheitsteams?", "en-GB": "Questions from your security team?", "tr-TR": "Güvenlik ekibinizin soruları mı var?" },
       "lead": { "de-DE": "Wir beantworten Fragebögen, erklären unsere Regeln im Detail und zeigen den Code dahinter.", "en-GB": "We answer questionnaires, explain our rules in detail and show you the code behind them.", "tr-TR": "Soru formlarını yanıtlar, kurallarımızı ayrıntısıyla anlatır ve arkalarındaki kodu gösteririz." },
-      "action": { "de-DE": "Sicherheitsfrage stellen", "en-GB": "Ask a security question", "tr-TR": "Güvenlik sorusu sorun" }
+      "action": { "de-DE": "Frage zur Sicherheit stellen", "en-GB": "Ask a security question", "tr-TR": "Güvenlik sorusu sorun" }
     }
   ]
 }
