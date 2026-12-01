@@ -35,7 +35,6 @@ const withHeading = !valueOnly && record.type !== 'solution';
 const H = `h${headingLevel}`;
 const GroupH = `h${headingLevel + 1}`;
 const CardH = grouped ? `h${headingLevel + 2}` : `h${headingLevel + 1}`;
-const SHAPES = ['red', 'yellow', 'green', 'cyan', 'blue', 'magenta'];
 ---
 
 <div class="embed capabilities">
@@ -47,7 +46,7 @@ const SHAPES = ['red', 'yellow', 'green', 'cyan', 'blue', 'magenta'];
         <div class="grid">
           {group.items.map((c: any, i: number) => (
             <article class="card" data-capability={c.id} data-req={c.req ?? ''} data-value-prop={valueOnly ? '' : undefined}>
-              {valueOnly && <span class={`shape ${SHAPES[i % SHAPES.length]}`} aria-hidden="true" />}
+              {valueOnly && <span class="shape" aria-hidden="true" data-hue={`mirror:${i}:${group.items.length}`} />}
               <div class="meta">
                 <Status status={c.status} locale={locale} />
                 {c.req && <span class="req">{t(locale, 'req', { id: c.req })}</span>}

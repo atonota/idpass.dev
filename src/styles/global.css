@@ -607,12 +607,7 @@ strong {
   border-radius: var(--r-md);
 }
 
-.shape.red { background: var(--c-pastel-red); }
-.shape.yellow { background: var(--c-pastel-yellow); }
-.shape.green { background: var(--c-pastel-green); }
-.shape.cyan { background: var(--c-pastel-cyan); }
-.shape.blue { background: var(--c-pastel-blue); }
-.shape.magenta { background: var(--c-pastel-magenta); }
+.shape[data-hue] { background: var(--hue-fill); }
 
 .kind {
   font-size: var(--fs-small);
@@ -685,7 +680,7 @@ strong {
   block-size: var(--sp-5);
   margin-block-start: var(--sp-1);
   border-radius: var(--r-sm);
-  background: var(--c-pastel-yellow);
+  background: var(--hue-fill);
 }
 
 .notice > div > * + * {
@@ -905,11 +900,8 @@ thead th {
   font-size: var(--fs-h2);
   font-weight: var(--fw-heavy);
   line-height: var(--lh-head);
-  color: var(--c-pastel-yellow);
+  color: var(--hue-dark);
 }
-
-.stats li:nth-child(3n + 2) .stat-value { color: var(--c-pastel-cyan); }
-.stats li:nth-child(3n + 3) .stat-value { color: var(--c-pastel-green); }
 
 .logos {
   list-style: none;
@@ -966,15 +958,10 @@ thead th {
   block-size: var(--sp-7);
   border-radius: var(--r-pill);
   background: var(--c-logo-ground);
-  color: var(--c-pastel-cyan);
+  color: var(--hue-dark);
   font-weight: var(--fw-heavy);
   hyphens: manual;
 }
-
-.person:nth-child(3n + 2) .avatar,
-.team li:nth-child(3n + 2) .avatar { color: var(--c-pastel-red); }
-.person:nth-child(3n + 3) .avatar,
-.team li:nth-child(3n + 3) .avatar { color: var(--c-pastel-green); }
 
 .team,
 .offices {

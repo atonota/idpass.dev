@@ -36,7 +36,7 @@ const more = t(locale, record.type === 'customer_story' ? 'card.story' : record.
   <div class="card-body">
     {flag && <p class="card-flag">{flag}</p>}
     <div class="meta">
-      {kindKey && <span class="chip">{t(locale, kindKey)}</span>}
+      {kindKey && <span class="chip chip-hue" data-hue="auto">{t(locale, kindKey)}</span>}
       {sector && <span class="chip">{sector}</span>}
       {record.status && record.kind !== 'news' && <Status status={record.status} locale={locale} />}
       {date && <span class="kind"><time datetime={date}>{formatDate(locale, date)}</time></span>}

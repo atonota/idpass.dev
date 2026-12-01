@@ -86,7 +86,7 @@ const ctaQuery = ['product', 'service', 'solution'].includes(record.type) ? `int
     {
       record.type !== 'job' && (
         <aside class="notice cta" aria-label={t(locale, 'nav.primaryAction')}>
-          <span class="shape" aria-hidden="true" />
+          <span class="shape" aria-hidden="true" data-hue="auto" />
           <div>
             <p>{t(locale, 'related.cta')}</p>
             <p>

@@ -46,6 +46,11 @@
   line-height: var(--lh-body);
 }
 
+.chip-hue {
+  background: var(--hue-soft);
+  color: var(--hue-on-soft);
+}
+
 .chip-link {
   min-block-size: var(--hit);
   padding-inline: var(--sp-4);
@@ -497,15 +502,9 @@
   inline-size: var(--badge);
   block-size: var(--badge);
   border-radius: var(--r-md);
-  background: var(--c-pastel-yellow);
-  color: var(--c-logo-ground);
+  background: var(--hue-fill);
+  color: var(--hue-ink);
 }
-
-.icon-badge.cyan { background: var(--c-pastel-cyan); }
-.icon-badge.green { background: var(--c-pastel-green); }
-.icon-badge.red { background: var(--c-pastel-red); }
-.icon-badge.blue { background: var(--c-pastel-blue); }
-.icon-badge.magenta { background: var(--c-pastel-magenta); }
 
 /* Icon list */
 .icon-list,
@@ -575,7 +574,7 @@
   block-size: var(--badge-sm);
   border-radius: var(--r-pill);
   background: var(--c-logo-ground);
-  color: var(--c-pastel-yellow);
+  color: var(--hue-dark);
   font-size: var(--fs-lead);
   font-weight: var(--fw-heavy);
 }

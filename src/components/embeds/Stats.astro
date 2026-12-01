@@ -18,8 +18,8 @@ const format = (s: any) => {
 
 <ul class="embed stats" role="list">
   {
-    stats.map((s) => (
-      <li>
+    stats.map((s, i) => (
+      <li data-hue={`mirror:${i}:${stats.length}`}>
         <span class="stat-value">
           {format(s)}
           {s.suffix?.[locale] ? ` ${s.suffix[locale].trim()}` : ''}

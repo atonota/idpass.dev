@@ -252,3 +252,56 @@ Bu karar beş dosyada yazılıdır:
 Bu dosyaları elle düzenlemeyin. Site bu dosyaları her derlemede yeniden üretir. Bot listesi `src/lib/robots.mjs` dosyasındadır.
 
 Site haritası da her derlemede üretilir. Derleme biten siteyi tarar. Yalnız gerçekten var olan sayfaları `sitemap.xml` ve `sitemap.txt` dosyalarına yazar. Yayındaki bir sayfa derlemede yoksa derleme hata verir.
+
+## Renkler
+
+Sitede sekiz pastel renk vardır. Renkler kırmızı, turuncu, sarı, yeşil, camgöbeği, mavi, mor ve eflatundur.
+
+Renkleri bir betik hesaplar. Betiğin adı `scripts/palette.mjs` dosyasıdır. Bir rengi elle değiştirmeyin. Betiği değiştirin ve yeniden çalıştırın.
+
+Betik renkleri logodan başlatır. Logonun altı rengi sabit noktadır. Turuncu, kırmızı ile sarının tam ortasındadır. Mor, mavi ile eflatunun tam ortasındadır.
+
+Sekiz rengin açıklığı aynıdır. Sekiz rengin canlılığı da aynıdır. Böylece hiçbir renk ötekinden fazla göze batmaz.
+
+### Bir öğe rengini nasıl alır?
+
+Bileşen kendi rengini seçmez. Bileşen yalnız bir işaret yazar. Sayfa derlenirken `src/middleware.ts` dosyası işarete renk verir.
+
+İki işaret vardır:
+
+1. `data-hue="auto"` işareti sıradaki rengi alır. Örneğin adım numaraları, baş harf yuvarlakları ve kart etiketleri bu işareti kullanır.
+2. `data-hue="mirror:i:n"` işareti simetrik sıralar içindir. Örneğin simge listeleri ve sayı şeritleri bu işareti kullanır.
+
+Bir sayfa önce en az kullandığı rengi seçer. Eşitlik olursa renkleri hep aynı sırayla alır. Sıra şudur: kırmızı, mor, turuncu, mavi, sarı, camgöbeği, yeşil, eflatun. Sekiz renk bitmeden hiçbir renk tekrar gelmez.
+
+Yan yana gelen iki renk hep belirgin biçimde farklıdır. Renk körlüğü olan okur da bu farkı görür. Betik bu sırayı bütün sıralamaları deneyerek bulur.
+
+Her sayfa sıraya başka bir renkten başlar. Başlangıç rengi sayfanın adresinden çıkar. Böylece sitenin genelinde her renk yaklaşık sekizde bir oranında kullanılır.
+
+### Simetri kuralı
+
+Simetrik bir sıra ortasına göre aynadaki gibi boyanır.
+
+Sırada tek sayıda öğe varsa iki uçtaki öğe aynı rengi alır. İçe doğru her çift de aynı rengi alır. Ortadaki öğe başka bir renk alır. Örneğin üç kutulu bir sırada soldaki ve sağdaki kutu aynı renktedir.
+
+Sırada çift sayıda öğe varsa iki uçtaki öğe karşıt renk alır. Karşıt renk, renk çemberinde tam karşıdaki renktir. Örneğin dört kutulu bir sırada soldaki kutu kırmızıysa sağdaki kutu camgöbeği olur.
+
+Bu kuralın nedeni şudur: Renk körü okur sıcak ve soğuk renkleri ayırır. Yan yana iki sıcak rengi ayırmakta zorlanır. Bu yüzden sıradaki renkler sıcak ve soğuk olarak sırayla gelir.
+
+Dört karşıt çift vardır:
+
+- kırmızı ile camgöbeği,
+- turuncu ile mavi,
+- sarı ile mor,
+- yeşil ile eflatun.
+
+### Testler
+
+`tests/palette.spec.ts` dosyası renkleri denetler. Test şu durumlarda başarısız olur:
+
+- Bir rengin sitedeki payı yüzde 12,5'ten 3 puandan fazla saparsa.
+- Uzun bir sayfada bir renk, başka bir renkten iki kat fazla kullanılırsa.
+- Yazı ile zemini arasındaki fark WCAG AA ölçütünü karşılamazsa.
+- Yan yana iki renk renk körü okur için fazla benzerse.
+
+Gövde yazısı açık zeminde hiçbir zaman pastel renkte olmaz. Pastel renkler yalnız süs içindir. Markanın zemin rengi lacivert kalır.

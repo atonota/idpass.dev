@@ -32,7 +32,9 @@ const num = (s2: any) => {
 const STATES = ['ready', 'progress', 'planned'];
 const contactHref = s.type === 'cta' ? `${site.mustHref('page:contact', locale)}${s.intent ? `?intent=${s.intent}` : ''}` : '';
 const cols: string[] = (s.columns ?? []).map(L);
-const tone = (i: number) => ['yellow', 'cyan', 'green', 'red', 'blue', 'magenta'][i % 6];
+// Decorative hues come from the palette by rule (src/lib/hues.mjs): rows that read as a symmetric grid
+// take mirror marks, sequences take the next colour of the page.
+const mirror = (i: number, n: number) => `mirror:${i}:${n}`;
 ---
 
 <section class:list={['blk', `blk-${s.type}`, { 'on-ground': s.type === 'cta' }]} aria-labelledby={title ? titleId : undefined} data-section={s.type}>
@@ -50,7 +52,7 @@ const tone = (i: number) => ['yellow', 'cyan', 'green', 'red', 'blue', 'magenta'
       <ul class="icon-list" role="list">
         {items.map((it, i) => (
           <li>
-            <span class:list={['icon-badge', tone(i)]}>
+            <span class="icon-badge" data-hue={mirror(i, items.length)}>
               <Icon name={it.icon ?? 'check'} />
             </span>
             <h3>{L(it.title)}</h3>
@@ -66,7 +68,7 @@ const tone = (i: number) => ['yellow', 'cyan', 'green', 'red', 'blue', 'magenta'
       <ol class="steps" role="list">
         {items.map((it, i) => (
           <li>
-            <span class="step-no" aria-hidden="true">
+            <span class="step-no" aria-hidden="true" data-hue="auto">
               {new Intl.NumberFormat(locale).format(i + 1)}
             </span>
             <h3>{L(it.title)}</h3>
@@ -96,9 +98,9 @@ const tone = (i: number) => ['yellow', 'cyan', 'green', 'red', 'blue', 'magenta'
     s.type === 'bento' && (
       <ul class="bento" role="list">
         {items.map((it, i) => (
-          <li class:list={['tile', `size-${it.size ?? 'normal'}`, `tone-${it.tone ?? 'surface'}`]} data-tone={tone(i)}>
+          <li class:list={['tile', `size-${it.size ?? 'normal'}`, `tone-${it.tone ?? 'surface'}`]}>
             {it.icon && (
-              <span class:list={['icon-badge', tone(i)]}>
+              <span class="icon-badge" data-hue="auto">
                 <Icon name={it.icon} />
               </span>
             )}
@@ -173,7 +175,7 @@ const tone = (i: number) => ['yellow', 'cyan', 'green', 'red', 'blue', 'magenta'
       <ul class="certs" role="list">
         {items.map((it, i) => (
           <li class="cert">
-            <span class:list={['icon-badge', tone(i)]}>
+            <span class="icon-badge" data-hue={mirror(i, items.length)}>
               <Icon name="shield" />
             </span>
             <h3>{it.name}</h3>
@@ -233,8 +235,8 @@ const tone = (i: number) => ['yellow', 'cyan', 'green', 'red', 'blue', 'magenta'
   {
     s.type === 'stats' && (
       <ul class="stats stat-band" role="list">
-        {items.map((it) => (
-          <li>
+        {items.map((it, i) => (
+          <li data-hue={mirror(i, items.length)}>
             <span class="stat-value">
               {num(it)}
               {it.suffix ? ` ${L(it.suffix).trim()}` : ''}

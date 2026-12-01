@@ -1,0 +1,152 @@
+{
+  "L": 0.84,
+  "C": 0.07,
+  "sequence": [
+    "red",
+    "purple",
+    "orange",
+    "blue",
+    "yellow",
+    "cyan",
+    "green",
+    "magenta"
+  ],
+  "pairs": [
+    [
+      "red",
+      "cyan"
+    ],
+    [
+      "orange",
+      "blue"
+    ],
+    [
+      "yellow",
+      "purple"
+    ],
+    [
+      "green",
+      "magenta"
+    ]
+  ],
+  "apart": {
+    "red": [
+      "cyan",
+      "blue",
+      "purple",
+      "magenta"
+    ],
+    "orange": [
+      "cyan",
+      "blue",
+      "purple",
+      "magenta"
+    ],
+    "yellow": [
+      "cyan",
+      "blue",
+      "purple"
+    ],
+    "green": [
+      "cyan",
+      "purple",
+      "magenta"
+    ],
+    "cyan": [
+      "red",
+      "orange",
+      "yellow",
+      "green"
+    ],
+    "blue": [
+      "red",
+      "orange",
+      "yellow"
+    ],
+    "purple": [
+      "red",
+      "orange",
+      "yellow",
+      "green"
+    ],
+    "magenta": [
+      "red",
+      "orange",
+      "green"
+    ]
+  },
+  "hues": [
+    {
+      "name": "red",
+      "h": 24.2,
+      "fill": "#f5b9b4",
+      "tint": "#feebea",
+      "ink": "#673835",
+      "dark": "#e4aaa5",
+      "shade": "#452b29"
+    },
+    {
+      "name": "orange",
+      "h": 59.4,
+      "fill": "#eec09d",
+      "tint": "#fbede3",
+      "ink": "#623e1f",
+      "dark": "#ddb08e",
+      "shade": "#422e1e"
+    },
+    {
+      "name": "yellow",
+      "h": 94.6,
+      "fill": "#d9cb97",
+      "tint": "#f4f0e1",
+      "ink": "#534717",
+      "dark": "#c9bb87",
+      "shade": "#39331a"
+    },
+    {
+      "name": "green",
+      "h": 139.4,
+      "fill": "#b3d6ab",
+      "tint": "#e9f4e7",
+      "ink": "#34502d",
+      "dark": "#a4c69b",
+      "shade": "#283824"
+    },
+    {
+      "name": "cyan",
+      "h": 203,
+      "fill": "#93d9df",
+      "tint": "#e2f4f6",
+      "ink": "#025258",
+      "dark": "#83c8ce",
+      "shade": "#16393c"
+    },
+    {
+      "name": "blue",
+      "h": 273.6,
+      "fill": "#bcc8f9",
+      "tint": "#ecf0fe",
+      "ink": "#3c456c",
+      "dark": "#acb8e8",
+      "shade": "#2c3147"
+    },
+    {
+      "name": "purple",
+      "h": 297.8,
+      "fill": "#cfc1f3",
+      "tint": "#f1eefc",
+      "ink": "#4c3f67",
+      "dark": "#bfb1e2",
+      "shade": "#352e45"
+    },
+    {
+      "name": "magenta",
+      "h": 322,
+      "fill": "#e1bce6",
+      "tint": "#f7ecf8",
+      "ink": "#593b5d",
+      "dark": "#d0acd6",
+      "shade": "#3d2c3f"
+    }
+  ]
+}
