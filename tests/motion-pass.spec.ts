@@ -60,7 +60,8 @@ test('a card lifts and its photo zooms on hover, and both return', async ({ page
   const card = page.locator('.card:has(.card-link)').first();
   await card.scrollIntoViewIfNeeded();
   await expect(card).toHaveClass(/is-in/);
-  await page.waitForTimeout(600);
+  // Let the reveal finish (slow machines are still mid-fade here), so the resting position is the base.
+  await card.evaluate((el) => Promise.all(el.getAnimations().map((a) => a.finished.catch(() => undefined))));
   const read = () => card.evaluate((el) => ({ translate: getComputedStyle(el).translate, scale: getComputedStyle(el.querySelector('.card-photo img')!).scale }));
   const before = await read();
   await card.hover();
