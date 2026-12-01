@@ -95,14 +95,44 @@ test('no built file name contains ".." (some proxies and CDNs reject it)', () =>
   expect(bad).toEqual([]);
 });
 
-test('the development report uses the decided status words, not the old ones', () => {
+test('no content or message file uses an old status word', () => {
   const messages = (code: string) => JSON.parse(readFileSync(join(ROOT, `src/i18n/${code}.json`), 'utf8'));
   expect(['de-DE', 'en-GB', 'tr-TR'].map((c) => messages(c).report.ready)).toEqual(['Verfügbar', 'Available', 'Hazır']);
-  const OLD: Record<string, RegExp> = { 'de-DE': /\bfertig\b/i, 'en-GB': /\b(Finished|Ready|ready)\b/, 'tr-TR': /\bBitti\b/ };
-  for (const [code, pattern] of Object.entries(OLD)) {
-    const text = readFileSync(join(ROOT, `src/content/resources/development-status/${code}.md`), 'utf8');
-    expect(pattern.exec(text)?.[0] ?? '', `old status word in development-status/${code}.md`).toBe('');
+  // The old labels and the sentences that used them as a status. Plain verbs ("bis eine Prüfung fertig
+  // ist"), project phases ("P1 and P2 are finished", "fertiggestellt") and the decision result "ready"
+  // of the Frappe part are not status labels and stay.
+  const OLD: Record<string, RegExp> = {
+    'de-DE': /„Fertig“|\bFertig\b|\b(ist|sind|schon) fertig\b/,
+    'en-GB': /“Ready”|"Ready"|\bReady\b|\bFinished\b/,
+    'tr-TR': /\bBitti\b/,
+  };
+  const hits: string[] = [];
+  const check = (code: string, text: string, where: string) => {
+    const found = OLD[code].exec(text)?.[0];
+    if (found) hits.push(`${where}: ${found}`);
+  };
+  // Message files.
+  for (const code of Object.keys(OLD)) check(code, JSON.stringify(messages(code)), `src/i18n/${code}.json`);
+  // Every record: its translation files and the per-language strings in record.json.
+  const root = join(ROOT, 'src/content');
+  for (const folder of readdirSync(root)) {
+    for (const id of readdirSync(join(root, folder))) {
+      const dir = join(root, folder, id);
+      if (!statSync(dir).isDirectory()) continue;
+      for (const code of Object.keys(OLD)) check(code, readFileSync(join(dir, `${code}.md`), 'utf8'), `${folder}/${id}/${code}.md`);
+      const walk = (value: any): void => {
+        if (Array.isArray(value)) value.forEach(walk);
+        else if (value && typeof value === 'object') {
+          for (const [key, v] of Object.entries(value)) {
+            if (key in OLD && typeof v === 'string') check(key, v, `${folder}/${id}/record.json`);
+            else walk(v);
+          }
+        }
+      };
+      walk(JSON.parse(readFileSync(join(dir, 'record.json'), 'utf8')));
+    }
   }
+  expect(hits).toEqual([]);
 });
 
 test('product texts do not claim the sign-in address is live (G-158 is planned)', () => {

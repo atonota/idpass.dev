@@ -19,7 +19,7 @@ Rund um diesen Kern bieten wir drei Module an. Sie buchen nur, was Ihre Anwendun
 
 ## Ehrlicher Stand statt großer Versprechen
 
-{{PRODUCT_NAME}} ist noch nicht in Betrieb. Deshalb zeigt jede Produktseite jede Funktion mit ihrem aktuellen Stand: „Fertig“, „In Entwicklung“ oder „Geplant“. Den gesamten Stand lesen Sie im Beitrag [Entwicklungsstand](resource:development-status).
+{{PRODUCT_NAME}} ist noch nicht in Betrieb. Deshalb zeigt jede Produktseite jede Funktion mit ihrem aktuellen Stand: „Verfügbar“, „In Entwicklung“ oder „Geplant“. Den gesamten Stand lesen Sie im Beitrag [Entwicklungsstand](resource:development-status).
 
 ## Offen und austauschbar
 

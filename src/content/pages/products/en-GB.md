@@ -19,7 +19,7 @@ Around this core we offer three modules. You book only what your application rea
 
 ## Honest status instead of big promises
 
-{{PRODUCT_NAME}} is not live yet. So every product page shows each capability with its current status: “Ready”, “In development” or “Planned”. Read the full picture in [Development status](resource:development-status).
+{{PRODUCT_NAME}} is not live yet. So every product page shows each capability with its current status: “Available”, “In development” or “Planned”. Read the full picture in [Development status](resource:development-status).
 
 ## Open and replaceable
 

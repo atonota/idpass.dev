@@ -169,3 +169,23 @@ test('brand names, domains and outside addresses live only in site.config.mjs', 
   }
   expect(problems).toEqual([]);
 });
+
+test('Turkish pages join no ideas with a middle dot, slash or arrow', async ({ page }) => {
+  // Code, links, addresses and identifiers are exempt: a standard's name (ISO/IEC), a numbered act
+  // (2019/1937) and repository names (owner/name).
+  const ALLOWED = [/^ISO\/IEC$/, /^\d+\/\d+$/, /^[a-z0-9-]+\/[a-z0-9.-]+$/];
+  const problems: string[] = [];
+  for (const route of ROUTES.filter((r) => r.locale === 'tr-TR')) {
+    await open(page, route.path);
+    const text = await page.locator('main').evaluate((main) => {
+      const clone = main.cloneNode(true) as HTMLElement;
+      clone.querySelectorAll('script, style, noscript, code, pre, a, svg').forEach((n) => n.remove());
+      return clone.textContent ?? '';
+    });
+    for (const m of text.matchAll(/\S*[·→/]\S*/g)) {
+      const token = m[0].replace(/^[^\p{L}\p{N}·→/]+|[^\p{L}\p{N}·→/]+$/gu, '');
+      if (/[·→]/.test(token) || !ALLOWED.some((re) => re.test(token))) problems.push(`${route.path}: ${token}`);
+    }
+  }
+  expect(problems).toEqual([]);
+});

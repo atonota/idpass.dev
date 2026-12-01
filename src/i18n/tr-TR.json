@@ -23,9 +23,9 @@
     "primaryAction": "Ekibimizle görüşün"
   },
   "theme": {
-    "toLight": "Açık temayı kullan",
-    "toDark": "Koyu temayı kullan",
-    "toAuto": "Sistem temasını kullan"
+    "toLight": "Açık temayı kullanın",
+    "toDark": "Koyu temayı kullanın",
+    "toAuto": "Sistem temasını kullanın"
   },
   "footer": {
     "label": "Alt bilgi",
