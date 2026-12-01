@@ -1,37 +1,37 @@
 ---
 title: "Zorunlu şirket girişi"
-summary: "Çalışanlarınız yalnız şirket girişiyle girer. Kişisel hesapla giremezler. İstisna ancak ikinci bir kişinin onayıyla açılır."
+summary: "Çalışanlarınız yalnızca şirket girişiyle içeri girer, kişisel hesaplarla asla. Bir istisna ancak ikinci bir kişi onay verdiğinde açılır."
 slug: "zorunlu-sirket-girisi"
 status: "published"
 demo: true
 ---
 
-## Kimin için ve hangi sorun?
+## Şirketten ayrıldı, içeride kaldı
 
-Bir şirket çalışanlarının nasıl giriş yaptığını yönetmek ister. Bir kişi şirketten ayrılır. Bilgi işlem ekibi bu kişinin şirket hesabını kapatır. Ama kişi kişisel Google hesabıyla girdiyse erişimi sürer.
+Cuma onun son iş günü. Bilgi işlem ekibi şirket hesabını kapatıyor, dizüstü bilgisayar teslim ediliyor, giriş kartı resepsiyona bırakılıyor. Pazartesi sabahı ise yine giriş yapıyor, hem de aylar önce kaydolurken kullandığı kişisel Google hesabıyla. Bilgi işlemin bu hesap üzerinde hiçbir sözü yok.
 
-İkinci risk, önceden ele geçirmedir. Önceden ele geçirme, başkasının e-postasıyla o kişiden önce hesap açmaktır. Bir sistem hesapları yalnız e-postayla bağlıyor olabilir. O zaman bu kişi sonra sizin hesabınızı ele geçirir.
+Çalışanlarının nasıl giriş yaptığını yönetmek isteyen her şirket bu açığı tanır. Bir de daha sessiz bir tehlike var: önceden açılmış hesapların ele geçirilmesi. Biri, sizin e-posta adresinizle sizden önce bir hesap açar. Sistem hesapları yalnızca e-posta adresine bakarak bağlıyorsa, o kişi bir gün sizin hesabınızın içinde oturuyor olur.
 
 ## Önerdiğimiz yol
 
 ### Şirket girişini zorunlu kılın
 
-Kuruluşunuz {{PRODUCT_NAME}} ürününde kendi şirket girişini zorunlu kılar. O zaman çalışanlarınız sosyal hesapla giremez. Bu kural bir role bağlıdır. Rolü üyelikten veren kod henüz yazılmadı.
+Kuruluşunuz, {{PRODUCT_NAME}} ürününde kendi şirket girişini zorunlu kılar. Çalışanlarınız artık kişisel bir sosyal hesapla giremez. Bilgi işlem bir şirket hesabını kapattığında son kapı da kapanmalıdır. Bu kural bir role bağlıdır. Rolü üyelikten veren kod ise henüz yazılmadı.
 
-### Hesapları e-postayla bağlamayın
+### Hesapları e-posta adresiyle bağlamayın
 
-{{PRODUCT_NAME}} dış hesabı platformun adıyla bağlar. Platformun değişmeyen kullanıcı numarasını da kullanır. Kural şöyle çalışır:
+{{PRODUCT_NAME}} dış bir hesabı, platformun adıyla ve platformdaki değişmeyen kullanıcı numarasıyla bağlar. E-posta adresiyle asla bağlamaz. Kural dört adımda işler:
 
-1. Platform e-postanın doğrulandığını bildirmezse sistem girişi reddeder.
-2. Aynı e-postalı hesap yoksa yeni hesap açılır. Kişi e-posta adresini kendisi yazamaz.
-3. Aynı e-postalı hesap varsa Keycloak kişiye sorar. Kişi bağlamayı onaylar.
-4. Sonra kişi var olan hesabın parolasıyla yeniden giriş yapar.
+1. Platform e-posta adresinin doğrulandığını bildirmezse sistem girişi reddeder.
+2. Bu e-posta adresiyle açılmış bir hesap yoksa yeni bir hesap açılır. Kişi adresi kendisi yazamaz.
+3. Bu adresle bir hesap zaten varsa Keycloak kişiye sorar. Kişi bağlamayı onaylar.
+4. Ardından kişi, var olan hesabın parolasıyla yeniden giriş yapar.
 
-E-postaya gelen bağlantı da hesap bağlamaz.
+E-postaya gelen bir bağlantı da hesapları bağlamaz. Adresinizi bilmek kimsenin eline bir anahtar vermez.
 
-### İstisna için ikinci kişi gerekir
+### İstisna yalnızca ikinci bir kişiyle
 
-Şirketin giriş sistemi e-postanın doğrulandığını bildirmelidir. Bu kural yoksa Frappe'de bir istisna kaydı gerekir. Kaydı bir kişi ister. Başka bir kişi kaydı onaylar. Onaylanan kayıt değişmez ve silinmez. Değişiklik için yeni bir kayıt açılır. Sosyal platform hiçbir zaman istisna alamaz. Kayıttaki alan adı kuruluşa ait olmalıdır.
+Şirketin kimlik sağlayıcısı, e-posta adresinin doğrulandığını bildirmek zorundadır. Bu kural yoksa Frappe'de bir istisna kaydı gerekir. Kaydı bir kişi ister, başka bir kişi onaylar. Onaylanmış kayıt değiştirilmez ve silinmez. Her değişiklik yeni bir kayıt açar, böylece geçmiş okunaklı kalır. Sosyal platformlar hiçbir zaman istisna alamaz. Kayıttaki alan adı kuruluşa ait olmalıdır.
 
 ## Bu çözümün kullandığı özellikler
 
@@ -39,4 +39,4 @@ E-postaya gelen bağlantı da hesap bağlamaz.
 
 ## Henüz eksik olan
 
-Alan adının DNS ile denetlenmesi henüz planlandı. DNS, alan adlarının kaydını tutan sistemdir. O zamana kadar istisna kaydı bir kanıt ister. Hesap bağlamanın ayrıntılarını [E-posta neden hesap bağlamaz?](resource:email-linking) yazısında okuyun.
+Hedef açık: Şirketten ayrılan kişi uygulamalarınızdan da ayrılmalı. Oraya varmadan önce yapılacak işler var. Alan adının DNS ile denetlenmesi şimdilik yalnızca planlandı. DNS, alan adlarının kayıtlarını tutan sistemdir. Bu denetim gelene kadar istisna kaydı bir kanıt ister. Hesap bağlamanın arka planını [E-posta neden hesap bağlamaz?](resource:email-linking) yazısında okuyun.

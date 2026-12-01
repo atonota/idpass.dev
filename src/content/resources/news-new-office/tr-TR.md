@@ -1,24 +1,24 @@
 ---
-title: "Örnekkent ofisimiz açıldı"
-summary: "Üçüncü ofisimiz Türkiye'de Örnekkent şehrindedir. Bu ofiste geliştirme ve kalite ekipleri çalışır."
+title: "Örnekkent'te yeni bir adres: üçüncü ofisimiz"
+summary: "Üçüncü ofisimizi Türkiye'de, Örnekkent'te açtık. Geliştirme ve kalite güvencesinden sekiz kişi masalarına yerleşti, yirmi kişiye yetecek yer var."
 slug: "ornekkent-ofisi-acildi"
 status: "published"
 demo: true
 date: "2026-09-08"
 ---
 
-Örnekkent, {{date:2026-09-08}}. Üçüncü ofisimizi açtık. Ofis Türkiye'de Örnekkent şehrindedir. Başlangıçta burada sekiz kişi çalışır. Bu kişiler geliştirme ve kalite ekiplerindedir.
+Örnekkent, {{date:2026-09-08}}. Üçüncü ofisimizi Türkiye'de, Örnekkent'te açtık. Başlangıçta burada geliştirme ve kalite güvencesi ekiplerinden sekiz kişi çalışıyor.
 
 ## Neden Örnekkent?
 
-Çalışma arkadaşlarımızın çoğu zaten bu bölgede yaşar. Şehirde güçlü üniversiteler vardır. Şehirde açık kaynak için çalışan canlı bir topluluk da vardır. Ayrıca proje belgelerimizi önce Türkçe yazarız. Yeni ofis bizi bu belgeleri yazan kişilere yaklaştırır.
+Çalışma arkadaşlarımızın çoğu zaten bu bölgede yaşıyor. Şehrin güçlü üniversiteleri ve canlı bir açık kaynak topluluğu var. Bir de çok pratik bir neden var: proje belgelerimiz önce Türkçe yazılıyor. Yeni ofis bizi bu belgeleri yazan ve güncel tutan insanlara yaklaştırıyor.
 
-## Ofisimiz
+## Ofis
 
-Ofiste 20 kişilik yer vardır. Ofiste sessiz çalışma masaları ve iki toplantı odası bulunur. Tekerlekli sandalyeyle de ofise rahatça girilebilir. Adresimiz Örnek Sokak No. 5, 34000 Örnekkent şeklindedir.
+Ofiste 20 kişilik yer var. Sessiz çalışma masaları, iki toplantı odası ve basamaksız bir giriş sizi bekliyor. Bizi Örnek Sokak No. 5, 34000 Örnekkent adresinde bulabilirsiniz.
 
-Teknoloji yöneticimiz Emre Yıldız şöyle diyor: “Ofis bizim için birlikte çalışma yeridir. Birçoğumuz günün geri kalanında evden çalışmaya devam eder.”
+Teknoloji yöneticimiz Emre Yıldız şöyle diyor: “Ofis bizim için birlikte çalıştığımız yer. Geri kalan her şey için birçoğumuz evdeki kendi masasında kalıyor.”
 
 ## Yeni çalışma arkadaşları arıyoruz
 
-Örnekkent ofisi için yeni çalışma arkadaşları arıyoruz. Örneğin [Kıdemli Backend Mühendisi](job:senior-backend-engineer) arıyoruz. Bütün açık pozisyonlar [kariyer](page:careers) sayfasındadır.
+Örnekkent ofisi için yeni çalışma arkadaşları arıyoruz, örneğin bir [Kıdemli Backend Mühendisi](job:senior-backend-engineer). Bütün açık pozisyonları [Kariyer](page:careers) sayfasında bulabilirsiniz.

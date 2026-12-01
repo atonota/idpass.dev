@@ -1,6 +1,6 @@
 ---
 title: "Müşteri Başarısı Yöneticisi"
-summary: "{{PRODUCT_NAME}} ürününü ilk kullanacak şirketlere siz eşlik edersiniz. Planlamadan günlük kullanıma kadar yanlarında olursunuz."
+summary: "{{PRODUCT_NAME}} ürününü ilk kullanacak şirketlere, ilk görüşmeden girişin artık kimsenin aklına gelmediği güne kadar siz eşlik edersiniz."
 slug: "musteri-basarisi-yoneticisi"
 status: "published"
 demo: true
@@ -11,26 +11,24 @@ employment: "Tam zamanlı"
 
 ## Görev hakkında
 
-{{PRODUCT_NAME}} henüz canlıda değildir. Ürün canlıya geçince ilk şirketlerin bir rehbere ihtiyacı olacak. Bu rehber siz olacaksınız. Müşterilerin uygulamalarını ürüne bağlamasına yardım edersiniz. Müşterilerin ürünün yararını hızla görmesini sağlarsınız. O güne kadar ürün ekibiyle birlikte her şeyi hazırlarsınız.
+{{PRODUCT_NAME}} henüz kullanıma açılmadı. O gün geldiğinde ilk şirketlerin, yolu bilen ve onları yalnız bırakmayan birine ihtiyacı olacak. O kişi siz olacaksınız. Müşterilerin uygulamalarını bağlamasına yardım eder, ürünün yararını kısa sürede hissetmelerini sağlarsınız. Başlangıca kadar da ürün ekibiyle birlikte, o ilk haftaları kolaylaştıracak her şeyi hazırlarsınız.
 
 ## Görevleriniz
 
-- Yeni şirketlerle ürüne geçişi planlarsınız. Plan ilk görüşmeden ilk girişe kadar sürer.
-- Giriş yöntemleri, roller ve yetkiler üzerine eğitim toplantıları yaparsınız.
-- Müşterilerin görüşlerini toplarsınız. Bu görüşleri düzenli olarak ürün ekibine iletirsiniz.
+- Yeni şirketlerle ürüne geçişi, ilk görüşmeden ilk girişe kadar planlarsınız.
+- Giriş yöntemleri, roller ve yetkiler üzerine atölyeler yönetir, girişin neden yetki anlamına gelmediğini gösterirsiniz.
+- Geri bildirimleri toplar ve ürün ekibine düzenli bir biçimde iletirsiniz.
 - Rehberleri açık ve yalın bir dille yazarsınız.
 - [İş ortaklarımızla](page:partners) yakın çalışırsınız.
 
 ## Sizden beklediklerimiz
 
-SaaS, internet üzerinden kiralanan yazılım demektir. Tek oturum açma, bir kez giriş yapıp birçok uygulamayı kullanmaktır. OIDC, uygulamaların girişi doğrulamak için kullandığı açık bir kuraldır.
-
-- Şirketlere satılan SaaS ürünlerinde en az üç yıl müşteri başarısı deneyimi
+- Şirketlere yönelik SaaS ürünlerinde en az üç yıllık müşteri başarısı deneyimi
 - Giriş ve kimlik konusunda temel bilgi, örneğin tek oturum açma ya da OIDC
-- Teknik konuları kolay anlatmayı sevmek
-- Teknik ekiplerle yapılan toplantılarda da kendine güvenmek
+- Teknik konuları herkesin anlayacağı biçimde anlatmaktan keyif almak
+- Atölyelerde, teknik ekiplerin karşısında bile kendinden emin bir duruş
 - Çok iyi İngilizce ve Almanca. Türkçe bilmeniz artı puandır.
 
 ## Size sunduklarımız
 
-Yıllık maaşınız 58.000 ile 70.000 avro arasındadır. Ayrıca yılda 30 gün izin alırsınız. Yılda 2.000 avro eğitim bütçeniz olur. Açık kaynak katkısı için beş gününüz olur. Bütün olanakları [kariyer](page:careers) sayfasında okuyabilirsiniz.
+Yıllık maaşınız 58.000 ile 70.000 avro arasında olur. Buna yılda 30 gün izin, yılda 2.000 avro öğrenme bütçesi ve açık kaynak katkıları için beş gün eklenir. Bütün olanakları [Kariyer](page:careers) sayfasında bulabilirsiniz.

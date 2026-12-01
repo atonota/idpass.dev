@@ -1,42 +1,42 @@
 ---
 title: "Yatırımcı ilişkileri"
 nav: "Yatırımcı ilişkileri"
-summary: "Yatırımcılar için temel sayılar, önemli günler ve iletişim bilgileri bu sayfadadır. İlerlemeyi ve riskleri açıkça anlatırız."
+summary: "Yatırımcılar için temel göstergeler, önemli tarihler ve iletişim bilgileri. İlerlemeyi de riskleri de aynı açıklıkla anlatırız, haber hoşa gitmese bile."
 path: "/sirket/yatirimci-iliskileri"
 status: "published"
 demo: true
 ---
 
-## Kısaca biz
+## Bir bakışta
 
-{{PRODUCT_NAME}} ürününü SaaS olarak yapıyoruz. SaaS, internet üzerinden kiralanan yazılım demektir. Başka şirketler ürünü aylık ücretle kendi uygulamalarında kullanabilecek. Ürün henüz canlıda değildir. Her özelliğin durumu [ürün sayfasındadır](product:idp-pass).
+{{PRODUCT_NAME}} ürününü bir SaaS ürünü olarak geliştiriyoruz. Başka şirketler onu aylık bir ücret karşılığında kendi uygulamalarında kullanabilecek. Ürün henüz kullanıma açılmadı. Her özelliğin durumunu [ürün sayfası](product:idp-pass) satır satır gösterir.
 
 <div data-embed="stats"></div>
 
 ## Neden {{PRODUCT_NAME}}?
 
-- **İhtiyaç büyüyor.** Her uygulamanın bir girişe ihtiyacı vardır. Birçok şirket girişi kendisi yazmak ve işletmek istemez.
-- **Açık kod güven verir.** Ürünün kendi kodu MIT lisanslıdır. Müşteriler karar vermeden önce kodu inceleyebilir.
-- **Ürün sağlam bir temele dayanır.** Keycloak ve Frappe yerleşik açık kaynak projelerdir. Bu projelerin kodunu değiştirmeyiz. Bu yüzden yeni sürümlere daha kolay geçeriz.
-- **İki ürün birbirini güçlendirir.** corecore varsayılan giriş olarak {{PRODUCT_NAME}} ürününü kullanır. Böylece corecore üzerindeki her uygulama yeni kullanım getirebilir.
+- **Büyüyen bir ihtiyaç.** Her uygulamanın bir girişe ihtiyacı var. Giderek daha fazla şirket girişi kendisi kurup işletmek istemiyor, çünkü elde yapılmış her giriş bitmeyen bir şantiye olarak kalıyor.
+- **Açık kod güven doğurur.** Ürünün kendi kodu MIT lisansı altındadır. Müşteriler bir vaade bel bağlamak yerine, karar vermeden önce kodu kendileri inceleyebilir.
+- **Sağlam bir temel.** Keycloak ve Frappe, kendini kanıtlamış açık kaynak projelerdir. Kodlarını değiştirmediğimiz için yeni sürümlere daha kolay geçebiliriz.
+- **Birbirini güçlendiren iki ürün.** corecore, varsayılan giriş olarak {{PRODUCT_NAME}} ürününü kullanır. Böylece corecore üzerinde kurulan her uygulama yeni bir kullanım getirebilir.
 
 ## Fırsatlar ve riskler
 
-Riskleri açıkça anlatırız. Ürün henüz canlıda değildir. Bu yüzden {{PRODUCT_NAME}} henüz gelir getirmez. Ürün Keycloak ve Frappe üzerine kurulur. Bu yüzden iki projeyi de yakından izleriz. Giriş ürünleri pazarında rekabet yüksektir. Biz açık koda güveniriz. Girişi ve yetkiyi de net olarak ayırırız.
+Riskleri açıkça konuşuruz. Ürün henüz kullanıma açılmadığı için {{PRODUCT_NAME}} henüz gelir elde etmiyor. Ürünü Keycloak ve Frappe üzerine kuruyoruz ve iki projeyi de yakından izliyoruz, çünkü onların gidişatı bizimkini de biçimlendirir. Giriş pazarında rekabet çetindir ve büyük sağlayıcılar meydanı çoktan doldurmuştur. Biz bu kalabalığın karşısına açık kodla ve girişi yetkiden net biçimde ayıran yapımızla çıkıyoruz.
 
 ## Finans takvimi
 
-- **{{date:2027-03-25}}** 2026 yılı faaliyet raporu yayımlanır.
-- **{{date:2027-05-20}}** Olağan genel kurul toplantısı yapılır.
-- **{{date:2027-08-26}}** 2027 yılının ilk altı ay raporu yayımlanır.
-- **{{date:2027-11-18}}** Musterstadt şehrinde yatırımcı günü yapılır.
+- **{{date:2027-03-25}}** 2026 faaliyet raporu yayımlanır.
+- **{{date:2027-05-20}}** Olağan genel kurul toplanır.
+- **{{date:2027-08-26}}** 2027 yılının ilk yarı raporu yayımlanır.
+- **{{date:2027-11-18}}** Musterstadt şehrinde yatırımcı günü düzenlenir.
 
-Bu tarihler değişebilir. Bir tarih değişirse listeyi hemen güncelleriz.
+Tarihler kayabilir. Biri değiştiğinde bu listeyi hemen güncelleriz.
 
 ## Raporlar ve belgeler
 
-İsterseniz faaliyet raporlarını, sunumları ve duyuruları size göndeririz. Duyurularımızı [haberler](page:news) sayfasında da okuyabilirsiniz.
+Faaliyet raporlarını, sunumları ve duyuruları isteğiniz üzerine memnuniyetle göndeririz. Duyurularımızı ayrıca [Haberler](page:news) sayfasında bulabilirsiniz.
 
 ## Yatırımcılar için iletişim
 
-Yatırımcılarla Jonas Richter ilgilenir. Jonas Richter finans ve hukuk müdürümüzdür. Bize [iletişim formu](page:contact?intent=general) ile yazın. İsterseniz yatirimci@example.com adresine de yazabilirsiniz.
+Sorularınızı finans ve hukuk müdürümüz Jonas Richter yanıtlar. Bize [iletişim formu](page:contact?intent=general) üzerinden ya da yatirimci@example.com adresinden yazabilirsiniz.

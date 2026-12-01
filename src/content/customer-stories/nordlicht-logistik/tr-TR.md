@@ -1,6 +1,6 @@
 ---
-title: "Nordlicht Logistik: üç portal için tek şirket girişi"
-summary: "Nordlicht Logistik bir deneme projesinde üç müşteri portalının girişini birleştirdi. Şirketin kendi çalışanları artık yalnız şirket girişiyle giriyor."
+title: "Nordlicht Logistik: üç portal, tek şirket girişi"
+summary: "Üç portal, üç ayrı parola düzeni ve hâlâ erişimi süren eski çalışanlar. Nordlicht Logistik pilot projede girişi tek çatı altında topladı. Kendi çalışanları artık yalnız şirket girişini kullanıyor."
 slug: "nordlicht-logistik"
 status: "published"
 demo: true
@@ -9,21 +9,21 @@ date: "2026-10-14"
 
 ## Şirket
 
-Nordlicht Logistik GmbH, Kuzey Almanya ve İskandinavya'daki satıcılar için taşıma ve depo hizmeti verir. Şirkette 1.250 kişi çalışır. Çalışanlar sevkiyat, depo ve müşteri hizmetlerinde görev yapar. Müşteriler, taşıyıcılar ve depo ortakları üç ayrı portal kullanır.
+Nordlicht Logistik GmbH, Kuzey Almanya ve İskandinavya'daki perakendeciler için taşıma ve depolama işlerini yürütür. 1.250 çalışanı sevkiyatta, depoda ve müşteri hizmetlerinde görev yapar. Müşteriler, taşıyıcılar ve depo ortakları şirkete üç ayrı portal üzerinden ulaşır.
 
 ## Sorun
 
-Her portalın kendi hesapları, parolaları ve rolleri vardı. Birçok çalışan kişisel Google hesabıyla giriyordu. Bir kişi şirketten ayrılınca portallara erişimi çoğu zaman sürüyordu. Son denetimde bilgi işlem ekibi bir şeyi kanıtlayamadı. Kimin hangi işlemi onaylayabileceğini gösteremedi.
+Yıllar içinde her portal küçük bir adaya dönüşmüştü: kendi hesapları, kendi parolaları, kendi rolleri. Birçok çalışan kişisel Google hesabıyla giriş yapıyordu. Biri şirketten ayrıldığında portallara erişimi çoğu zaman olduğu gibi kalıyordu. Son denetimde ise kimsenin yanıtlayamadığı soru geldi: hangi işlemi kim onaylayabiliyordu? Bilgi işlem ekibi bunu kanıtlayamadı.
 
 ## İzlenen yol
 
-Nordlicht {{date:2026-08-03}} tarihinde bir deneme ortamında deneme projesi başlattı. [Bağlantı kurulumu](service:onboarding) hizmetinde üç portal {{PRODUCT_NAME}} ürününe bağlandı. Portallar OIDC istemcisi olarak bağlandı. OIDC, uygulamaların girişi doğrulamak için kullandığı açık bir kuraldır. Müşteriler ve ortaklar yine parolayla ya da bildikleri bir hesapla girer.
+Nordlicht {{date:2026-08-03}} tarihinde bir test ortamında pilot proje başlattı. [Bağlantı kurulumu](service:onboarding) sırasında üç portal, OIDC istemcisi olarak {{PRODUCT_NAME}} ürününe bağlandı. Müşteriler ve ortaklar için pek bir şey değişmedi: onlar yine parolayla ya da zaten tanıdıkları bir hesapla giriş yapıyor.
 
-Nordlicht kendi çalışanları için şirket girişini zorunlu kıldı. Bunun için [{{PRODUCT_NAME}} Organisations](product:organisations) modülünü kullandı. Nordlicht'in giriş sistemi e-postanın doğrulandığını bildirir. Bu yüzden istisna kaydı gerekmedi. Gereken rol deneme projesinde elle verildi. Bu rolü veren kod henüz yazılmadı. En sonda [Ayar ve güvenlik incelemesi](service:security-review) bütün istemcileri ve kuralları inceledi.
+Kendi çalışanları içinse Nordlicht net bir çizgi çekti. Şirket, [{{PRODUCT_NAME}} Organisations](product:organisations) ile şirket girişini zorunlu kılıyor. Nordlicht'in şirket kimlik sağlayıcısı doğrulanmış e-posta adreslerini bildirdiği için istisna kaydına gerek kalmadı. Yine de bir boşluk kaldı: gereken rolü ekip pilot projede elle verdi, çünkü bu işi yapacak kod henüz yazılmadı. Son olarak [Ayar ve güvenlik incelemesi](service:security-review) bütün istemcileri ve kuralları elden geçirdi.
 
 ## Sonuçlar
 
-Sayılar sekiz hafta süren deneme projesinden gelir.
+Rakamlar pilot projenin sekiz haftasından geliyor.
 
 <div data-embed="stats"></div>
 
@@ -31,4 +31,4 @@ Sayılar sekiz hafta süren deneme projesinden gelir.
 
 <div data-embed="testimonials"></div>
 
-Bu kullanım durumunu [Zorunlu şirket girişi](solution:company-enforced-sign-in) çözümünde okuyun.
+Bu kullanım durumunu [Zorunlu şirket girişi](solution:company-enforced-sign-in) çözümünde daha ayrıntılı okuyabilirsiniz.

@@ -12,15 +12,15 @@
   "solution_ids": ["company-enforced-sign-in"],
   "stats": [
     { "value": 3, "format": "number", "demo": true,
-      "label": { "de-DE": "Kundenportale mit einer gemeinsamen Anmeldung", "en-GB": "customer portals with one shared sign-in", "tr-TR": "ortak girişe geçen müşteri portalı" } },
+      "label": { "de-DE": "Kundenportale mit einer gemeinsamen Anmeldung", "en-GB": "customer portals with one shared sign-in", "tr-TR": "müşteri portalı artık tek bir ortak girişi paylaşıyor" } },
     { "value": 1250, "format": "number", "demo": true,
-      "label": { "de-DE": "Beschäftigte melden sich im Pilot nur über die Firmenanmeldung an", "en-GB": "staff sign in only through company sign-in in the pilot", "tr-TR": "çalışan deneme projesinde yalnız şirket girişini kullanır" } },
+      "label": { "de-DE": "Beschäftigte melden sich im Pilot nur über die Firmenanmeldung an", "en-GB": "staff sign in only through company sign-in in the pilot", "tr-TR": "çalışan, pilot projede yalnız şirket girişiyle oturum açıyor" } },
     { "value": 0.41, "format": "percent", "demo": true,
-      "label": { "de-DE": "weniger Anfragen zum Zurücksetzen von Passwörtern in der Pilotgruppe", "en-GB": "fewer password reset requests in the pilot group", "tr-TR": "deneme grubunda daha az parola sıfırlama isteği" } }
+      "label": { "de-DE": "weniger Anfragen zum Zurücksetzen von Passwörtern in der Pilotgruppe", "en-GB": "fewer password reset requests in the pilot group", "tr-TR": "pilot grupta parola sıfırlama istekleri bu oranda azaldı" } }
   ],
   "testimonials": [
     { "demo": true, "name": "Lena Hoffmann", "portrait": "portrait-lena-hoffmann", "company": "Nordlicht Logistik GmbH",
       "role": { "de-DE": "Leiterin IT-Sicherheit", "en-GB": "Head of IT Security", "tr-TR": "Bilgi güvenliği yöneticisi" },
-      "quote": { "de-DE": "Früher war jedes Portal ein kleines Reich mit eigenen Konten und eigenen Regeln. Im Pilot schreibt unsere Organisation die Firmenanmeldung vor. Genau diese klare Linie wollte unser Prüfer sehen.", "en-GB": "Each portal used to be a little kingdom with its own accounts and its own rules. In the pilot, our organisation requires company sign-in. That clear line is exactly what our auditor wanted to see.", "tr-TR": "Eskiden her portalın kendi hesapları ve kuralları vardı. Deneme projesinde şirketimiz kendi girişini zorunlu kıldı. Denetçimiz tam olarak bu açık kuralı görmek istedi." } }
+      "quote": { "de-DE": "Früher war jedes Portal ein kleines Reich mit eigenen Konten und eigenen Regeln. Im Pilot schreibt unsere Organisation die Firmenanmeldung vor. Genau diese klare Linie wollte unser Prüfer sehen.", "en-GB": "Each portal used to be a little kingdom with its own accounts and its own rules. In the pilot, our organisation requires company sign-in. That clear line is exactly what our auditor wanted to see.", "tr-TR": "Eskiden her portal, kendi hesapları ve kendi kurallarıyla küçük bir krallıktı. Pilot projede kuruluşumuz şirket girişini zorunlu kılıyor. Denetçimizin görmek istediği de tam olarak bu net çizgiydi." } }
   ]
 }

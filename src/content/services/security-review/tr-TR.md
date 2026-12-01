@@ -1,51 +1,53 @@
 ---
 title: "Ayar ve güvenlik incelemesi"
-summary: "{{PRODUCT_NAME}} ayarlarınızı ürünün kurallarına göre inceleriz. Bilinen saldırılara karşı da deneriz. Önceliğe göre sıralanmış önlemlerle bir rapor alırsınız."
+summary: "{{PRODUCT_NAME}} ayarlarınızı ürünün kendi kurallarına ve bilinen saldırılara karşı sınarız. Elinize, her önlemi aciliyetine göre sıralayan bir rapor geçer."
 slug: "guvenlik-incelemesi"
 status: "published"
 demo: true
 ---
 
-## Ne alırsınız?
+Bir giriş sistemindeki açıkların çoğu kodda değil, tek bir ayarda saklanır: fazla cömert bir dönüş adresi, e-posta adreslerini doğrulamayan bir şirket kimlik sağlayıcısı, hiçbir denetimden geçmeyen bir işlem. Gündelik koşuşturmada bunlar kimsenin gözüne çarpmaz. Biz tam oraya bakarız.
 
-- İstemcilerinizi inceleriz. İstemci, sizin uygulamanızın giriş sistemine kayıtlı hâlidir. PKCE ayarına, dönüş adreslerine ve oturum çerezlerine bakarız.
-- Şirket giriş sistemlerinizi inceleriz. Bu sistemler e-postanın doğrulandığını bildiriyor mu? İstisna kayıtları onaylı ve geçerli mi?
-- İşlem kurallarınızı inceleriz. Her işlemde en az bir zorunlu denetim var mı?
-- Bir rapor alırsınız. Raporda bulgular, riskler ve somut önlemler yer alır.
+## Paketin içinde neler var?
+
+- İstemcilerinizin incelenmesi: PKCE, harfi harfine tanımlı dönüş adresleri ve güvenli oturum çerezleri. İstemci, uygulamanızın giriş sistemine kayıtlı hâlidir.
+- Şirket kimlik sağlayıcılarınızın incelenmesi: e-posta adreslerini doğruluyorlar mı? İstisna kayıtları onaylı ve hâlâ geçerli mi?
+- İşlem kurallarınızın incelenmesi: her işlemin en az bir zorunlu denetimi var mı?
+- Bulguları, riskleri ve somut önlemleri bir arada sunan bir rapor.
 
 ## İş nasıl yürür?
 
-1. Siz bize ayarlarınızı okuma izni verirsiniz.
-2. İstemcileri, giriş sistemlerini ve kuralları sabit bir listeyle inceleriz. Ürünün şirket giriş sistemleri için yaptığı denetimi de kullanırız.
-3. Sık görülen saldırıları deneriz. Örneğin başkasının e-postasıyla önceden açılmış bir hesabı deneriz.
-4. Bulguları sizinle bir toplantıda konuşuruz.
-5. Raporu alırsınız. Siz düzeltmeleri yaptıktan sonra kısa bir ek inceleme yaparız.
+1. Ayarlarınız için bize yalnız okuma izni verirsiniz.
+2. İstemcileri, kimlik sağlayıcıları ve kuralları sabit bir kontrol listesiyle inceleriz. Şirket kimlik sağlayıcıları için ürünün yerleşik denetiminden de yararlanırız.
+3. Tipik saldırıları canlandırırız. Örneğin başkasının e-posta adresiyle önceden açılmış bir hesabı deneriz.
+4. Bulguları ortak bir toplantıda sizinle tek tek konuşuruz.
+5. Raporu alırsınız. Düzeltmeleri yaptıktan sonra kısa bir ek inceleme gelir.
 
 ## Süre ve fiyat
 
-İnceleme beş iş günü sürer. Sabit fiyat 6.500 EUR olur. KDV fiyata dahil değildir. 60 gün içindeki bir ek inceleme fiyata dahildir.
+İnceleme beş iş günü sürer. Sabit fiyat 6.500 EUR olur ve KDV bu fiyata dahil değildir. 60 gün içinde yapılacak bir ek inceleme fiyata dahildir.
 
-Bu incelemeyi her canlıya geçişten önce öneririz. Büyük değişikliklerden sonra da öneririz. Uzmanlarımız ISO/IEC 27001 (Demo) kurallarına göre çalışır.
+Bu incelemeyi her canlıya geçişten önce ve her büyük değişiklikten sonra öneririz. Uzmanlarımız ISO/IEC 27001 (Demo) kurallarına göre çalışır.
 
 ## Sık sorulan sorular
 
 <details>
 <summary>Ayarlarımızda bir şey değiştirir misiniz?</summary>
 
-Hayır. Biz yalnız okuma izniyle çalışırız. Her değişikliği ekibiniz kendisi yapar.
+Hayır. Yalnız okuma izniyle çalışırız. Her değişikliği ekibiniz kendi eliyle yapar.
 
 </details>
 
 <details>
-<summary>Güvenli olmayan bir şirket giriş sistemini kapatır mısınız?</summary>
+<summary>Güvensiz bir şirket kimlik sağlayıcısını kapatır mısınız?</summary>
 
-Hayır. İnceleme bu sistemi açık bir öneriyle raporlar. Sistemi kapatma kararını ekibiniz verir.
+Hayır. İnceleme onu açık bir öneriyle işaretler. Kapatıp kapatmamaya ekibiniz karar verir.
 
 </details>
 
 <details>
-<summary>Bu inceleme sızma testinin yerini tutar mı?</summary>
+<summary>İnceleme sızma testinin yerini tutar mı?</summary>
 
-Hayır. Sızma testi, bir saldırganın yapacaklarını deneyen ayrı bir testtir. Bu inceleme yalnız {{PRODUCT_NAME}} ayarlarınıza bakar. Uygulamanız için ayrıca bir sızma testi öneririz.
+Hayır. Sızma testi, bir saldırganın yapabileceklerini gerçek koşullarda deneyen ayrı bir testtir. Bu inceleme ise yalnız {{PRODUCT_NAME}} ayarlarınıza odaklanır. Uygulamanız için ayrıca bir sızma testi öneririz.
 
 </details>

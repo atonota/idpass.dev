@@ -1,32 +1,34 @@
 ---
 title: "{{PRODUCT_NAME}} Strong Auth"
-summary: "Bu modül ikinci adım, geçiş anahtarı ve yöneticiler için donanım anahtarı sunar. Parolasız giriş ve güvenli hesap kurtarma da sunar."
+summary: "İkinci adım, geçiş anahtarı ve yöneticiler için donanım anahtarı. Yanında parolasız giriş ve kendi incelemesiyle yürüyecek bir hesap kurtarma."
 slug: "strong-auth"
 status: "published"
 demo: true
 ---
 
-## Gereken yerde daha çok koruma
+## Gereken yerde daha güçlü koruma
 
-Parola tek başına bir hesabı iyi korumaz. {{PRODUCT_NAME}} Strong Auth girişe ikinci bir adım ekler. Kişi girişi geçiş anahtarıyla ya da telefondaki kodla onaylar. Geçiş anahtarı, cihazınızda güvenle duran ve parolanın yerini alan bir anahtardır.
+Bir parola kolayca el değiştirir. Sahte bir e-postayla avlanır, eski bir veri sızıntısından çıkıp başka bir yerde yeniden kullanılır, klavyenin altındaki bir kâğıda not edilir. Yalnızca parolayı bilen biri yine de dışarıda kalmalıdır.
 
-Yöneticiler geçiş anahtarı ya da donanım anahtarı kullanır. Donanım anahtarı, bilgisayara takılan küçük bir güvenlik aracıdır. Sistem hassas bir işlemden önce ikinci adımı yeniden ister.
+{{PRODUCT_NAME}} Strong Auth bu yüzden girişe ikinci bir adım ekler. Kişi girişini bir geçiş anahtarıyla ya da telefondaki bir kodla onaylar. Geçiş anahtarı, cihazınızda güvenle duran ve parolanın yerini alan dijital bir anahtardır.
+
+Yöneticiler için kurallar daha sıkıdır. Onlar geçiş anahtarı ya da donanım anahtarı kullanır. Donanım anahtarı, bilgisayara takılan küçük bir güvenlik aracıdır. Sistem, hassas bir işlemden hemen önce, yani tam da önemli olan anda, ikinci adımı yeniden ister.
 
 <div data-embed="capabilities"></div>
 
 ## Parola yazmadan giriş
 
-Parola istemeyen kişiye e-postayla bir giriş bağlantısı gelir. Bağlantı yalnız bir kez çalışır. Sistemin herkese aynı yanıtı vermesi de planlandı. Bu yanıt “E-postanızı kontrol edin.” cümlesidir. Böylece hesabın olup olmadığı anlaşılmaz. Ayrıntıları [Parolasız giriş](solution:passwordless-access) çözümünde okuyun.
+Parolayla uğraşmak istemeyen kişiye e-postayla bir giriş bağlantısı gelir. Bağlantı yalnız bir kez çalışır. Herkese aynı yanıtın verilmesi de planlandı: “E-postanızı kontrol edin.” Böylece sistem, bir adrese ait hesap olup olmadığını hiç belli etmeyecek. Ayrıntıları [Parolasız giriş](solution:passwordless-access) çözümünde okuyun.
 
 ## Hesap kurtarma ve cihazlar
 
-Hesap kurtarma ayrı bir inceleme olacak. E-posta erişimi tek başına hesabı kurtarmaz. Yüz kontrolü de tek başına yetmez.
+Hesap kurtarma ayrı bir inceleme olacak. E-posta kutusuna erişmek tek başına bir hesabı geri getirmeyecek, yüz kontrolü de tek başına yetmeyecek. Bir hesabı geri almak isteyen kişi, tek bir kanıttan fazlasını göstermek zorunda kalacak.
 
-Kayıtlı cihaz kimlik kanıtı değildir. Bir cihazı unutursanız o cihazın bütün oturumları kapanır. Çıkış yaparken kapsamı siz seçersiniz. Bu oturumu, başka bir oturumu ya da bütün cihazları seçebilirsiniz. Bu akışlar henüz yapılmadı.
+Kayıtlı bir cihaz kimlik kanıtı değildir. Bir cihazı unuttuğunuzda o cihazdaki bütün oturumlar kapanacak. Çıkış yaparken kapsamı siz seçeceksiniz: bu oturum, başka bir oturum ya da bütün cihazlar. Bu akışlar henüz yapılmadı.
 
 ## Fiyatlar
 
-Strong Auth modülü bir {{PRODUCT_NAME}} planına eklenir. İkinci adım ve geçiş anahtarı İşletme planında zaten vardır. Modül bunlara donanım anahtarı, hesap kurtarma ve cihaz yönetimi ekler. Fiyatlar aylıktır ve avro cinsindendir. KDV fiyata dahil değildir.
+Strong Auth modülü bir {{PRODUCT_NAME}} planının üzerine eklenir. İkinci adım ve geçiş anahtarı İşletme planında zaten bulunur. Modül bunlara donanım anahtarı, hesap kurtarma ve cihaz yönetimi ekler. Bütün fiyatlar aylık, avro cinsinden ve KDV hariçtir.
 
 <div data-embed="pricing"></div>
 
@@ -35,34 +37,34 @@ Strong Auth modülü bir {{PRODUCT_NAME}} planına eklenir. İkinci adım ve ge�
 <details>
 <summary>Strong Auth modülünü bugün kullanabilir miyim?</summary>
 
-Henüz kullanamazsınız. {{PRODUCT_NAME}} henüz canlıda değildir. Giriş akışında ikinci adım zaten vardır. Hesap kurtarma, cihaz yönetimi ve çıkış kapsamı henüz yapılmadı.
+Henüz değil. {{PRODUCT_NAME}} canlıya geçmedi. İkinci adım giriş akışında zaten yer alıyor. Hesap kurtarma, cihaz yönetimi ve çıkış kapsamı ise henüz yapılmadı.
 
 </details>
 
 <details>
 <summary>Hangi ikinci adımlar var?</summary>
 
-Geçiş anahtarı ya da telefondaki kod kullanılır. Yöneticiler geçiş anahtarı ya da donanım anahtarı kullanır.
+Geçiş anahtarı ya da telefondaki bir kod. Yöneticiler geçiş anahtarı ya da donanım anahtarı kullanır.
 
 </details>
 
 <details>
 <summary>Telefonumu kaybedersem ne olur?</summary>
 
-O zaman ayrı bir kurtarma incelemesi başlar. E-posta erişiminiz tek başına yetmez. Bu inceleme henüz yapılmadı.
+O zaman ayrı bir kurtarma incelemesi başlayacak. E-posta kutunuza erişmeniz tek başına yetmeyecek. Bu inceleme henüz yapılmadı.
 
 </details>
 
 <details>
 <summary>E-posta bağlantısı güvenli mi?</summary>
 
-Bağlantı yalnız bir kez çalışır. Bağlantıyı açınca ekranda ayrıca onay vermeniz de planlandı. Bağlantı iki hesabı hiçbir zaman birbirine bağlamaz.
+Bağlantı yalnız bir kez çalışır. Bağlantıyı açtıktan sonra ekranda ayrıca onay vermeniz de planlandı. Üstelik bir bağlantı iki hesabı hiçbir zaman birbirine bağlamaz.
 
 </details>
 
 <details>
 <summary>Giriş akışı nasıl korunur?</summary>
 
-Giriş akışı PKCE kullanır. PKCE, giriş kodunun yolda çalınmasına karşı bir korumadır. Oturum çerezi betiklere kapalıdır. Çerez yalnız şifreli bağlantıda gider. Dönüş adresi izinli adresle tam eşleşmelidir.
+Akış PKCE kullanır. PKCE, giriş kodunun yolda ele geçirilmesini önleyen bir korumadır. Oturum çerezi betiklere kapalıdır ve yalnız şifreli bağlantı üzerinden taşınır. Dönüş adresi, izin verilen adresle harfi harfine eşleşmelidir.
 
 </details>

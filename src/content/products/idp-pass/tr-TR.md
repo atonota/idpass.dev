@@ -1,6 +1,6 @@
 ---
 title: "{{PRODUCT_NAME}}"
-summary: "Uygulamalarınız için ortak giriş kapısı. Ürün Keycloak üzerine kurulur. Kimin girdiğine ve neyi yapabileceğine ayrı ayrı karar verir."
+summary: "Uygulamalarınızın hepsine tek kapıdan giriş. Keycloak üzerine kurulan {{PRODUCT_NAME}} ürünü, kimin içeri girdiğine ve o kişinin sonra neler yapabileceğine ayrı ayrı karar verir."
 slug: "idp-pass"
 status: "published"
 demo: true
@@ -8,27 +8,27 @@ demo: true
 
 ## {{PRODUCT_NAME}} hangi sorunu çözer?
 
-Birçok uygulama kendi girişini kendisi yazar. O zaman her uygulama kendi parolalarını ve kurallarını saklar. Bu iş zaman alır. Güvenlik açıkları da doğar.
+Müşteri portalının kendine ait bir parola alanı var. Bayi portalında ikincisi, yönetim panelinde üçüncüsü duruyor. Her uygulama kendi parolalarını saklıyor, kendi kurallarını işletiyor, kendi kör noktalarını büyütüyor. Küçük bir zorunluluk gibi başlayan iş, her yeni uygulamayla biraz daha kabarıyor: daha çok emek, daha geniş bir saldırı yüzeyi ve kimsenin tam olarak gözetemediği daha çok kapı.
 
-{{PRODUCT_NAME}} uygulamalar için ortak bir giriş kapısıdır. Kişi bir kez giriş yapar. Sonra birçok uygulamayı kullanır. Ürünü SaaS olarak biz işletiriz. Başka şirketler de ürünü ücret karşılığında kendi uygulamalarında kullanabilecek.
+{{PRODUCT_NAME}} bu dağınıklığın yerine ortak bir giriş koyar. Kişi bir kez giriş yapar, ardından birçok uygulamada işine devam eder. Ürünü SaaS olarak biz işletiriz. Başka şirketler de ürünü ücret karşılığında kendi uygulamalarında kullanabilecek.
 
-Ürün iki soruyu birbirinden ayırır. Keycloak kişinin kim olduğunu denetler. Ürünün Frappe tarafı kişinin bir işlemi yapıp yapamayacağını denetler.
+İşin püf noktası net bir ayrımdır. Keycloak kişinin kim olduğunu belirler. Ürünün Frappe tarafı ise o kişinin belli bir işlemi yapıp yapamayacağına karar verir. Başarılı bir giriş hiçbir kapıyı kendiliğinden açmaz. Her işlem kendi yanıtını ayrıca alır.
 
 <div data-embed="capabilities"></div>
 
 ## Bağlantı ve uyumluluk
 
-- **OIDC.** Uygulamanız {{PRODUCT_NAME}} ürününe sıradan bir OIDC istemcisi olarak bağlanır. OIDC, uygulamaların girişi doğrulamak için kullandığı açık bir kuraldır.
-- **Keycloak.** Keycloak girişi, giriş yöntemlerini ve oturumları yönetir. Keycloak'ın kodu değişmez.
-- **Frappe.** Frappe tarafı üyelikleri ve işlem kararlarını yönetir. Bu taraf corecore SDK ile tamamlanacak.
-- **corecore.** corecore varsayılan giriş olarak {{PRODUCT_NAME}} ürününü kullanır. Giriş sağlayıcısı değiştirilebilir. Ayrıntılar [corecore.dev](ext:corecoreDev) sitesindedir.
-- **Adresler.** Giriş ekranı `{{LOGIN_HOST}}` adresinde çalışacak. Program kapısı `{{API_HOST}}` adresinde çalışacak. İki adres de ayardan gelir. DNS kaydı henüz yok.
+- **OIDC.** Uygulamanız {{PRODUCT_NAME}} ürününe sıradan bir OIDC istemcisi gibi bağlanır. OIDC, uygulamaların bir girişi doğrularken kullandığı açık bir standarttır.
+- **Keycloak.** Girişi, giriş yöntemlerini ve oturumları Keycloak yönetir. Keycloak'ın koduna dokunulmaz.
+- **Frappe.** Üyelikleri Frappe tarafı yönetir, işlemler hakkındaki kararı da o verir. Bu taraf corecore SDK ile tamamlanacak.
+- **corecore.** corecore, girişini varsayılan olarak {{PRODUCT_NAME}} ürününden alır. Sağlayıcı yine de değiştirilebilir. Ayrıntıları [corecore.dev](ext:corecoreDev) sitesinde bulursunuz.
+- **Adresler.** Giriş ekranı `{{LOGIN_HOST}}` adresinde, program kapısı ise `{{API_HOST}}` adresinde çalışacak. İki adres de ayardan gelir. DNS kaydı henüz yok.
 
-Ayrıntıları [Uygulamayı OIDC ile bağlayın](resource:connect-oidc) rehberinde okuyun.
+Bağlantının adım adım nasıl kurulduğunu [Uygulamayı OIDC ile bağlayın](resource:connect-oidc) rehberi gösterir.
 
 ## Fiyatlar
 
-Fiyatlar avro cinsindendir. KDV fiyata dahil değildir. Ödeme her ay alınır.
+Planlar uygulamalarınızla birlikte büyür: ilk bağlantıdan kendi kurallarını koyan bir platforma kadar. Bütün fiyatlar avro cinsinden ve KDV hariçtir. Ödeme her ay alınır.
 
 <div data-embed="pricing"></div>
 
@@ -39,55 +39,55 @@ Fiyatlar avro cinsindendir. KDV fiyata dahil değildir. Ödeme her ay alınır.
 <details>
 <summary>{{PRODUCT_NAME}} ürününü bugün kullanabilir miyim?</summary>
 
-Henüz kullanamazsınız. Ürün canlıda değildir. Bu sayfadaki her özellik bugünkü durumunu gösterir.
+Henüz değil. Ürün canlıya geçmedi. Bu yüzden sayfadaki her özelliğin yanında bugünkü durumu yazar. Böylece neyin nerede durduğunu her an bilirsiniz.
 
 </details>
 
 <details>
 <summary>Hangi hesaplarla giriş yapabilirim?</summary>
 
-Önce Google, Apple ve LinkedIn ile giriş yapabilirsiniz. Facebook ve X kapalı kalır. Bu iki platform e-postanın doğrulandığını bildirmez. Ek denetim bitince açılırlar.
+İlk sırada Google, Apple ve LinkedIn var. Facebook ve X, ek bir denetim yazılana kadar kapalı kalır. Nedeni basit: Bu iki platform, e-posta adresinin doğrulanıp doğrulanmadığını bildirmez.
 
 </details>
 
 <details>
 <summary>Giriş yapan herkes her işi yapabilir mi?</summary>
 
-Hayır. Giriş yetki değildir. Örneğin kişinin kuruluş üyeliği yoksa o kuruluşta sipariş veremez.
+Hayır. Giriş yetki değildir. Örneğin bir kuruluşta üyeliği olmayan kişi, girişi ne kadar başarılı olursa olsun orada sipariş veremez.
 
 </details>
 
 <details>
 <summary>Biri benim e-postamla hesap açabilir mi?</summary>
 
-Hayır. E-posta adresi tek başına hesap bağlamaz. Hesap bağlamak için sizin onayınız gerekir. Var olan hesabınızın parolası da gerekir.
+Hayır. E-posta adresi tek başına hiçbir hesabı bağlamaz. Hesap bağlamak için hem sizin onayınız hem de var olan hesabınızın parolası gerekir.
 
 </details>
 
 <details>
 <summary>Veriler nerede durur?</summary>
 
-Platformun verileri Hetzner sunucularında durur. Dış doğrulama sağlayıcısının verileri ayrı durur. Bu verilerin bölgesi sağlayıcı seçilince belli olur.
+Platformun verileri Hetzner sunucularında saklanır. Dış doğrulama sağlayıcısının verileri bunlardan ayrı tutulur. Bu verilerin hangi bölgede duracağı, sağlayıcı seçildiğinde belli olacak.
 
 </details>
 
 <details>
 <summary>Kod açık kaynak mı?</summary>
 
-Evet. Ürünün kendi kodu MIT lisanslıdır. Keycloak Apache-2.0 lisanslıdır.
+Evet. Ürünün kendi kodu MIT lisanslıdır. Keycloak ise Apache-2.0 lisansını taşır.
 
 </details>
 
 <details>
 <summary>{{PRODUCT_NAME}} ile corecore arasında nasıl bir bağ var?</summary>
 
-corecore girişi {{PRODUCT_NAME}} ürününden alır. {{PRODUCT_NAME}} ürününün Frappe tarafı corecore SDK ile yapılır. İki ürün bilerek birbirine bağlıdır.
+Bağ iki yönlüdür. corecore girişini {{PRODUCT_NAME}} ürününden alır. {{PRODUCT_NAME}} ürününün Frappe tarafı da corecore SDK ile yazılır. İki ürün birbirine bilerek, isteyerek bağlanmıştır.
 
 </details>
 
 <details>
 <summary>Planımı sonra değiştirebilir miyim?</summary>
 
-Evet. Her ayın başında başka bir plana geçebilirsiniz.
+Evet. Dilediğiniz ayın başından itibaren başka bir plana geçebilirsiniz.
 
 </details>

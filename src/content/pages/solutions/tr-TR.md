@@ -1,7 +1,7 @@
 ---
 title: "Çözümler"
 nav: "Çözümler"
-summary: "Sektörler ve kullanım durumları için çözümler. Her çözüm hangi {{PRODUCT_NAME}} özelliklerini kullandığını gösterir. Bu özelliklerin durumunu da gösterir."
+summary: "Sektörler ve kullanım durumları için çözümler. Her çözüm, hangi {{PRODUCT_NAME}} özelliklerini kullandığını ve bu özelliklerin ne kadar ilerlediğini gösterir."
 path: "/cozumler"
 status: "published"
 demo: true
@@ -9,15 +9,15 @@ demo: true
 
 ## Sorundan doğru girişe
 
-Her sektör giriş sisteminden farklı şeyler bekler. Bir SaaS şirketi her müşterisi için ayrı bir kuruluş ister. SaaS, internet üzerinden kiralanan yazılımdır. Bir finans şirketi ise para hareketinden önce ek bir denetim ister.
+Bir banka ile bir yazılım şirketi, giriş sisteminden bambaşka şeyler bekler. Her sektörün kendine özgü soruları vardır. Bir finans kuruluşu, para hareket etmeden önce ek bir denetim ister, yani her onaydan önce ikinci bir bakış. Bir SaaS şirketi ise müşterilerinin her biri için ayrı bir kuruluş ister. SaaS, internet üzerinden kiralanan yazılımdır.
 
-Bu yüzden çözümlerimiz sizin sorununuzla başlar. Her çözüm önerdiğimiz yolu anlatır. Hangi özellikleri, modülleri ve hizmetleri birleştirdiğimizi de gösterir.
+Bu yüzden çözümlerimiz ürünümüzle değil, sizin sorununuzla başlar. Her çözüm önerdiğimiz yolu anlatır. Bunun için hangi özellikleri, modülleri ve hizmetleri bir araya getirdiğimizi de gösterir.
 
 ## Sektörler ve kullanım durumları
 
-- **Sektörler.** [SaaS şirketleri](solution:saas-providers) ve [Finans hizmetleri](solution:financial-services) için çözümlerimiz vardır.
-- **Kullanım durumları.** [Zorunlu şirket girişi](solution:company-enforced-sign-in) ve [Parolasız giriş](solution:passwordless-access) için çözümlerimiz vardır.
+- **Sektörler.** [SaaS şirketleri](solution:saas-providers) ve [Finans hizmetleri](solution:financial-services) için çözümlerimiz var.
+- **Kullanım durumları.** [Zorunlu şirket girişi](solution:company-enforced-sign-in) ve [Parolasız giriş](solution:passwordless-access) için çözümlerimiz var.
 
 ## Her çözümde gerçek durum
 
-{{PRODUCT_NAME}} henüz canlıda değildir. Bu yüzden her çözüm kullandığı özelliklerin gerçek durumunu gösterir. Böylece hangi kodun yazıldığını önceden görürsünüz. Hangi işin henüz planlandığını da görürsünüz.
+{{PRODUCT_NAME}} henüz canlıya geçmedi. Bu yüzden her çözüm, kullandığı özelliklerin gerçek durumunu gösterir. Hangi kodun yazıldığını, hangi işin henüz planlandığını en baştan görürsünüz. Küçük harflerle yazılmış bir dipnot da yoktur.

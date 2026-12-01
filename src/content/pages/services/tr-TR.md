@@ -1,7 +1,7 @@
 ---
 title: "Hizmetler"
 nav: "Hizmetler"
-summary: "İlk bağlantıdan günlük işletime kadar yanınızdayız. Dört hizmet paketimiz var. Her paketin kapsamı, adımları ve avro cinsinden sabit fiyatı bellidir."
+summary: "İlk bağlantıdan günlük işletime kadar dört paket: kapsamı sabit, adımları açık, fiyatı avro cinsinden belli. {{PRODUCT_NAME}} canlıya geçene kadar paketler pilot proje olarak yürür."
 path: "/hizmetler"
 status: "published"
 demo: true
@@ -9,19 +9,19 @@ demo: true
 
 ## İlk günden yanınızdayız
 
-Yeni bir giriş sistemi, uygulamanızı kullanan herkesi etkiler. Bu yüzden sizi açık bir planla adım adım yönlendiririz. Uzmanlarımız Keycloak ve Frappe sistemlerini iyi bilir. {{PRODUCT_NAME}} ürününün kurallarını da yakından bilirler.
+Yeni bir giriş sistemi, uygulamanızı kullanan herkese dokunur: ay sonunda acele eden müşteriye, gece yarısı nöbetteki yöneticiye, ilk sabahını yaşayan yeni çalışma arkadaşına. Bu yüzden hiçbir adımı şansa bırakmaz, sizi açık bir planla yolun sonuna kadar götürürüz. Uzmanlarımız Keycloak ile Frappe sistemlerini ve {{PRODUCT_NAME}} ürününün kurallarını ilk elden tanır.
 
 ## Birbirini tamamlayan dört paket
 
-1. **[Bağlantı kurulumu](service:onboarding).** İlk uygulamanız {{PRODUCT_NAME}} ile giriş yapar.
-2. **[Eski giriş sisteminden geçiş](service:migration).** Hesaplarınız güvenle ve planlı gruplar hâlinde taşınır.
-3. **[Ayar ve güvenlik incelemesi](service:security-review).** Ayarlarınızı ürünün kurallarına göre inceleriz.
-4. **[İşletim ve izleme](service:managed-operations).** Giriş sisteminizi izleriz. Arıza olursa hemen müdahale ederiz.
+1. **[Bağlantı kurulumu](service:onboarding).** İlk uygulamanız girişini {{PRODUCT_NAME}} ürününden alır.
+2. **[Eski giriş sisteminden geçiş](service:migration).** Hesaplarınız güvenle ve planlı dalgalar hâlinde taşınır.
+3. **[Ayar ve güvenlik incelemesi](service:security-review).** Ayarlarınızı ürünün kurallarına karşı sınarız.
+4. **[İşletim ve izleme](service:managed-operations).** Giriş sisteminizi gözümüzün önünde tutar, arıza anında devreye gireriz.
 
 Her paketi tek başına da alabilirsiniz.
 
 ## Sabit fiyat, açık sonuç
 
-Her paketin kapsamı ve sabit fiyatı bellidir. Fiyat avro cinsindendir. İşin sonunda yazılı bir rapor alırsınız. Bu raporu şirketinizde paylaşabilirsiniz.
+Her paketin kapsamı sabit, fiyatı avro cinsinden bellidir. İşin sonunda elinizde, şirket içinde paylaşabileceğiniz yazılı bir sonuç olur.
 
-{{PRODUCT_NAME}} henüz canlıda değildir. Bu yüzden paketleri şimdilik deneme projesi olarak yaparız. Deneme projesi, ayrı bir deneme ortamında yapılan küçük bir projedir. Bir paketi değiştirmek mi istiyorsunuz? [Ekibimizle konuşun](page:contact?intent=sales&product_id=idp-pass).
+{{PRODUCT_NAME}} henüz canlıda değil. O güne kadar paketleri bir test ortamında pilot proje olarak yürütürüz. Bir paketin sizin durumunuza göre biçimlenmesini mi istiyorsunuz? [Ekibimizle konuşun](page:contact?intent=sales&product_id=idp-pass).

@@ -1,24 +1,26 @@
 ---
 title: "Parolasız giriş"
-summary: "Kullanıcılarınız e-postayla gelen tek kullanımlık bir bağlantıyla girer. Sistem bir hesabın olup olmadığını belli etmez."
+summary: "Kullanıcılarınız e-postayla gelen ve yalnız bir kez çalışan bir bağlantıyla girer. Sistemin, bir adrese ait hesap olup olmadığını hiçbir zaman ele vermemesi hedefleniyor."
 slug: "parolasiz-giris"
 status: "published"
 demo: true
 ---
 
-## Kimin için ve hangi sorun?
+## Parola engele dönüştüğünde
 
-Parolalar unutulur. Parolalar birçok yerde tekrar kullanılır ve çalınır. İnsanların arada bir kullandığı uygulamalarda en büyük engel çoğu zaman paroladır. Unutulan her parola destek ekibine yeni bir istek getirir.
+Üç ayda bir, bir müşteri faturasını indirmek için portala uğrar. Parola mı? Çoktan unutuldu. Ardından üç başarısız deneme, kilitlenen bir hesap ve kimsenin sevmediği bir destek talebi gelir.
 
-Parolasız giriş yeni bir açık da yaratmamalıdır. Hangi e-posta adresinin hesabı olduğunu belli etmemelidir. Hesapları kişinin haberi olmadan bağlamamalıdır.
+Parolalar unutulur, başka yerlerde yeniden kullanılır, çalınır. İnsanların arada bir açtığı uygulamalarda en büyük engel çoğu zaman paroladır. Unutulan her parola destek ekibinin önüne yeni bir talep koyar.
+
+Öte yandan parolasız giriş yeni bir açık yaratmamalıdır. Hangi e-posta adresinin hesabı olduğunu ele vermemeli, hesapları kişinin haberi olmadan asla bağlamamalıdır.
 
 ## Önerdiğimiz yol
 
-1. **Parola yerine bağlantı kullanın.** Kişi e-posta adresini yazar. Kişiye bir giriş bağlantısı gelir. Bağlantı yalnız bir kez çalışır.
-2. **Herkese aynı yanıtı verin.** Sistem her zaman “E-postanızı kontrol edin.” der. Böylece kimse bir adresin hesabı olup olmadığını öğrenemez.
-3. **Ayrı onay isteyin.** Kişi bağlantıyı açar. Sonra girişi ekranda bir kez daha onaylar. Bağlantıyı yalnız açmak kimseyi içeri almaz.
-4. **E-postayla hesap bağlamayın.** E-postaya gelen bağlantı iki hesabı hiçbir zaman bağlamaz.
-5. **Gerekirse korumayı artırın.** [{{PRODUCT_NAME}} Strong Auth](product:strong-auth) modülüyle ikinci adım olarak geçiş anahtarı eklersiniz. Geçiş anahtarı, cihazınızda duran ve parolanın yerini alan bir anahtardır.
+1. **Parola yerine bağlantı kullanın.** Kişi e-posta adresini yazar ve bir giriş bağlantısı alır. Bağlantı yalnız bir kez çalışır.
+2. **Herkese aynı yanıtı verin.** Sistem her seferinde “E-postanızı kontrol edin.” der. Böylece kimse bir adresin hesabı olup olmadığını öğrenemez.
+3. **Ayrı bir onay isteyin.** Kişi bağlantıyı açtıktan sonra girişi ekranda bir kez daha onaylar. Bağlantıyı açmak tek başına kimseyi içeri almaz.
+4. **Hesapları e-postayla bağlamayın.** E-postaya gelen bir bağlantı iki hesabı hiçbir zaman birbirine bağlamaz.
+5. **Gerektiğinde korumayı artırın.** [{{PRODUCT_NAME}} Strong Auth](product:strong-auth) modülüyle ikinci adım olarak bir geçiş anahtarı eklersiniz. Geçiş anahtarı, cihazınızda duran ve parolanın yerini alan bir anahtardır.
 
 ## Bu çözümün kullandığı özellikler
 
@@ -26,4 +28,4 @@ Parolasız giriş yeni bir açık da yaratmamalıdır. Hangi e-posta adresinin h
 
 ## Bugünkü durum ve sonraki adım
 
-Bağlantı bugün de yalnız bir kez çalışır. Herkese aynı yanıt ve ekrandaki ayrı onay henüz denenmedi. Kullanıcılarınızın bugün parolası varsa [Eski giriş sisteminden geçiş](service:migration) hizmeti geçişi planlar. Yeni bir uygulama için [Bağlantı kurulumu](service:onboarding) hizmetiyle başlayın.
+Hedef, ne unutulacak bir parolası ne de kötüye kullanılacak yeni bir açığı olan bir giriş yolu. Bağlantı bugün de yalnız bir kez çalışır. Herkese aynı yanıt ve ekrandaki ayrı onay ise henüz denenmedi. Kullanıcılarınızın bugün parolası varsa [Eski giriş sisteminden geçiş](service:migration) hizmeti geçişi planlar. Yeni bir uygulama için [Bağlantı kurulumu](service:onboarding) hizmetiyle başlayın.

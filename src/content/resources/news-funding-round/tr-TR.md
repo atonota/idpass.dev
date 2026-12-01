@@ -1,27 +1,27 @@
 ---
-title: "4,8 milyon avroluk yatırım turu tamamlandı"
-summary: "4,8 milyon avroluk bir yatırım turunu tamamladık. Bu parayı geliştirme, güvenlik ve ekibi büyütmek için kullanacağız."
+title: "Yatırım turu tamamlandı: geliştirme, güvenlik ve ekip için 4,8 milyon avro"
+summary: "Musterkapital Ventures liderliğinde 4,8 milyon avroluk bir yatırım turunu tamamladık. Para geliştirmeye, bağımsız güvenlik denetimlerine ve büyüyen bir ekibe gidecek."
 slug: "yatirim-turu-tamamlandi"
 status: "published"
 demo: true
 date: "2026-07-14"
 ---
 
-Musterstadt, {{date:2026-07-14}}. 4,8 milyon avroluk bir yatırım turunu tamamladık. Yatırım turu, şirkete yeni para getiren ortaklık anlaşmasıdır. Bu turu Musterkapital Ventures GmbH yönetti. Şirketin mevcut ortakları da tura katıldı.
+Musterstadt, {{date:2026-07-14}}. 4,8 milyon avroluk bir yatırım turunu tamamladık. Turun liderliğini Musterkapital Ventures GmbH üstlendi, mevcut ortaklarımız da bu tura katıldı.
 
-## Parayı nerede kullanacağız?
+## Parayı nereye harcayacağız?
 
-- Ekibimizi 24 kişiye çıkaracağız.
-- Türkiye'de Örnekkent şehrinde yeni bir ofis açacağız.
-- Yazılımımızı düzenli olarak bağımsız uzmanlara denetleteceğiz.
-- Erişilebilirliğe ve üç dildeki metinlere yatırım yapacağız. Bu diller Almanca, İngilizce ve Türkçedir.
+- Ekibimizi 24 kişiye çıkarıyoruz.
+- Türkiye'de, Örnekkent'te bir ofis daha açıyoruz.
+- Bağımsız uzmanlar yazılımımızı bundan sonra düzenli aralıklarla güvenlik açısından inceleyecek.
+- Erişilebilirliğe yatırım yapıyoruz. Almanca, İngilizce ve Türkçe metinlerimizin özenle yazılmasına da kaynak ayırıyoruz.
 
-## Yatırım hakkında görüşler
+## Yatırım üzerine görüşler
 
-Genel müdürümüz Dr. Katharina Brandt şöyle diyor: “Her uygulamanın güvenli bir girişe ihtiyacı vardır. Neredeyse hiçbir ekip girişi kendisi yazmak istemez. Bu yatırımla ürünü özenle ve açık bir şekilde geliştirebiliriz.”
+Genel müdürümüz Dr. Katharina Brandt şöyle diyor: “Her uygulamanın güvenli bir girişe ihtiyacı var, ama neredeyse hiçbir ekip bunu kendi eliyle kurmak istemiyor. Bu tur bize ürünü özenle ve açık biçimde geliştirmek için zaman kazandırıyor.”
 
-Musterkapital Ventures ortağı Felix Hartmann şöyle diyor: “Açık kod bizi ikna etti. Giriş ile yetkinin net olarak ayrılması da bizi ikna etti.”
+Musterkapital Ventures ortağı Felix Hartmann ise şöyle konuşuyor: “Bizi iki şey ikna etti: açık kod ve giriş ile yetkinin net biçimde birbirinden ayrılması.”
 
 ## Musterkapital Ventures hakkında
 
-Musterkapital Ventures, kodunu açık geliştiren Avrupalı yazılım şirketlerine yatırım yapar. Şirketlere ilk yatırımdan büyüme dönemine kadar eşlik eder.
+Musterkapital Ventures, kodunu açıkta geliştiren Avrupalı yazılım şirketlerine yatırım yapar. Fon, şirketlere ilk yatırım turundan büyüme dönemine kadar eşlik eder.

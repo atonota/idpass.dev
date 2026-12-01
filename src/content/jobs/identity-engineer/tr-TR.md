@@ -1,6 +1,6 @@
 ---
 title: "Kimlik Mühendisi (Keycloak)"
-summary: "Keycloak, {{PRODUCT_NAME}} ürününün merkezidir. Keycloak'ı siz işletir ve geliştirirsiniz."
+summary: "Keycloak'ı {{PRODUCT_NAME}} ürününün kalbi olarak işletir ve genişletirsiniz. Giriş yöntemlerini, oturumları ve OIDC bağlantısını, Keycloak'ın koduna hiç dokunmadan geliştirirsiniz."
 slug: "kimlik-muhendisi-keycloak"
 status: "published"
 demo: true
@@ -11,27 +11,24 @@ employment: "Tam zamanlı"
 
 ## Görev hakkında
 
-Keycloak, {{PRODUCT_NAME}} ürününün kalbidir. Keycloak açık kaynaklı bir giriş sistemidir. Girişi, giriş yöntemlerini ve oturumları yönetir. Bu merkezin güvenli ve sağlam kalmasını siz sağlarsınız. Bu işte değişmeyen bir kural vardır. Keycloak'ın kodunu değiştirmeyiz. Keycloak'ı yalnız kendi sunduğu yollarla genişletiriz.
+Keycloak, {{PRODUCT_NAME}} ürününün kalbidir. Girişi, giriş yöntemlerini ve oturumları o üstlenir. Bu kalbin güvenle ve düzenli atmasını, kolayca genişletilebilir kalmasını siz sağlarsınız. Bu işte istisnasız bir kural geçerlidir: Keycloak'ın kodunu değiştirmeyiz. Keycloak'ı yalnızca kendi sunduğu yollarla genişletiriz. Bu bazen daha uzun yoldur, ama her yeni sürümü bir sinir harbine dönüştürmeyen yol da odur.
 
 ## Görevleriniz
 
-- Giriş akışlarını kurarsınız. Örneğin Google, Apple ve LinkedIn ile girişi kurarsınız.
-- E-posta bağlantısıyla girişi geliştirirsiniz.
-- Geçiş anahtarıyla yapılan ikinci adımı geliştirirsiniz.
-- Keycloak için ek parçalar yazarsınız. Bu sırada Keycloak'ın kodunu değiştirmezsiniz.
-- Keycloakify ile yapılan giriş ekranlarında ön yüz ekibiyle çalışırsınız.
-- Her değişikliği testle denetlersiniz. Güvenlik incelemelerine katılırsınız.
+- Giriş akışlarını kurarsınız, örneğin Google, Apple ve LinkedIn ile.
+- Şu anda geliştirilen yöntemleri ileri taşırsınız: e-posta bağlantısıyla girişi ve geçiş anahtarıyla yapılan ikinci adımı.
+- Keycloak için, kodunu değiştirmeden eklentiler yazarsınız.
+- Keycloakify ile yapılması planlanan giriş ekranlarında ön yüz ekibiyle birlikte çalışırsınız.
+- Her değişikliği testlerle sınar, güvenlik incelemelerine katılırsınız.
 
 ## Sizden beklediklerimiz
 
-Listede bazı teknik terimler geçer. OIDC, uygulamaların girişi doğrulamak için kullandığı açık bir kuraldır. OIDC, OAuth 2.0 kuralı üzerine kurulur. PKCE, girişi daha güvenli yapan bir ektir. Container, bir programı ayrı bir kutuda çalıştırma yöntemidir.
-
-- Keycloak ya da benzer bir kimlik sistemiyle en az üç yıl deneyim
-- OIDC, OAuth 2.0 ve PKCE hakkında sağlam bilgi
-- Ek parça yazmak için Java deneyimi
-- Container ve Linux sunucu deneyimi
+- Keycloak ya da benzer bir kimlik sistemiyle en az üç yıllık deneyim
+- OIDC, OAuth 2.0 ve PKCE konusunda sağlam bilgi
+- Eklenti yazmak için Java deneyimi
+- Konteyner ve Linux sunucu deneyimi
 - Çok iyi Almanca ya da İngilizce
 
 ## Size sunduklarımız
 
-Yıllık maaşınız 72.000 ile 88.000 avro arasındadır. Ayrıca yılda 30 gün izin alırsınız. Yılda 2.000 avro eğitim bütçeniz olur. Açık kaynak katkısı için beş gününüz olur. Bütün olanakları [kariyer](page:careers) sayfasında okuyabilirsiniz.
+Yıllık maaşınız 72.000 ile 88.000 avro arasında olur. Buna yılda 30 gün izin, yılda 2.000 avro öğrenme bütçesi ve açık kaynak katkıları için beş gün eklenir. Bütün olanakları [Kariyer](page:careers) sayfasında bulabilirsiniz.

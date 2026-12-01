@@ -1,6 +1,11 @@
 // Plain Turkish audit of the built Turkish pages. Extracts the main text of every page under dist/tr
 // into .tmp/turkce/*.md and runs the shared audit script on each file. Usage: npm run test:turkce
-// (after npm run build). Exit code 1 when the audit script reports a writing error.
+// (after npm run build).
+// Owner's decision of 1 Dec 2026 ("Tamamen zengin dil"): Turkish page copy on this site is written in
+// the same rich style as German and English, so the plain-language limits no longer apply to it. The
+// audit therefore only reports its findings and exits 0. Pass --strict to fail on writing errors again.
+// Grammar-independent rules (no mixed languages, no "·", "→" or "/" joins, "siz" in interface strings)
+// stay enforced by the Playwright tests.
 import { existsSync, mkdirSync, readFileSync, readdirSync, statSync, writeFileSync, rmSync } from 'node:fs';
 import { join, relative } from 'node:path';
 import { spawnSync } from 'node:child_process';
@@ -73,4 +78,4 @@ for (const file of files) {
 }
 for (const [rule, n] of [...byRule].sort((a, b) => b[1] - a[1])) console.log(`${n} uyarı: ${rule}`);
 console.log(`${files.length} Türkçe sayfa denetlendi. Hata: ${errors}. Uyarı: ${warnings}. Dosyalar: ${relative(ROOT, OUT)}`);
-process.exit(errors ? 1 : 0);
+process.exit(errors && process.argv.includes('--strict') ? 1 : 0);

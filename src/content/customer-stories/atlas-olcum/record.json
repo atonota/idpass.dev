@@ -12,15 +12,15 @@
   "solution_ids": ["financial-services"],
   "stats": [
     { "value": 4, "format": "number", "demo": true,
-      "label": { "de-DE": "sensible Aktionen verlangen vor der Freigabe einen frischen zweiten Schritt", "en-GB": "sensitive actions require a fresh second step before approval", "tr-TR": "hassas işlem onaydan önce yeni bir ikinci adım ister" } },
+      "label": { "de-DE": "sensible Aktionen verlangen vor der Freigabe einen frischen zweiten Schritt", "en-GB": "sensitive actions require a fresh second step before approval", "tr-TR": "hassas işlem, onaydan önce taze bir ikinci adım ister" } },
     { "value": 1, "format": "percent", "demo": true,
-      "label": { "de-DE": "der Auszahlungsfreigaben im Pilot mit frischem zweitem Schritt", "en-GB": "of payout approvals in the pilot with a fresh second step", "tr-TR": "deneme projesinde yeni ikinci adımla yapılan ödeme onaylarının payı" } },
+      "label": { "de-DE": "der Auszahlungsfreigaben im Pilot mit frischem zweitem Schritt", "en-GB": "of payout approvals in the pilot with a fresh second step", "tr-TR": "ödeme onayı, pilot projede taze bir ikinci adımla verildi" } },
     { "value": 2.5, "format": "decimal", "demo": true,
-      "label": { "de-DE": "Tage für die Prüfnachweise statt bisher neun", "en-GB": "days to prepare audit evidence instead of nine", "tr-TR": "günde hazırlanan denetim kanıtları (önceden dokuz gün)" } }
+      "label": { "de-DE": "Tage für die Prüfnachweise statt bisher neun", "en-GB": "days to prepare audit evidence instead of nine", "tr-TR": "günde toplanan denetim kanıtları (eskiden dokuz gün)" } }
   ],
   "testimonials": [
     { "demo": true, "name": "Elif Yıldırım", "portrait": "portrait-elif-yildirim", "company": "Atlas Ölçüm A.Ş.",
       "role": { "de-DE": "Direktorin Informationssicherheit", "en-GB": "Director of Information Security", "tr-TR": "Bilgi güvenliği direktörü" },
-      "quote": { "de-DE": "Früher genügte eine Anmeldung vom Morgen, um am Nachmittag Geld zu bewegen. Im Pilot will das System vor jeder Freigabe erneut den Schlüssel sehen. Unsere Prüfnachweise stehen jetzt in zweieinhalb Tagen statt in neun.", "en-GB": "A sign-in from the morning used to be enough to move money in the afternoon. In the pilot, the system wants to see the key again before every approval. Our audit evidence is now ready in two and a half days rather than nine.", "tr-TR": "Bir ödeme artık sabah yapılan bir girişe dayanmıyor. Sistem her onaydan önce anahtarı yeniden istiyor. Denetim kanıtlarımızı artık iki buçuk günde hazırlıyoruz." } }
+      "quote": { "de-DE": "Früher genügte eine Anmeldung vom Morgen, um am Nachmittag Geld zu bewegen. Im Pilot will das System vor jeder Freigabe erneut den Schlüssel sehen. Unsere Prüfnachweise stehen jetzt in zweieinhalb Tagen statt in neun.", "en-GB": "A sign-in from the morning used to be enough to move money in the afternoon. In the pilot, the system wants to see the key again before every approval. Our audit evidence is now ready in two and a half days rather than nine.", "tr-TR": "Eskiden sabah yapılan bir giriş, öğleden sonra para göndermeye yetiyordu. Pilot projede sistem her onaydan önce anahtarı yeniden görmek istiyor. Denetim kanıtlarımız artık dokuz gün yerine iki buçuk günde hazır." } }
   ]
 }

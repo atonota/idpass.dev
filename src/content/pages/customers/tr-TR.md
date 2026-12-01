@@ -1,22 +1,22 @@
 ---
 title: "Müşteri hikâyeleri"
 nav: "Müşteri hikâyeleri"
-summary: "Şirketler {{PRODUCT_NAME}} ürününü deneme projelerinde deniyor. Her hikâye başlangıcı, yöntemi ve ölçülebilir sonuçları anlatır."
+summary: "Şirketler {{PRODUCT_NAME}} ürününü pilot projelerde sınıyor. Üç hikâye bu sınavın başlangıcını, dönüm noktasını ve ölçülebilir sonuçlarını anlatıyor."
 path: "/musteri-hikayeleri"
 status: "published"
 demo: true
 ---
 
-## Deneme projelerinden öğrendiklerimiz
+## Pilot projelerden dersler
 
-{{PRODUCT_NAME}} henüz canlıda değildir. Bu yüzden ilk müşterilerimiz ürünü deneme projelerinde deniyor. Deneme projesi, ayrı bir deneme ortamında yapılan küçük bir projedir. Aşağıdaki hikâyeler bu şirketlerin neler kazandığını ve öğrendiğini anlatır.
+{{PRODUCT_NAME}} henüz canlıda değil. Bu yüzden ilk müşterilerimiz ürünü bir test ortamında, pilot projelerle sınıyor. Aşağıdaki hikâyeler neyin yolunda gittiğini, nerede hâlâ pürüz kaldığını ve ekiplerin yol boyunca neler öğrendiğini anlatıyor.
 
-## Üç şirket, üç ayrı iş
+## Üç şirket, üç ayrı görev
 
-- **[Nordlicht Logistik GmbH](customer_story:nordlicht-logistik).** Şirket 1.250 çalışanı ve üç portalı için tek bir şirket girişi kurdu.
-- **[Brightwell Analytics Ltd.](customer_story:brightwell-analytics).** Şirket perakende için yaptığı SaaS platformunda parolasız girişi denedi.
-- **[Atlas Ölçüm A.Ş.](customer_story:atlas-olcum).** Şirket finans işlerinde her hassas onaydan önce ikinci adım istedi.
+- **[Nordlicht Logistik GmbH](customer_story:nordlicht-logistik).** 1.250 çalışan ve üç portal için tek bir şirket girişi.
+- **[Brightwell Analytics Ltd.](customer_story:brightwell-analytics).** Perakendeye hizmet veren bir SaaS platformunda parolasız giriş.
+- **[Atlas Ölçüm A.Ş.](customer_story:atlas-olcum).** Finans biriminde her hassas onaydan önce bir ikinci adım.
 
-## Hep aynı düzen
+## Her hikâye aynı düzende
 
-Her hikâye önce şirketi tanıtır. Sonra sorunu ve izlenen yolu anlatır. En sonda sonuçları sayılarla verir. Projeden sorumlu bir kişi de kendi sözleriyle konuşur.
+Her hikâye aynı yayı izler: şirket, sorun, izlenen yol ve rakamlarla sonuçlar. Son sözü projeden sorumlu bir kişi kendisi söyler.

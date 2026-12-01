@@ -1,12 +1,12 @@
 ---
 title: "Mesajınız için teşekkürler"
 nav: "Teşekkürler"
-summary: "Mesajınız bize ulaştı. Bundan sonra ne olacağını burada okuyabilirsiniz."
+summary: "Mesajınız bize ulaştı. Bundan sonra neler olacağını burada okuyabilirsiniz."
 path: "/tesekkurler"
 status: "published"
 demo: true
 ---
 
-Talebinizi aldık. Ekibimizden biri iki iş günü içinde size yanıt verir. Yanıt, yazdığınız e-posta adresine gelir.
+Talebiniz elimize ulaştı. Ekibimizden biri onu okuyacak ve iki iş günü içinde size dönecek. Yanıtımız, formda yazdığınız e-posta adresine gelecek.
 
-Bu arada [kaynaklarımıza](page:resources) göz atabilirsiniz. Ya da [ana sayfaya](page:home) dönebilirsiniz.
+Bu arada [kaynaklarımıza](page:resources) göz atabilir ya da [ana sayfaya](page:home) dönebilirsiniz.

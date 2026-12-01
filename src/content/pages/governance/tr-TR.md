@@ -1,7 +1,7 @@
 ---
 title: "Kurumsal yönetim"
 nav: "Kurumsal yönetim"
-summary: "Görevler açıktır, kurallar yazılıdır ve denetim bağımsızdır. Başkalarının girişini emanet ettiği şirketi böyle yönetiriz."
+summary: "Açık sorumluluklar, yazılı kurallar ve yalnızca bize bağlı olmayan bir denetim. Başkalarının girişini emanet ettiği bir şirketi böyle yönetiriz."
 path: "/sirket/kurumsal-yonetim"
 status: "published"
 demo: true
@@ -9,11 +9,11 @@ demo: true
 
 ## İlkelerimiz
 
-Giriş hizmeti veren şirket birçok insana karşı sorumludur. Bu yüzden şirketimizi açık ve yazılı kurallarla yönetiriz. Her önemli kararın sorumlu bir kişisi vardır. Her kuralı bütün çalışanlar okuyabilir.
+Bir giriş hizmeti işleten, pek çok evin anahtarını elinde tutar. Bu iş iyi niyetten fazlasını ister. Bu yüzden şirketimizi açık ve yazılı kurallarla yönetiriz. Her önemli kararın adı belli bir sorumlusu vardır. Her kural bütün çalışanlarımıza açıktır.
 
 ## Yönetim yapısı
 
-Şirketi yönetim ekibi yönetir. Danışma kurulunda üç bağımsız üye vardır. Danışma kurulu yönetime yol gösterir. Kurul önemli kararları da denetler. Kurul yılda dört kez toplanır. Kurulun denetim komitesi yıllık hesapları ve riskleri izler.
+Şirketin dümeninde yönetim ekibi durur. Üç bağımsız üyeden oluşan bir danışma kurulu yönetime yol gösterir ve önemli kararları denetler. Kurul yılda dört kez toplanır. Kurulun denetim komitesi yıllık hesapları ve risk yönetimini yakından izler.
 
 <div data-embed="team"></div>
 
@@ -21,28 +21,28 @@ Giriş hizmeti veren şirket birçok insana karşı sorumludur. Bu yüzden şirk
 |---|---|
 | Strateji ve finans | Yönetim ekibi |
 | Bilgi güvenliği | Kimlik ve güvenlik yöneticisi |
-| Kişisel verilerin korunması | Dışarıdan bir veri koruma sorumlusu |
+| Kişisel verilerin korunması | Dışarıdan atanmış veri koruma sorumlusu |
 | Kurallara uyum ve bildirimler | Kurallara uyum sorumlusu |
 
-## Kurallarımız
+## Politikalarımız
 
-- **Davranış kuralları.** Bu kurallar bütün çalışanlar ve yönetim için geçerlidir.
-- **Bilgi güvenliği.** Bilgi güvenliği sistemimiz ISO/IEC 27001 (Demo) kurallarına uyar.
-- **Kişisel veriler.** Kişisel verileri Avrupa Birliğinin kurallarına göre işleriz. Türkiye'de KVKK kurallarına da uyarız. KVKK, Türkiye'deki kişisel verileri koruma yasasıdır.
-- **Rüşvet ve çıkar çatışması.** Rüşveti reddederiz. Çıkar çatışmalarını açıkça bildiririz.
-- **Tedarikçiler.** Tedarikçilerden beklediklerimiz [tedarikçiler](page:suppliers) sayfasındadır.
-- **Güvenlik açıkları.** Bir açığı nasıl bildireceğiniz [güven merkezinde](page:trust#report) yazılıdır.
+- **Davranış kuralları.** Bu kurallar bütün çalışanlar için geçerlidir, yönetim ekibi için de aynen.
+- **Bilgi güvenliği.** Bilgi güvenliği yönetim sistemimiz ISO/IEC 27001 standardını izler (Demo).
+- **Kişisel veriler.** Kişisel verileri Avrupa Birliği Genel Veri Koruma Tüzüğü'ne, Türkiye için de KVKK'ya göre işleriz. KVKK, Türkiye'nin kişisel verileri koruma kanunudur.
+- **Rüşvet ve çıkar çatışması.** Rüşveti reddeder, çıkar çatışmalarını açıkça bildiririz.
+- **Tedarikçiler.** Tedarikçilerden beklediklerimiz [Tedarikçiler](page:suppliers) sayfasında yazılıdır.
+- **Güvenlik açıkları.** Bir açığı nasıl bildireceğinizi [güven merkezinde](page:trust#report) okuyabilirsiniz.
 
 ## Riskler ve kurallara uyum
 
-Yönetim ekibi en önemli riskleri üç ayda bir değerlendirir. Güvenlik, kişisel veriler, tedarikçiler ve para bu risklerin başında gelir. Her riskin bir sorumlusu ve bir önlemi vardır. Danışma kurulu bu raporu okur.
+Riskler, kimse bakmıyor diye ortadan kalkmaz. Bu yüzden yönetim ekibi üç ayda bir en önemli riskleri yeniden tartar: güvenlik, kişisel veriler, tedarikçilere bağımlılık ve finansman. Her riskin adı belli bir sorumlusu ve bir önlemi vardır. Rapor danışma kuruluna gider.
 
-Bağımsız bir denetim şirketi yıllık hesapları her yıl denetler. Kurallara uyum sorumlusu her yıl bütün çalışanlara eğitim verir.
+Bağımsız bir denetim şirketi yıllık hesapları her yıl denetler. Kurallara uyum sorumlusu, bütün çalışanlara yılda bir kez politikalarımız üzerine eğitim verir.
 
-## Açıklık
+## Şeffaflık
 
-Ürünle ilgili önemli kararları yazılı olarak kaydederiz. Bu kararlar herkese açık [rehberin kararlar sayfasındadır](ext:guidelineDecisions). Böylece herkes neye ve neden karar verdiğimizi okuyabilir.
+Ürünle ilgili önemli kararları yazıya geçiririz. Bu kararlar herkese açık [rehberin kararlar bölümünde](ext:guidelineDecisions) durur. Böylece herkes, yıllar sonra bile, neye ve neden karar verdiğimizi okuyabilir.
 
 ## Kural ihlalini bildirme
 
-Bir kural ihlali görürseniz [etik bildirim](page:speak_up) sayfasından bildirin. Adınızı vermeden de bildirebilirsiniz.
+Bir ihlal fark ederseniz lütfen [etik bildirim](page:speak_up) sayfasından bildirin. Orada adınızı vermeden de bildirimde bulunabilirsiniz.

@@ -1,36 +1,38 @@
 ---
 title: "{{PRODUCT_NAME}} Verify"
-summary: "Hassas bir işlem başlamadan önce kimlik belgesi ve yüz incelenir. Sonuç doğrudan işlem kararına girer."
+summary: "Planlanan modül. Hassas bir işlem başlamadan önce kimlik belgesi ve yüz incelenecek. Sonuç doğrudan o işlem hakkındaki karara akacak."
 slug: "verify"
 status: "published"
 demo: true
 ---
 
-## İşlemi kimin yaptığını bilin
+## İşlemi gerçekten kimin yaptığını bilin
 
-Bazı işlemler girişten fazlasını ister. Yeni bir müşteri hesap açar. Bir kişi banka bilgisini değiştirir. Bir satıcı daha yüksek bir sınır ister. Bu durumlarda ekranın başında gerçekten kimin olduğunu bilmek istersiniz.
+Cuma öğleden sonra, hafta sonuna az kalmış. Bir hesap yeni bir banka bilgisi istiyor ve bu isteğin arkasındaki giriş kusursuz. Peki hattın öbür ucunda gerçekten hesap sahibi mi oturuyor? Yoksa yalnızca onun parolasını bilen biri mi?
 
-{{PRODUCT_NAME}} Verify bu denetimi üstlenecek. Dış bir sağlayıcı kimlik belgesini inceleyecek. Sağlayıcı yüzü de belgedeki fotoğrafla karşılaştıracak. {{PRODUCT_NAME}} ürününün Frappe tarafı sonucu kendi kurallarıyla değerlendirecek. İşlem ancak bundan sonra açılacak.
+Bazı işlemler girişten fazlasını ister. Yeni bir müşteri hesap açar. Biri banka bilgilerini değiştirir. Bir satıcı daha yüksek bir sınır talep eder. Böyle anlarda ekranın başında gerçekten kimin oturduğunu bilmek istersiniz.
+
+{{PRODUCT_NAME}} Verify bu denetimi üstlenecek. Dış bir sağlayıcı kimlik belgesini inceleyecek ve yüzü belgedeki fotoğrafla karşılaştıracak. {{PRODUCT_NAME}} ürününün Frappe tarafı sonucu kendi kurallarıyla tartacak. İşlem ancak bundan sonra açılacak.
 
 <div data-embed="capabilities"></div>
 
 ## Doğrulama nasıl yürüyecek?
 
-1. Uygulamanız bir işlem için kimlik doğrulama ister.
-2. Kişi kimlik belgesini ve yüzünü kameraya gösterir.
-3. Sağlayıcı sonucu imzalı bir bildirimle gönderir.
-4. {{PRODUCT_NAME}} imzayı denetler. Her bildirimi yalnız bir kez işler.
-5. İşlem kararı bu sonucu kanıt olarak kullanır.
+1. Uygulamanız bir işlem için kimlik doğrulaması ister.
+2. Kişi kimlik belgesini kameraya tutar ve yüzünü gösterir.
+3. Doğrulama sağlayıcısı sonucu imzalı bir bildirimle gönderir.
+4. {{PRODUCT_NAME}} imzayı denetler ve her bildirimi yalnızca bir kez işler.
+5. İşlem hakkındaki karar bu sonucu kanıt olarak kullanır.
 
-Kamera açılmazsa kişi telefonuna geçebilir. Kişi izin verilen başka bir yolu da seçebilir.
+Kamera açılmazsa kişi telefonuna geçebilecek ya da izin verilen başka bir yolu seçebilecek. Kimse kararmış bir kamera önizlemesine bakakalmayacak.
 
-## Baştan gizliliği koruyan yapı
+## Gizlilik en baştan
 
-Belgenin ve yüzün ham verisi karar kaydına kopyalanmaz. Platformun verileri Hetzner sunucularında durur. Sağlayıcının verileri ayrı durur. Bu verilerin bölgesi sağlayıcı seçilince belli olur.
+Belgenin ve yüzün ham verisi karar kaydına hiç girmez. Kayıt yalnızca sonucu ve kanıtını tutar. Platformun verileri Hetzner sunucularında saklanır. Doğrulama sağlayıcısının verileri bunlardan ayrı tutulur. Bu verilerin bölgesi, sağlayıcı seçildiğinde belli olacak.
 
 ## Fiyatlar
 
-Verify modülü bir {{PRODUCT_NAME}} planına eklenir. Fiyatlar aylıktır ve avro cinsindendir. KDV fiyata dahil değildir.
+Verify modülü bir {{PRODUCT_NAME}} planının üzerine eklenir. Bütün fiyatlar aylık, avro cinsinden ve KDV hariçtir.
 
 <div data-embed="pricing"></div>
 
@@ -39,34 +41,34 @@ Verify modülü bir {{PRODUCT_NAME}} planına eklenir. Fiyatlar aylıktır ve av
 <details>
 <summary>Verify modülünü bugün kullanabilir miyim?</summary>
 
-Hayır. Verify modülü planlandı. Doğrulama sağlayıcısı henüz seçilmedi. Doğrulamayı başlatan kod henüz yok.
+Hayır. Verify modülü planlandı. Doğrulama sağlayıcısı henüz seçilmedi. Doğrulamayı başlatan kod da henüz yok.
 
 </details>
 
 <details>
-<summary>Bugün ne yapıldı?</summary>
+<summary>Bugüne kadar ne yapıldı?</summary>
 
-Doğrulama bildirimlerini alan kod Frappe'de var. Bu kod imzası geçersiz bildirimi reddeder. Aynı bildirimi iki kez işlemez. Sağlayıcı seçilene kadar kod her bildirimi geri çevirir.
+Doğrulama bildirimlerini karşılayan kod Frappe'de zaten var. Bu kod imzası geçersiz her bildirimi reddeder ve aynı bildirimi asla iki kez işlemez. Sağlayıcı seçilene kadar gelen her bildirimi geri çevirir.
 
 </details>
 
 <details>
 <summary>Belgeleri hangi sağlayıcı inceleyecek?</summary>
 
-Bu henüz belli değil. Sağlayıcı seçilince adını bu sayfaya yazacağız.
+Bu henüz belli değil. Sağlayıcı seçilir seçilmez adını bu sayfada paylaşacağız.
 
 </details>
 
 <details>
 <summary>{{PRODUCT_NAME}} kimlik belgemin görüntüsünü saklar mı?</summary>
 
-Karar kaydında belgenin ve yüzün ham verisi bulunmaz. Kayıt yalnız sonucu ve kanıtını tutar.
+Karar kaydında belgenin ve yüzün ham verisi yer almaz. Kayıt yalnızca sonucu ve kanıtını saklar.
 
 </details>
 
 <details>
 <summary>Yüz kontrolü hesabı kurtarmaya yeter mi?</summary>
 
-Hayır. Yüz kontrolü tek başına yetmez. Hesap kurtarma [{{PRODUCT_NAME}} Strong Auth](product:strong-auth) modülünde ayrı bir inceleme olacak.
+Hayır. Yüz kontrolü tek başına yetmez. Hesap kurtarma, [{{PRODUCT_NAME}} Strong Auth](product:strong-auth) modülünde ayrı bir inceleme olacak.
 
 </details>

@@ -1,7 +1,7 @@
 ---
 title: "Hakkımızda"
 nav: "Hakkımızda"
-summary: "{{PRODUCT_NAME}} ürününü biz geliştiriyoruz. Bu ürün uygulamalar için ortak bir giriş kapısıdır. Açık çalışırız ve her değişikliği testle denetleriz."
+summary: "{{PRODUCT_NAME}} ürününü geliştiriyoruz: birçok uygulamanın paylaştığı tek bir giriş. Kodumuz açık, her yeni özellik önce bir testle başlar ve temelimizde kendini kanıtlamış açık kaynak yazılımlar var."
 path: "/sirket"
 status: "published"
 demo: true
@@ -9,46 +9,48 @@ demo: true
 
 ## Biz kimiz?
 
-Biz kimlik ve erişim üzerine çalışan bir yazılım şirketiyiz. Ürünümüz {{PRODUCT_NAME}} adını taşır. Bu ürün uygulamalara ortak ve güvenli bir giriş sağlar. Ürün Keycloak üzerine kurulur. Keycloak, açık kaynaklı bir giriş sistemidir. Ürün girişi ve yetkiyi birbirinden ayırır.
+Hemen her uygulamanın kapısında, kendi eliyle takılmış bir kilit vardır: kendi parola alanı, kendi kuralları, kendi zayıf noktaları. Biz kimlik ve erişim üzerine çalışan bir yazılım şirketiyiz. Bu dağınık kilitlerin yerine, herkesin açıp inceleyebileceği tek bir kilit takmak istiyoruz. Ürünümüz {{PRODUCT_NAME}}, uygulamalara ortak ve güvenli bir giriş kazandırır. Keycloak üzerine kurulur ve çoğu zaman birbirine karışan iki soruyu ayrı tutar: Siz kimsiniz? Peki, neler yapabilirsiniz? Çünkü giriş, yetki değildir.
 
-{{PRODUCT_NAME}} ürününü SaaS şirketleri için yapıyoruz. SaaS, internet üzerinden kiralanan yazılım demektir. Birden çok uygulama işleten şirketler de ürünü kullanabilecek. Bu şirketler parolayı ve giriş kurallarını her uygulamada yeniden yazmak istemez. {{PRODUCT_NAME}} henüz canlıda değildir. Her özelliğin bugünkü durumu [ürün sayfasındadır](product:idp-pass).
+{{PRODUCT_NAME}} ürününü SaaS sağlayıcıları ve birden çok uygulama işleten şirketler için geliştiriyoruz. Bu ekiplerin parolayı, giriş yöntemlerini ve kuralları her uygulamada yeniden icat etmekten daha önemli işleri var. {{PRODUCT_NAME}} henüz kullanıma açılmadı. Her özelliğin bugün nerede durduğunu [ürün sayfası](product:idp-pass) süslemeden gösterir.
 
 ## Nasıl çalışırız?
 
-- **Kodumuz açıktır.** Ürünün kendi kodu MIT lisanslıdır. Lisans, kodu kullanma iznidir. Herkes kodu okuyabilir, denetleyebilir ve kullanabilir.
-- **Önce testi yazarız.** Test, kodun doğru çalıştığını denetleyen küçük bir programdır. Her yeni özellik önce başarısız olan bir testle başlar. Kodu ondan sonra yazarız.
-- **Belgeleri önce Türkçe yazarız.** Gereksinimleri, kararları ve yol haritasını önce Türkçe yazarız. Bu belgeler herkese açık [proje rehberindedir](ext:guideline).
-- **Keycloak ve Frappe kodunu değiştirmeyiz.** Frappe, iş uygulamaları yazmak için kullanılan açık kaynaklı bir araçtır. Bu iki yazılımın kodunu kopyalamayız ve değiştirmeyiz. İkisini yalnız kendi sundukları yollarla genişletiriz.
+Günlerimize dört kural yön verir. Hiçbiri kâğıt üzerinde kalmaz.
+
+- **Kodumuz açık.** {{PRODUCT_NAME}} ürününün kendi kodu MIT lisansı altındadır. Herkes bu kodu okuyabilir, denetleyebilir ve bize sormadan yeniden kullanabilir.
+- **Önce test, sonra kod.** Her yeni özellik, önce başarısız olan bir testle başlar. Bu test, özelliğin ne yapması gerektiğini tarif eder. Testi geçiren kodu ancak ondan sonra yazarız.
+- **Belgeler önce Türkçe doğar.** Gereksinimler, kararlar ve yol haritası ilk önce Türkçe yazılır. Hepsi herkese açık [proje rehberinde](ext:guideline) durur, isteyen herkes okuyabilir.
+- **Keycloak ve Frappe olduğu gibi kalır.** Kodlarını kopyalamayız, kodlarına el de sürmeyiz. İkisini yalnızca bu projelerin kendi açtığı yollardan genişletiriz. Böylece yeni sürümleri, kendi müdahalelerimizi tek tek söküp yeniden takmak zorunda kalmadan alabiliriz.
 
 ## Ekibimiz
 
-Küçük bir yönetim ekibi ürünü, tekniği ve işletimi yönetir. Dokuz ülkeden 24 kişi {{PRODUCT_NAME}} üzerinde çalışır. Ekibimiz Almanca, İngilizce ve Türkçe konuşarak birlikte çalışır.
+Ürünü, tekniği ve işletimi küçük bir yönetim ekibi üstlenir. Dokuz ülkeden toplam 24 kişi {{PRODUCT_NAME}} üzerinde çalışır. Sohbette Almanca, İngilizce ve Türkçe arasında gidip geliriz. Kodda ise herkes aynı dili konuşur.
 
 <div data-embed="team"></div>
 
 ## Ofisler ve bölgeler
 
-Almanya, Birleşik Krallık ve Türkiye'de üç ofisimiz var. Birçok çalışanımız evden de çalışır. Platformun verileri Hetzner sunucularında durur. Sunucu, uygulamayı çalıştıran bilgisayardır.
+Üç ofisten çalışırız: Almanya, Birleşik Krallık ve Türkiye. Birçok çalışma arkadaşımız bunun yanında evden de çalışır. Bir insanın nerede oturduğu, işini ne kadar iyi yaptığı hakkında pek az şey söyler. Platformun verileri Hetzner sunucularında durur.
 
 <div data-embed="offices"></div>
 
 ## Sayılarla biz
 
-Aşağıdaki sayılar şirketimizin bugünkü durumunu gösterir.
+Bugün kim olduğumuzu birkaç sayıyla anlatalım.
 
 <div data-embed="stats"></div>
 
 ## Önemli adımlar
 
-{{PRODUCT_NAME}} ürününün geliştirmesi {{date:2026-11-23}} günü başladı. O günden beri her önemli adımı yazılı olarak kaydederiz.
+{{PRODUCT_NAME}} ürününün geliştirmesi {{date:2026-11-23}} günü başladı. O günden beri her önemli adımı yazıya geçiriyoruz. Aşağıdaki liste her yeni kararla biraz daha uzuyor.
 
 <div data-embed="timeline"></div>
 
 ## {{PRODUCT_NAME}} ve corecore
 
-corecore, Frappe üzerinde SaaS uygulaması yapmak için açık kaynaklı bir SDK'dır. SDK, yazılımcıların kendi programlarını yaparken kullandığı araç takımıdır. İki ürün bilerek birbirine bağlıdır.
+corecore, Frappe üzerinde SaaS uygulamaları geliştirmek için açık kaynaklı bir SDK'dır. SDK, yazılımcıların kendi yazılımlarını kurarken başvurduğu bir alet çantasıdır. İki ürün bilerek birbirine kenetlenir:
 
-- corecore girişi {{PRODUCT_NAME}} ürününden alır. Giriş sağlayıcısı değiştirilebilir.
-- {{PRODUCT_NAME}} ürününün Frappe tarafı corecore SDK ile yapılır.
+- corecore girişini {{PRODUCT_NAME}} ürününden alır. Giriş sağlayıcısı değiştirilebilir, yani corecore bize bağlı değildir.
+- {{PRODUCT_NAME}} ürününün Frappe tarafı corecore SDK ile geliştiriliyor. Başkalarına önerdiğimiz alet çantasıyla biz de çalışıyoruz.
 
-SDK ile ilgili ayrıntılar [corecore.dev](ext:corecoreDev) sitesindedir. Şirketler için anlatım [corecore.app](ext:corecoreApp) sitesindedir.
+SDK hakkında daha fazlasını [corecore.dev](ext:corecoreDev) sitesinde okuyabilirsiniz. corecore ürününün şirketlere neler kazandırdığını ise [corecore.app](ext:corecoreApp) gösterir.

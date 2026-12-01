@@ -1,61 +1,61 @@
 ---
 title: "Güven merkezi"
 nav: "Güven merkezi"
-summary: "{{PRODUCT_NAME}} ürününde güvenliği, veri korumayı ve işletimi nasıl ele aldığımızı anlatır. Güvenlik açığını da buradan bildirirsiniz."
+summary: "{{PRODUCT_NAME}} ürününde güvenliğe, veri korumaya ve işletime nasıl yaklaştığımızı açıkça ve denetlenebilir biçimde anlatıyoruz. Bir güvenlik açığını da buradan bildirebilirsiniz."
 path: "/guven-merkezi"
 status: "published"
 demo: true
 ---
 
-Güven, herkesin denetleyebildiği kurallarla kurulur. Bu sayfa {{PRODUCT_NAME}} ürününü hangi ilkelerle yaptığımızı anlatır. {{PRODUCT_NAME}} henüz canlıda değildir. Bu yüzden aşağıdaki kurallar ürünün gereksinimleridir. Gereksinim, ürünün karşılaması gereken koşuldur. Bu kurallar çalışan bir hizmeti anlatmaz.
+Güven, iddia edilerek kazanılmaz. Herkesin denetleyebildiği kurallardan filizlenir. Bu sayfa, {{PRODUCT_NAME}} ürününü hangi ilkelerle kurduğumuzu ve işleteceğimizi açıkça ortaya koyar. {{PRODUCT_NAME}} henüz kullanıma açılmadı. Bu yüzden aşağıdaki kurallar çalışan bir hizmetin tarifi değil, ürünün gereksinimleridir. Gereksinim, ürünün karşılaması gereken koşuldur.
 
 ## Bilgi güvenliği yaklaşımımız
 
-Güvenlik kuralları [rehberdeki ürün sayfasından](ext:guidelineProduct) gelir. Her özelliğin bugünkü durumunu [ürün sayfası](product:idp-pass) gösterir.
+Güvenlik kuralları, [rehberdeki ürün sayfasında](ext:guidelineProduct) yer alan ürün çözümlemesinden gelir. Her özelliğin bugün hangi aşamada olduğunu [ürün sayfası](product:idp-pass) gösterir.
 
-- **E-posta bağlantısı hesabı ele vermez.** Sistem herkese aynı yanıtı verir. Bu yanıt “E-postanızı kontrol edin.” cümlesidir. Böylece kimse bir hesabın olup olmadığını öğrenemez.
-- **Yöneticiler güçlü giriş kullanır.** Yönetici geçiş anahtarı ya da donanım anahtarı kullanır. Geçiş anahtarı, parolanın yerine geçen dijital bir anahtardır. Hassas bir işlemden önce sistem kimliği yeniden doğrular.
-- **Hesap kurtarma ayrı bir incelemedir.** E-posta erişimi tek başına hesabı kurtarmaz. Yüz kontrolü de tek başına yetmez.
-- **Kayıtlı cihaz kimlik kanıtı değildir.** Bir cihazı unutursanız o cihazdaki oturumlar kapanır.
-- **Hesap değiştirmek kimlikleri birleştirmez.** Açık bir sekme eski hesabın yetkisiyle işlem yapamaz.
-- **Destek çalışanı zorunlu koşulları atlayamaz.** Bir koşul eksikse destek de “hazır” sonucu veremez.
+- **E-posta bağlantısı hesabı ele vermez.** Bağlantı isteyen herkes her seferinde aynı cümleyi okur: “E-postanızı kontrol edin.” Böylece kimse o adresin ardında bir hesap olup olmadığını öğrenemez.
+- **Yöneticiler güçlü girişle girer.** Bunun için bir geçiş anahtarı ya da donanım anahtarı kullanırlar. Geçiş anahtarı, parolanın yerini alan dijital bir anahtardır. Hassas işlemlerden önce kimliklerini yeniden doğrularlar.
+- **Hesap kurtarma ayrı bir incelemedir.** E-posta kutusuna erişim tek başına hiçbir hesabı kurtarmaz. Yüz eşleştirmesi de tek başına yetmez.
+- **Kayıtlı bir cihaz kimlik kanıtı değildir.** Bir cihazı unutan kişi, o cihazdaki bütün oturumları da kapatmış olur.
+- **Hesap değiştirmek kimlikleri birleştirmez.** Açık kalan bir sekme, önceki hesabın yetkileriyle çalışmayı sürdüremez.
+- **Destek ekibi zorunlu bir koşulu atlayamaz.** Bir koşul eksikse istek ne kadar acil görünürse görünsün, destek de “hazır” sonucunu veremez.
 
-Bunlara teknik kurallar da eklenir. Oturum çerezi, girişinizi hatırlayan küçük bir kayıttır. Sayfadaki programlar bu çerezi okuyamaz. Çerez yalnız şifreli bağlantıda gönderilir. Giriş akışı PKCE kullanır. PKCE, giriş kodunun yolda çalınmasını önleyen bir korumadır. Dönüş adresi izin verilen adresle tam olarak eşleşmelidir.
+Bütün bunların altında teknik kurallardan örülmüş sağlam bir zemin yatar. Oturum çerezi, girişinizi hatırlayan küçük bir kayıttır. Sayfadaki betikler bu çereze erişemez ve çerez yalnızca şifreli bağlantılardan yolculuk eder. Giriş akışı PKCE kullanır. PKCE, giriş kodunu yolda yakalanmaya karşı korur. Dönüş adresi de izin verilen bir adrese yalnızca benzememeli, onunla birebir eşleşmelidir.
 
 <h2 id="report">Güvenlik açığı bildirin</h2>
 
-Bir güvenlik açığı mı buldunuz? Açığı lütfen gizli yoldan bildirin. Açığı herkese açık bir konu olarak yazmayın. Böylece açığı başkaları öğrenmeden kapatabiliriz.
+Bir zayıf nokta mı fark ettiniz? Lütfen onu herkese açık bir konu olarak değil, gizli yoldan bildirin. Böylece açığı başkaları duymadan kapatabiliriz. Gelen her bildirime teşekkür borçluyuz.
 
 <div data-embed="security-report"></div>
 
 ## Veri koruma
 
-Platformun verileri Hetzner sunucularında durur. Ham belge ve yüz verisi karar kaydına kopyalanmaz. Karar kaydı, doğrulamanın sonucunu tutan kayıttır. Dış doğrulama sağlayıcısının verileri ayrı durur. Bu verilerin bölgesi sağlayıcı seçilince belli olur.
+Platformun verileri Hetzner sunucularında durur. Kimlik belgelerinden ve yüz görüntülerinden gelen ham veriler karar kaydına asla girmez. Karar kaydı, doğrulamanın sonucunu tutan kayıttır. Dış doğrulama sağlayıcısı kendi verilerini ayrı tutar. Verilerin hangi bölgede saklanacağı, sağlayıcı seçildiğinde belli olacak.
 
-Müşterilerimiz adına veriyi nasıl işlediğimizi [veri işleme sözleşmesi](page:data_processing) özetler. Bu işe katılan hizmet sağlayıcılar [alt veri işleyenler](page:subprocessors) listesindedir.
+Müşterilerimiz adına veriyi nasıl işlediğimizi [veri işleme sözleşmesi](page:data_processing) özetler. Bu işe katkı veren hizmet sağlayıcıları [alt veri işleyenler](page:subprocessors) listesinde tek tek bulabilirsiniz.
 
 ## İşletim ve destek
 
-Değişiklikler dört ortamdan geçer. Bu ortamlar alpha, beta, rc ve canlı ortamdır. Ürün açılınca şu hedefler geçerli olacak:
+Her değişiklik dört ortamdan basamak basamak geçer: alpha, beta, rc ve en sonunda canlı ortam. Ürün kullanıma açıldığında işletim için şu hedefler geçerli olacak:
 
 | Hedef | İşletme | Kurumsal |
 |---|---|---|
 | Aylık çalışma oranı | %99,9 | %99,95 |
 | Planlı bakım duyurusu | 7 gün önce | 14 gün önce |
-| Kesintiden sonra açılma süresi | 4 saat | 1 saat |
-| En çok veri kaybı | 1 saatlik veri | 15 dakikalık veri |
+| Kesintiden sonra yeniden açılma süresi | 4 saat | 1 saat |
+| En fazla veri kaybı | 1 saatlik veri | 15 dakikalık veri |
 
-İşletimle ilgili sorularınız için [destek sayfasına](page:support) bakın.
+İşletimle ilgili sorularınızı [destek ekibimiz](page:support) yanıtlar.
 
 ## Sertifikalar ve denetimler
 
-Güvenlik yönetimimizi bağımsız kuruluşlar düzenli olarak denetler.
+Bağımsız kuruluşlar güvenlik yönetimimizi düzenli olarak denetler.
 
-- **ISO/IEC 27001 (Demo).** Bu belge bilgi güvenliği yönetimini kapsar.
-- **ISO/IEC 27701 (Demo).** Bu belge kişisel veri yönetimini kapsar.
-- **Sızma testi (Demo).** Dış bir uzman sistemi yılda bir kez saldırgan gözüyle dener.
+- **ISO/IEC 27001 (Demo).** Bilgi güvenliği yönetim sistemi.
+- **ISO/IEC 27701 (Demo).** Kişisel verilerin korunmasına yönelik yönetim sistemi.
+- **Sızma testi (Demo).** Dış bir uzman, sistemi yılda bir kez saldırgan gözüyle sınar.
 
-Müşteriler denetim raporlarını isteyebilir. Raporlar gizlilik sözleşmesi imzalandıktan sonra verilir.
+Müşterilerimiz denetim raporlarını isteyebilir. Raporları gizlilik sözleşmesi imzalandıktan sonra paylaşırız.
 
 <h2 id="licences">Lisanslar</h2>
 
@@ -66,4 +66,4 @@ Müşteriler denetim raporlarını isteyebilir. Raporlar gizlilik sözleşmesi i
 | Başka projelerden çatallanan kod | O projenin lisansı |
 | Outfit ve JetBrains Mono yazı tipleri | SIL Open Font License 1.1 |
 
-Keycloak'ın kodu kopyalanmaz ve değiştirilmez. Ürün, Keycloak'ın eklenti yollarını kullanır. Çatal, bir projenin ayrı yolda geliştirilen kopyasıdır. Çatal her zaman kendi lisansını korur. Örneğin bir olay eklentisi Apache-2.0 lisanslı bir çataldır. Bu site Outfit ve JetBrains Mono yazı tiplerini kullanır.
+Keycloak kodunu ne kopyalarız ne de değiştiririz. {{PRODUCT_NAME}}, Keycloak'ın eklenti noktalarına bağlanır. Çatal, başka bir projenin kendi yolunda gelişen bağımsız bir kopyasıdır ve her zaman kendi lisansını korur. Örneğin bir olay eklentisi, Apache-2.0 lisanslı bir çataldır. Bu site Outfit ve JetBrains Mono yazı tiplerini kullanır.

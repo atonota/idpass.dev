@@ -1,6 +1,6 @@
 ---
 title: "Kıdemli Backend Mühendisi (Frappe ve Python)"
-summary: "{{PRODUCT_NAME}} ürününün Frappe tarafını siz yaparsınız. Bu taraf üyelikleri ve işlem kararlarını yönetir."
+summary: "{{PRODUCT_NAME}} ürününün, giriş yapmış kişilerin neler yapabileceğine karar veren Frappe tarafını siz kurarsınız: üyelikler, işlem kararları ve güvenli API'ler."
 slug: "kidemli-backend-muhendisi-frappe-python"
 status: "published"
 demo: true
@@ -11,24 +11,24 @@ employment: "Tam zamanlı"
 
 ## Görev hakkında
 
-Backend, uygulamanın arka planda çalışan kısmıdır. Python bir programlama dilidir. Frappe, Python ile iş uygulaması yazmak için kullanılan açık kaynaklı bir araçtır. {{PRODUCT_NAME}} girişi ve yetkiyi birbirinden ayırır. Keycloak kişinin kim olduğunu denetler. Frappe tarafı kişinin neyi yapabileceğine karar verir. Bu görevde Frappe tarafından siz sorumlusunuz. Kimlik ekibiyle ve corecore ekibiyle yakın çalışırsınız.
+{{PRODUCT_NAME}} girişi yetkiden ayrı tutar. Keycloak bir kişinin kim olduğunu doğrular. Frappe tarafı ise o kişinin ne yapabileceğine karar verir, hem de her işlemde yeniden. Bir kural eksikse kapı kapalı kalır. Bu görevde Frappe tarafının sorumluluğu sizdedir ve tam da bu ilkeyi koda dökersiniz. Kimlik ekibiyle ve corecore ekibiyle yakın çalışırsınız.
 
 ## Görevleriniz
 
-- Kuruluşları, üyelikleri ve işlem kararlarını Frappe ve Python ile yazarsınız.
-- Frappe tarafını corecore SDK ile geliştirirsiniz. SDK, yazılımcıların kullandığı araç takımıdır.
-- Önce testi, sonra kodu yazarsınız.
-- {{PRODUCT_NAME}} ürününü kullanan uygulamalar için güvenli bağlantı noktaları tasarlarsınız.
-- Ekipteki değişiklikleri incelersiniz. Bildiklerinizi ekiple paylaşırsınız.
+- Kuruluşları, üyelikleri ve işlem kararlarını Frappe ve Python ile geliştirirsiniz.
+- Frappe tarafını corecore SDK ile genişletirsiniz.
+- Önce testi, ardından kodu yazarsınız.
+- {{PRODUCT_NAME}} ürününü kullanan uygulamalar için güvenli API'ler tasarlarsınız.
+- Ekipteki değişiklikleri inceler, bildiklerinizi paylaşırsınız.
 
 ## Sizden beklediklerimiz
 
-- Backend tarafında Python ile en az beş yıl deneyim
-- Frappe ya da benzer bir araç hakkında iyi bilgi
-- Veri tabanı, bağlantı noktası ve otomatik test deneyimi
-- Güvenlik, rol ve yetki konularında iyi bir sezgi
+- Backend tarafında Python ile en az beş yıllık deneyim
+- Frappe ya da benzer bir yazılım çatısı hakkında iyi bilgi
+- Veri tabanları, API'ler ve otomatik testlerle deneyim
+- Güvenlik, roller ve yetkiler konusunda keskin bir sezgi
 - Çok iyi İngilizce. Türkçe ya da Almanca bilmeniz artı puandır.
 
 ## Size sunduklarımız
 
-Yıllık maaşınız 78.000 ile 92.000 avro arasındadır. Ayrıca yılda 30 gün izin alırsınız. Yılda 2.000 avro eğitim bütçeniz olur. Açık kaynak katkısı için beş gününüz olur. Bütün olanakları [kariyer](page:careers) sayfasında okuyabilirsiniz.
+Yıllık maaşınız 78.000 ile 92.000 avro arasında olur. Buna yılda 30 gün izin, yılda 2.000 avro öğrenme bütçesi ve açık kaynak katkıları için beş gün eklenir. Bütün olanakları [Kariyer](page:careers) sayfasında bulabilirsiniz.

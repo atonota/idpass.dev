@@ -14,7 +14,7 @@
     { "value": 24, "format": "number", "demo": true,
       "label": { "de-DE": "Mitarbeitende", "en-GB": "Employees", "tr-TR": "Çalışan" } },
     { "value": 0.62, "format": "percent", "demo": true,
-      "label": { "de-DE": "Anteil der Ausgaben für Entwicklung", "en-GB": "Share of spending on development", "tr-TR": "Harcamalarda geliştirmenin payı" } },
+      "label": { "de-DE": "Anteil der Ausgaben für Entwicklung", "en-GB": "Share of spending on development", "tr-TR": "Harcamalar içinde geliştirmenin payı" } },
     { "value": 0.71, "format": "percent", "demo": true,
       "label": { "de-DE": "Eigenkapitalquote", "en-GB": "Equity ratio", "tr-TR": "Öz sermaye oranı" } }
   ]

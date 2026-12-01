@@ -1,46 +1,46 @@
 ---
-title: "Uygulamayı OIDC ile bağlayın"
-summary: "Uygulamanız {{PRODUCT_NAME}} ürününe OIDC ile bağlanır. Bu rehber akışı, iki adresi ve bugünkü durumu yalın sözlerle anlatır."
+title: "Uygulamanızı OIDC ile bağlayın"
+summary: "Uygulamanız {{PRODUCT_NAME}} ürününe OIDC ile nasıl bağlanır? Akışın adımları, iki adres, bir ayar örneği ve bugünkü durumun açık bir dökümü bu rehberde."
 slug: "uygulamayi-oidc-ile-baglayin"
 status: "published"
 ---
 
 ## OIDC nedir?
 
-OIDC, uygulamaların girişi doğrulamak için kullandığı açık bir kuraldır. Adı OpenID Connect sözlerinden gelir. Uygulamanız bu kuralla parola saklamaz. Uygulamanız girişi ayrı bir hizmete bırakır. Bu hizmet {{PRODUCT_NAME}} ürünüdür.
+OIDC (OpenID Connect), uygulamaların bir girişi doğrulamak için kullandığı açık standarttır. Özünde bir iş bölümüdür. Uygulamanız parola saklamaz. Girişi ayrı bir hizmete, burada {{PRODUCT_NAME}} ürününe bırakır ve sonunda yalnızca sonucu teslim alır.
 
-Akış dört adımda ilerler:
+Akış adım adım şöyle ilerler:
 
 1. Uygulamanız kişiyi giriş ekranına gönderir.
-2. Kişi giriş ekranında kim olduğunu kanıtlar. Örneğin parolasını yazar ya da Google hesabını kullanır.
-3. Giriş ekranı kişiyi uygulamanıza geri gönderir. Kişi tek kullanımlık bir kodla döner.
-4. Uygulamanızın sunucusu bu kodu imzalı bir belirteçle değiştirir. Belirteç, kişinin kim olduğunu söyleyen kısa bir kayıttır. İmza, belirtecin değiştirilmediğini gösterir.
+2. Kişi orada kim olduğunu kanıtlar, örneğin parolasıyla ya da Google hesabıyla.
+3. Giriş ekranı kişiyi tek kullanımlık bir kodla uygulamanıza geri gönderir.
+4. Uygulamanızın sunucusu bu kodu imzalı bir belirteçle takas eder. Belirteç, kişinin kim olduğunu söyleyen kısa bir kayıttır. İmza bir mühür gibi çalışır ve belirteci kimsenin değiştirmediğini gösterir.
 
-İki kural bu yolu korur:
+Bu yolu iki kural bekler:
 
-- **PKCE kodu korur.** PKCE, giriş kodunun çalınmasına karşı bir korumadır. Kodu çalan kişi kodu tek başına kullanamaz.
-- **Dönüş adresi tam eşleşir.** Giriş ekranı kişiyi yalnız izinli adrese geri gönderir. Benzer bir adres yetmez.
+- **PKCE kodu korur.** PKCE, çalınan bir giriş koduna karşı alınmış bir önlemdir. Kodu ele geçiren kişi onu tek başına kullanamaz.
+- **Dönüş adresi birebir eşleşmelidir.** Giriş ekranı kişiyi yalnızca izin verilmiş bir adrese geri gönderir. Sadece benzeyen bir adres yetmez.
 
 ## Bir girişin yolu
 
-Aşağıdaki çizim Google ile girişi örnek alır. Öteki platformlar da aynı yolu izler.
+Çizim, Google ile yapılan bir girişi uygulamanızdaki düğmeden Frappe tarafındaki karara kadar izler. Öteki platformlar da aynı yoldan geçer.
 
 <div data-embed="flow"></div>
 
 ## İki adres
 
-{{PRODUCT_NAME}} iki adres kullanır:
+{{PRODUCT_NAME}} iki adresle çalışır ve her adresin tek bir görevi vardır:
 
 - `{{LOGIN_HOST}}` giriş ekranıdır. Uygulamanız kişiyi bu adrese gönderir.
-- `{{API_HOST}}` program kapısıdır. Program kapısı, programlar için ayrılan adrestir. Bu kapının henüz herkese açık yolu yoktur.
+- `{{API_HOST}}` program kapısıdır, yani yazılımların konuştuğu adres. Bu kapının henüz herkese açık bir yolu yoktur.
 
-İki adres de ayardan gelir. Adresler koda yazılmaz. Her ortamın kendi adresi vardır. Ortam, ürünün ayrı bir kurulumudur.
+İki adres de ayardan gelir, hiçbiri koda gömülmez. Böylece her ortam kendi adreslerini taşır. Ortam, ürünün ayrı bir kurulumudur.
 
 <div data-embed="environments"></div>
 
 ## Örnek: adresi ayardan okuyun
 
-Uygulamanız sağlayıcının adresini bir ortam değişkeninden okur. Bu adrese “issuer” denir. Uygulama bu adresle keşif adresini kurar. Keşif belgesi sağlayıcının öteki adreslerini listeler.
+Uygulamanız sağlayıcının adresini bir ortam değişkeninden okur. Bu adrese “issuer” denir. Uygulama keşif adresini bu adresten türetir. Keşif belgesi, sağlayıcının içindekiler sayfası gibidir ve öteki bütün adresleri sıralar.
 
 ```js
 const issuer = process.env.OIDC_ISSUER
@@ -56,32 +56,32 @@ Ortam değişkeni şöyle görünür:
 OIDC_ISSUER=https://{{LOGIN_HOST}}/realms/{{REALM}}
 ```
 
-Bu adres henüz çalışmaz. DNS kayıtları ve canlı adresler henüz yoktur. Yoldaki `{{REALM}}` realm adıdır. Realm, Keycloak'taki kullanıcı ve ayar kümesidir.
+Bu adres henüz çalışmaz, çünkü DNS kayıtları ve canlı adresler daha ortada yok. Yoldaki `{{REALM}}` realm adıdır. Realm, Keycloak içinde bir araya getirilmiş kullanıcılar ve ayarlar kümesidir.
 
 ## Neler var, neler açık?
 
-Şu parçalar yazıldı ve yerel testten geçti:
+Şu parçalar yazıldı ve yerel testlerden geçti:
 
 - Giriş platformlarının listesi veri dosyalarından gelir.
-- Hesap bağlama kuralı çalışır. E-posta adresi tek başına hesap bağlamaz.
+- Hesap bağlama kuralı yerinde: e-posta adresi tek başına hesap bağlamaz.
 - İşlem kararını Frappe tarafı verir.
-- E-posta bağlantısı tek kullanımlıktır.
-- Giriş akışında ikinci adım vardır.
+- E-posta bağlantısı yalnızca bir kez geçerlidir.
+- Giriş akışında ikinci bir adım vardır.
 
-Şu işler henüz açıktır:
+Şu işler ise hâlâ açık:
 
-- DNS kayıtları ve canlı adresler henüz yoktur.
-- Google gibi platformlarda gerçek hesaplar açılmadı.
-- Program kapısında herkese açık yol yoktur.
-- Dış uygulamalar için yazılı bir istemci kayıt yolu yoktur. İstemci, girişi kullanan uygulamadır.
-- Keycloakify ile giriş ekranları yapılmadı.
+- DNS kayıtları ve canlı adresler.
+- Google gibi platformlarda gerçek hesaplar.
+- Program kapısında herkese açık yollar.
+- Dış uygulamaların kendilerini istemci olarak kaydettirebileceği, yazıya dökülmüş bir yol. İstemci, girişi kullanan uygulamadır.
+- Keycloakify ile hazırlanacak giriş ekranları.
 
-Bu parçaların hiçbiri canlı sunucuda denenmedi.
+Bu parçaların hiçbiri şimdiye kadar canlı bir sunucuda denenmedi.
 
 ## Kod depoları ve çalışma biçimi
 
-Kod bugün [{{CURRENT_REPO}}](ext:currentRepo) deposunun `identity` klasöründedir. Ürünün kendi deposu da vardır. Bu depo [{{PRODUCT_REPO}}](ext:productRepo) adresindedir. Depo henüz boştur. corecore kodu [{{CORECORE_REPO}}](ext:corecoreRepo) deposundadır.
+Kod bugün [{{CURRENT_REPO}}](ext:currentRepo) deposunun `identity` klasöründe duruyor. Ürünün kendi deposu [{{PRODUCT_REPO}}](ext:productRepo) açıldı ama içi henüz boş. corecore ise [{{CORECORE_REPO}}](ext:corecoreRepo) deposunda.
 
-Her yeni özellik bir testle başlar. Kod testten sonra yazılır. Ürünün kendi kodu MIT lisanslıdır.
+Çalışma biçimi sabit bir sırayı izler. Her yeni özellik önce bir testle başlar, kod ancak ondan sonra yazılır. Ürünün kendi kodu MIT lisansı altındadır.
 
-Her gereksinimin durumunu [geliştirme durumu](resource:development-status) raporunda okuyun.
+Her gereksinimin durumunu [geliştirme durumu](resource:development-status) raporunda bulabilirsiniz.

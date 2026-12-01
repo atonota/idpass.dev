@@ -1,6 +1,6 @@
 ---
-title: "Web semineri: Geçiş anahtarı ve ikinci giriş adımı"
-summary: "Bu canlı web semineri parolasız girişi, geçiş anahtarını ve ikinci adımı anlatır. {{PRODUCT_NAME}} ürününün durumunu açıkça anlatıyoruz. Sorularınıza da zaman ayırıyoruz."
+title: "Web semineri: geçiş anahtarları ve ikinci giriş adımı"
+summary: "Parolasız giriş üzerine canlı bir web semineri: geçiş anahtarları, ikinci adım ve kaybolan bir hesabı kimin geri alacağı sorusu. {{PRODUCT_NAME}} ürününün bugünkü durumuna da açık yüreklilikle bakıyoruz."
 slug: "web-semineri-gecis-anahtari-ve-ikinci-adim"
 status: "published"
 demo: true
@@ -9,24 +9,24 @@ date: "2027-01-21"
 
 ## Seminerin konusu
 
-Parolalar çalınır, tahmin edilir ve başka yerlerde yeniden kullanılır. Geçiş anahtarı ve ikinci adım girişi çok daha güvenli yapar. Geçiş anahtarı, parolanın yerine geçen dijital bir anahtardır. Bu anahtar cihazınızda durur. İkinci adım, girişte istenen ek bir kanıttır. Bu seminerde ikisinin birlikte nasıl çalıştığını gösteriyoruz. Kullanıma alırken nelere dikkat etmeniz gerektiğini de anlatıyoruz.
+Parolaların adı çoktan çıktı ve bunu sonuna kadar hak ettiler. Çalınırlar, tahmin edilirler, bir hizmetten ötekine elden ele dolaşırlar. Geçiş anahtarları ve ikinci bir giriş adımı, girişi çok daha güvenli kılar. Geçiş anahtarı, cihazınızda kalan ve parolanın yerini alan dijital bir anahtardır. İkinci adım ise girişte istenen ek bir kanıttır, ilk kapının ardındaki ikinci bir kapı gibi. Bu seminerde ikisinin birlikte nasıl çalıştığını gösteriyoruz. Onları kullanıma alırken nelere dikkat etmeniz gerektiğini de anlatıyoruz. Böylece güvenlik, kullanıcılarınızın önüne dikilen bir engele dönüşmez.
 
 ## Tarih ve biçim
 
-Seminer {{date:2027-01-21}} günü yapılır. Seminer Orta Avrupa saatiyle 10.00'da başlar ve 11.00'de biter. Bu saat Türkiye'de 12.00 ile 13.00 arasıdır. Konuşmalar İngilizce yapılır. Sorularınızı Almanca ya da Türkçe de sorabilirsiniz. Katılım ücretsizdir. Yer sayısı 300 kişiyle sınırlıdır.
+Seminer {{date:2027-01-21}} günü yapılacak. Orta Avrupa saatiyle 10.00'da başlayıp 11.00'de bitecek. Bu saatler Türkiye'de 12.00 ile 13.00 arasına denk gelir. Konuşmalar İngilizce olacak, ama sorularınızı Almanca ya da Türkçe de sorabilirsiniz. Katılım ücretsizdir, yalnız yer sayısı 300 kişiyle sınırlı.
 
 ## Program
 
-1. Parola neden tek başına yetmez? (10 dakika)
-2. Geçiş anahtarı nasıl çalışır? Cihazda ne kalır, sunucu neyi görür? (15 dakika)
-3. İkinci adımda geçiş anahtarı ya da telefondaki kod kullanılır. (10 dakika)
-4. Yöneticiler geçiş anahtarı ya da donanım anahtarıyla güçlü giriş yapar. (10 dakika)
-5. Hesap kurtarma ayrı bir incelemedir. E-posta erişimi tek başına yetmez. (5 dakika)
-6. Sorularınızı yanıtlıyoruz. (10 dakika)
+1. Parolalar tek başına neden artık yetmiyor? (10 dakika)
+2. Geçiş anahtarları yakından: cihazda ne kalır, sunucu neyi görür? (15 dakika)
+3. Geçiş anahtarıyla ya da telefondaki kodla ikinci adım (10 dakika)
+4. Yöneticiler için geçiş anahtarı ya da donanım anahtarıyla güçlü giriş (10 dakika)
+5. Ayrı bir inceleme olarak hesap kurtarma: e-posta kutusuna erişim neden tek başına yetmez? (5 dakika)
+6. Sorularınıza ayrılan açık oturum (10 dakika)
 
 ## Durum hakkında bilmeniz gerekenler
 
-{{PRODUCT_NAME}} henüz canlıda değildir. Giriş akışında ikinci adım vardır. Bu adım yerel testten geçti. Hesap kurtarma henüz yapılmadı. Bu yüzden seminerde planlanan akışı gösteriyoruz. Açık kalan işleri de açıkça belirtiyoruz.
+Var olmayan hiçbir şeyi göstermiyoruz. {{PRODUCT_NAME}} henüz kullanıma açılmadı. Giriş akışında ikinci adım var ve bu adım yerel testlerden geçti. Hesap kurtarma ise henüz yapılmadı. Bu yüzden seminerde planlanan akışı göreceksiniz ve eksik kalan her nokta açıkça işaretli olacak.
 
 ## Konuşmacılar
 
@@ -34,4 +34,4 @@ Seminer {{date:2027-01-21}} günü yapılır. Seminer Orta Avrupa saatiyle 10.00
 
 ## Kayıt
 
-Kaydınızı [iletişim formundan](page:contact?intent=general&product_id=idp-pass) yapın. Katılım bağlantısı seminerden bir gün önce e-postanıza gelir.
+[İletişim formumuzdan](page:contact?intent=general&product_id=idp-pass) kaydolun. Katılım bağlantısını seminerden bir gün önce e-postanıza göndereceğiz.

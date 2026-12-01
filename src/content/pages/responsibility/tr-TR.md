@@ -1,7 +1,7 @@
 ---
 title: "Sorumluluklarımız"
 nav: "Sorumluluklarımız"
-summary: "Sorumluluğumuz kodla başlar. Kodumuz açık, erişilebilir ve tutumludur. Bu sayfa çevre, insanlar ve açık kaynak için yaptıklarımızı anlatır."
+summary: "Bizde sorumluluk kodda başlar: açık, erişilebilir ve tutumlu. Çevre, insanlar ve açık kaynak topluluğu için neler yaptığımızı bu sayfada gösteriyoruz."
 path: "/sirket/sorumluluk"
 status: "published"
 demo: true
@@ -9,32 +9,32 @@ demo: true
 
 ## Hedefimiz
 
-İnsanlar giriş kapısını her gün, çoğu zaman birkaç kez kullanır. Bu yüzden giriş güvenli ve anlaşılır olmalıdır. Herkes girişi kolayca kullanabilmelidir. Kendimize somut hedefler koyarız. Hedeflere ne kadar yaklaştığımızı açıkça yazarız.
+Giriş, insanların her gün, çoğu zaman birkaç kez ve çoğu zaman aceleyle bastığı bir kapı koludur. Kol sıkışırsa sinirler yıpranır. Kapı güvensizse başkaları tehlikeye girer. Bu yüzden giriş güvenli, anlaşılır ve herkes için erişilebilir olmalıdır. Kendimize somut hedefler koyarız ve nerede durduğumuzu açıkça anlatırız.
 
 <div data-embed="stats"></div>
 
 ## Çevre
 
-- Bütün ofislerimiz yenilenebilir kaynaklardan gelen elektriği kullanır.
-- Altı saatten kısa yolculuklarda uçak yerine tren kullanırız.
-- Bu site izleme aracı yüklemez. Başka sunuculardan yazı tipi de yüklemez. Böylece her cihazda veri ve enerji tasarrufu olur.
-- Eski dizüstü bilgisayarları onarırız. Sonra bu bilgisayarları yardım kuruluşlarına veririz.
+- Bütün ofislerimiz yenilenebilir kaynaklardan gelen elektrikle çalışır.
+- Altı saatin altındaki yolculuklarda uçağı değil, treni seçeriz.
+- Bu site hiçbir izleme aracı yüklemez, başka sunuculardan yazı tipi de çekmez. Böylece her cihaz veriden ve enerjiden tasarruf eder.
+- Kullanılmış dizüstü bilgisayarlarımızı yeniletir ve yardım kuruluşlarına bağışlarız.
 
 ## İnsanlar
 
-- Maaşları herkese açık maaş aralıklarına göre öderiz. Herkes kendi görevinin maaş aralığını bilir.
-- Her çalışan yılda 2.000 avro eğitim bütçesi alır.
-- Teknik görevlerde kadınları destekleriz. Örneğin onlara rehberlik ve staj imkânı sunarız.
-- Bir kural ihlali görürseniz [etik bildirim](page:speak_up) sayfasından güvenle bildirin.
+- Maaşları herkese açık maaş aralıklarına göre belirleriz. Herkes kendi rolünün aralığını bilir, böylece maaş hiçbir zaman bir poker masasına dönmez.
+- Her çalışanımızın yılda 2.000 avro öğrenme bütçesi vardır.
+- Teknik rollerdeki kadınları, örneğin rehberlik ve staj programlarıyla destekleriz.
+- Bir ihlal fark eden herkes, bunu [etik bildirim](page:speak_up) sayfasından güvenle bildirebilir.
 
 ## Açık kaynak
 
-{{PRODUCT_NAME}} ürününün kendi kodu MIT lisanslıdır. Lisans, kodu kullanma iznidir. Herkes kodu okuyabilir, denetleyebilir ve kullanabilir. Ürünün herkese açık bir [deposu](ext:productRepo) vardır. Depo, kodun saklandığı yerdir.
+{{PRODUCT_NAME}} ürününün kendi kodu MIT lisansı altındadır. Herkes bu kodu okuyabilir, denetleyebilir ve yeniden kullanabilir. Ürünün herkese açık, kendine ait bir [deposu](ext:productRepo) vardır.
 
-Ürünü Keycloak ve Frappe üzerine kurarız. Keycloak Apache-2.0 lisanslıdır. Frappe MIT lisanslıdır. Bu iki yazılımın kodunu kopyalamayız ve değiştirmeyiz. Bu yazılımlarda bir hata bulursak hatayı o projeye bildiririz. Ekipteki her kişinin açık kaynak katkısı için yılda beş iş günü vardır.
+Ürünümüzü Keycloak (Apache-2.0) ve Frappe (MIT) üzerine kurarız. Kodlarını ne kopyalarız ne de değiştiririz. Bu projelerde bir hata bulduğumuzda, onu herkes için düzeltilebileceği yere, yani projenin kendisine bildiririz. Açık yazılımdan ekmeğini kazanan, ona bir şeyler de geri vermelidir. Bu yüzden ekipteki herkesin açık kaynak projelere kendi katkıları için yılda beş iş günü vardır.
 
 ## Erişilebilirlik
 
-Sitelerimiz WCAG 2.2 kurallarının AA düzeyine uymayı hedefler. WCAG, web içeriğini herkes için erişilebilir yapan uluslararası kurallardır. Önce dar telefon ekranları için tasarlarız. Her sayfayı klavyeyle deneriz. Metinlerimizi yalın bir dille yazarız.
+Sitelerimiz WCAG 2.2 kurallarının AA düzeyini karşılamayı hedefler. WCAG, erişilebilir web içeriği için konmuş uluslararası kurallardır. Önce dar telefon ekranları için tasarlar, her sayfayı klavyeyle deneriz. Metinlerimizi yalın bir dille yazarız, çünkü anlaşılmayan bir giriş de kilitli bir kapıdır.
 
-Ayrıntıları [erişilebilirlik bildirimi](page:accessibility) sayfasında okuyabilirsiniz.
+Ayrıntıları [erişilebilirlik bildirimimizde](page:accessibility) okuyabilirsiniz.

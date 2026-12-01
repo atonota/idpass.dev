@@ -1,27 +1,27 @@
 ---
-title: "Musterstadt Kimlik Günleri konuşması: Giriş yetki değildir"
-summary: "Sophie Wagner bir konuşma yaptı. Konuşmanın ana fikri basittir. Giriş, kişiye her işlem için izin vermez."
+title: "Giriş yetki değildir: Musterstadt Kimlik Günleri'ndeki konuşmamız"
+summary: "Sophie Wagner, Musterstadt Kimlik Günleri'nde şunu anlattı: giriş yalnız birinin kim olduğunu söyler, o kişinin ne yapabileceği hakkında ise henüz hiçbir şey söylemez."
 slug: "kimlik-gunleri-konusmasi"
 status: "published"
 demo: true
 date: "2026-10-21"
 ---
 
-Musterstadt, {{date:2026-10-21}}. Kimlik ve güvenlik yöneticimiz Sophie Wagner, Musterstadt Kimlik Günlerinde konuştu. Konuşmanın konusu, birçok ekibin hafife aldığı bir soruydu. Giriş neden yetki değildir?
+Musterstadt, {{date:2026-10-21}}. Kimlik ve güvenlik yöneticimiz Sophie Wagner, Musterstadt Kimlik Günleri'nde pek çok ekibin hafife aldığı bir soruyu ele aldı: giriş neden henüz yetki değildir?
 
-## Konuşmadaki ana fikirler
+## Konuşmanın ana fikirleri
 
-- Giriş yalnız tek bir soruyu yanıtlar. Bu soru “Bu kişi kim?” sorusudur.
-- Kişinin bir işlemi yapıp yapamayacağı ikinci ve ayrı bir sorudur.
-- E-posta adresi tek başına iki hesabı asla bağlamamalıdır.
-- Bir kural eksikse sistem işlemi durdurmalıdır. Sistem işleme izin vermemelidir.
+- Giriş tam olarak tek bir soruyu yanıtlar: bu kişi kim?
+- Bu kişinin belirli bir işlemi yapıp yapamayacağı ikinci ve bağımsız bir sorudur.
+- Bir e-posta adresi tek başına iki hesabı asla bağlamamalıdır.
+- Bir kural eksikse sistem işlemi geçiştirmemeli, durdurmalıdır.
 
-Sophie Wagner şöyle dedi: “Birçok güvenlik açığı aynı nedenle oluşur. Uygulama girişten sonra her şeye izin verir. Oysa her işlem ayrı bir kararı hak eder.”
+Sophie Wagner şöyle dedi: “Birçok güvenlik açığı, bir uygulamanın giriş yapan herkese her şeyi serbest bırakmasından doğar. Oysa her işlem kendi kararını hak eder.”
 
 ## Konuşmaya gelen ilgi
 
-Konuşmayı güvenlik ve yazılım alanından yaklaşık 300 uzman izledi. Konuşmadan sonra sorular soruldu. Sorular çoğunlukla şirket girişi ve hesap kurtarma üzerineydi. Sunum dosyasını isterseniz size göndeririz. Bunun için [iletişim formunu](page:contact?intent=general) kullanın.
+Güvenlik ve yazılım geliştirme alanından yaklaşık 300 uzman konuşmayı izledi. Ardından gelen soru cevap bölümünde neredeyse her şey iki konunun etrafında döndü: şirket girişi ve hesap kurtarma. Sunum dosyasını size seve seve göndeririz. [İletişim formu](page:contact?intent=general) üzerinden bize yazmanız yeterli.
 
 ## Daha fazla bilgi
 
-Ürünümüzün bu ilkeleri nasıl uyguladığını [ürün sayfasında](product:idp-pass) okuyabilirsiniz.
+Ürünümüzün bu ilkeleri nasıl hayata geçirdiğini ve her özelliğin bugün hangi aşamada olduğunu [ürün sayfasında](product:idp-pass) görebilirsiniz.

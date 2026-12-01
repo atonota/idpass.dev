@@ -1,51 +1,53 @@
 ---
 title: "Bağlantı kurulumu"
-summary: "İlk uygulamanız {{PRODUCT_NAME}} ile giriş yapar. Biz bağlantıyı kurarız ve akışı deneriz. Ekibinize bir kontrol listesi veririz."
+summary: "İlk uygulamanız girişini {{PRODUCT_NAME}} ürününden alır. OIDC istemcisini kurar, önemli her akışı dener ve ekibinize canlıya geçiş için bir kontrol listesi teslim ederiz."
 slug: "baglanti-kurulumu"
 status: "published"
 demo: true
 ---
 
-## Ne alırsınız?
+İlk bağlantı, ardından gelecek bütün bağlantıların tonunu belirler. Bu ilk adım temiz atılırsa sonraki her uygulama rutine dönüşür. Bu paketle ilk uygulamanızı adım adım hedefe taşırız. Sonunda ekibiniz yolun devamını tek başına yürümeyi bilir.
 
-- İlk uygulamanız için kurulmuş bir OIDC istemcisi alırsınız. OIDC, uygulamaların girişi doğrulamak için kullandığı açık bir kuraldır. İstemci PKCE kullanır. PKCE, giriş kodunun çalınmasına karşı bir korumadır.
-- Seçtiğiniz giriş yöntemleri açılır. Parola, e-posta bağlantısı ya da Google, Apple ve LinkedIn seçebilirsiniz.
-- Uygulamanızdaki işlemler için ilk kuralları yazarız. Böylece giriş yapan kişi her işlemi yapamaz.
-- Canlıya geçiş için bir kontrol listesi alırsınız. Ekibiniz işi düzenli biçimde bizden devralır.
+## Paketin içinde neler var?
+
+- İlk uygulamanız için kurulmuş bir OIDC istemcisi. OIDC, uygulamaların bir girişi doğrulamak için kullandığı açık standarttır. İstemci PKCE kullanır ve dönüş adresi harfi harfine tanımlıdır. PKCE, giriş kodunun yolda çalınmasını önleyen bir korumadır.
+- Dilediğiniz giriş yöntemleri: parola, e-posta bağlantısı ya da Google, Apple ve LinkedIn.
+- Uygulamanızdaki işlemler için ilk kurallar. Çünkü giriş yetki değildir: giriş yapmış olmak, her şeyi yapabilmek anlamına gelmez.
+- Canlıya geçiş için bir kontrol listesi ve işin ekibinize düzenli biçimde devri.
 
 ## İş nasıl yürür?
 
-1. **Başlangıç.** Bir toplantıda uygulamalarınızı, rollerinizi ve giriş yöntemlerinizi konuşuruz.
-2. **Kurulum.** İstemciyi açarız. Deneme ortamınızı bağlarız.
-3. **Kurallar.** Hangi işlemin hangi denetimi istediğini sizinle birlikte yazarız.
-4. **Deneme.** Sık görülen durumları deneriz. Örneğin yanlış hesaba giden bir daveti deneriz.
-5. **Devir.** Ekibiniz kontrol listesini ve deneme raporunu alır. Ekibinize bir eğitim de veririz.
+1. **Başlangıç.** Bir çalıştayda uygulamalarınızı, rollerinizi ve giriş yöntemlerinizi netleştiririz.
+2. **Kurulum.** İstemciyi oluşturur, test ortamınızı bağlarız.
+3. **Kurallar.** Hangi işlemin hangi denetimi gerektirdiğini birlikte yazarız.
+4. **Deneme.** Tipik akışları baştan sona deneriz. Yanlış hesaba giden bir davet gibi zorlu durumları da atlamayız.
+5. **Devir.** Ekibiniz kontrol listesini ve deneme kaydını alır. Üstüne bir de eğitim veririz.
 
 ## Süre ve fiyat
 
-İş genellikle on iş günü sürer. Bir uygulamanın sabit fiyatı 4.900 EUR olur. Sonraki her uygulama 1.900 EUR tutar. KDV fiyata dahil değildir.
+Paket genellikle on iş günü sürer. Tek bir uygulama için sabit fiyat 4.900 EUR, sonraki her uygulama için 1.900 EUR olur. KDV fiyatlara dahil değildir.
 
-{{PRODUCT_NAME}} henüz canlıda değildir. Bu yüzden işi şimdilik bir deneme ortamında yaparız. Temel bilgileri [Uygulamayı OIDC ile bağlayın](resource:connect-oidc) rehberinde okuyun.
+{{PRODUCT_NAME}} henüz canlıda değil. O güne kadar paketi bir test ortamında pilot proje olarak yürütürüz. Temel bilgileri [Uygulamayı OIDC ile bağlayın](resource:connect-oidc) rehberinde bulabilirsiniz.
 
 ## Sık sorulan sorular
 
 <details>
-<summary>Neyi hazırlamamız gerekir?</summary>
+<summary>Neleri hazırlamamız gerekir?</summary>
 
-Uygulamanızın bir deneme ortamı gerekir. Teknik bir sorumlu kişi de gerekir. Rollerinizin listesini de hazırlayın.
-
-</details>
-
-<details>
-<summary>Bu iş Keycloak kodunu değiştirir mi?</summary>
-
-Hayır. Keycloak'ın kodu değişmez. Biz yalnız ayarlarla ve Keycloak'ın eklenti yollarıyla çalışırız.
+Üç şey yeterli: uygulamanızın bir test ortamı, teknik konularda bize yol gösterecek bir kişi ve rollerinizin listesi.
 
 </details>
 
 <details>
-<summary>Facebook ya da X ile giriş açabilir miyiz?</summary>
+<summary>Paket Keycloak kodunu değiştirir mi?</summary>
 
-Henüz açamazsınız. Bu iki platform e-postanın doğrulandığını bildirmez. Ek denetim bitene kadar ikisi de kapalı kalır.
+Hayır. Keycloak'ın koduna dokunulmaz. Yalnız ayarlarla ve Keycloak'ın bu iş için sunduğu genişletme noktalarıyla çalışırız.
+
+</details>
+
+<details>
+<summary>Facebook ya da X bağlayabilir miyiz?</summary>
+
+Henüz bağlayamazsınız. İki platform da bir e-posta adresinin doğrulanıp doğrulanmadığını bildirmez. Bu yüzden ek bir denetim bu boşluğu kapatana kadar ikisi de kapalı kalır.
 
 </details>

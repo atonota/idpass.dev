@@ -1,7 +1,7 @@
 ---
 title: "Tedarikçiler"
 nav: "Tedarikçiler"
-summary: "Güvenliği, kişisel verileri ve adil çalışmayı önemseyen tedarikçilerle çalışırız. Birlikte çalışmanın nasıl başladığını bu sayfada okuyabilirsiniz."
+summary: "Bize tedarik sağlayan, güvenliğimizin de bir parçası olur. Güvenliği, kişisel verileri ve adil çalışmayı ciddiye alan tedarikçilerle çalışırız. İş birliğinin nasıl başladığını burada okuyun."
 path: "/sirket/tedarikciler"
 status: "published"
 demo: true
@@ -9,30 +9,30 @@ demo: true
 
 ## Neler satın alırız?
 
-Çoğunlukla sunucu hizmeti, yazılım, danışmanlık ve ofis donanımı satın alırız. Platform için Hetzner sunucularını kullanırız. Sunucu, uygulamayı çalıştıran bilgisayardır. Satın aldığımız her hizmet ürünün güvenliğini etkileyebilir. Bu yüzden tedarikçileri özenle seçeriz. Seçtiğimiz tedarikçileri düzenli olarak yeniden denetleriz.
+Çoğunlukla sunucu hizmeti, yazılım, danışmanlık ve ofis donanımı satın alırız. Platform için Hetzner sunucularını kullanırız. Sistemlerimize erişen bir hizmet sağlayıcı, istese de istemese de güvenliğimizin bir parçası olur. Satın aldığımız her hizmet bu yüzden ürünün güvenliğine dokunabilir. Tedarikçilerimizi özenle seçmemizin ve düzenli olarak yeniden denetlememizin nedeni budur.
 
 ## Tedarikçiden beklediklerimiz
 
-- **Bilgi güvenliği.** Verileri bilinen bir yönteme göre korursunuz. Örneğin ISO/IEC 27001 böyle bir yöntemdir.
-- **Kişisel veriler.** Bazı tedarikçiler bizim adımıza kişisel veri işler. Bu tedarikçilerle veri işleme sözleşmesi imzalarız. Bu sözleşme Avrupa Birliğinin veri koruma kurallarına göre yapılır.
-- **Adil çalışma.** İnsan haklarına uyarsınız. Adil ücret ödersiniz. Çocuk işçi ve zorla çalıştırmaya izin vermezsiniz.
-- **Dürüstlük.** Rüşveti reddedersiniz. Çıkar çatışmalarını açıkça bildirirsiniz.
+- **Bilgi güvenliği.** Verileri tanınmış bir yönteme göre korursunuz, örneğin ISO/IEC 27001 standardına göre.
+- **Kişisel veriler.** Bizim adımıza kişisel veri işliyorsanız, sizinle Avrupa Birliği Genel Veri Koruma Tüzüğü'nün 28. maddesine uygun bir veri işleme sözleşmesi imzalarız.
+- **Adil çalışma.** İnsan haklarına saygı gösterir, adil ücret öder, çocuk işçiliğine ve zorla çalıştırmaya göz yummazsınız.
+- **Dürüstlük.** Rüşveti reddeder, çıkar çatışmalarını açıkça bildirirsiniz.
 - **Çevre.** Enerjiyi ve malzemeyi tutumlu kullanırsınız.
-- **Ulaşılabilirlik.** Güvenlik olayları için bize sabit bir sorumlu kişi bildirirsiniz.
+- **Ulaşılabilirlik.** Güvenlik olayları için sabit bir muhatap bildirirsiniz. Bir şey ters gittiğinde kimi arayacağımızı o an biliriz.
 
 ## Birlikte çalışmaya giden yol
 
-1. **Şirketinizi tanıtın.** [Tedarikçi formu](page:contact?intent=supplier) ile şirketinizi bize tanıtın.
-2. **İlk görüşme yapılır.** Hizmeti, kapsamı ve avro cinsinden fiyatı konuşuruz.
-3. **Denetim yapılır.** Güvenlik ve kişisel veriler hakkındaki soru formumuzu doldurursunuz. Gerekirse sizden belge isteriz.
-4. **Sözleşme imzalanır.** Tedarik sözleşmesini imzalarız. Gerekirse veri işleme sözleşmesini de imzalarız.
-5. **Kayıt bilgileri gönderilir.** Fatura adresinizi ve banka bilgilerinizi bize gönderirsiniz. Sizi sistemimize kaydederiz.
-6. **Düzenli denetim yapılır.** Önemli tedarikçileri yılda bir kez yeniden denetleriz.
+1. **Tanışma.** Şirketinizi [tedarikçi formu](page:contact?intent=supplier) üzerinden bize tanıtın.
+2. **İlk görüşme.** Hizmeti, kapsamını ve avro cinsinden fiyatları konuşuruz.
+3. **İnceleme.** Güvenlik ve kişisel verilerle ilgili soru formumuzu doldurursunuz. Gerekirse sizden belge isteriz.
+4. **Sözleşme.** Tedarik sözleşmesini ve gerekiyorsa veri işleme sözleşmesini imzalarız.
+5. **Kayıt bilgileri.** Fatura adresinizi ve banka bilgilerinizi gönderirsiniz. Biz de sizi sistemimize kaydederiz.
+6. **Düzenli denetim.** Önemli tedarikçilerimizi yılda bir kez yeniden denetleriz.
 
 ## Fatura ve ödeme
 
-Faturalarınızı PDF olarak faturalar@example.com adresine gönderin. Faturaya her zaman sipariş numaramızı yazın. Doğru bir fatura bize ulaşırsa 30 gün içinde öderiz.
+Faturalarınızı PDF olarak faturalar@example.com adresine gönderin ve her faturaya mutlaka sipariş numaramızı yazın. Numarasız bir fatura önce açıklama bekleyenler arasında bir tur atar, ödemeye ancak ondan sonra ulaşır. Doğru düzenlenmiş bir faturayı, bize ulaştığı günden başlayarak 30 gün içinde öderiz.
 
 ## Sorular
 
-Süren bir sipariş hakkında sorunuz varsa satinalma@example.com adresine yazın. Kurallara aykırı bir durumu [etik bildirim](page:speak_up) sayfasından gizlice bildirin.
+Süren bir siparişle ilgili sorunuz mu var? Bize satinalma@example.com adresinden yazın. Beklentilerimize aykırı bir durumu [etik bildirim](page:speak_up) sayfasından gizlilik içinde bildirebilirsiniz.

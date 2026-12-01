@@ -1,7 +1,7 @@
 ---
 title: "Destek"
 nav: "Destek"
-summary: "{{PRODUCT_NAME}} için bugün nereden yardım alacağınızı anlatır. Ürün açılınca geçerli olacak destek planlarını da gösterir."
+summary: "{{PRODUCT_NAME}} için bugün nereden yardım alacağınızı, ürün açıldığında hangi destek planlarının geçerli olacağını ve girişte bir şey takıldığında ne kadar hızlı devreye gireceğimizi anlatıyoruz."
 path: "/destek"
 status: "published"
 demo: true
@@ -9,25 +9,25 @@ demo: true
 
 ## Bugün nereden yardım alırsınız
 
-{{PRODUCT_NAME}} henüz canlıda değildir. Teknik sorunuzu [{{PRODUCT_REPO}}](ext:productIssues) deposunda konu olarak açın. Depo, projenin kodunun durduğu yerdir. Konu, GitHub'da herkesin görebildiği bir soru kaydıdır. Proje ekibi soruyu orada herkesin önünde yanıtlar. Böylece yanıtlar başkalarına da yardım eder.
+{{PRODUCT_NAME}} henüz kullanıma açılmadı, ama sorularınızı şimdiden bekliyoruz. Teknik sorularınızı [{{PRODUCT_REPO}}](ext:productIssues) deposunda bir konu olarak açın. Depo, projenin kodunun durduğu yerdir. Konu ise GitHub'da herkesin görebildiği bir kayıttır. Proje ekibi yanıtını orada, herkesin gözü önünde verir. Böylece her yanıt, aynı soruya takılacak bir sonraki kişinin de işine yarar.
 
-Güvenlik açığını asla herkese açık konu olarak yazmayın. Açığı [güven merkezindeki](page:trust#report) gizli yoldan bildirin.
+Bir güvenlik açığını ise asla herkese açık bir konu olarak yazmayın. Bunun için [güven merkezindeki](page:trust#report) gizli yolu kullanın.
 
 ## Destek planları
 
-Ürün açılınca her planın kendi desteği olacak.
+Ürün açıldığında her plan kendine uygun bir destekle gelecek.
 
 | Plan | Kanal | Çalışma saatleri |
 |---|---|---|
 | Başlangıç | Depoda konu açma | Belirli saat yok |
 | İşletme | Destek formu ve e-posta | Pazartesiden cumaya, 08.00 ile 18.00 arası |
-| Kurumsal | Size özel sorumlu kişi ve telefon | Kritik arızada her gün ve her saat |
+| Kurumsal | Size özel sorumlu kişi ve telefon | Kritik arızalarda gece gündüz |
 
 Saatler Almanya saatine göredir.
 
 ## Yanıt hedefleri
 
-Yanıt süresi, talebiniz bize ulaşınca başlar. Süre, sorunun ne kadar ciddi olduğuna göre değişir.
+Saat, talebiniz bize ulaştığı anda işlemeye başlar. Ne kadar hızlı yanıt vereceğimiz, sorunun ne kadar ağır olduğuna bağlıdır.
 
 | Öncelik | Örnek | İşletme | Kurumsal |
 |---|---|---|---|
@@ -38,9 +38,11 @@ Yanıt süresi, talebiniz bize ulaşınca başlar. Süre, sorunun ne kadar ciddi
 
 ## Daha hızlı yanıt için
 
-- Uygulamanın ve kuruluşun adını yazın.
-- Ne beklediğinizi ve ne olduğunu anlatın.
-- Parola, kod ya da kimlik bilgisi göndermeyin.
+İyi yazılmış bir bildirim, herkesi bir tur ek sorudan kurtarır:
+
+- İlgili uygulamanın ve kuruluşun adını yazın.
+- Ne beklediğinizi ve onun yerine ne olduğunu anlatın.
+- Parola, kod ya da kimlik bilgisi asla göndermeyin.
 
 ## Sık sorulan sorular
 
@@ -54,13 +56,13 @@ Ekibimiz Almanca, İngilizce ve Türkçe yanıt verir.
 <details>
 <summary>Destek fiyata dahil mi?</summary>
 
-Evet. Destek her planın içindedir. Kurumsal planda ayrıca size özel kişi ve saatler belirleriz.
+Evet. Destek her planın parçasıdır. Kurumsal planda bunun yanında size özel sorumlu kişileri ve sabit saatleri birlikte belirleriz.
 
 </details>
 
 <details>
 <summary>Mesai dışında bir arıza olursa ne yaparım?</summary>
 
-Kurumsal planda kritik arızada bizi her saat telefonla arayabilirsiniz. Diğer planlarda talebinizi bir sonraki iş günü ele alırız.
+Kurumsal planda kritik arızalarda bize gece gündüz telefonla ulaşabilirsiniz. Öteki planlarda talebinizi bir sonraki iş günü ele alırız.
 
 </details>
