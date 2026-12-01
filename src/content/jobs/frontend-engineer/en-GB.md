@@ -26,7 +26,7 @@ The sign-in screen is the first thing people see of {{PRODUCT_NAME}}, and the th
 - First professional experience with React and TypeScript, around one to two years or your own projects that you can show us
 - Experience with theming the sign-in pages of an identity and access management (IAM) system is a plus; we will gladly show you the ropes
 - Solid knowledge of accessible interfaces
-- Experience with automated browser tests, for example with Playwright
+- Experience with automated browser tests
 - A love of clean CSS and of design systems
 - Very good English; German or Turkish is a plus
 

@@ -26,7 +26,7 @@ Giriş ekranı, insanların {{PRODUCT_NAME}} ürününden gördüğü ilk şeydi
 - React ve TypeScript ile ilk iş deneyimi. Bir ile iki yıl arası deneyim ya da bize gösterebileceğiniz kendi projeleriniz yeterlidir.
 - Giriş sayfalarını tasarlamaya yarayan araçlarla deneyim artıdır. Bilmiyorsanız size seve seve öğretiriz.
 - Erişilebilir arayüzler konusunda sağlam bilgi
-- Tarayıcıda otomatik test deneyimi, örneğin Playwright ile
+- Tarayıcıda otomatik test deneyimi
 - Temiz CSS'e ve tasarım sistemlerine düşkünlük
 - Çok iyi İngilizce. Almanca ya da Türkçe bilmeniz artı puandır.
 

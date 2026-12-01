@@ -26,7 +26,7 @@ Die Anmeldeseite ist das Erste, was Menschen von {{PRODUCT_NAME}} sehen, und das
 - Erste Berufserfahrung mit React und TypeScript, etwa ein bis zwei Jahre oder eigene Projekte, die Sie uns zeigen
 - Erfahrung mit Werkzeugen zur Gestaltung von Anmeldeseiten ist ein Plus, wir arbeiten Sie gern ein
 - Fundiertes Wissen über barrierefreie Oberflächen
-- Erfahrung mit automatisierten Tests im Browser, zum Beispiel mit Playwright
+- Erfahrung mit automatisierten Tests im Browser
 - Freude an sauberem CSS und an Designsystemen
 - Sehr gutes Englisch; Deutsch oder Türkisch ist ein Plus
 
