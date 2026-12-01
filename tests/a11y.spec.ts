@@ -38,7 +38,9 @@ for (const scheme of ['light', 'dark'] as const) {
       await open(page, pathOf('product:idp-pass', 'de-DE'));
       await page.locator('button.menu-toggle').click();
       for (const trigger of await page.locator('.nav-trigger').all()) await trigger.click();
-      for (const summary of await page.locator('main details > summary').all()) await summary.click();
+      // The open menu puts the scrim over the page (a click there would close the menu), so the answers
+      // open through their element while the menus stay open.
+      await page.locator('main details').evaluateAll((els) => els.forEach((el) => ((el as HTMLDetailsElement).open = true)));
       expect(await violations(page)).toEqual([]);
       await open(page, pathOf('page:contact', 'de-DE'));
       await page.locator('form[data-form] button[type="submit"]').click();

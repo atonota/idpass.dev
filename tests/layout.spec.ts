@@ -100,11 +100,17 @@ test.describe('German pages without a hyphenation dictionary, at 200 % root text
   // browser can hyphenate ("zxx") reproduces that case on every system.
   for (const route of ROUTES.filter((r) => r.locale === 'de-DE')) {
     test(`"${route.path}" keeps reflow without hyphenation`, async ({ page }) => {
+      // Only the page itself is rewritten. The logo's live SVG document (an <object>) passes through, and
+      // a request still open when the test ends is dropped quietly.
       await page.route('**/*', async (r) => {
-        if (r.request().resourceType() !== 'document') return r.continue();
-        const response = await r.fetch();
-        const body = (await response.text()).replace('<html lang="de-DE"', '<html lang="zxx"');
-        await r.fulfill({ response, body });
+        if (r.request().resourceType() !== 'document' || r.request().frame() !== page.mainFrame()) return r.continue().catch(() => undefined);
+        try {
+          const response = await r.fetch();
+          const body = (await response.text()).replace('<html lang="de-DE"', '<html lang="zxx"');
+          await r.fulfill({ response, body });
+        } catch {
+          // The page closed while the request was open.
+        }
       });
       await page.setViewportSize({ width: 320, height: 568 });
       await open(page, route.path);
