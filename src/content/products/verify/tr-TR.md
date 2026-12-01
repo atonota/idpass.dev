@@ -6,6 +6,10 @@ status: "published"
 demo: true
 ---
 
+## {{PRODUCT_NAME}} Verify nedir?
+
+{{PRODUCT_NAME}} Verify, kimlik belgesi ve yüz karşılaştırmasıyla kimlik doğrulaması yapacak, planlanmış bir modüldür. Sonucu, hassas bir işlemle ilgili karara doğrudan katılacak.
+
 ## İşlemi gerçekten kimin yaptığını bilin
 
 Cuma öğleden sonra, hafta sonuna az kalmış. Bir hesap yeni bir banka bilgisi istiyor ve bu isteğin arkasındaki giriş kusursuz. Peki hattın öbür ucunda gerçekten hesap sahibi mi oturuyor? Yoksa yalnızca onun parolasını bilen biri mi?

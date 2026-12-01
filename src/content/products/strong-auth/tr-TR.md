@@ -6,6 +6,10 @@ status: "published"
 demo: true
 ---
 
+## {{PRODUCT_NAME}} Strong Auth nedir?
+
+{{PRODUCT_NAME}} Strong Auth, girişi ikinci adım, geçiş anahtarları ve yöneticiler için donanım anahtarlarıyla güçlendiren modüldür. Buna parolasız giriş ve kendi incelemesiyle yürüyen hesap kurtarma eklenir.
+
 ## Gereken yerde daha güçlü koruma
 
 Bir parola kolayca el değiştirir. Sahte bir e-postayla avlanır, eski bir veri sızıntısından çıkıp başka bir yerde yeniden kullanılır, klavyenin altındaki bir kâğıda not edilir. Yalnızca parolayı bilen biri yine de dışarıda kalmalıdır.

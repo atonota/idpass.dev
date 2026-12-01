@@ -6,6 +6,10 @@ status: "published"
 demo: true
 ---
 
+## {{PRODUCT_NAME}} nedir?
+
+{{PRODUCT_NAME}}, uygulamalar için Keycloak üzerine kurulan ve hizmet olarak işletilen ortak bir giriş ürünüdür. Keycloak kişinin kim olduğunu doğrular, Frappe tarafı ise o kişinin belli bir işlemi yapıp yapamayacağına karar verir. Ürün henüz kullanıma açılmadı.
+
 ## {{PRODUCT_NAME}} hangi sorunu çözer?
 
 Müşteri portalının kendine ait bir parola alanı var. Bayi portalında ikincisi, yönetim panelinde üçüncüsü duruyor. Her uygulama kendi parolalarını saklıyor, kendi kurallarını işletiyor, kendi kör noktalarını büyütüyor. Küçük bir zorunluluk gibi başlayan iş, her yeni uygulamayla biraz daha kabarıyor: daha çok emek, daha geniş bir saldırı yüzeyi ve kimsenin tam olarak gözetemediği daha çok kapı.

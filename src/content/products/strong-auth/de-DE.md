@@ -6,6 +6,10 @@ status: "published"
 demo: true
 ---
 
+## Was ist {{PRODUCT_NAME}} Strong Auth?
+
+{{PRODUCT_NAME}} Strong Auth ist das Modul für eine stärkere Anmeldung mit zweitem Schritt, Passkeys und Hardwareschlüsseln für Administratoren. Dazu kommen eine Anmeldung ohne Passwort und eine Kontowiederherstellung mit eigener Prüfung.
+
 ## Mehr Schutz, wo er zählt
 
 Ein Passwort ist schnell verraten: abgefischt mit einer gefälschten E-Mail, wiederverwendet aus einem alten Datenleck, notiert auf einem Zettel unter der Tastatur. Wer nur das Passwort kennt, sollte trotzdem draußen bleiben.

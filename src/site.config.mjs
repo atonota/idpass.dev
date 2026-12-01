@@ -53,6 +53,12 @@ export const SITE_BASE = (() => {
  */
 export const SEARCH_INDEXING = false;
 
+/**
+ * IndexNow key (Bing, Yandex and other engines). The key file public/<key>.txt holds the same value.
+ * The deploy workflow sends the site's addresses to IndexNow only while SEARCH_INDEXING is true.
+ */
+export const INDEXNOW_KEY = '86ae5afd4be1fbfa91b1e75a154d920e';
+
 /** Public address of the site root, with its trailing slash (the only address that has one). */
 export const SITE_ROOT_URL = `${SITE_URL}${SITE_BASE}/`;
 

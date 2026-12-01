@@ -6,6 +6,10 @@ status: "published"
 demo: true
 ---
 
+## Was ist {{PRODUCT_NAME}} Verify?
+
+{{PRODUCT_NAME}} Verify ist ein geplantes Modul zur Identitätsprüfung mit Ausweisdokument und Gesichtsabgleich. Das Ergebnis soll direkt in die Entscheidung über eine sensible Aktion einfließen.
+
 ## Wissen, wer wirklich handelt
 
 Freitagnachmittag, kurz vor Feierabend. Ein Konto verlangt eine neue Bankverbindung, und die Anmeldung dazu war einwandfrei. Doch sitzt am anderen Ende wirklich die Kontoinhaberin? Oder jemand, der bloß ihr Passwort kennt?

@@ -6,6 +6,10 @@ status: "published"
 demo: true
 ---
 
+## Was ist {{PRODUCT_NAME}} Organisations?
+
+{{PRODUCT_NAME}} Organisations ist das Modul für Mitgliedschaften, Rollen und Firmenanmeldung in Kundenorganisationen. Nach der Anmeldung entscheidet es über jede einzelne Aktion.
+
 ## Anmeldung ist keine Berechtigung
 
 Dienstag, kurz nach neun. Eine Mitarbeiterin hat sich angemeldet, das Dashboard ist offen, der Kaffee dampft noch. Darf sie jetzt eine Bestellung aufgeben? Eine Kollegin einladen? Eine Rechnung über einen fünfstelligen Betrag freigeben?

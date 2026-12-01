@@ -13,7 +13,8 @@ import { t } from '../i18n/index.mjs';
 import { PRODUCT_NAME, SEARCH_INDEXING } from '../site.config.mjs';
 import { robotsContent } from '../lib/robots.mjs';
 import { loadSite, type Locale } from '../lib/content';
-import { absoluteOf } from '../lib/routes.mjs';
+import { absoluteOf, hrefOf } from '../lib/routes.mjs';
+import { pageMeta } from '../lib/seo';
 
 interface Props {
   locale: Locale;
@@ -34,6 +35,10 @@ const alternates = indexable && routeKey ? site.index.alternates(routeKey) : [];
 const xDefault = alternates.find((r: any) => r.locale === DEFAULT_LOCALE);
 const pageTitle = fullTitle ? title : `${title} | ${PRODUCT_NAME}`;
 const robots = robotsContent({ indexable: indexable && !!own, searchIndexing: SEARCH_INDEXING });
+const record = routeKey ? site.byKey.get(routeKey) : undefined;
+const meta = await pageMeta(site, own, record, locale, pageTitle, description);
+// The brand navy of the logo ground; a browser colour cannot read a CSS variable.
+const THEME_COLOR = '#141829';
 // A tiny data URI icon avoids a request (and a 404 on hosts without a root favicon).
 const icon =
   "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23141829'/%3E%3Crect x='7' y='7' width='8' height='8' rx='2' fill='%23f7a8a2'/%3E%3Crect x='17' y='7' width='8' height='8' rx='2' fill='%23aee5a0'/%3E%3Crect x='7' y='17' width='8' height='8' rx='2' fill='%239adde3'/%3E%3Crect x='17' y='17' width='8' height='8' rx='2' fill='%23e3aeeb'/%3E%3C/svg%3E";
@@ -52,13 +57,44 @@ const icon =
     {robots && <meta name="googlebot" content={robots} />}
     {alternates.map((r: any) => <link rel="alternate" hreflang={r.locale} href={absoluteOf(r.path)} />)}
     {xDefault && <link rel="alternate" hreflang="x-default" href={absoluteOf(xDefault.path)} />}
-    <meta property="og:type" content="website" />
-    <meta property="og:locale" content={locale.replace('-', '_')} />
-    <meta property="og:site_name" content={PRODUCT_NAME} />
-    <meta property="og:title" content={pageTitle} />
-    <meta property="og:description" content={description} />
-    {indexable && own && <meta property="og:url" content={absoluteOf(own.path)} />}
+    <meta name="theme-color" content={THEME_COLOR} />
+    <meta property="og:type" content={meta.og.type} />
+    <meta property="og:site_name" content={meta.og.siteName} />
+    <meta property="og:title" content={meta.og.title} />
+    <meta property="og:description" content={meta.og.description} />
+    <meta property="og:url" content={meta.og.url} />
+    <meta property="og:locale" content={meta.og.locale} />
+    {meta.og.alternateLocales.map((l: string) => <meta property="og:locale:alternate" content={l} />)}
+    <meta property="og:image" content={meta.og.image.url} />
+    <meta property="og:image:width" content={String(meta.og.image.width)} />
+    <meta property="og:image:height" content={String(meta.og.image.height)} />
+    <meta property="og:image:alt" content={meta.og.image.alt} />
+    {meta.og.published && <meta property="article:published_time" content={meta.og.published} />}
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={meta.og.title} />
+    <meta name="twitter:description" content={meta.og.description} />
+    <meta name="twitter:image" content={meta.og.image.url} />
+    <meta name="twitter:image:alt" content={meta.og.image.alt} />
+    <link rel="schema.DC" href="http://purl.org/dc/elements/1.1/" />
+    <link rel="schema.DCTERMS" href="http://purl.org/dc/terms/" />
+    <meta name="DC.title" content={meta.dc.title} />
+    <meta name="DC.description" content={meta.dc.description} />
+    <meta name="DC.creator" content={meta.dc.creator} />
+    <meta name="DC.publisher" content={meta.dc.publisher} />
+    <meta name="DC.subject" content={meta.dc.subject} />
+    <meta name="DC.date" content={meta.dc.date} />
+    <meta name="DC.type" content={meta.dc.type} />
+    <meta name="DC.format" content={meta.dc.format} />
+    <meta name="DC.identifier" content={meta.dc.identifier} />
+    <meta name="DC.language" content={meta.dc.language} />
+    <meta name="DC.rights" content={meta.dc.rights} />
+    <meta name="DCTERMS.modified" content={meta.dc.modified} />
+    <script type="application/ld+json" set:html={meta.jsonld} />
     <link rel="icon" href={icon} />
+    <link rel="apple-touch-icon" href={hrefOf('brand/apple-touch-icon.png')} />
+    <link rel="manifest" href={hrefOf('site.webmanifest')} />
+    <link rel="author" href={hrefOf('humans.txt')} />
+    <meta name="tdm-reservation" content="1" />
     <link rel="preload" href={outfitLatin} as="font" type="font/woff2" crossorigin />
     <HeadBoot />
   </head>

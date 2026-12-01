@@ -42,6 +42,8 @@ const icon =
     <title>{`${first.title} | ${PRODUCT_NAME}`}</title>
     <meta name="robots" content={robotsContent({ indexable: false, searchIndexing: SEARCH_INDEXING })} />
     <meta name="googlebot" content={robotsContent({ indexable: false, searchIndexing: SEARCH_INDEXING })} />
+    <meta name="tdm-reservation" content="1" />
+    <link rel="author" href={hrefOf('humans.txt')} />
     <meta name="color-scheme" content="light dark" />
     <link rel="icon" href={icon} />
     <link rel="preload" href={outfitLatin} as="font" type="font/woff2" crossorigin />

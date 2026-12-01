@@ -6,6 +6,10 @@ status: "published"
 demo: true
 ---
 
+## What is {{PRODUCT_NAME}}?
+
+{{PRODUCT_NAME}} is a shared sign-in for applications, built on Keycloak and run as SaaS. Keycloak settles who a person is, and the Frappe part decides whether that person may carry out a given action. The product is not live yet.
+
 ## What problem does {{PRODUCT_NAME}} solve?
 
 The customer portal has its own password field. The dealer portal has a second, the back office a third. Each application keeps its own passwords, follows its own rules and has its own blind spots. What began as a small chore grows with every new application: more work, a wider attack surface, more doors than anyone can watch at once.

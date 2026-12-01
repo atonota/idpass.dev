@@ -7,6 +7,7 @@ import Form from '../components/Form.astro';
 import PageHead from '../components/PageHead.astro';
 import Status from '../components/Status.astro';
 import { formatDate, t } from '../i18n/index.mjs';
+import { CONTENT_AS_OF, PRODUCT_NAME } from '../site.config.mjs';
 import { keyOf, type Locale, type Route, type Site, type SiteRecord } from '../lib/content';
 import { crumbsFor } from '../lib/crumbs';
 import { related } from '../lib/nav';
@@ -34,6 +35,8 @@ const SECTIONS = [
 ];
 const relatedSections = record.type === 'job' ? [] : SECTIONS.map((s) => ({ ...s, items: related(site, record, s.type, locale) })).filter((s) => s.items.length);
 const contactBase = site.mustHref('page:contact', locale);
+// Guides, news and customer stories show their date and author (also in the page's structured data).
+const isArticle = record.type === 'resource' || record.type === 'customer_story';
 const ctaQuery = ['product', 'service', 'solution'].includes(record.type) ? `intent=sales&${record.type}_id=${record.id}` : 'intent=general';
 ---
 
@@ -48,6 +51,15 @@ const ctaQuery = ['product', 'service', 'solution'].includes(record.type) ? `int
       </span>
     )
   }
+  {
+    !date && isArticle && (
+      <span>
+        {t(locale, 'meta.updated', { date: '' })}
+        <time datetime={CONTENT_AS_OF}>{formatDate(locale, CONTENT_AS_OF)}</time>
+      </span>
+    )
+  }
+  {isArticle && <span data-author>{t(locale, 'meta.author', { product: PRODUCT_NAME })}</span>}
   {tr.location && <span>{t(locale, 'meta.location', { value: tr.location })}</span>}
   {tr.employment && <span>{t(locale, 'meta.employment', { value: tr.employment })}</span>}
 </PageHead>

@@ -1,7 +1,7 @@
 import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 import { expect, test } from '@playwright/test';
-import { robotsContent, robotsTxt } from '../src/lib/robots.mjs';
+import { SEARCH_BOTS, TRAINING_BOTS, robotsContent, robotsTxt } from '../src/lib/robots.mjs';
 import { SEARCH_INDEXING, SITE_BASE, SITE_ROOT_URL, SITE_URL } from '../src/site.config.mjs';
 import { ROUTES } from './helpers';
 
@@ -80,12 +80,13 @@ test.describe('search indexing switch', () => {
     // Switch off (today): every page is "noindex, nofollow".
     expect(robotsContent({ indexable: true, searchIndexing: false })).toBe('noindex, nofollow');
     expect(robotsContent({ indexable: false, searchIndexing: false })).toBe('noindex, nofollow');
-    // Switch on: normal pages carry no robots tag; thank you, 404 and the redirect stay noindex.
-    expect(robotsContent({ indexable: true, searchIndexing: true })).toBeNull();
+    // Switch on: normal pages allow large image previews; thank you, 404 and the redirect stay noindex.
+    expect(robotsContent({ indexable: true, searchIndexing: true })).toBe('max-image-preview:large');
     expect(robotsContent({ indexable: false, searchIndexing: true })).toBe('noindex');
-    // robots.txt always allows crawling and names the sitemap.
-    const txt = robotsTxt({ sitemapUrl: 'https://idpass.dev/sitemap.xml' });
-    expect(txt).toBe('User-agent: *\nAllow: /\nSitemap: https://idpass.dev/sitemap.xml\n');
+    // robots.txt allows search crawlers in either state and names the sitemap.
+    const txt = robotsTxt({ siteRoot: 'https://idpass.dev/' });
+    expect(txt).toContain('User-agent: *\nAllow: /');
+    expect(txt).toContain('Sitemap: https://idpass.dev/sitemap.xml');
   });
 
   test('while the switch is off, every built page says noindex, nofollow to robots and googlebot', () => {
@@ -100,7 +101,14 @@ test.describe('search indexing switch', () => {
       expect(html, `${where}: no notice bar`).not.toContain('data-demo-notice');
     }
     const robots = readFileSync(join(DIST, 'robots.txt'), 'utf8');
-    expect(robots).toBe('User-agent: *\nAllow: /\nSitemap: https://idpass.dev/sitemap.xml\n');
+    expect(robots).toBe(robotsTxt({ siteRoot: 'https://idpass.dev/' }));
+    // Groups (RFC 9309): search crawlers and * may read everything; training crawlers may not.
+    const groups = robots.split(/\n\s*\n/).map((block) => block.split('\n').filter((l) => l && !l.startsWith('#')));
+    const groupOf = (bot: string) => groups.find((g) => g.includes(`User-agent: ${bot}`));
+    for (const bot of [...SEARCH_BOTS, '*']) expect(groupOf(bot), bot).toContain('Allow: /');
+    for (const bot of TRAINING_BOTS) expect(groupOf(bot), bot).toContain('Disallow: /');
+    expect(groupOf('*')).toContain('Clean-param: intent&product_id&service_id&solution_id&job_id /');
+    for (const line of robots.split('\n')) expect(line, 'strict robots.txt syntax').toMatch(/^(#.*|User-agent: \S+|Allow: \/|Disallow: \/|Clean-param: \S+ \/|Sitemap: https:\/\/\S+|)$/);
   });
 
   test('every route answers at the root address', async ({ request }) => {

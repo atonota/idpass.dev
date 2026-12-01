@@ -5,7 +5,9 @@
     "published": "Yayın tarihi: {date}",
     "eventDate": "Tarih: {date}",
     "location": "Yer: {value}",
-    "employment": "Çalışma biçimi: {value}"
+    "employment": "Çalışma biçimi: {value}",
+    "updated": "Güncelleme tarihi: {date}",
+    "author": "Yazan: {product} yayın ekibi"
   },
   "skip": "İçeriğe geç",
   "header": {
@@ -262,5 +264,9 @@
   },
   "gallery": {
     "label": "Çalışma günümüzden kareler"
+  },
+  "seo": {
+    "rights": "Kod MIT lisansıyla sunulur. Bu sitedeki metinlerin ve fotoğrafların bütün hakları saklıdır ve yapay zekâ modellerinin eğitiminde kullanılamaz. Fotoğraflar, görsel kaynakları listesindeki kendi lisanslarıyla kullanılır.",
+    "defaultImageAlt": "{product}: lacivert zemin üzerinde logonun renkleri"
   }
 }
