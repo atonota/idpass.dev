@@ -31,4 +31,4 @@ Signing in is easy to explain. What comes after it is harder. Who invites a new 
 
 ## What we offer
 
-You receive an annual salary between €60,000 and €74,000. On top come 30 days of leave, a learning budget of €2,000 a year and five days for open-source contributions. See all benefits on the [Careers](page:careers) page.
+You receive an annual salary of between €60,000 and €74,000. On top of that, you get 30 days of leave, a learning budget of €2,000 a year and five days for open-source contributions. See all benefits on the [Careers](page:careers) page.

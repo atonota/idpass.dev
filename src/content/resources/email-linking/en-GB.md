@@ -9,7 +9,7 @@ status: "published"
 
 Many systems link accounts as soon as the email address matches. It feels convenient. It is also dangerous. An email address is like a postal address, not a key: it says where a message goes. It does not prove that the person owns the mailbox.
 
-So {{PRODUCT_NAME}} never links an outside account through the email address. An outside account is, for example, an account at Google. The link rests on two other identifiers: the platform's name and the permanent ID the platform gives the person.
+So {{PRODUCT_NAME}} never links an external account by email address. An external account is, for example, a Google account. The link rests on two other identifiers: the platform's name and the permanent ID the platform gives the person.
 
 ## Pre-account takeover
 

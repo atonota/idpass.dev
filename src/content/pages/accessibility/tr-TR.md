@@ -10,7 +10,7 @@ status: "published"
 
 Herkes bu siteyi önüne hiçbir engel çıkmadan kullanabilmeli. Erişilebilir site, engelli kişilerin de rahatça kullanabildiği sitedir. Ölçütümüz WCAG 2.2 AA düzeyidir. WCAG, erişilebilir siteler için uluslararası bir kurallar dizisidir.
 
-## Siteyi nasıl deniyoruz?
+## Siteyi nasıl deniyoruz??
 
 Siteyi birkaç yoldan sınarız:
 

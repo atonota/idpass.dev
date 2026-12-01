@@ -183,7 +183,7 @@
     "formName": "Adınız",
     "formEmail": "E-posta adresiniz",
     "formMessage": "Mesajınız",
-    "formSend": "Gönder"
+    "formSend": "Mesajı gönder"
   },
   "notFound": {
     "title": "Sayfa bulunamadı",
@@ -249,7 +249,7 @@
     "consent": "Gizlilik bildirimini okudum.",
     "consentLink": "Gizlilik bildirimini oku",
     "send": "Mesajı gönder",
-    "contactTitle": "Ekibimize mesaj gönderin",
+    "contactTitle": "Ekibimize mesaj gönderin gönderin",
     "supportTitle": "Destek iste",
     "speakUpTitle": "Bildirim yap",
     "applyTitle": "Hemen başvur",
