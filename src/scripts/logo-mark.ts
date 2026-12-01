@@ -11,6 +11,7 @@
 // nothing runs and the still picture stays.
 type LogoState = { view: string; busy: boolean; fills: string[] };
 type LogoDemo = {
+  config: { heroState: string };
   states: string[];
   goTo(view: string | number): void;
   pause(): void;
@@ -19,11 +20,12 @@ type LogoDemo = {
   state(): LogoState;
 };
 
-const HERO = 'idp pass';
-// Views of the official order (LOGO_CONFIG.states) that lead to "id": from the start view and from
-// the resting brand view. Each list has five changes, so the visible sixth one closes the colour cycle.
-const LEAD_FROM_START = ['idp pass', 'idp', 'pass', 'id pass', 'id'];
-const LEAD_FROM_REST = ['idpass', 'idp', 'pass', 'id pass', 'id'];
+// Positions in the file's view order (LOGO_CONFIG.states: start view, brand view, three more views,
+// "id", brand view) that lead to "id": from the start view and from the resting brand view. Each list
+// has five changes, so the visible sixth one, to the last position, closes the colour cycle. The view
+// names stay in the file; this script only counts positions.
+const LEAD_FROM_START = [1, 2, 3, 4, 5];
+const LEAD_FROM_REST = [0, 2, 3, 4, 5];
 const RATE = 1.4;
 const LIMIT = 4800;
 const READY_WAIT = 4000;
@@ -33,8 +35,8 @@ function demoOf(object: HTMLObjectElement) {
 }
 
 // Runs one change to its end on the logo's own clock, with nothing on screen.
-function jump(logo: LogoDemo, view: string) {
-  logo.goTo(logo.states.lastIndexOf(view));
+function jump(logo: LogoDemo, index: number) {
+  logo.goTo(index);
   for (let guard = 0; logo.state().busy && guard < 1000; guard++) logo.advance(16);
 }
 
@@ -56,17 +58,19 @@ function setup(host: HTMLElement) {
     if (!logo || timer) return;
     logo.pause();
     logo.setRate(0);
-    for (const view of fromRest ? LEAD_FROM_REST : LEAD_FROM_START) jump(logo, view);
+    for (const index of fromRest ? LEAD_FROM_REST : LEAD_FROM_START) jump(logo, index);
+    const last = logo.states.length - 1;
+    const hero = logo.config.heroState;
     host.dataset.state = 'playing';
     host.dataset.plays = String(++plays);
     logo.setRate(RATE);
-    logo.goTo(logo.states.lastIndexOf(HERO));
+    logo.goTo(last);
     const started = performance.now();
     timer = window.setInterval(() => {
       const s = logo.state();
       const late = performance.now() - started > LIMIT;
-      if ((!s.busy && s.view === HERO) || late) {
-        if (late) jump(logo, HERO);
+      if ((!s.busy && s.view === hero) || late) {
+        if (late) jump(logo, last);
         logo.setRate(0);
         window.clearInterval(timer);
         timer = 0;
