@@ -27,8 +27,8 @@ import { THEME_STORAGE_KEY } from '../site.config.mjs';
   // Hyphenation check: browsers without a German hyphenation dictionary (WebKit on Linux) neither
   // hyphenate long compounds nor apply overflow-wrap while hyphens is auto, so long words would stick
   // out at large text sizes. There, hyphens turns manual and the last-resort break of the text applies.
+  // The probe takes the page's own language, so the check matches what the page text gets.
   const probe = document.createElement('div');
-  probe.lang = 'de';
   probe.setAttribute('aria-hidden', 'true');
   probe.style.cssText = 'position:absolute;visibility:hidden;inline-size:6em;font:16px/1 sans-serif;hyphens:auto;-webkit-hyphens:auto;white-space:normal';
   probe.textContent = 'Projektdokumentation';

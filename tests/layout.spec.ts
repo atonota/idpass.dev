@@ -94,3 +94,25 @@ test.describe('enlarged text and short viewports', () => {
     });
   }
 });
+
+test.describe('German pages without a hyphenation dictionary, at 200 % root text on 320 px', () => {
+  // WebKit on Linux has no German hyphenation dictionary. Serving the pages with a language that no
+  // browser can hyphenate ("zxx") reproduces that case on every system.
+  for (const route of ROUTES.filter((r) => r.locale === 'de-DE')) {
+    test(`"${route.path}" keeps reflow without hyphenation`, async ({ page }) => {
+      await page.route('**/*', async (r) => {
+        if (r.request().resourceType() !== 'document') return r.continue();
+        const response = await r.fetch();
+        const body = (await response.text()).replace('<html lang="de-DE"', '<html lang="zxx"');
+        await r.fulfill({ response, body });
+      });
+      await page.setViewportSize({ width: 320, height: 568 });
+      await open(page, route.path);
+      await page.evaluate(() => {
+        document.documentElement.style.fontSize = '200%';
+      });
+      await ready(page);
+      expect(await pageOverflow(page), `overflow: ${await widestElements(page)}`).toBeLessThanOrEqual(0);
+    });
+  }
+});

@@ -65,10 +65,23 @@ body {
   -webkit-hyphenate-limit-after: 5;
 }
 
-/* Without a hyphenation dictionary (see HeadBoot), long words break as the last resort instead. */
+/* Without a hyphenation dictionary (see HeadBoot), long words break as the last resort instead.
+   overflow-wrap: break-word does not lower an element's min-content size, so a grid or flex item would
+   still keep the width of its longest word. In this mode every item may shrink to its container; the
+   zero-specificity :where() lets any explicit minimum (such as a touch target) win. Items that a grid
+   aligns to the start (shrink-to-fit) are capped at their container, so their text wraps there.
+   Tables, code and pictures keep their own sizing and scroll boxes. */
 :root.no-hyphenation body {
   hyphens: manual;
   -webkit-hyphens: manual;
+}
+
+:where(:root.no-hyphenation body *) {
+  min-inline-size: 0;
+}
+
+:where(:root.no-hyphenation body *:not(table, thead, tbody, tr, th, td, pre, code, svg, svg *, img, picture)) {
+  max-inline-size: 100%;
 }
 
 /* Headings are large, so long compounds ("Nutzungsbedingungen") must split earlier. WebKit ignores
