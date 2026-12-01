@@ -214,7 +214,17 @@ function setupForms() {
   }
 }
 
+// Photo bands become a fixed window onto their photo once they come near the view (CSS in global.css).
+// Far bands keep a normal photo, so their images still load lazily.
+function setupBands() {
+  const bands = document.querySelectorAll<HTMLElement>('.band:not(.band--contained)');
+  if (!bands.length || !('IntersectionObserver' in window)) return;
+  const observer = new IntersectionObserver((entries) => entries.forEach((e) => e.target.classList.toggle('is-near', e.isIntersecting)), { rootMargin: '100% 0px' });
+  bands.forEach((band) => observer.observe(band));
+}
+
 setupTheme();
+setupBands();
 setupMenus();
 setupScrollBoxes();
 setupForms();

@@ -1554,27 +1554,22 @@ thead th {
   block-size: 100%;
 }
 
-/* Parallax: while the band passes through the view, its photo moves more slowly than the page. Only the
-   photo layer moves (translate inside the band's mask, scaled so no edge shows); with reduced motion or
-   without scroll-driven animations it stays still. Scroll-linked, so it uses the --ease-scroll exception. */
-@supports (animation-timeline: view()) {
-  @media (prefers-reduced-motion: no-preference) {
-    .band-photo img {
-      scale: var(--parallax-scale);
-      animation: band-parallax var(--ease-scroll) both;
-      animation-timeline: view();
-      animation-range: cover;
+/* Fixed window (owner's correction, HAREKET.md 6a): the photo stays still in the viewport while the
+   band scrolls over it, like a window onto a picture. The band clips its own area (clip-path), the photo
+   layer inside is fixed to the viewport. A band switches to this only when it comes near the view (the
+   script adds .is-near), so photos further down still load lazily. With reduced motion, without
+   clip-path or without script, the photo simply covers the band. No background-attachment: fixed,
+   because iOS Safari ignores it. */
+@media (prefers-reduced-motion: no-preference) {
+  @supports (clip-path: inset(0)) {
+    .band:not(.band--contained) {
+      clip-path: inset(0);
     }
-  }
-}
 
-@keyframes band-parallax {
-  from {
-    translate: 0 calc(-1 * var(--parallax-shift));
-  }
-
-  to {
-    translate: 0 var(--parallax-shift);
+    .band.is-near:not(.band--contained) .band-photo {
+      position: fixed;
+      inset: 0;
+    }
   }
 }
 
