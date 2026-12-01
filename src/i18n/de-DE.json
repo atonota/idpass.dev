@@ -357,5 +357,36 @@
     "title": "Diese Seite ist umgezogen",
     "text": "Die Stellenanzeige hat eine neue Adresse.",
     "link": "Zur neuen Adresse"
+  },
+  "band": {
+    "contact": {
+      "title": "Sprechen wir über Ihre Anmeldung",
+      "text": "Erzählen Sie uns, wie sich Ihre Nutzerinnen und Nutzer heute anmelden. Wir antworten mit einer ehrlichen Einschätzung: was {product} dafür schon kann und was noch fehlt.",
+      "action": "Mit dem Team sprechen"
+    },
+    "demo": {
+      "title": "{product} in einer Vorführung sehen",
+      "text": "In einer Vorführung zeigen wir Ihnen die Anmeldung, die Trennung von Anmeldung und Berechtigung und den aktuellen Entwicklungsstand. Sie sehen offen, was schon läuft und was noch geplant ist.",
+      "action": "Vorführung anfragen"
+    },
+    "product": {
+      "title": "{product} kennenlernen",
+      "text": "Eine Anmeldung für alle Ihre Anwendungen, gebaut auf Keycloak. Die Produktseite zeigt, welche Funktionen geplant sind und wie weit jede einzelne schon ist.",
+      "action": "Zum Produkt"
+    },
+    "careers": {
+      "title": "{product} mit uns bauen",
+      "text": "Wir suchen Menschen, die sichere Anmeldung einfach machen wollen. Jede Stellenanzeige nennt ihre Gehaltsspanne, bevor Sie sich bewerben.",
+      "action": "Offene Stellen ansehen"
+    },
+    "investors": {
+      "title": "Wer steht hinter {product}?",
+      "text": "Unsere Investorenseite erklärt, wer an {product} beteiligt ist, welche Rechte die Beteiligten haben und wer über das Produkt entscheidet.",
+      "action": "Zu den Investoren"
+    },
+    "stat": {
+      "value": "4",
+      "label": "Schritte von der Anmeldung bis zur Berechtigung"
+    }
   }
 }

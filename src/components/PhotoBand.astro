@@ -1,0 +1,47 @@
+---
+// A full-width photo band (HAREKET.md section 6): a photo, a dark overlay, a heading, one paragraph
+// and one clear next step. The photo is a fixed window (6a): it stays still in the viewport while the
+// band scrolls over it (CSS in global.css, .band). Four layouts: text left, text right, centred, and a
+// split version with a short figure. The overlay token keeps the text at AA contrast in both themes.
+import Photo from './Photo.astro';
+import { fillText, type Locale } from '../lib/content';
+import type { BandLayout } from '../lib/bands';
+
+interface Props {
+  id: string;
+  locale: Locale;
+  image: string;
+  title: string;
+  text: string;
+  action: { href: string; label: string };
+  layout?: BandLayout;
+  /** Split layout: a short figure next to the text. */
+  stat?: { value: string; label: string };
+  /** The last band of the page touches the footer. */
+  closing?: boolean;
+}
+
+const { id, locale, image, title, text, action, layout = 'left', stat, closing = false } = Astro.props;
+const titleId = `${id}-title`;
+---
+
+<section class:list={['band', 'on-ground', `band--${layout}`, { 'band--closing': closing }]} aria-labelledby={titleId} data-band={id}>
+  <Photo id={image} locale={locale} variant="band" decorative class="band-photo" />
+  <div class="wrap band-inner">
+    <div class="band-text">
+      <h2 id={titleId}>{fillText(title)}</h2>
+      <p class="lead">{fillText(text)}</p>
+      <p>
+        <a class="btn btn-pastel" href={action.href}>{action.label}</a>
+      </p>
+    </div>
+    {
+      layout === 'split' && stat && (
+        <p class="band-stat" data-hue="auto">
+          <span class="band-stat-value">{stat.value}</span>
+          <span>{stat.label}</span>
+        </p>
+      )
+    }
+  </div>
+</section>

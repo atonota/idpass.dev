@@ -357,5 +357,36 @@
     "title": "Bu sayfa taşındı",
     "text": "Bu iş ilanının adresi değişti.",
     "link": "Yeni adrese git"
+  },
+  "band": {
+    "contact": {
+      "title": "Giriş düzeninizi konuşalım",
+      "text": "Kullanıcılarınızın bugün nasıl giriş yaptığını bize yazın. Size dürüst bir değerlendirme göndeririz. {product} ürününün şimdiden neler yapabildiğini ve nelerin eksik olduğunu açıkça söyleriz.",
+      "action": "Ekibimizle konuşun"
+    },
+    "demo": {
+      "title": "{product} ürününü bir tanıtımda görün",
+      "text": "Tanıtımda size giriş adımlarını gösteririz. Giriş ile yetkinin nasıl ayrıldığını da gösteririz. Hangi parçanın çalıştığını ve hangisinin plan olduğunu açıkça söyleriz.",
+      "action": "Tanıtım iste"
+    },
+    "product": {
+      "title": "{product} ürününü tanıyın",
+      "text": "{product}, bütün uygulamalarınız için tek bir giriş sunar. Ürün Keycloak üzerine kurulur. Ürün sayfası planlanan özellikleri gösterir. Her özelliğin ne kadar ilerlediğini de gösterir.",
+      "action": "Ürün sayfasına git"
+    },
+    "careers": {
+      "title": "{product} ürününü bizimle geliştirin",
+      "text": "Güvenli girişi kolaylaştırmak isteyen kişiler arıyoruz. Her iş ilanı, siz başvurmadan önce maaş aralığını açıkça gösterir.",
+      "action": "Açık pozisyonları gör"
+    },
+    "investors": {
+      "title": "{product} ürününün arkasında kim var?",
+      "text": "Yatırımcı sayfamız {product} ürününde kimlerin payı olduğunu anlatır. Yatırımcıların haklarını ve ürün hakkında kimin karar verdiğini de açıklar.",
+      "action": "Yatırımcı ilişkileri"
+    },
+    "stat": {
+      "value": "4",
+      "label": "adımda girişten yetkiye"
+    }
   }
 }

@@ -1,5 +1,7 @@
+import { readFileSync } from 'node:fs';
+import { join } from 'node:path';
 import { expect, test } from '@playwright/test';
-import { open, pathOf } from './helpers';
+import { ROUTES, open, pathOf } from './helpers';
 
 // The closing photo band is a fixed window onto its photo (HAREKET.md 6a): the photo stays still in the
 // viewport while the band scrolls over it, and it shows only inside the band.
@@ -51,5 +53,37 @@ test.describe('without JavaScript', () => {
     const band = page.locator('.band').last();
     expect(await band.locator('.band-photo').evaluate((el) => getComputedStyle(el).position)).toBe('absolute');
     await expect(band.locator('h2')).toBeVisible();
+  });
+});
+
+// HAREKET.md section 6: many more photo bands. Static checks of the build, one engine is enough.
+test.describe('photo bands across the site', () => {
+  test.beforeEach(({}, info) => test.skip(info.project.name !== 'chromium', 'Static check.'));
+  const DIST = join(new URL('..', import.meta.url).pathname, 'dist');
+  const html = (path: string) => readFileSync(join(DIST, `${path}.html`), 'utf8');
+  // Photos by their source name (built files are name.hash_variant.ext).
+  const photosOf = (part: string) => new Set([...part.matchAll(/_astro\/([a-z0-9-]+)\.[A-Za-z0-9_-]+\.(?:jpg|webp|avif)/g)].map((m) => m[1]));
+  const NO_BAND = ['page:contact', 'page:thank_you', 'page:site_map'];
+
+  test('every landing, listing and detail page has a band with its own photo and one next step', async () => {
+    const layouts = new Set<string>();
+    const problems: string[] = [];
+    for (const r of ROUTES.filter((x) => !NO_BAND.includes(x.key))) {
+      const page = html(r.path);
+      const bands = [...page.matchAll(/<section class="band on-ground band--([a-z]+)[^"]*"[\s\S]*?<\/section>/g)];
+      if (!bands.length) problems.push(`${r.path}: no band`);
+      for (const b of bands) {
+        layouts.add(b[1]);
+        if ((b[0].match(/class="btn btn-pastel"/g) ?? []).length !== 1) problems.push(`${r.path}: a band needs exactly one next step`);
+        if (!/<h2 id="band[a-z-]*-title">/.test(b[0])) problems.push(`${r.path}: a band needs its heading`);
+      }
+      // No band photo is shown twice on the same page.
+      const bandPhotos = bands.map((b) => [...photosOf(b[0])][0]).filter(Boolean);
+      const rest = page.replace(/<section class="band on-ground[\s\S]*?<\/section>/g, '');
+      const others = photosOf(rest);
+      for (const p of bandPhotos) if (others.has(p) || bandPhotos.filter((x) => x === p).length > 1) problems.push(`${r.path}: photo ${p} repeats`);
+    }
+    expect(problems).toEqual([]);
+    expect([...layouts].sort(), 'all four layouts are in use').toEqual(['center', 'left', 'right', 'split']);
   });
 });

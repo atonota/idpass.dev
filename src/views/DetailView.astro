@@ -5,6 +5,7 @@ import Body from '../components/Body.astro';
 import Card from '../components/Card.astro';
 import Form from '../components/Form.astro';
 import PageHead from '../components/PageHead.astro';
+import PhotoBand from '../components/PhotoBand.astro';
 import Status from '../components/Status.astro';
 import { formatDate, t } from '../i18n/index.mjs';
 import { CONTENT_AS_OF, PRODUCT_NAME } from '../site.config.mjs';
@@ -12,6 +13,7 @@ import { keyOf, type Locale, type Route, type Site, type SiteRecord } from '../l
 import { crumbsFor } from '../lib/crumbs';
 import { related } from '../lib/nav';
 import { hrefOf } from '../lib/routes.mjs';
+import { bandsFor } from '../lib/bands';
 
 interface Props {
   site: Site;
@@ -37,6 +39,10 @@ const relatedSections = record.type === 'job' ? [] : SECTIONS.map((s) => ({ ...s
 const contactBase = site.mustHref('page:contact', locale);
 // Guides, news and customer stories show their date and author (also in the page's structured data).
 const isArticle = record.type === 'resource' || record.type === 'customer_story';
+// The closing photo band is the page's call to action (HAREKET.md 6). Photos the page shows are skipped.
+const bands = bandsFor(site, record, locale, route.path, {
+  used: [(record as any).image, ...relatedSections.flatMap((s) => s.items.map((r) => (r as any).image))],
+});
 const ctaQuery = ['product', 'service', 'solution'].includes(record.type) ? `intent=sales&${record.type}_id=${record.id}` : 'intent=general';
 ---
 
@@ -84,7 +90,7 @@ const ctaQuery = ['product', 'service', 'solution'].includes(record.type) ? `int
     }
 
     {
-      record.type !== 'job' && (
+      !bands.closing && record.type !== 'job' && (
         <aside class="notice cta" aria-label={t(locale, 'nav.primaryAction')}>
           <span class="shape" aria-hidden="true" data-hue="auto" />
           <div>
@@ -106,6 +112,9 @@ const ctaQuery = ['product', 'service', 'solution'].includes(record.type) ? `int
     </p>
   </div>
 </div>
+
+{bands.closing && <PhotoBand {...bands.closing} locale={locale} closing />}
+
 
 <style>
   .stack-page {

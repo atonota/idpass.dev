@@ -1568,12 +1568,66 @@ thead th {
   background: var(--c-scrim);
 }
 
-.band-inner > * + * {
+.band-inner > * + *,
+.band-text > * + * {
   margin-block-start: var(--sp-4);
 }
 
 .band .lead {
   max-inline-size: var(--text-max);
+}
+
+/* Band layouts (HAREKET.md 6): text left (default), text right, centred, and split with a figure. */
+.band-text {
+  max-inline-size: var(--text-max);
+}
+
+.band--right .band-inner {
+  display: grid;
+  justify-items: end;
+}
+
+.band--center .band-inner {
+  display: grid;
+  justify-items: center;
+  text-align: center;
+}
+
+.band--center .lead {
+  margin-inline: auto;
+}
+
+.band--split .band-inner {
+  display: grid;
+  gap: var(--sp-6);
+  align-items: center;
+}
+
+@media (min-width: 48rem) {
+  .band--split .band-inner {
+    grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+  }
+
+  .band--split .band-inner > * + * {
+    margin-block-start: 0;
+  }
+}
+
+.band-stat {
+  display: grid;
+  gap: var(--sp-2);
+  margin: 0;
+  padding: var(--sp-5);
+  border-radius: var(--r-lg);
+  background: var(--c-logo-ground);
+  color: var(--on-ground);
+}
+
+.band-stat-value {
+  font-size: var(--fs-figure);
+  font-weight: var(--fw-heavy);
+  line-height: var(--lh-head);
+  color: var(--hue-dark);
 }
 
 /* The closing band touches the footer: no strip of page ground between the band and the footer. */

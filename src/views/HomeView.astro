@@ -7,12 +7,14 @@ import Body from '../components/Body.astro';
 import Capabilities from '../components/embeds/Capabilities.astro';
 import HeroLogo from '../components/HeroLogo.astro';
 import Photo from '../components/Photo.astro';
+import PhotoBand from '../components/PhotoBand.astro';
 import Section from '../components/Section.astro';
 import { t } from '../i18n/index.mjs';
 import { EXTERNAL_LINKS, PRODUCT_NAME } from '../site.config.mjs';
 import { fillText, type Locale, type Site, type SiteRecord } from '../lib/content';
 import { pageLink } from '../lib/nav';
 import { sectionsOf } from '../lib/sections';
+import { bandsFor } from '../lib/bands';
 
 interface Props {
   site: Site;
@@ -42,6 +44,12 @@ const contactHref = site.mustHref('page:contact', locale);
 const sections = sectionsOf(site, record, locale);
 const tabs = sections.after.filter((s) => s.type === 'tabs');
 const laterSections = sections.after.filter((s) => s.type !== 'tabs');
+// A second photo band between the audience block and the later sections (HAREKET.md 6). It skips every
+// photo the home page already shows; its next step is a demo, the closing band asks to talk.
+const homeBands = bandsFor(site, product, locale, `/${locale}/home`, {
+  used: [...showcase.map((s) => s.image), audience.business?.image, audience.developers?.image, band?.image],
+});
+const middleBand = homeBands.closing;
 ---
 
 <section class="hero on-ground">
@@ -153,6 +161,8 @@ const laterSections = sections.after.filter((s) => s.type !== 'tabs');
   </div>
 </section>
 
+{middleBand && <PhotoBand {...middleBand} id="band-mid" locale={locale} />}
+
 {
   laterSections.length > 0 && (
     <section class="section section--surface">
@@ -165,17 +175,15 @@ const laterSections = sections.after.filter((s) => s.type !== 'tabs');
 
 {
   band && (
-    <section class="band on-ground" aria-labelledby="band-title">
-      <Photo id={band.image} locale={locale} variant="band" decorative class="band-photo" />
-      <div class="wrap band-inner">
-        <h2 id="band-title">{fillText(band.title[locale])}</h2>
-        <p class="lead">{fillText(band.text[locale])}</p>
-        <p>
-          <a class="btn btn-pastel" href={`${contactHref}?intent=sales&product_id=idp-pass`}>
-            {t(locale, 'nav.primaryAction')}
-          </a>
-        </p>
-      </div>
-    </section>
+    <PhotoBand
+      id="band"
+      locale={locale}
+      image={band.image}
+      title={band.title[locale]}
+      text={band.text[locale]}
+      action={{ href: `${contactHref}?intent=sales&product_id=idp-pass`, label: t(locale, 'nav.primaryAction') }}
+      layout="center"
+      closing
+    />
   )
 }

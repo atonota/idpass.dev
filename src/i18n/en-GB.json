@@ -357,5 +357,36 @@
     "title": "This page has moved",
     "text": "This job advert has a new address.",
     "link": "Go to the new address"
+  },
+  "band": {
+    "contact": {
+      "title": "Let's talk about your sign-in",
+      "text": "Tell us how your users sign in today. We will reply with an honest view of what {product} can already do for you and what is still missing.",
+      "action": "Talk to our team"
+    },
+    "demo": {
+      "title": "See {product} in a demo",
+      "text": "In a demo we walk you through the sign-in, how sign-in and permission are kept apart, and where development stands today. You see plainly what already runs and what is still planned.",
+      "action": "Request a demo"
+    },
+    "product": {
+      "title": "Get to know {product}",
+      "text": "One sign-in for all your applications, built on Keycloak. The product page shows which features are planned and how far each one has come.",
+      "action": "View the product"
+    },
+    "careers": {
+      "title": "Build {product} with us",
+      "text": "We are looking for people who want to make secure sign-in simple. Every vacancy states its salary range before you apply.",
+      "action": "See open positions"
+    },
+    "investors": {
+      "title": "Who is behind {product}?",
+      "text": "Our investor page explains who backs {product}, which rights those investors hold and who makes decisions about the product.",
+      "action": "Investor relations"
+    },
+    "stat": {
+      "value": "4",
+      "label": "steps from sign-in to permission"
+    }
   }
 }

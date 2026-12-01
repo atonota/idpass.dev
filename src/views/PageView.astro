@@ -5,6 +5,7 @@ import Body from '../components/Body.astro';
 import Form from '../components/Form.astro';
 import Listing from '../components/Listing.astro';
 import PageHead from '../components/PageHead.astro';
+import PhotoBand from '../components/PhotoBand.astro';
 import Section from '../components/Section.astro';
 import SitemapGroups from '../components/SitemapGroups.astro';
 import { t } from '../i18n/index.mjs';
@@ -12,6 +13,7 @@ import { CONTACT_CHANNELS, EXTERNAL_LINKS, PRODUCT_NAME, REPOS } from '../site.c
 import { keyOf, type Locale, type Route, type Site, type SiteRecord } from '../lib/content';
 import { crumbsFor } from '../lib/crumbs';
 import { sectionsOf } from '../lib/sections';
+import { bandsFor } from '../lib/bands';
 
 interface Props {
   site: Site;
@@ -47,6 +49,13 @@ if (record.id === 'contact') {
 
 const sections = sectionsOf(site, record, locale);
 const isLegal = !!(record as any).legal_draft;
+// Photo bands (HAREKET.md 6): the page's own call to action becomes the closing band; a page with a
+// second group of sections gets a band between the groups. Photos the page already shows are skipped.
+const bands = bandsFor(site, record, locale, route.path, {
+  used: [(record as any).image, ...items.map((r) => (r as any).image)],
+  cta: sections.cta,
+  long: sections.after.length > 0,
+});
 ---
 
 <PageHead locale={locale} title={tr.title} lead={tr.summary} crumbs={crumbsFor(site, route)} draft={isLegal} photo={(record as any).image} />
@@ -110,12 +119,26 @@ const isLegal = !!(record as any).legal_draft;
 
     {record.id === 'site_map' && <SitemapGroups site={site} locale={locale} />}
 
-    {sections.after.map((sec) => <Section section={sec} record={record} locale={locale} site={site} />)}
+    {!bands.middle && sections.after.map((sec) => <Section section={sec} record={record} locale={locale} site={site} />)}
   </div>
 </div>
 
+{bands.middle && <PhotoBand {...bands.middle} locale={locale} />}
+
 {
-  sections.cta && (
+  bands.middle && (
+    <div class="section">
+      <div class="wrap stack-page">
+        {sections.after.map((sec) => <Section section={sec} record={record} locale={locale} site={site} />)}
+      </div>
+    </div>
+  )
+}
+
+{bands.closing && <PhotoBand {...bands.closing} locale={locale} closing />}
+
+{
+  !bands.closing && sections.cta && (
     <div class="wrap cta-wrap">
       <Section section={sections.cta} record={record} locale={locale} site={site} />
     </div>
