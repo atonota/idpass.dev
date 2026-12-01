@@ -78,7 +78,8 @@ function actionOf(site: Site, record: SiteRecord, intent: Intent, locale: Locale
 export function bandsFor(site: Site, record: SiteRecord, locale: Locale, path: string, opts: { used?: string[]; cta?: any; long?: boolean } = {}): { middle: BandPlan | null; closing: BandPlan | null } {
   const key = `${record.type}:${record.id}`;
   if (NO_BAND.has(key)) return { middle: null, closing: null };
-  const used = new Set((opts.used ?? []).filter(Boolean));
+  // The record's own photo and gallery are always on its page.
+  const used = new Set([...(opts.used ?? []), (record as any).image, ...(((record as any).gallery as string[]) ?? [])].filter(Boolean));
   const start = offsetOf(path);
   const photos = [...BAND_PHOTOS.slice(start % BAND_PHOTOS.length), ...BAND_PHOTOS.slice(0, start % BAND_PHOTOS.length)].filter((p) => !used.has(p));
   const L = (v: any) => (v && typeof v === 'object' ? (v[locale] ?? '') : (v ?? ''));

@@ -371,7 +371,7 @@
     },
     "product": {
       "title": "{product} ürününü tanıyın",
-      "text": "{product}, bütün uygulamalarınız için tek bir giriş sunar. Ürün Keycloak üzerine kurulur. Ürün sayfası planlanan özellikleri gösterir. Her özelliğin ne kadar ilerlediğini de gösterir.",
+      "text": "Ürün, bütün uygulamalarınız için tek bir giriş sunar. Ürün Keycloak üzerine kurulur. Ürün sayfası planlanan özellikleri gösterir. Her özelliğin ne kadar ilerlediğini de gösterir.",
       "action": "Ürün sayfasına git"
     },
     "careers": {
