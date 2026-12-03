@@ -14,14 +14,15 @@ export const IDENTITY_DOMAIN = 'idpass.dev';
 
 /** Address prefixes. They are configuration, so they can change without code edits. */
 export const ADDRESS_PREFIX = {
-  login: 'login',
+  // Owner's decision, 3 Dec 2026: the sign-in host is pass.<domain>; the API gateway stays api.<domain>.
+  login: 'pass',
   api: 'api',
 };
 
 /** Environments named in the project documents, in order of promotion. Production has no label. */
 export const ENVIRONMENTS = ['alpha', 'beta', 'rc'];
 
-/** Builds a host such as login.idpass.dev or login.beta.idpass.dev. */
+/** Builds a host such as pass.idpass.dev or pass.beta.idpass.dev. */
 export function identityHost(kind, environment) {
   const prefix = ADDRESS_PREFIX[kind];
   if (!prefix) throw new Error(`Unknown address kind: ${kind}`);

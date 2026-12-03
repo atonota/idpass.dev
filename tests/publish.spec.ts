@@ -2,7 +2,7 @@ import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 import { expect, test } from '@playwright/test';
 import { SEARCH_BOTS, TRAINING_BOTS, robotsContent, robotsTxt } from '../src/lib/robots.mjs';
-import { SEARCH_INDEXING, SITE_BASE, SITE_ROOT_URL, SITE_URL } from '../src/site.config.mjs';
+import { API_HOST, LOGIN_HOST, SEARCH_INDEXING, SITE_BASE, SITE_ROOT_URL, SITE_URL } from '../src/site.config.mjs';
 import { ROUTES } from './helpers';
 
 // Publishing at https://idpass.dev (owner's decisions, 1 Dec 2026): the site lives at the domain root,
@@ -43,6 +43,17 @@ test.describe('publishing at the domain root', () => {
     const locs = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
     expect(locs.length).toBeGreaterThan(100);
     for (const loc of locs) expect(loc).toMatch(/^https:\/\/idpass\.dev\/(de|en-gb|tr)(\/|$)/);
+  });
+
+  test('the sign-in host is pass.idpass.dev and the API gateway is api.idpass.dev', () => {
+    // Owner's decision, 3 Dec 2026: the sign-in host moved from the old prefix to pass.
+    expect(LOGIN_HOST).toBe('pass.idpass.dev');
+    expect(API_HOST).toBe('api.idpass.dev');
+    const stale: string[] = [];
+    for (const file of builtPages()) {
+      if (/\blogin\.(?:(?:alpha|beta|rc)\.)?idpass\.dev/.test(readFileSync(file, 'utf8'))) stale.push(file.slice(DIST.length + 1));
+    }
+    expect(stale).toEqual([]);
   });
 
   test('no built page refers to the old project path', () => {
