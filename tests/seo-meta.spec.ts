@@ -28,6 +28,16 @@ const graphOf = (page: string) => {
 const recordOf = (key: string) => RECORDS.find((r: any) => `${r.type === 'page' ? 'page' : r.type}:${r.id}` === key) as any;
 const INDEXABLE = ROUTES.filter((r) => r.key !== 'page:thank_you');
 
+test('every description fits a search result: 70 to 160 characters', () => {
+  // se_missing.md 4.3: search engines show about 160 characters and favour descriptions of at least 70.
+  const off: string[] = [];
+  for (const r of INDEXABLE) {
+    const text = meta(html(r.path), 'name', 'description') ?? '';
+    if (text.length < 70 || text.length > 160) off.push(`${r.path} (${text.length})`);
+  }
+  expect(off).toEqual([]);
+});
+
 test('every page has a unique title and description per language, theme colour, icons and a manifest', () => {
   for (const l of LOCALES) {
     const routes = INDEXABLE.filter((r) => r.locale === l.code);

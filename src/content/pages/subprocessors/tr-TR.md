@@ -1,7 +1,7 @@
 ---
 title: "Alt veri işleyenler"
 nav: "Alt veri işleyenler"
-summary: "Bu şirketler {{PRODUCT_NAME}} için kişisel verileri bizim adımıza işler."
+summary: "Bu şirketler {{PRODUCT_NAME}} için kişisel verileri bizim adımıza işler. Listede her şirketin görevi ve konumu yazılıdır."
 path: "/yasal/alt-veri-isleyenler"
 status: "published"
 demo: true

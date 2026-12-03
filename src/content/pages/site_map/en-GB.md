@@ -1,7 +1,7 @@
 ---
 title: "Sitemap"
 nav: "Sitemap"
-summary: "Every page of this website at a glance."
+summary: "Every page of this website at a glance, grouped by area: products, solutions, resources, company and legal pages."
 path: "/sitemap"
 status: "published"
 ---

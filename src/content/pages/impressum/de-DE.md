@@ -1,7 +1,7 @@
 ---
 title: "Impressum"
 nav: "Impressum"
-summary: "Angaben zum Anbieter dieser Website nach § 5 DDG."
+summary: "Angaben zum Anbieter dieser Website nach § 5 DDG: Name und Anschrift, Kontakt und die Verantwortung für den Inhalt."
 path: "/impressum"
 status: "published"
 demo: true

@@ -16,6 +16,29 @@ export const DEFAULT_SHARE_IMAGE = { path: 'brand/og-default.png', width: 1200, 
 /** Square brand icon used as the organisation logo and in the web app manifest. */
 export const BRAND_ICON = { path: 'brand/icon-512.png', width: 512, height: 512 };
 
+/** Length range of a search result description (search engines show about this much; se_missing.md 4.3). */
+export const DESCRIPTION_RANGE = { min: 70, max: 160 } as const;
+
+/**
+ * Fits a page summary into the description range. Whole sentences are kept while they fit; when the
+ * first sentence alone is longer, the text is cut at the last word that fits and ends with an ellipsis.
+ * Shorter texts are returned as they are: their summaries are written long enough in the records.
+ */
+export function metaDescription(text: string): string {
+  const clean = text.replace(/\s+/g, ' ').trim();
+  if (clean.length <= DESCRIPTION_RANGE.max) return clean;
+  let kept = '';
+  for (const sentence of clean.split(/(?<=[.!?])\s+/)) {
+    const next = kept ? `${kept} ${sentence}` : sentence;
+    if (next.length > DESCRIPTION_RANGE.max) break;
+    kept = next;
+  }
+  if (kept.length >= DESCRIPTION_RANGE.min) return kept;
+  const room = clean.slice(0, DESCRIPTION_RANGE.max);
+  const cut = room.slice(0, room.lastIndexOf(' ')).replace(/[\s,;:.\-]+$/, '');
+  return `${cut}\u2026`;
+}
+
 const ORG_ID = `${SITE_ROOT_URL}#organization`;
 const SITE_ID = `${SITE_ROOT_URL}#website`;
 const publisherName = () => COMPANY.legal_company_name || PRODUCT_NAME;

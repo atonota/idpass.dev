@@ -19,7 +19,7 @@ import { PRODUCT_NAME, SEARCH_INDEXING } from '../site.config.mjs';
 import { robotsContent } from '../lib/robots.mjs';
 import { loadSite, type Locale } from '../lib/content';
 import { absoluteOf, hrefOf } from '../lib/routes.mjs';
-import { pageMeta } from '../lib/seo';
+import { metaDescription, pageMeta } from '../lib/seo';
 
 interface Props {
   locale: Locale;
@@ -33,7 +33,9 @@ interface Props {
   fullTitle?: boolean;
 }
 
-const { locale, title, description, routeKey, indexable = true, fullTitle = false } = Astro.props;
+const { locale, title, description: summary, routeKey, indexable = true, fullTitle = false } = Astro.props;
+// Search results show about 160 characters; the full summary stays visible on the page itself.
+const description = metaDescription(summary);
 const site = await loadSite();
 const own = routeKey ? site.index.get(routeKey, locale) : null;
 const alternates = indexable && routeKey ? site.index.alternates(routeKey) : [];
