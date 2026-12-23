@@ -15,6 +15,23 @@ export function pageLink(site: Site, id: string, locale: Locale): NavLink | null
   return { id, key, href, label: record.t[locale].nav ?? record.t[locale].title };
 }
 
+type LinkGroup = {
+  pages: string[];
+  section?: { key: string; label: string; fragments: Record<Locale, string> };
+};
+
+function groupLinks(site: Site, locale: Locale, { pages, section }: LinkGroup): NavLink[] {
+  const links = pages.map((id) => pageLink(site, id, locale)).filter((link): link is NavLink => link !== null);
+  if (section) {
+    const href = site.href(section.key, locale);
+    const id = section.fragments[locale];
+    if (href && id) {
+      links.push({ id, key: `${section.key}#${id}`, href: `${href}#${id}`, label: t(locale, section.label) });
+    }
+  }
+  return links;
+}
+
 export function headerModel(site: Site, locale: Locale) {
   const items = HEADER.items
     .map((item: any) => {
@@ -22,7 +39,7 @@ export function headerModel(site: Site, locale: Locale) {
         const link = pageLink(site, item.page, locale);
         return link ? { type: 'link' as const, id: item.id, link } : null;
       }
-      const links = item.pages.map((id: string) => pageLink(site, id, locale)).filter(Boolean) as NavLink[];
+      const links = groupLinks(site, locale, item);
       return links.length ? { type: 'dropdown' as const, id: item.id, label: t(locale, item.label), links } : null;
     })
     .filter(Boolean) as Array<{ type: 'link'; id: string; link: NavLink } | { type: 'dropdown'; id: string; label: string; links: NavLink[] }>;
@@ -37,7 +54,7 @@ export function headerModel(site: Site, locale: Locale) {
 
 export function footerModel(site: Site, locale: Locale) {
   const columns = FOOTER.columns
-    .map((c: any) => ({ id: c.id, label: t(locale, c.label), links: c.pages.map((id: string) => pageLink(site, id, locale)).filter(Boolean) as NavLink[] }))
+    .map((c) => ({ id: c.id, label: t(locale, c.label), links: groupLinks(site, locale, c) }))
     .filter((c) => c.links.length);
   // The German imprint is a legal duty for a German-facing site; it joins the bottom links where it is published.
   const bottom = [...FOOTER.bottomLinks, 'impressum'].map((id) => pageLink(site, id, locale)).filter(Boolean) as NavLink[];

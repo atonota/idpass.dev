@@ -1,0 +1,144 @@
+---
+import { cloudPricing as rates } from '../../content/products/idp-pass/record.json';
+import { t } from '../../i18n/index.mjs';
+import type { Locale, Site } from '../../lib/content';
+
+interface Props {
+  locale: Locale;
+  site: Site;
+}
+
+const { locale, site } = Astro.props;
+const count = new Intl.NumberFormat(locale);
+const displayPrice = (value: number) => t(locale, 'cloud.currency', { value: count.format(value) });
+const connection = t(locale, 'cloud.hint', { price: displayPrice(rates.connection) });
+const contact = site.mustHref('page:contact', locale);
+---
+
+<div class="embed cloud" data-cloud={JSON.stringify(rates)}>
+  <h3>{t(locale, 'cloud.free', { count: count.format(rates.freeUsers) })}</h3>
+  <p>{t(locale, 'cloud.over', { price: displayPrice(rates.perThousand), unit: count.format(1000) })}</p>
+  <p class="muted">{t(locale, 'cloud.count')} {t(locale, 'cloud.excluded')}</p>
+  <div data-static>{connection} {t(locale, 'cloud.noScript', { price: displayPrice(rates.branding) })}</div>
+
+  <div class="estimate" hidden>
+    <div class="inputs">
+      <h4>{t(locale, 'cloud.title')}</h4>
+      <div class="field">
+        <label for="cloud-users">{t(locale, 'cloud.users')}</label>
+        <input id="cloud-users" type="text" inputmode="numeric" value={rates.freeUsers} />
+        <span class="field-error" id="cloud-users-error" hidden>{t(locale, 'cloud.invalid')}</span>
+      </div>
+      <div class="field">
+        <label for="cloud-links">{t(locale, 'cloud.links')}</label>
+        <input id="cloud-links" type="text" inputmode="numeric" value="0" aria-describedby="cloud-hint" />
+        <span class="field-error" id="cloud-links-error" hidden>{t(locale, 'cloud.invalid')}</span>
+        <span id="cloud-hint" class="field-hint">{connection}</span>
+      </div>
+      <label class="choice">
+        <input id="cloud-brand" type="checkbox" />
+        <span class="choice-text">{t(locale, 'cloud.brand')} <strong>{t(locale, 'cloud.monthly', { price: displayPrice(rates.branding) })}</strong></span>
+      </label>
+    </div>
+
+    <div class="summary">
+      <h4 id="cloud-total-label">{t(locale, 'cloud.total')}</h4>
+      <output class="price-value" id="cloud-total" for="cloud-users cloud-links cloud-brand" aria-labelledby="cloud-total-label"></output>
+      <dl>
+        {['usage', 'connections', 'branding'].map((item) => (
+          <div><dt>{t(locale, 'cloud.' + item)}</dt><dd data-fee={item}></dd></div>
+        ))}
+      </dl>
+    </div>
+  </div>
+  <p class="small muted">{t(locale, 'cloud.note')}</p>
+  <a class="btn btn-primary" href={contact + '?intent=sales&product_id=idp-pass'}>{t(locale, 'cloud.ask')}</a>
+</div>
+
+<script>
+  const calculator = document.querySelector<HTMLElement>('[data-cloud]');
+  if (calculator) {
+    const rates = JSON.parse(calculator.dataset.cloud!);
+    const money = new Intl.NumberFormat(document.documentElement.lang, {
+      style: 'currency', currency: rates.currency, currencyDisplay: 'code',
+    });
+    const users = calculator.querySelector<HTMLInputElement>('#cloud-users')!;
+    const links = calculator.querySelector<HTMLInputElement>('#cloud-links')!;
+    const brand = calculator.querySelector<HTMLInputElement>('#cloud-brand')!;
+    const total = calculator.querySelector<HTMLOutputElement>('output')!;
+    function read(input: HTMLInputElement) {
+      const value = input.value.trim();
+      const valid = /^[0-9]{1,10}$/.test(value);
+      input.setAttribute('aria-invalid', String(!valid));
+      const error = document.getElementById(input.id + '-error')!;
+      error.hidden = valid;
+      const description = [valid ? '' : error.id, input === links ? 'cloud-hint' : ''].filter(Boolean);
+      if (description.length) input.setAttribute('aria-describedby', description.join(' '));
+      else input.removeAttribute('aria-describedby');
+      return valid ? Number(value) : NaN;
+    }
+    const format = (cents: number) => Number.isFinite(cents) ? money.format(cents / 100) : '—';
+    const update = () => {
+      // Prorate the excess and round once to the nearest cent, as in the SDK.
+      const excess = Math.max(0, read(users) - rates.freeUsers);
+      const fees = {
+        usage: Math.round(excess * rates.perThousand * 100 / 1000),
+        connections: read(links) * rates.connection * 100,
+        branding: brand.checked ? rates.branding * 100 : 0,
+      };
+      for (const [key, cents] of Object.entries(fees)) {
+        calculator.querySelector('[data-fee="' + key + '"]')!.textContent = format(cents);
+      }
+      total.value = format(fees.usage + fees.connections + fees.branding);
+    };
+    update();
+    calculator.addEventListener('input', update);
+    window.addEventListener('pageshow', update);
+    calculator.querySelector<HTMLElement>('[data-static]')!.hidden = true;
+    calculator.querySelector<HTMLElement>('.estimate')!.hidden = false;
+  }
+</script>
+
+<style>
+  .cloud {
+    display: grid;
+    gap: var(--sp-3);
+    container-type: inline-size;
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .cloud > p { max-inline-size: var(--text-max); }
+  .cloud > a { justify-self: start; }
+  .estimate, .inputs, .summary, dl {
+    display: grid;
+    gap: var(--sp-4);
+    grid-template-columns: minmax(0, 1fr);
+    align-content: start;
+    min-inline-size: 0;
+  }
+  .estimate { margin-block: var(--sp-3); }
+  .summary {
+    background: var(--c-logo-ground);
+    color: var(--on-ground);
+    padding: var(--sp-5);
+    border-radius: var(--r-lg);
+    font-variant-numeric: tabular-nums;
+  }
+  .summary .price-value { color: var(--c-pastel-yellow); }
+  dt { min-inline-size: 0; overflow-wrap: anywhere; }
+  dl { gap: var(--sp-2); margin: 0; }
+  dl > div {
+    display: flex;
+    gap: var(--sp-1) var(--sp-3);
+    justify-content: space-between;
+    flex-wrap: wrap;
+  }
+  dd { margin: 0; font-weight: var(--fw-strong); }
+  .price-value, dd { overflow-wrap: anywhere; }
+  @container (width < 20rem) {
+    .summary { padding: var(--sp-3); }
+  }
+  @container (min-width: 42rem) {
+    .estimate { grid-template-columns: 1fr 1fr; gap: var(--sp-6); }
+    .summary { padding: var(--sp-6); align-self: start; }
+  }
+</style>

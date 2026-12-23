@@ -1,12 +1,19 @@
 // Header and footer structure from the owner's information architecture (30 Nov 2026).
-// Entries name page ids only. Labels of pages come from the page records; labels of menus come
+// Entries name page ids and optional product sections. Labels of pages come from the page records; labels of menus come
 // from the message files. Unpublished pages, empty menus and empty footer columns are dropped
 // when the navigation is built for a locale.
+
+// Keep fragments independent of the menu labels, including in pseudo-localised builds.
+const pricing = {
+  key: 'product:idp-pass',
+  label: 'nav.pricing',
+  fragments: { 'de-DE': 'preise', 'en-GB': 'pricing', 'tr-TR': 'fiyatlar' },
+};
 
 export const HEADER = {
   logoPage: 'home',
   items: [
-    { id: 'offerings_menu', type: 'dropdown', label: 'nav.offerings', pages: ['products', 'services'] },
+    { id: 'offerings_menu', type: 'dropdown', label: 'nav.offerings', pages: ['products', 'services'], section: pricing },
     { id: 'solutions_link', type: 'link', page: 'solutions' },
     { id: 'customers_link', type: 'link', page: 'customers' },
     { id: 'resources_menu', type: 'dropdown', label: 'nav.resources', pages: ['resources', 'news', 'support'] },
@@ -22,7 +29,7 @@ export const HEADER = {
 
 export const FOOTER = {
   columns: [
-    { id: 'explore', label: 'footer.explore', pages: ['products', 'services', 'solutions', 'customers'] },
+    { id: 'explore', label: 'footer.explore', pages: ['products', 'services', 'solutions', 'customers'], section: pricing },
     { id: 'resources', label: 'footer.resources', pages: ['resources', 'news', 'support'] },
     { id: 'company', label: 'footer.company', pages: ['company', 'careers', 'partners', 'suppliers', 'contact'] },
     { id: 'trust', label: 'footer.trust', pages: ['trust', 'responsibility', 'governance', 'investors', 'speak_up'] },

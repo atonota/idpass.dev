@@ -32,7 +32,7 @@ The guide [Connect an application over OIDC](resource:connect-oidc) walks you th
 
 ## Pricing
 
-The plans grow with your applications: from the first connection to a platform with rules of its own. All prices are in euros, excluding VAT. Billing is monthly.
+These estimates are in US dollars and exclude VAT. Prices are provisional. Sales have not started.
 
 <div data-embed="pricing"></div>
 
@@ -90,8 +90,8 @@ The connection runs both ways. corecore takes its sign-in from {{PRODUCT_NAME}}.
 </details>
 
 <details>
-<summary>Can I change my plan later?</summary>
+<summary>Will I be charged as soon as I exceed the free allowance?</summary>
 
-Yes. You can move to another plan from the start of any month.
+No. We plan to waive usage charges for 30 days the first time you exceed the allowance. After that, we’ll ask for your approval before starting a paid subscription.
 
 </details>

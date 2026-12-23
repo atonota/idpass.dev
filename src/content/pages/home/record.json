@@ -445,9 +445,9 @@
             "tr-TR": "Ücreti ne kadar olacak?"
           },
           "a": {
-            "de-DE": "Die Produktseiten zeigen vorläufige Pläne: Starter kostenlos, Business 290 € pro Monat zuzüglich Umsatzsteuer, Enterprise auf Anfrage. Endgültig stehen Plan und Preis erst zum Start fest.",
-            "en-GB": "The product pages show provisional plans: Starter free of charge, Business at €290 a month plus VAT, Enterprise on request. Plans and prices only become final at launch.",
-            "tr-TR": "Ürün sayfaları geçici planları gösterir. Başlangıç planı ücretsizdir, İşletme planı aylık 290 avro artı KDV olur, Kurumsal plan ise teklifle belirlenir. Plan ve fiyat ancak açılışta kesinleşir."
+            "de-DE": "Die ersten 10.000 wiederkehrenden Nutzer pro Monat sollen kostenlos sein. Für jede weitere Person rechnen wir anteilig mit 2 US-Dollar pro 1.000 Personen. Die Preise verstehen sich zuzüglich Umsatzsteuer und sind vorläufig. Der Verkauf hat noch nicht begonnen.",
+            "en-GB": "We plan to include the first 10,000 returning users each month for free. Each additional user counts proportionally at US$2 per 1,000 users. Prices are provisional and exclude VAT. Sales have not started.",
+            "tr-TR": "Her ay geri dönen ilk 10.000 kullanıcı ücretsiz olacak. Sınırı aşan her 1.000 kullanıcı için 2 ABD doları öngörüyoruz. Tutarı kişi sayısına göre hesaplıyoruz. Fiyatlar henüz kesinleşmedi. Fiyatlara KDV dahil değildir. Satış henüz başlamadı."
           }
         },
         {

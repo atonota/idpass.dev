@@ -32,7 +32,7 @@ Wie die Anbindung Schritt für Schritt gelingt, zeigt der Leitfaden [Anwendung p
 
 ## Preise
 
-Die Pläne wachsen mit Ihren Anwendungen: vom ersten Anschluss bis zur Plattform mit eigenen Vorgaben. Alle Preise verstehen sich in Euro zuzüglich Umsatzsteuer. Abgerechnet wird monatlich.
+Die Preise sind vorläufig und in US-Dollar angegeben. Die Umsatzsteuer kommt hinzu. Der Verkauf hat noch nicht begonnen.
 
 <div data-embed="pricing"></div>
 
@@ -90,8 +90,8 @@ Die Verbindung läuft in beide Richtungen. corecore bezieht seine Anmeldung von 
 </details>
 
 <details>
-<summary>Kann ich den Plan später wechseln?</summary>
+<summary>Zahle ich sofort, wenn ich das kostenlose Kontingent überschreite?</summary>
 
-Ja. Sie können jederzeit zum Beginn des nächsten Monats in einen anderen Plan wechseln.
+Nein. Bei der ersten Überschreitung sollen 30 Tage lang keine zusätzlichen Nutzungsgebühren anfallen. Danach bitten wir Sie um Ihre Zustimmung, bevor ein kostenpflichtiges Abo beginnt.
 
 </details>

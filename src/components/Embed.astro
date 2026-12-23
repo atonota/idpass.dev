@@ -8,6 +8,7 @@ import Flow from './embeds/Flow.astro';
 import Gallery from './Gallery.astro';
 import Logos from './embeds/Logos.astro';
 import Offices from './embeds/Offices.astro';
+import CloudPricing from './embeds/CloudPricing.astro';
 import Pricing from './embeds/Pricing.astro';
 import Requirements from './embeds/Requirements.astro';
 import Roadmap from './embeds/Roadmap.astro';
@@ -41,7 +42,9 @@ if (!sectionId && !KNOWN.includes(name)) throw new Error(`${record.type} ${recor
 {name === 'gallery' && <Gallery ids={(record as any).gallery ?? []} locale={locale} label={t(locale, 'gallery.label')} />}
 {name === 'logos' && <Logos record={record} locale={locale} />}
 {name === 'offices' && <Offices record={record} locale={locale} />}
-{name === 'pricing' && <Pricing record={record} locale={locale} site={site} />}
+{name === 'pricing' && (record.type === 'product' && record.id === 'idp-pass'
+  ? <CloudPricing locale={locale} site={site} />
+  : <Pricing record={record} locale={locale} site={site} />)}
 {name === 'requirements' && <Requirements record={record} locale={locale} />}
 {name === 'roadmap' && <Roadmap record={record} locale={locale} />}
 {name === 'security-report' && <SecurityReport locale={locale} />}

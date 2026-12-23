@@ -6,7 +6,7 @@
   "order": 1,
   "status": "progress",
   "demo": true,
-  "demo_note": "Capabilities, statuses and requirement ids are real product facts (guideline status tables, 24 Nov 2026). The pricing plans and the testimonial are demo content.",
+  "demo_note": "Capabilities, statuses and requirement ids are real product facts (guideline status tables, 24 Nov 2026). Cloud prices are provisional. The testimonial is demo content.",
   "capabilities": [
     { "id": "social-sign-in", "group": "signIn", "req": "G-159", "status": "progress", "value_prop": true,
       "title": { "de-DE": "Sie melden sich mit einem bekannten Konto an.", "en-GB": "You sign in with an account you already have", "tr-TR": "Bildiğiniz hesapla girersiniz" },
@@ -55,7 +55,7 @@
     { "id": "paid-plan-gate", "group": "permission", "req": "G-166", "status": "progress",
       "title": { "de-DE": "Kein kostenpflichtiger Plan ohne Preisregel", "en-GB": "No paid plan without a price rule", "tr-TR": "Fiyat kuralı yokken ücretli plan açılmaz" },
       "text": { "de-DE": "Solange die Preisregel leer ist, öffnet das System keinen kostenpflichtigen Plan.", "en-GB": "As long as the price rule is empty, the system does not unlock any paid plan.", "tr-TR": "Fiyat kuralı boş kaldıkça sistem ücretli plan açmaz." },
-      "note": { "de-DE": "Die Preisregel ist leer. Deshalb bleibt die Sperre aktiv.", "en-GB": "The price rule is empty. So the gate stays closed.", "tr-TR": "Fiyat kuralı boştur. Bu yüzden ücretli plan kapalı kalır." } },
+      "note": { "de-DE": "Die Preise sind vorläufig. Sie können noch kein kostenpflichtiges Abo abschließen.", "en-GB": "Prices are provisional. Paid subscriptions are not available yet.", "tr-TR": "Fiyatlar henüz kesinleşmedi. Ücretli abonelik henüz başlamadı." } },
     { "id": "verification-inbox", "group": "verification", "req": "G-164", "status": "progress",
       "title": { "de-DE": "Prüfmeldungen werden sicher verarbeitet.", "en-GB": "Verification messages are handled safely", "tr-TR": "Doğrulama bildirimleri güvenle işlenir" },
       "text": { "de-DE": "Eine Meldung mit ungültiger Signatur wird abgewiesen. Dieselbe Meldung wird nie zweimal verarbeitet.", "en-GB": "A message with an invalid signature is rejected. The same message is never processed twice.", "tr-TR": "İmzası geçersiz bildirim reddedilir. Aynı bildirim iki kez işlenmez." },
@@ -81,20 +81,13 @@
       "text": { "de-DE": "Unser eigener Code steht unter der MIT-Lizenz. Die Open-Source-Bausteine, auf denen wir aufbauen, behalten ihre eigenen Lizenzen. Die vollständige Liste erhalten Sie auf Anfrage. Ihr Code wird weder kopiert noch verändert.", "en-GB": "The product's own code is MIT licensed. The open-source components it builds on keep their own licences. The full list is available on request. Their code is neither copied nor changed.", "tr-TR": "Ürünün kendi kodu MIT lisanslıdır. Ürün, açık kaynak bileşenler üzerine kurulur. Bu bileşenler kendi lisanslarını korur. Tam listeyi istek üzerine paylaşırız. Bileşenlerin kodu kopyalanmaz ve değiştirilmez." },
       "note": { "de-DE": "Der Test lief nur lokal.", "en-GB": "The test only ran locally.", "tr-TR": "Test yalnız yerel ortamda geçti." } }
   ],
-  "pricing": [
-    { "id": "starter", "price": 0, "demo": true,
-      "name": { "de-DE": "Starter", "en-GB": "Starter", "tr-TR": "Başlangıç" },
-      "description": { "de-DE": "Für Teams, die ihre erste Anwendung anbinden und klein anfangen.", "en-GB": "For teams connecting their first application and starting small.", "tr-TR": "İlk uygulamasını bağlayan ve işe küçük adımlarla başlayan ekipler için." },
-      "features": { "de-DE": ["Bis zu 1.000 aktive Personen", "Anmeldung per Passwort oder Anmeldelink per E-Mail", "Hilfe aus der Community über Issues"], "en-GB": ["Up to 1,000 active users", "Sign-in by password or by email link", "Community help through public GitHub issues"], "tr-TR": ["En çok 1.000 etkin kullanıcı", "Parolayla ya da e-posta bağlantısıyla giriş", "Açtığınız konularda topluluktan destek"] } },
-    { "id": "business", "price": 290, "highlight": true, "demo": true,
-      "name": { "de-DE": "Business", "en-GB": "Business", "tr-TR": "İşletme" },
-      "description": { "de-DE": "Für SaaS-Anbieter, die mehrere Organisationen unter einem Dach betreuen.", "en-GB": "For SaaS providers looking after several organisations under one roof.", "tr-TR": "Birçok kuruluşa tek çatı altında hizmet veren SaaS şirketleri için." },
-      "features": { "de-DE": ["Bis zu 25.000 aktive Personen", "Firmenanmeldung für jede Organisation", "Ein zweiter Schritt und Passkeys", "Support an Werktagen"], "en-GB": ["Up to 25,000 active users", "Company sign-in for each organisation", "A second step and passkeys", "Support on working days"], "tr-TR": ["En çok 25.000 etkin kullanıcı", "Her kuruluşa ayrı şirket girişi", "İkinci adım ve geçiş anahtarı", "İş günlerinde destek"] } },
-    { "id": "enterprise", "price": null, "demo": true,
-      "name": { "de-DE": "Enterprise", "en-GB": "Enterprise", "tr-TR": "Kurumsal" },
-      "description": { "de-DE": "Für Unternehmen, die eigene Vorgaben für Betrieb und Prüfung mitbringen.", "en-GB": "For companies that bring their own rules for operations and audits.", "tr-TR": "İşletim ve denetim için kendi kurallarını masaya koyan şirketler için." },
-      "features": { "de-DE": ["Unbegrenzt viele aktive Personen", "Identitätsprüfung mit Ausweisdokument", "Eigene Umgebung und eigene Datenregion", "Eine feste Ansprechperson"], "en-GB": ["Unlimited active users", "Identity verification with an ID document", "Your own environment and data region", "A named contact person"], "tr-TR": ["Sınırsız etkin kullanıcı", "Kimlik belgesiyle doğrulama", "Size ayrılmış ortam ve veri bölgesi", "Size özel bir muhatap"] } }
-  ],
+  "cloudPricing": {
+    "freeUsers": 10000,
+    "perThousand": 2,
+    "branding": 19,
+    "connection": 49,
+    "currency": "USD"
+  },
   "testimonials": [
     { "demo": true, "name": "Lena Hoffmann", "portrait": "portrait-lena-hoffmann", "company": "Nordlicht Logistik GmbH",
       "role": { "de-DE": "Leiterin IT-Sicherheit", "en-GB": "Head of IT Security", "tr-TR": "Bilgi güvenliği yöneticisi" },

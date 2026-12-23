@@ -171,7 +171,8 @@ export async function pageMeta(site: Site, route: Route | null, record: SiteReco
 
   if (record && route && record.type !== 'page') {
     const base = { name: tr!.title, description: tr!.summary, url, image: image.url, inLanguage: locale, mainEntityOfPage: { '@id': pageId } };
-    const pricing: any[] = (record as any).pricing ?? [];
+    // A cloud estimate cannot be purchased and must not appear as an offer.
+    const pricing: any[] = 'cloudPricing' in record ? [] : ((record as any).pricing ?? []);
     const offers = pricing
       .filter((p) => p.price !== null && p.price !== undefined)
       .map((p) => ({ '@type': 'Offer', name: p.name[locale], price: String(p.price), priceCurrency: 'EUR', url: `${absoluteOf(site.index.get('page:contact', locale)!.path)}?intent=sales&${record.type}_id=${record.id}` }));

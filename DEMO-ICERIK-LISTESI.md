@@ -314,7 +314,7 @@ Fotoğrafların kaynakları `GORSEL-KAYNAKLARI.md` dosyasındadır. Fotoğrafı 
 
 ### products/idp-pass
 
-- [ ] Kayıt verisi: `src/content/products/idp-pass/record.json`. İçinde 7 demo liste öğesi var. Not: Capabilities, statuses and requirement ids are real product facts (guideline status tables, 24 Nov 2026). The pricing plans and the testimonial are demo content.
+- [ ] Kayıt verisi: `src/content/products/idp-pass/record.json`. İçinde 4 demo liste öğesi var. Not: Capabilities, statuses and requirement ids are real product facts (guideline status tables, 24 Nov 2026). Cloud prices are provisional. The testimonial is demo content.
 - [ ] Almanca metin (yayında): `src/content/products/idp-pass/de-DE.md`
 - [ ] İngilizce metin (yayında): `src/content/products/idp-pass/en-GB.md`
 - [ ] Türkçe metin (yayında): `src/content/products/idp-pass/tr-TR.md`

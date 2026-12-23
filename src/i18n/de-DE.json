@@ -19,6 +19,7 @@
     "notAvailable": "Noch nicht verfügbar"
   },
   "nav": {
+    "pricing": "Preise",
     "offerings": "Produkte & Dienstleistungen",
     "resources": "Ressourcen",
     "company": "Unternehmen",
@@ -201,6 +202,27 @@
   "body": {
     "code": "Codebeispiel",
     "table": "Tabelle"
+  },
+  "cloud": {
+    "currency": "{value} US-Dollar",
+    "free": "Die ersten {count} Personen pro Monat sind kostenlos",
+    "over": "Für weitere Personen zahlen Sie anteilig {price} pro {unit} Personen. Nur der Anteil über der Freigrenze zählt.",
+    "count": "Wir zählen jede Person einmal im Monat, wenn sie sich mindestens 24 Stunden nach der Registrierung erneut anmeldet.",
+    "excluded": "Fehlgeschlagene Anmeldungen, Tests und Sitzungsverlängerungen zählen nicht.",
+    "title": "Monatskosten berechnen",
+    "users": "Wiederkehrende Personen",
+    "links": "Firmenanbindungen",
+    "hint": "Jede Anbindung an ein Firmenkonto kostet {price} pro Monat.",
+    "brand": "Eigene Marke verwenden",
+    "monthly": "{price} pro Monat",
+    "total": "Geschätzte Monatskosten",
+    "usage": "Nutzung",
+    "branding": "Eigene Marke",
+    "connections": "Firmenanbindungen",
+    "invalid": "Geben Sie eine ganze Zahl ab null mit höchstens 10 Ziffern ein.",
+    "note": "Die Schätzung berücksichtigt die 30 kostenlosen Tage beim ersten Überschreiten nicht. SMS kosten zusätzlich.",
+    "ask": "Preise anfragen",
+    "noScript": "Die eigene Marke kostet {price} im Monat."
   },
   "pricing": {
     "perMonth": "pro Monat",

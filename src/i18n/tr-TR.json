@@ -19,6 +19,7 @@
     "notAvailable": "Henüz hazır değil"
   },
   "nav": {
+    "pricing": "Fiyatlar",
     "offerings": "Ürün ve hizmetler",
     "resources": "Kaynaklar",
     "company": "Şirket",
@@ -201,6 +202,27 @@
   "body": {
     "code": "Kod örneği",
     "table": "Tablo"
+  },
+  "cloud": {
+    "currency": "{value} ABD doları",
+    "free": "Her ay ilk {count} kişi ücretsiz",
+    "over": "Sonraki her {unit} kişi için {price} ödersiniz. Ücret, sınırı aşan kişi sayısıyla orantılıdır.",
+    "count": "Kayıttan en az 24 saat sonra tekrar giriş yapan kişiyi ayda bir kez sayarız.",
+    "excluded": "Başarısız girişleri, testleri ve oturum yenilemelerini saymayız.",
+    "title": "Aylık tutarı hesaplayın",
+    "users": "Geri dönen kullanıcı sayısı",
+    "links": "Kurumsal bağlantı sayısı",
+    "hint": "Her şirketin giriş sistemine bağlantı aylık {price} tutar.",
+    "brand": "Kendi markamı kullanmak istiyorum.",
+    "monthly": "Aylık {price}",
+    "total": "Tahmini aylık tutar",
+    "usage": "Kullanım",
+    "branding": "Marka",
+    "connections": "Kurumsal bağlantılar",
+    "invalid": "Sıfır veya pozitif bir tam sayı girin. En fazla 10 rakam kullanın.",
+    "note": "Hesap, ilk aşımda tanınan 30 günlük ücretsiz süreyi içermez. SMS ücretleri ayrıdır.",
+    "ask": "Fiyatlar hakkında bilgi alın",
+    "noScript": "Kendi markanızı aylık {price} karşılığında kullanabilirsiniz."
   },
   "pricing": {
     "perMonth": "aylık",

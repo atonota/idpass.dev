@@ -19,6 +19,7 @@
     "notAvailable": "Not yet available"
   },
   "nav": {
+    "pricing": "Pricing",
     "offerings": "Products & services",
     "resources": "Resources",
     "company": "Company",
@@ -201,6 +202,27 @@
   "body": {
     "code": "Code example",
     "table": "Table"
+  },
+  "cloud": {
+    "currency": "US${value}",
+    "free": "Your first {count} users each month are free",
+    "over": "Additional users cost {price} per {unit}. You only pay for the number above the allowance.",
+    "count": "We count each returning user once per month, starting 24 hours after registration.",
+    "excluded": "Failed sign-ins, tests and session renewals do not count.",
+    "title": "Estimate your monthly cost",
+    "users": "Returning users",
+    "links": "Enterprise connections",
+    "hint": "Each connection to a company sign-in system costs {price} per month.",
+    "brand": "Use my own branding",
+    "monthly": "{price} per month",
+    "total": "Estimated monthly total",
+    "usage": "Usage",
+    "branding": "Branding",
+    "connections": "Enterprise connections",
+    "invalid": "Enter a whole number of up to 10 digits, starting from zero.",
+    "note": "This estimate excludes the first 30 days of free overage. SMS charges are separate.",
+    "ask": "Ask about pricing",
+    "noScript": "Custom branding costs {price} per month."
   },
   "pricing": {
     "perMonth": "per month",

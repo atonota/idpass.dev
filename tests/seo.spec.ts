@@ -85,6 +85,21 @@ test('every header and footer reference resolves to a published page of the same
   }
 });
 
+test('the offerings menu and explore footer open the local product pricing section', async ({ page }) => {
+  for (const { code } of LOCALES) {
+    const product = pathOf('product:idp-pass', code);
+    const label = msg(code, 'nav.pricing');
+    await open(page, product);
+    const id = await page.getByRole('heading', { name: label, level: 2, exact: true }).getAttribute('id');
+    expect(id).toBeTruthy();
+    await open(page, pathOf('page:home', code));
+    for (const group of ['#sub-offerings_menu', 'footer [aria-labelledby="footer-explore"]']) {
+      const link = page.locator(group).getByText(label, { exact: true });
+      await expect(link).toHaveAttribute('href', `${SITE_BASE}/${product}#${id}`);
+    }
+  }
+});
+
 test('every internal link and fragment resolves', async ({ page, request }) => {
   const targets = new Map<string, Set<string>>();
   const ids = new Map<string, Set<string>>();

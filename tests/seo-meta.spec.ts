@@ -127,7 +127,12 @@ test('JSON-LD parses on every page and carries the required properties of each t
     };
     if (record.type === 'product') {
       const app = expectNode('SoftwareApplication', ['name', 'description', 'applicationCategory', 'operatingSystem', 'url']);
-      for (const o of app.offers ?? []) expect(o.priceCurrency).toBe('EUR');
+      if (r.key === 'product:idp-pass') {
+        expect(app, where).not.toHaveProperty('offers');
+        expect(byType('Offer'), where).toHaveLength(0);
+      } else {
+        for (const o of app.offers ?? []) expect(o.priceCurrency).toBe('EUR');
+      }
     }
     if (record.type === 'service') expectNode('Service', ['name', 'description', 'provider', 'url']);
     if (record.type === 'job' && !record.demo && !record.t[r.locale].demo) {

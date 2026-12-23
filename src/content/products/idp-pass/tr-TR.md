@@ -32,7 +32,7 @@ Bağlantının adım adım nasıl kurulduğunu [Uygulamayı OIDC ile bağlayın]
 
 ## Fiyatlar
 
-Planlar uygulamalarınızla birlikte büyür: ilk bağlantıdan kendi kurallarını koyan bir platforma kadar. Bütün fiyatlar avro cinsinden ve KDV hariçtir. Ödeme her ay alınır.
+Fiyatlar henüz kesinleşmedi. Tutarlar ABD doları cinsindedir. Fiyatlara KDV dahil değildir. Satış henüz başlamadı.
 
 <div data-embed="pricing"></div>
 
@@ -90,8 +90,8 @@ Bağ iki yönlüdür. corecore girişini {{PRODUCT_NAME}} ürününden alır. {{
 </details>
 
 <details>
-<summary>Planımı sonra değiştirebilir miyim?</summary>
+<summary>Ücretsiz sınırı aşarsam hemen ücret öder miyim?</summary>
 
-Evet. Dilediğiniz ayın başından itibaren başka bir plana geçebilirsiniz.
+Hayır. İlk kez sınırı aştığınızda 30 gün boyunca aşım ücreti ödemeyeceksiniz. Bu sürenin sonunda ücretli kullanım için onayınızı isteyeceğiz.
 
 </details>
