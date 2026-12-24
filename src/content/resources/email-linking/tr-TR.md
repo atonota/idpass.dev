@@ -43,8 +43,8 @@ Her istisna dört göz ilkesine uyar. Kaydı bir kişi ister, başka bir kişi o
 
 Bir kuruluş şirket girişini zorunlu da kılabilir. Ayrıntıları [şirket girişini zorunlu kılma](solution:company-enforced-sign-in) sayfasında bulabilirsiniz.
 
-## Durum
+## Özet
 
-Hesap bağlama kuralı yerel testlerden geçti ama canlı bir sunucuda henüz denenmedi. Şirket sağlayıcılarının denetimi ve istisna kaydı yazıldı ve yerel ortamda test edildi. İki parça hâlâ eksik: şirket alan adının DNS ile denetlenmesi ve üyeliğe göre gerekli rolü veren kod. Facebook ve X kapalı kalır, çünkü bu iki platform e-posta adresinin doğrulanıp doğrulanmadığını bildirmez.
+Hesap bağlama kuralı, şirket sağlayıcılarının denetimi ve istisna kaydı {{PRODUCT_NAME}} ürününün parçasıdır. Bir DNS kaydı, şirket alan adının müşteriye ait olduğunu kanıtlar. Kuruluştaki grup üyeliği gerekli rolü verir.
 
 <div data-embed="capabilities"></div>

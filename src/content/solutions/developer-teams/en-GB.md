@@ -25,4 +25,4 @@ A new application starts. The team spends its first week on the sign-in screen, 
 
 ## Your next step
 
-For a step-by-step connection, read the guide [Connect an application over OIDC](resource:connect-oidc). We are working on the mobile examples. Capacitor, React Native, Flutter, Kotlin and Swift come next. If you want to set up the first connection together, start with [Integration onboarding](service:onboarding).
+For a step-by-step connection, read the guide [Connect an application over OIDC](resource:connect-oidc). If you want to set up the first connection together, start with [Integration onboarding](service:onboarding).

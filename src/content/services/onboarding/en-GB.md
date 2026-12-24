@@ -27,7 +27,7 @@ The first connection sets the tone for every one that follows. Get it right, and
 
 The package usually takes ten working days. The fixed price is €4,900 for one application, and each further application costs €1,900. All prices exclude VAT.
 
-{{PRODUCT_NAME}} is not live yet. Until it is, we run the package as a pilot project in a test environment. Read the basics in the guide [Connect an application over OIDC](resource:connect-oidc).
+Read the basics in the guide [Connect an application over OIDC](resource:connect-oidc).
 
 ## Frequently asked questions
 
@@ -48,6 +48,6 @@ No. The code of the identity layer stays untouched. We work only with configurat
 <details>
 <summary>Can we connect Facebook or X?</summary>
 
-Not yet. Neither platform reports whether an email address has been confirmed. So both stay switched off until an extra check closes that gap.
+Yes. Neither platform reports whether an email address has been confirmed. So the system never trusts these addresses, and an email address alone never links accounts.
 
 </details>

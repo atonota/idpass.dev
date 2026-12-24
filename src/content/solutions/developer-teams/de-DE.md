@@ -25,4 +25,4 @@ Eine neue Anwendung beginnt. Das Team verbringt die erste Woche mit der Anmeldes
 
 ## Ihr nächster Schritt
 
-Für eine Anbindung Schritt für Schritt lesen Sie den Leitfaden [Anwendung per OIDC anbinden](resource:connect-oidc). An den mobilen Beispielen arbeiten wir. Capacitor, React Native, Flutter, Kotlin und Swift kommen als Nächstes. Möchten Sie die erste Anbindung gemeinsam einrichten, beginnen Sie mit dem [Integrations-Onboarding](service:onboarding).
+Für eine Anbindung Schritt für Schritt lesen Sie den Leitfaden [Anwendung per OIDC anbinden](resource:connect-oidc). Möchten Sie die erste Anbindung gemeinsam einrichten, beginnen Sie mit dem [Integrations-Onboarding](service:onboarding).

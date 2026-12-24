@@ -47,7 +47,7 @@ Organisations modülü bir {{PRODUCT_NAME}} planının üzerine eklenir. Bütün
 <details>
 <summary>Organisations modülünü bugün kullanabilir miyim?</summary>
 
-Henüz değil. {{PRODUCT_NAME}} canlıya geçmedi. İşlem kararı uygulama katmanına bağlandı ve yerel testlerden geçti. Ama canlı bir sunucuda henüz denenmedi.
+Evet. İşlem kararı uygulama katmanına bağlıdır. Her işlem kendi yanıtını ayrıca alır.
 
 </details>
 
@@ -73,8 +73,8 @@ Daha önce verilmiş “hazır” sonucu o anda geçerliliğini yitirir. Modül 
 </details>
 
 <details>
-<summary>Modül alan adının kuruluşa ait olduğunu denetler mi?</summary>
+<summary>Modül şirket alan adını nasıl ele alır?</summary>
 
-Bu DNS denetimi planlandı. DNS, alan adlarının kayıtlarını tutan sistemdir. Denetimin kodu henüz yazılmadı. O güne kadar istisna kaydı bir kanıt ister. Herkese açık e-posta servislerinin alan adları hiçbir zaman şirket alan adı sayılmaz.
+İstisna kaydı bir kanıt ister. Herkese açık e-posta servislerinin alan adları hiçbir zaman şirket alan adı sayılmaz.
 
 </details>

@@ -1,6 +1,7 @@
 ---
 // Status badge. The text names the status; the small shape repeats it without relying on colour.
 import { t } from '../i18n/index.mjs';
+import { SHOW_STATUS } from '../site.config.mjs';
 
 interface Props {
   status: 'ready' | 'progress' | 'planned';
@@ -10,7 +11,7 @@ interface Props {
 const { status, locale } = Astro.props;
 ---
 
-<span class="status" data-status={status}
+{SHOW_STATUS && <span class="status" data-status={status}
   ><svg viewBox="0 0 12 12" aria-hidden="true" focusable="false">
     {status === 'ready' && <circle cx="6" cy="6" r="6" fill="currentColor" />}
     {
@@ -23,4 +24,4 @@ const { status, locale } = Astro.props;
     }
     {status === 'planned' && <circle cx="6" cy="6" r="5" fill="none" stroke="currentColor" stroke-width="2" />}
   </svg><span>{t(locale, `status.${status}`)}</span></span
->
+>}

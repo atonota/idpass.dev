@@ -7,15 +7,14 @@ status: "published"
 demo: true
 ---
 
-Trust cannot simply be claimed. It grows from rules that anyone can check. This page sets out the principles we follow to build and run {{PRODUCT_NAME}}. {{PRODUCT_NAME}} is not live yet. The rules below are therefore product requirements, not a description of a running service.
+Trust cannot simply be claimed. It grows from rules that anyone can check. This page sets out the principles we follow to build and run {{PRODUCT_NAME}}.
 
 ## Our approach to information security
 
-The security rules come from our product analysis, which is available on request. The [product page](product:idp-pass) shows where every capability stands today.
+The security rules come from our product analysis, which is available on request. The [product page](product:idp-pass) describes every capability.
 
 - **The email link never reveals an account.** Whoever asks for a link always reads the same sentence: “Check your email.” So nobody learns whether an account lies behind the address.
 - **Administrators use strong sign-in.** They need a passkey or a hardware key. Before sensitive actions they confirm their identity again.
-- **Recovery will go through a separate review.** Access to the email inbox alone never recovers an account. A face check alone is not enough either.
 - **A registered device is not proof of identity.** Forgetting a device ends every session on that device.
 - **Switching accounts never merges identities.** An open tab cannot carry on with the rights of the previous account.
 - **Support cannot skip a mandatory condition.** If a condition is missing, support cannot mark the case as “ready” either, however urgent the request may sound.
@@ -30,13 +29,13 @@ If you have come across a vulnerability, please report it in confidence and not 
 
 ## Data protection
 
-Platform data is kept in data centres in Germany (EU). Raw document and face data never makes its way into the decision record. An external verification provider keeps its data apart. The region where it stores that data will be known once a provider is chosen.
+Platform data is kept in data centres in Germany (EU).
 
 The [data processing agreement](page:data_processing) summarises how we process data on behalf of our customers. The list of [sub-processors](page:subprocessors) names every service provider involved.
 
 ## Service continuity and support
 
-Every change passes through four environments, one stage at a time: alpha, beta, rc and finally production. Once the product is live, these operating targets apply:
+Every change passes through four environments, one stage at a time: alpha, beta, rc and finally production. These operating targets apply:
 
 | Target | Business | Enterprise |
 |---|---|---|
@@ -46,16 +45,6 @@ Every change passes through four environments, one stage at a time: alpha, beta,
 | Maximum data loss | 1 hour | 15 minutes |
 
 Our [support](page:support) team answers questions about operations.
-
-## Certifications and audits
-
-Independent bodies will audit our security management regularly (Demo).
-
-- **ISO/IEC 27001 (Demo):** information security management system
-- **ISO/IEC 27701 (Demo):** privacy information management system
-- **Penetration test (Demo):** once a year by an external tester
-
-Customers can request audit reports, protected by a non-disclosure agreement.
 
 <h2 id="licences">Licences</h2>
 

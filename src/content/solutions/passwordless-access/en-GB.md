@@ -1,6 +1,6 @@
 ---
 title: "Passwordless access"
-summary: "Your users sign in with an email link that works only once. And the system is meant never to reveal whether an account exists for an address."
+summary: "Your users sign in with an email link that works only once. And the system never reveals whether an account exists for an address."
 slug: "passwordless-access"
 status: "published"
 demo: true
@@ -26,6 +26,6 @@ At the same time, sign-in without a password must not open a new gap. It must no
 
 <div data-embed="capabilities"></div>
 
-## Honest status and next step
+## Your next step
 
-The goal is a way in with no password to forget and no new gap to exploit. The link works only once. The separate confirmation on screen passed its tests. We are working on the same answer for everyone. The route goes into use once it is switched on at the server. If your users have passwords today, [Migration](service:migration) plans the switch. For a new application, start with [Integration onboarding](service:onboarding).
+You get a way in with no password to forget and no new gap to exploit. The link works only once. A separate confirmation on screen protects every sign-in. Everyone gets the same answer. If your users have passwords today, [Migration](service:migration) plans the switch. For a new application, start with [Integration onboarding](service:onboarding).

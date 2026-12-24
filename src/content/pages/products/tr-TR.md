@@ -1,7 +1,7 @@
 ---
 title: "Ürünler"
 nav: "Ürünler"
-summary: "{{PRODUCT_NAME}} ürünü ve çevresindeki üç modül: kuruluşlar, güçlü giriş ve kimlik doğrulama. Her özellik gerçek geliştirme durumunu açıkça gösterir."
+summary: "{{PRODUCT_NAME}} ürünü ve çevresindeki üç modül: kuruluşlar, güçlü giriş ve kimlik doğrulama."
 path: "/urunler"
 status: "published"
 demo: true
@@ -16,10 +16,6 @@ demo: true
 - **[{{PRODUCT_NAME}} Organisations](product:organisations).** Üyelikler, roller ve müşterilerinizin zorunlu kılabileceği bir şirket girişi.
 - **[{{PRODUCT_NAME}} Strong Auth](product:strong-auth).** İkinci adım, geçiş anahtarı, yöneticiler için donanım anahtarı ve hesap kurtarma. Geçiş anahtarı, cihazınızda duran ve parolanın yerini alan bir anahtardır.
 - **[{{PRODUCT_NAME}} Verify](product:verify).** Kimlik belgesi ve yüz eşleştirmesiyle kimlik doğrulama.
-
-## Büyük söz yerine gerçek durum
-
-Her ürün sayfası, her özelliği bugünkü durumuyla gösterir: “Hazır”, “Son aşamada” ya da “Planlandı”. Neyin hazır olduğunu ve neyin sırada olduğunu bir bakışta görürsünüz. Tablonun tamamını [Geliştirme durumu](resource:development-status) yazısında bulursunuz.
 
 ## Açık ve değiştirilebilir
 

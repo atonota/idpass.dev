@@ -1,7 +1,7 @@
 ---
 title: "Produkte"
 nav: "Produkte"
-summary: "{{PRODUCT_NAME}} und drei Module für Organisationen, starke Anmeldung und Identitätsprüfung. Jede Funktion zeigt offen ihren echten Entwicklungsstand."
+summary: "{{PRODUCT_NAME}} und drei Module für Organisationen, starke Anmeldung und Identitätsprüfung."
 path: "/produkte"
 status: "published"
 demo: true
@@ -16,10 +16,6 @@ Eine gute Anmeldung fällt niemandem auf. Man tippt, bestätigt und arbeitet. Da
 - **[{{PRODUCT_NAME}} Organisations](product:organisations):** Mitgliedschaften, Rollen und eine Firmenanmeldung, die Ihre Kunden vorschreiben können.
 - **[{{PRODUCT_NAME}} Strong Auth](product:strong-auth):** zweiter Schritt, Passkeys, Hardwareschlüssel für Administratorinnen und Administratoren und die Wiederherstellung von Konten.
 - **[{{PRODUCT_NAME}} Verify](product:verify):** Identitätsprüfung mit Ausweisdokument und Gesichtsabgleich.
-
-## Ehrlicher Stand statt großer Versprechen
-
-Jede Produktseite zeigt jede Funktion mit ihrem aktuellen Stand: „Verfügbar“, „In der Endphase“ oder „Geplant“. So sehen Sie auf einen Blick, was fertig ist und was als Nächstes kommt. Den gesamten Stand lesen Sie im Beitrag [Entwicklungsstand](resource:development-status).
 
 ## Offen und austauschbar
 

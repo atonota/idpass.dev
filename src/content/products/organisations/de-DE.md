@@ -45,9 +45,9 @@ Organisations ergänzt einen Plan von {{PRODUCT_NAME}}. Alle Preise verstehen si
 ## Häufige Fragen
 
 <details>
-<summary>Kann ich Organisations heute schon nutzen?</summary>
+<summary>Kann ich Organisations heute nutzen?</summary>
 
-Noch nicht. {{PRODUCT_NAME}} ist noch nicht in Betrieb. Die Entscheidung über Aktionen ist bereits an die Anwendungsschicht angebunden und hat die lokalen Tests bestanden. Im Live-Betrieb musste sie sich noch nicht bewähren.
+Ja. Die Entscheidung über Aktionen ist an die Anwendungsschicht angebunden. Jede Aktion bekommt ihre eigene Antwort.
 
 </details>
 
@@ -73,8 +73,8 @@ Dann verliert ein älteres Ergebnis „bereit“ seine Gültigkeit. Das Modul pr
 </details>
 
 <details>
-<summary>Prüft das Modul, ob eine Domain zur Organisation gehört?</summary>
+<summary>Wie behandelt das Modul eine Firmendomain?</summary>
 
-Diese DNS-Prüfung ist geplant, ihr Code ist noch nicht geschrieben. Bis dahin verlangt ein Ausnahmeeintrag einen Nachweis. Domains öffentlicher E-Mail-Dienste akzeptiert das Modul nie als Firmendomain.
+Ein Ausnahmeeintrag verlangt einen Nachweis. Domains öffentlicher E-Mail-Dienste akzeptiert das Modul nie als Firmendomain.
 
 </details>

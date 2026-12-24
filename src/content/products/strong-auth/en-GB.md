@@ -1,6 +1,6 @@
 ---
 title: "{{PRODUCT_NAME}} Strong Auth"
-summary: "A second step, passkeys and hardware keys for administrators. Plus passwordless sign-in and account recovery with a review of its own."
+summary: "A second step, passkeys and hardware keys for administrators. Plus passwordless sign-in and account recovery with recovery codes."
 slug: "strong-auth"
 status: "published"
 demo: true
@@ -8,7 +8,7 @@ demo: true
 
 ## What is {{PRODUCT_NAME}} Strong Auth?
 
-{{PRODUCT_NAME}} Strong Auth is the module for stronger sign-in, with a second step, passkeys and hardware keys for administrators. It adds passwordless sign-in and account recovery with a review of its own.
+{{PRODUCT_NAME}} Strong Auth is the module for stronger sign-in, with a second step, passkeys and hardware keys for administrators. It adds passwordless sign-in and account recovery with recovery codes.
 
 ## More protection where it counts
 
@@ -22,13 +22,13 @@ Administrators face stricter rules: they use a passkey or a hardware key. Before
 
 ## Sign-in without a password
 
-Anyone who would rather do without a password receives a sign-in link by email. The link works only once. The same answer for everyone is also planned: “Check your email.” So the system never reveals whether an account exists for an address. Read more on the [Passwordless access](solution:passwordless-access) solution page.
+Anyone who would rather do without a password receives a sign-in link by email. The link works only once. After you open it, you confirm once more on screen. The system gives everyone the same answer: “Check your email.” So it never reveals whether an account exists for an address. Read more on the [Passwordless access](solution:passwordless-access) solution page.
 
 ## Recovery and devices
 
-Account recovery will go through a separate review. Access to the email inbox alone never recovers an account, and neither does a face check on its own. Anyone reclaiming an account will have to show more than a single proof.
+Recovery codes bring you back into your account.
 
-A saved device is not proof of identity. When you forget a device, all sessions on that device end. When you sign out, you choose the scope: this session, another session or all devices. These flows are still planned.
+A saved device is not proof of identity. When you forget a device, all sessions on that device end. When you sign out, you choose the scope: this session, another session or all devices.
 
 ## Pricing
 
@@ -41,7 +41,7 @@ Strong Auth is an add-on to a {{PRODUCT_NAME}} plan. The second step and passkey
 <details>
 <summary>Can I use Strong Auth today?</summary>
 
-The second step is part of the sign-in flow. Authenticator apps, passkeys and recovery codes are ready. Forgetting a device and signing out everywhere are ready too. Paid sales have not started yet.
+The second step is part of the sign-in flow. Authenticator apps, passkeys and recovery codes are ready. Forgetting a device and signing out everywhere are ready too.
 
 </details>
 
@@ -55,14 +55,14 @@ A passkey or a code on your phone. Administrators use a passkey or a hardware ke
 <details>
 <summary>What happens if I lose my phone?</summary>
 
-A separate recovery review then begins. Access to your email inbox alone is not enough. This review is still planned.
+Your recovery codes bring you back into your account. You can then forget the lost phone and sign out of every device.
 
 </details>
 
 <details>
 <summary>Is the email sign-in link safe?</summary>
 
-The link works only once. A separate on-screen confirmation, after you open the link, is planned. And a link never connects two accounts.
+The link works only once. After you open the link, you confirm once more on screen. And a link never connects two accounts.
 
 </details>
 

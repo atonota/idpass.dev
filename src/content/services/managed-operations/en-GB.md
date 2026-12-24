@@ -41,7 +41,7 @@ The contract runs for twelve months and then renews annually. The price is €1,
 <details>
 <summary>Where do the servers run?</summary>
 
-The platform runs on servers in data centres in Germany (EU). An external verification provider keeps its data separately.
+The platform runs on servers in data centres in Germany (EU).
 
 </details>
 
@@ -49,12 +49,5 @@ The platform runs on servers in data centres in Germany (EU). An external verifi
 <summary>Who may make changes?</summary>
 
 Every planned change needs your team's approval. Only in a critical incident do we act straight away. We then let you know within 30 minutes.
-
-</details>
-
-<details>
-<summary>Can I book the service before go-live?</summary>
-
-{{PRODUCT_NAME}} is not live yet. Until it is, we monitor pilot projects in a test environment. That way your team and ours learn the routines before real accounts depend on them.
 
 </details>

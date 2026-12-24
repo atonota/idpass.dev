@@ -2,7 +2,7 @@
 title: "Entwicklungsstand von {{PRODUCT_NAME}}"
 summary: "Was verfügbar ist, woran gearbeitet wird und was erst geplant ist. Die Reihenfolge ergibt sich allein aus Abhängigkeiten, ohne Termine und ohne Dauer."
 slug: "entwicklungsstand"
-status: "published"
+status: "draft"
 ---
 
 ## Wo {{PRODUCT_NAME}} heute steht

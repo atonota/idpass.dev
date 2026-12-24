@@ -1,7 +1,7 @@
 ---
 title: "Hizmetler"
 nav: "Hizmetler"
-summary: "İlk bağlantıdan günlük işletime kadar dört paket: kapsamı sabit, adımları açık, fiyatı avro cinsinden belli. {{PRODUCT_NAME}} canlıya geçene kadar paketler pilot proje olarak yürür."
+summary: "İlk bağlantıdan günlük işletime kadar dört paket: kapsamı sabit, adımları açık, fiyatı avro cinsinden belli."
 path: "/hizmetler"
 status: "published"
 demo: true
@@ -24,4 +24,4 @@ Her paketi tek başına da alabilirsiniz.
 
 Her paketin kapsamı sabit, fiyatı avro cinsinden bellidir. İşin sonunda elinizde, şirket içinde paylaşabileceğiniz yazılı bir sonuç olur.
 
-{{PRODUCT_NAME}} henüz canlıda değil. O güne kadar paketleri bir test ortamında pilot proje olarak yürütürüz. Bir paketin sizin durumunuza göre biçimlenmesini mi istiyorsunuz? [Ekibimizle konuşun](page:contact?intent=sales&product_id=idp-pass).
+Bir paketin sizin durumunuza göre biçimlenmesini mi istiyorsunuz? [Ekibimizle konuşun](page:contact?intent=sales&product_id=idp-pass).

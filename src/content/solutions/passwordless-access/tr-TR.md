@@ -1,6 +1,6 @@
 ---
 title: "Parolasız giriş"
-summary: "Kullanıcılarınız e-postayla gelen ve yalnız bir kez çalışan bir bağlantıyla girer. Sistemin bir adrese ait hesap olup olmadığını hiçbir zaman ele vermemesini hedefliyoruz."
+summary: "Kullanıcılarınız e-postayla gelen ve yalnız bir kez çalışan bir bağlantıyla girer. Sistem bir adrese ait hesap olup olmadığını hiçbir zaman ele vermez."
 slug: "parolasiz-giris"
 status: "published"
 demo: true
@@ -26,6 +26,6 @@ Parolalar unutulur, başka yerlerde yeniden kullanılır, çalınır. İnsanlar�
 
 <div data-embed="capabilities"></div>
 
-## Bugünkü durum ve sonraki adım
+## Sonraki adımınız
 
-Hedef, ne unutulacak bir parolası ne de kötüye kullanılacak yeni bir açığı olan bir giriş yolu. Bağlantı yalnız bir kez çalışır. Ekrandaki ayrı onay testlerden geçti. Herkese aynı yanıt kuralı üzerinde çalışıyoruz. Bu giriş yolu sunucuda açılınca kullanıma girer. Kullanıcılarınızın bugün parolası varsa [Eski giriş sisteminden geçiş](service:migration) hizmeti geçişi planlar. Yeni bir uygulama için [Bağlantı kurulumu](service:onboarding) hizmetiyle başlayın.
+Bu giriş yolunda unutulacak bir parola yoktur. Kötüye kullanılacak yeni bir açık da yoktur. Bağlantı yalnız bir kez çalışır. Ekrandaki ayrı onay her girişi korur. Sistem herkese aynı yanıtı verir. Kullanıcılarınızın bugün parolası varsa [Eski giriş sisteminden geçiş](service:migration) hizmeti geçişi planlar. Yeni bir uygulama için [Bağlantı kurulumu](service:onboarding) hizmetiyle başlayın.

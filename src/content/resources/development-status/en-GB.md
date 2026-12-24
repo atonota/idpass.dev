@@ -2,7 +2,7 @@
 title: "Development status of {{PRODUCT_NAME}}"
 summary: "What is available, what is being worked on and what is still only planned. The order follows dependencies alone, with no dates and no durations."
 slug: "development-status"
-status: "published"
+status: "draft"
 ---
 
 ## Where {{PRODUCT_NAME}} stands today

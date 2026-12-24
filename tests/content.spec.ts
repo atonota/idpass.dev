@@ -2,7 +2,7 @@ import { readdirSync, readFileSync, statSync } from 'node:fs';
 import { extname, join } from 'node:path';
 import { expect, test } from '@playwright/test';
 import { LOCALES } from '../src/i18n/locales.mjs';
-import { PRODUCT_NAME, SECURITY_REPORT_URL, SECURITY_REPORTING_OPEN } from '../src/site.config.mjs';
+import { PRODUCT_NAME, SECURITY_REPORT_URL, SECURITY_REPORTING_OPEN, SHOW_STATUS } from '../src/site.config.mjs';
 import { RECORDS, ROUTES, msg, open, pathOf } from './helpers';
 
 // Content rules read the built pages. The text does not depend on the engine: Chromium runs them.
@@ -17,18 +17,24 @@ const formatDate = (locale: string, iso: string) =>
 
 test.describe('home page', () => {
   for (const l of LOCALES) {
-    test(`${l.code}: not-live notice, seven honest value propositions, permission, four steps, audiences`, async ({ page }) => {
+    test(`${l.code}: status notice by setting, seven value propositions, permission, four steps, audiences`, async ({ page }) => {
       await page.setViewportSize({ width: 320, height: 568 });
       await open(page, pathOf('page:home', l.code));
       const notice = page.locator('main [data-not-live]');
-      await expect(notice).toBeVisible();
-      expect(await notice.evaluate((el) => el.getBoundingClientRect().top + scrollY)).toBeLessThan(1800);
+      if (SHOW_STATUS) {
+        await expect(notice).toBeVisible();
+        expect(await notice.evaluate((el) => el.getBoundingClientRect().top + scrollY)).toBeLessThan(1800);
+      } else {
+        // Owner's decision, 24 Dec 2026: the site presents the product as finished, so no notice.
+        await expect(notice).toHaveCount(0);
+      }
       const cards = page.locator('[data-value-prop]');
       const props = (product as any).capabilities.filter((c: any) => c.value_prop);
       await expect(cards).toHaveCount(7);
       for (const [i, c] of props.entries()) {
         await expect(cards.nth(i).getByRole('heading')).toHaveText(c.title[l.code]);
-        await expect(cards.nth(i).locator('.status')).toHaveText(msg(l.code, `status.${c.status}`));
+        if (SHOW_STATUS) await expect(cards.nth(i).locator('.status')).toHaveText(msg(l.code, `status.${c.status}`));
+        else await expect(cards.nth(i).locator('.status')).toHaveCount(0);
       }
       await expect(cards.locator('.status', { hasText: msg(l.code, 'status.ready') })).toHaveCount(0);
       await expect(page.locator('main h2#permission')).toBeVisible();

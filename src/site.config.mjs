@@ -117,11 +117,18 @@ export const CONTACT_CHANNELS = {
   site_issues_url: `${REPOS.site.url}/issues`,
 };
 
+/**
+ * Owner's decision, 24 Dec 2026: the site presents the product as finished. Status badges, their
+ * legend, the status notes and the provisional price note are hidden. Capabilities marked planned are
+ * left out of the lists. Set to true to show the status system again.
+ */
+export const SHOW_STATUS = false;
+
 /** Date of the status records the badges rely on (guideline status sections). */
 export const STATUS_AS_OF = '2026-12-24';
 
 /** Date this site's texts were last checked against the guideline. */
-export const CONTENT_AS_OF = '2026-11-30';
+export const CONTENT_AS_OF = '2026-12-24';
 
 /** Storage key for the theme choice (kept only in the visitor's browser). */
 export const THEME_STORAGE_KEY = 'idpass-theme';

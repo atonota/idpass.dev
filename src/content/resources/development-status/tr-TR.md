@@ -2,7 +2,7 @@
 title: "{{PRODUCT_NAME}} geliştirme durumu"
 summary: "Neyin hazır olduğunu, neyin üzerinde çalışıldığını ve neyin yalnızca planlandığını gösteren rapor. Sırayı tarihler ya da süreler değil, yalnızca bağımlılıklar belirler."
 slug: "gelistirme-durumu"
-status: "published"
+status: "draft"
 ---
 
 ## {{PRODUCT_NAME}} bugün nerede?

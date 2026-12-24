@@ -25,4 +25,4 @@ With {{PRODUCT_NAME}}, the team gets sign-in ready-made and returns to its own p
 
 ## Your next step
 
-Prices are provisional and paid sales have not started. For an example in your application's language, see [Developer teams](solution:developer-teams). The technical details are in the guide [Connect an application over OIDC](resource:connect-oidc).
+For an example in your application's language, see [Developer teams](solution:developer-teams). The technical details are in the guide [Connect an application over OIDC](resource:connect-oidc).

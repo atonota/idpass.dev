@@ -16,7 +16,7 @@ Cuma onun son iş günü. Bilgi işlem ekibi şirket hesabını kapatıyor, diz�
 
 ### Şirket girişini zorunlu kılın
 
-Kuruluşunuz, {{PRODUCT_NAME}} ürününde kendi şirket girişini zorunlu kılar. Çalışanlarınız artık kişisel bir sosyal hesapla giremez. Bilgi işlem bir şirket hesabını kapattığında son kapı da kapanmalıdır. Bu kural bir role bağlıdır. Rolü üyelikten veren kod ise henüz yazılmadı.
+Kuruluşunuz, {{PRODUCT_NAME}} ürününde kendi şirket girişini zorunlu kılar. Çalışanlarınız artık kişisel bir sosyal hesapla giremez. Bilgi işlem bir şirket hesabını kapattığında son kapı da kapanır. Bu kural kuruluştaki bir role bağlıdır.
 
 ### Hesapları e-posta adresiyle bağlamayın
 
@@ -39,4 +39,4 @@ E-postaya gelen bir bağlantı da hesapları bağlamaz. Adresinizi bilmek kimsen
 
 ## Ayrılan kişi, uygulamalardan da ayrılır
 
-Şirketten ayrılan kişi uygulamalarınızdan da ayrılır. Kurum imzalı bir bildirim gönderir. Sistem o kişinin kurum hesabını kapatır ve açık oturumlarını sonlandırır. Microsoft Entra ID ile kurumsal giriş de hazırdır. Alan adının size ait olduğunu DNS kaydı kanıtlar. DNS, alan adlarının kayıtlarını tutan sistemdir. Kuruluşun e-posta alan adı için ayrı denetim üzerinde çalışıyoruz. Bu denetim bitene kadar istisna kaydı bir kanıt ister. Hesap bağlamanın arka planını [E-posta adresi tek başına hesap bağlamaz](resource:email-linking) yazısında okuyun.
+Şirketten ayrılan kişi uygulamalarınızdan da ayrılır. Kurum imzalı bir bildirim gönderir. Sistem o kişinin kurum hesabını kapatır ve açık oturumlarını sonlandırır. Microsoft Entra ID ile kurumsal giriş de hazırdır. Alan adının size ait olduğunu DNS kaydı kanıtlar. DNS, alan adlarının kayıtlarını tutan sistemdir. İstisna kaydı bir kanıt ister. Hesap bağlamanın arka planını [E-posta adresi tek başına hesap bağlamaz](resource:email-linking) yazısında okuyun.

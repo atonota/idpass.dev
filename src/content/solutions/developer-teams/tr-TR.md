@@ -25,4 +25,4 @@ Yeni bir uygulama başlıyor. Ekip ilk haftayı giriş ekranına, parola sıfır
 
 ## Sonraki adımınız
 
-Adım adım bağlantı için [Uygulamayı OIDC ile bağlayın](resource:connect-oidc) rehberini okuyun. Mobil örnekler üzerinde çalışıyoruz. Capacitor, React Native, Flutter, Kotlin ve Swift sırada. İlk bağlantıyı birlikte kurmak isterseniz [Bağlantı kurulumu](service:onboarding) hizmetiyle başlayın.
+Adım adım bağlantı için [Uygulamayı OIDC ile bağlayın](resource:connect-oidc) rehberini okuyun. İlk bağlantıyı birlikte kurmak isterseniz [Bağlantı kurulumu](service:onboarding) hizmetiyle başlayın.

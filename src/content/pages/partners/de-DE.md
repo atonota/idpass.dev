@@ -11,7 +11,7 @@ demo: true
 
 Wer seine Anmeldung vereinheitlichen will, steht selten vor nur einem Problem. Da sind zwölf Anwendungen, drei Passwortregeln und ein Altsystem, das niemand mehr anfassen möchte. Partner bringen Ordnung in dieses Geflecht: Sie beraten Unternehmen, binden Anwendungen an und begleiten den Betrieb. Wir stehen ihnen mit Schulung, Technik und gemeinsamem Vertrieb zur Seite.
 
-{{PRODUCT_NAME}} ist noch nicht in Betrieb. Als früher Partner können Sie sich trotzdem schon heute anmelden. Frühe Partner erhalten Zugang zu Testumgebungen, sobald diese bereitstehen, und sitzen damit von Anfang an mit am Tisch.
+Sie können sich schon heute als Partner anmelden. Partner erhalten eine eigene Testumgebung und sitzen von Anfang an mit am Tisch.
 
 ## Partnerstufen
 

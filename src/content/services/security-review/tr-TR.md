@@ -27,7 +27,7 @@ Bir giriş sistemindeki açıkların çoğu kodda değil, tek bir ayarda saklan�
 
 İnceleme beş iş günü sürer. Sabit fiyat 6.500 avrodur ve KDV bu fiyata dâhil değildir. 60 gün içinde yapılacak bir ek inceleme fiyata dâhildir.
 
-Bu incelemeyi her canlıya geçişten önce ve her büyük değişiklikten sonra öneririz. Uzmanlarımız ISO/IEC 27001 (Demo) kurallarına göre çalışır.
+Bu incelemeyi her canlıya geçişten önce ve her büyük değişiklikten sonra öneririz.
 
 ## Sık sorulan sorular
 

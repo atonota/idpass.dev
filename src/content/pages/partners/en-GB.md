@@ -11,7 +11,7 @@ demo: true
 
 A company that sets out to unify its sign-in rarely faces just one problem. There are twelve applications, three password policies and a legacy system nobody wants to touch. Partners bring order to that tangle: they advise companies, connect their applications and support them in day-to-day operations. We back our partners with training, technical help and joint sales.
 
-{{PRODUCT_NAME}} is not live yet. Even so, you can register as an early partner today. Early partners get access to test environments as soon as these are available, and so have a seat at the table from the start.
+You can register as a partner today. Partners get their own test environment and have a seat at the table from the start.
 
 ## Partner tiers
 

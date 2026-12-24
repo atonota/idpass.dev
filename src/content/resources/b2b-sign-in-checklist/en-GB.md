@@ -13,7 +13,7 @@ A consumer mostly wants to get in quickly. A business customer arrives with a qu
 ## Accounts and platforms
 
 1. **Never link accounts through the email address alone.** Otherwise a stranger who registers the address first can take over an account. A matching address is not an identity card. The guide [Why an email address alone never links accounts](resource:email-linking) explains the background.
-2. **Accept only platforms that report a confirmed email address.** That is exactly why {{PRODUCT_NAME}} keeps Facebook and X switched off for now.
+2. **Accept only platforms that report a confirmed email address.**
 3. **Keep the platform list as data, not as code.** A new platform should need a new file, not a rebuild.
 
 ## Organisations and company sign-in
@@ -36,4 +36,4 @@ A consumer mostly wants to get in quickly. A business customer arrives with a qu
 
 ## How {{PRODUCT_NAME}} helps
 
-{{PRODUCT_NAME}} brings these points together in one shared sign-in, so that no team has to reinvent them. In all honesty: the product is not live yet. Some rules are built and tested locally, others are planned. The [product page](product:idp-pass) shows where every capability stands. Our [solutions for SaaS providers](solution:saas-providers) explain how you can put {{PRODUCT_NAME}} to work on your own platform.
+{{PRODUCT_NAME}} brings these points together in one shared sign-in, so that no team has to reinvent them. The [product page](product:idp-pass) describes every capability. Our [solutions for SaaS providers](solution:saas-providers) explain how you can put {{PRODUCT_NAME}} to work on your own platform.

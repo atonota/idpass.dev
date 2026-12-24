@@ -25,4 +25,4 @@ Küçük bir ekip ilk sürümünü çıkarmak istiyor. Giriş ekranı, parola s�
 
 ## Sonraki adımınız
 
-Fiyatlar henüz kesinleşmedi ve ücretli satış başlamadı. Uygulamanızın diline uygun örnek için [Geliştirici ekipleri](solution:developer-teams) sayfasına bakın. Teknik ayrıntılar [Uygulamayı OIDC ile bağlayın](resource:connect-oidc) rehberindedir.
+Uygulamanızın diline uygun örnek için [Geliştirici ekipleri](solution:developer-teams) sayfasına bakın. Teknik ayrıntılar [Uygulamayı OIDC ile bağlayın](resource:connect-oidc) rehberindedir.

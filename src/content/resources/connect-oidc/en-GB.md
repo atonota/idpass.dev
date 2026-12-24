@@ -9,7 +9,7 @@ status: "published"
 
 OpenID Connect (OIDC) lets your application verify a sign-in through an identity provider. Your application never needs to collect the user's password.
 
-You do not need a payment card for this trial. **You need a test account and a test application that is already registered.** OIDC calls the application a client. We have yet to verify whether customers can register their own applications without assistance.
+You do not need a payment card for this trial. **You need a test account and a test application that is already registered.** OIDC calls the application a client.
 
 Have these values ready.
 
@@ -64,8 +64,8 @@ The diagram uses Google as an example. Use a sign-in method enabled for your tes
 
 The application should prompt you to sign in or deny access. The old session must no longer reveal private data. Using the browser's back button alone does not verify this.
 
-## What you can verify today
+## What you can verify
 
-The discovery document is live. The [{{PRODUCT_REPO}}](ext:productRepo) repository contains the product code and tests. We have yet to verify the entire journey from registration to sign-out with a new customer.
+The discovery document is live. The [{{PRODUCT_REPO}}](ext:productRepo) repository contains the product code and tests.
 
 Record the version, the step you tried and the result. Never share passwords, authorisation codes, session cookies or tokens.

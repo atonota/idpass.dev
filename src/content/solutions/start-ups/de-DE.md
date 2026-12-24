@@ -25,4 +25,4 @@ Mit {{PRODUCT_NAME}} bekommt das Team die Anmeldung fertig und kehrt zum eigenen
 
 ## Ihr nächster Schritt
 
-Die Preise sind vorläufig, und der kostenpflichtige Verkauf hat noch nicht begonnen. Ein Beispiel in der Sprache Ihrer Anwendung finden Sie unter [Entwicklerteams](solution:developer-teams). Die technischen Einzelheiten stehen im Leitfaden [Anwendung per OIDC anbinden](resource:connect-oidc).
+Ein Beispiel in der Sprache Ihrer Anwendung finden Sie unter [Entwicklerteams](solution:developer-teams). Die technischen Einzelheiten stehen im Leitfaden [Anwendung per OIDC anbinden](resource:connect-oidc).

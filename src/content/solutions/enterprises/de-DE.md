@@ -25,4 +25,4 @@ Ein Unternehmen betreibt Hunderte Anwendungen. Jede führt ihre eigene Nutzerlis
 
 ## Ihr nächster Schritt
 
-Endet ein Vertrag, erhalten Sie die Daten Ihrer Organisation zurück. Administratorrechte sind befristet und laufen von selbst aus. Die Anbindung weiterer Firmenanbieter ist in Arbeit. Betreiben Sie heute eine eigene Anmeldung, plant die [Migration](service:migration) den Umzug. Für den laufenden Betrieb sehen Sie sich [Betrieb und Überwachung](service:managed-operations) an.
+Endet ein Vertrag, erhalten Sie die Daten Ihrer Organisation zurück. Administratorrechte sind befristet und laufen von selbst aus. Betreiben Sie heute eine eigene Anmeldung, plant die [Migration](service:migration) den Umzug. Für den laufenden Betrieb sehen Sie sich [Betrieb und Überwachung](service:managed-operations) an.

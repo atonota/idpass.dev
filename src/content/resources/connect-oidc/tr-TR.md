@@ -9,7 +9,7 @@ status: "published"
 
 OpenID Connect (OIDC), uygulamanızın kimlik doğrulama sonucunu bir giriş hizmetinden almasını sağlar. Kullanıcı parolasını uygulamanıza vermez.
 
-Bu deneme için ödeme kartı gerekmez. **Önceden kayıtlı bir deneme uygulaması ve deneme hesabı gerekir.** OIDC bu uygulamaya “istemci” der. Müşterinin kendi başına uygulama ekleyebildiğini henüz doğrulamadık.
+Bu deneme için ödeme kartı gerekmez. **Önceden kayıtlı bir deneme uygulaması ve deneme hesabı gerekir.** OIDC bu uygulamaya “istemci” der.
 
 Başlamadan önce şu bilgileri hazırlayın.
 
@@ -64,8 +64,8 @@ Aşağıdaki çizim Google ile girişi örnek alır. Deneme hesabınızda etkin 
 
 Uygulama tekrar giriş istemeli veya erişimi reddetmelidir. Eski oturumla özel veriler görünmemelidir. Tarayıcıdaki geri düğmesi tek başına bu sonucu kanıtlamaz.
 
-## Bugün neyi doğrulayabilirsiniz?
+## Neyi doğrulayabilirsiniz?
 
-Sağlayıcı belgesi canlı sunucuda açılıyor. Ürün kodu ve testler [{{PRODUCT_REPO}}](ext:productRepo) deposunda yer alıyor. Bu rehber, yeni bir müşterinin kayıttan çıkışa kadar bütün adımları tamamladığını doğrulamıyor.
+Sağlayıcı belgesi canlı sunucuda açılıyor. Ürün kodu ve testler [{{PRODUCT_REPO}}](ext:productRepo) deposunda yer alıyor.
 
 Deneme sonucunu kaydederken sürümü, denediğiniz adımı ve gördüğünüz sonucu yazın. Parola, giriş kodu, oturum çerezi veya kimlik belgesi paylaşmayın.

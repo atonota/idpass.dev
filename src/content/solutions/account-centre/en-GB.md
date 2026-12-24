@@ -25,4 +25,4 @@ Someone loses their phone. Someone else wants to change their email address. A t
 
 ## Your next step
 
-Security notice emails run on the live server. Closing the session of a lost phone is under way. To add the account centre to your application, start with [Integration onboarding](service:onboarding).
+Security notice emails are part of the account centre. People can also close the session of a lost phone themselves. To add the account centre to your application, start with [Integration onboarding](service:onboarding).

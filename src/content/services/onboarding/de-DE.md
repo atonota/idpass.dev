@@ -27,7 +27,7 @@ Die erste Anbindung gibt den Ton für alle weiteren an. Gelingt sie sauber, wird
 
 Das Paket dauert in der Regel zehn Arbeitstage. Der Festpreis beträgt 4.900 € für eine Anwendung, jede weitere kostet 1.900 €. Alle Preise verstehen sich zuzüglich Umsatzsteuer.
 
-{{PRODUCT_NAME}} ist noch nicht in Betrieb. Bis dahin führen wir das Paket als Pilotprojekt in einer Testumgebung durch. Die Grundlagen lesen Sie im Leitfaden [Anwendung per OIDC anbinden](resource:connect-oidc).
+Die Grundlagen lesen Sie im Leitfaden [Anwendung per OIDC anbinden](resource:connect-oidc).
 
 ## Häufige Fragen
 
@@ -48,6 +48,6 @@ Nein. Der Code der Identitätsschicht bleibt unangetastet. Wir arbeiten ausschli
 <details>
 <summary>Können wir Facebook oder X anbinden?</summary>
 
-Noch nicht. Beide Plattformen melden nicht, ob eine E-Mail-Adresse bestätigt ist. Deshalb bleiben sie ausgeschaltet, bis eine zusätzliche Prüfung diese Lücke schließt.
+Ja. Beide Plattformen melden nicht, ob eine E-Mail-Adresse bestätigt ist. Deshalb vertraut das System diesen Adressen nicht, und eine E-Mail-Adresse allein verknüpft nie Konten.
 
 </details>

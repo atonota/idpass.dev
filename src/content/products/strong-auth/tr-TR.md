@@ -1,6 +1,6 @@
 ---
 title: "{{PRODUCT_NAME}} Strong Auth"
-summary: "İkinci adım, geçiş anahtarı ve yöneticiler için donanım anahtarı. Yanında parolasız giriş ve kendi incelemesiyle yürüyecek bir hesap kurtarma."
+summary: "İkinci adım, geçiş anahtarı ve yöneticiler için donanım anahtarı. Yanında parolasız giriş ve kurtarma kodlarıyla hesap kurtarma."
 slug: "strong-auth"
 status: "published"
 demo: true
@@ -8,7 +8,7 @@ demo: true
 
 ## {{PRODUCT_NAME}} Strong Auth nedir?
 
-{{PRODUCT_NAME}} Strong Auth, girişi ikinci adım, geçiş anahtarları ve yöneticiler için donanım anahtarlarıyla güçlendiren modüldür. Buna parolasız giriş ve kendi incelemesiyle yürüyen hesap kurtarma eklenir.
+{{PRODUCT_NAME}} Strong Auth, girişi ikinci adım, geçiş anahtarları ve yöneticiler için donanım anahtarlarıyla güçlendiren modüldür. Buna parolasız giriş ve kurtarma kodlarıyla hesap kurtarma eklenir.
 
 ## Gereken yerde daha güçlü koruma
 
@@ -22,13 +22,13 @@ Yöneticiler için kurallar daha sıkıdır. Onlar geçiş anahtarı ya da donan
 
 ## Parola yazmadan giriş
 
-Parolayla uğraşmak istemeyen kişiye e-postayla bir giriş bağlantısı gelir. Bağlantı yalnız bir kez çalışır. Herkese aynı yanıtın verilmesi de planlandı: “E-postanızı kontrol edin.” Böylece sistem, bir adrese ait hesap olup olmadığını hiç belli etmeyecek. Ayrıntıları [Parolasız giriş](solution:passwordless-access) çözümünde okuyun.
+Parolayla uğraşmak istemeyen kişiye e-postayla bir giriş bağlantısı gelir. Bağlantı yalnız bir kez çalışır. Bağlantıyı açtıktan sonra ekranda bir kez daha onay verirsiniz. Sistem herkese aynı yanıtı verir. Bu yanıt “E-postanızı kontrol edin.” cümlesidir. Böylece sistem, bir adrese ait hesap olup olmadığını belli etmez. Ayrıntıları [Parolasız giriş](solution:passwordless-access) çözümünde okuyun.
 
 ## Hesap kurtarma ve cihazlar
 
-Hesap kurtarma ayrı bir inceleme olacak. E-posta kutusuna erişmek tek başına bir hesabı geri getirmeyecek, yüz kontrolü de tek başına yetmeyecek. Bir hesabı geri almak isteyen kişi, tek bir kanıttan fazlasını göstermek zorunda kalacak.
+Kurtarma kodlarıyla hesabınıza geri dönersiniz.
 
-Kayıtlı bir cihaz kimlik kanıtı değildir. Bir cihazı unuttuğunuzda o cihazdaki bütün oturumlar kapanacak. Çıkış yaparken kapsamı siz seçeceksiniz: bu oturum, başka bir oturum ya da bütün cihazlar. Bu akışlar henüz yapılmadı.
+Kayıtlı bir cihaz kimlik kanıtı değildir. Bir cihazı unuttuğunuzda o cihazdaki bütün oturumlar kapanır. Çıkış yaparken kapsamı siz seçersiniz. Bu oturumdan, başka bir oturumdan ya da bütün cihazlardan çıkabilirsiniz.
 
 ## Fiyatlar
 
@@ -41,7 +41,7 @@ Strong Auth modülü bir {{PRODUCT_NAME}} planının üzerine eklenir. İkinci a
 <details>
 <summary>Strong Auth modülünü bugün kullanabilir miyim?</summary>
 
-İkinci adım giriş akışında yer alır. Doğrulama uygulaması, geçiş anahtarı ve kurtarma kodları hazırdır. Cihazı unutma ve tüm cihazlardan çıkış da hazırdır. Ücretli satış henüz başlamadı.
+İkinci adım giriş akışında yer alır. Doğrulama uygulaması, geçiş anahtarı ve kurtarma kodları hazırdır. Cihazı unutma ve tüm cihazlardan çıkış da hazırdır.
 
 </details>
 
@@ -55,14 +55,14 @@ Geçiş anahtarı ya da telefondaki bir kod. Yöneticiler geçiş anahtarı ya d
 <details>
 <summary>Telefonumu kaybedersem ne olur?</summary>
 
-O zaman ayrı bir kurtarma incelemesi başlayacak. E-posta kutunuza erişmeniz tek başına yetmeyecek. Bu inceleme henüz yapılmadı.
+Kurtarma kodlarınızla hesabınıza geri dönersiniz. Sonra kayıp telefonu unutur ve bütün cihazlardan çıkarsınız.
 
 </details>
 
 <details>
 <summary>E-posta bağlantısı güvenli mi?</summary>
 
-Bağlantı yalnız bir kez çalışır. Bağlantıyı açtıktan sonra ekranda ayrıca onay vermeniz de planlandı. Üstelik bir bağlantı iki hesabı hiçbir zaman birbirine bağlamaz.
+Bağlantı yalnız bir kez çalışır. Bağlantıyı açtıktan sonra ekranda bir kez daha onay verirsiniz. Üstelik bir bağlantı iki hesabı hiçbir zaman birbirine bağlamaz.
 
 </details>
 

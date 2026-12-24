@@ -11,7 +11,7 @@ demo: true
 
 Girişini tek çatı altında toplamak isteyen bir şirket, nadiren tek bir sorunla karşılaşır. Ortada on iki uygulama, üç ayrı parola kuralı ve kimsenin el sürmek istemediği eski bir sistem vardır. İş ortakları bu yumağı çözer: şirketlere yol gösterir, uygulamalarını bağlar ve günlük işletimde yanlarında durur. Biz de iş ortaklarımızın arkasında eğitimle, teknik destekle ve ortak satışla dururuz.
 
-{{PRODUCT_NAME}} henüz kullanıma açılmadı. Yine de bugünden erken iş ortağı olarak kaydolabilirsiniz. Erken iş ortakları, deneme ortamları hazır olur olmaz bu ortamlara erişir. Böylece masadaki yerlerini en baştan alırlar.
+Bugün iş ortağı olarak kaydolabilirsiniz. İş ortakları kendi deneme ortamlarını alır. Masadaki yerlerini de en baştan alırlar.
 
 ## İş ortaklığı düzeyleri
 

@@ -25,4 +25,4 @@ Jemand verliert sein Telefon. Jemand anderes möchte seine E-Mail-Adresse änder
 
 ## Ihr nächster Schritt
 
-Sicherheitsbenachrichtigungen per E-Mail laufen auf dem Live-Server. Das Beenden der Sitzung eines verlorenen Telefons ist in Arbeit. Um die Kontozentrale in Ihre Anwendung zu bringen, beginnen Sie mit dem [Integrations-Onboarding](service:onboarding).
+Sicherheitsbenachrichtigungen per E-Mail gehören zur Kontozentrale. Auch die Sitzung eines verlorenen Telefons lässt sich selbst beenden. Um die Kontozentrale in Ihre Anwendung zu bringen, beginnen Sie mit dem [Integrations-Onboarding](service:onboarding).

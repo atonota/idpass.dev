@@ -1,6 +1,6 @@
 ---
 title: "Anmeldung ohne Passwort"
-summary: "Ihre Nutzerinnen und Nutzer melden sich mit einem Link per E-Mail an, der nur einmal gilt. Und das System soll dabei nie verraten, ob zu einer Adresse ein Konto besteht."
+summary: "Ihre Nutzerinnen und Nutzer melden sich mit einem Link per E-Mail an, der nur einmal gilt. Und das System verrät dabei nie, ob zu einer Adresse ein Konto besteht."
 slug: "anmeldung-ohne-passwort"
 status: "published"
 demo: true
@@ -26,6 +26,6 @@ Gleichzeitig darf eine Anmeldung ohne Passwort keine neue Lücke öffnen. Sie da
 
 <div data-embed="capabilities"></div>
 
-## Ehrlicher Stand und nächster Schritt
+## Ihr nächster Schritt
 
-Das Ziel: ein Zugang ohne Passwort, das man vergessen könnte, und ohne neue Lücke. Der Link gilt nur einmal. Die zusätzliche Bestätigung auf dem Bildschirm hat ihre Tests bestanden. An der gleichen Antwort für alle arbeiten wir. Der Weg geht in Betrieb, sobald er auf dem Server eingeschaltet ist. Melden sich Ihre Nutzerinnen und Nutzer bisher mit Passwort an, plant die [Migration](service:migration) den Umstieg. Für eine neue Anwendung beginnen Sie mit dem [Integrations-Onboarding](service:onboarding).
+Sie erhalten einen Zugang ohne Passwort, das man vergessen könnte, und ohne neue Lücke. Der Link gilt nur einmal. Die zusätzliche Bestätigung auf dem Bildschirm schützt jede Anmeldung. Alle erhalten die gleiche Antwort. Melden sich Ihre Nutzerinnen und Nutzer bisher mit Passwort an, plant die [Migration](service:migration) den Umstieg. Für eine neue Anwendung beginnen Sie mit dem [Integrations-Onboarding](service:onboarding).

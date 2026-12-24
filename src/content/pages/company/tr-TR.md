@@ -1,7 +1,7 @@
 ---
 title: "Hakkımızda"
 nav: "Hakkımızda"
-summary: "{{PRODUCT_NAME}} ürününü geliştiriyoruz: birçok uygulamanın paylaştığı tek bir giriş. Kodumuz açık, her yeni özellik önce bir testle başlar ve temelimizde kendini kanıtlamış açık kaynak yazılımlar var."
+summary: "{{PRODUCT_NAME}} bizim ürünümüzdür. Ürün, birçok uygulamanın paylaştığı tek bir giriştir. Kodumuz açık, her yeni özellik önce bir testle başlar ve temelimizde kendini kanıtlamış açık kaynak yazılımlar var."
 path: "/sirket"
 status: "published"
 demo: true
@@ -11,7 +11,7 @@ demo: true
 
 Hemen her uygulamanın kapısında, kendi eliyle takılmış bir kilit vardır: kendi parola alanı, kendi kuralları, kendi zayıf noktaları. Biz kimlik ve erişim üzerine çalışan bir yazılım şirketiyiz. Bu dağınık kilitlerin yerine, herkesin açıp inceleyebileceği tek bir kilit takmak istiyoruz. Ürünümüz {{PRODUCT_NAME}}, uygulamalara ortak ve güvenli bir giriş kazandırır. Ürün, bir kimlik ve erişim yönetimi (IAM) katmanı üzerine kurulur ve çoğu zaman birbirine karışan iki soruyu ayrı tutar: Siz kimsiniz? Peki, neler yapabilirsiniz? Çünkü giriş, yetki değildir.
 
-{{PRODUCT_NAME}} ürününü SaaS sağlayıcıları ve birden çok uygulama işleten şirketler için geliştiriyoruz. Bu ekiplerin parolayı, giriş yöntemlerini ve kuralları her uygulamada yeniden icat etmekten daha önemli işleri var. {{PRODUCT_NAME}} henüz kullanıma açılmadı. Her özelliğin bugün nerede durduğunu [ürün sayfası](product:idp-pass) süslemeden gösterir.
+{{PRODUCT_NAME}} ürünü SaaS sağlayıcıları ve birden çok uygulama işleten şirketler içindir. Bu ekiplerin parolayı, giriş yöntemlerini ve kuralları her uygulamada yeniden icat etmekten daha önemli işleri var. [Ürün sayfası](product:idp-pass) her özelliği anlatır.
 
 <div data-embed="section:mission"></div>
 
@@ -32,7 +32,7 @@ Günlerimize dört kural yön verir. Hiçbiri kâğıt üzerinde kalmaz.
 
 ## Ofisler ve bölgeler
 
-Üç ofisten çalışırız: Almanya, Birleşik Krallık ve Türkiye. Birçok çalışma arkadaşımız bunun yanında evden de çalışır. Bir insanın nerede oturduğu, işini ne kadar iyi yaptığı hakkında pek az şey söyler. Platformun verileri Almanya'daki veri merkezlerinde (AB) tutulacak.
+Üç ofisten çalışırız: Almanya, Birleşik Krallık ve Türkiye. Birçok çalışma arkadaşımız bunun yanında evden de çalışır. Bir insanın nerede oturduğu, işini ne kadar iyi yaptığı hakkında pek az şey söyler. Platformun verileri Almanya'daki veri merkezlerinde (AB) tutulur.
 
 <div data-embed="offices"></div>
 
@@ -44,7 +44,7 @@ Bugün kim olduğumuzu birkaç sayıyla anlatalım.
 
 ## Önemli adımlar
 
-{{PRODUCT_NAME}} ürününün geliştirmesi {{date:2026-11-23}} günü başladı. O günden beri her önemli adımı yazıya geçiriyoruz. Aşağıdaki liste her yeni kararla biraz daha uzuyor.
+{{PRODUCT_NAME}} ürünü üzerindeki çalışma {{date:2026-11-23}} günü başladı. O günden beri her önemli adımı yazıya geçirdik.
 
 <div data-embed="timeline"></div>
 
@@ -59,6 +59,6 @@ AtonotA'nın neden yatırım yaptığını, paranın neye harcandığını ve y�
 corecore, SaaS uygulamaları geliştirmek için açık kaynaklı bir SDK'dır. SDK, yazılımcıların kendi yazılımlarını kurarken başvurduğu bir alet çantasıdır. İki ürün bilerek birbirine kenetlenir:
 
 - corecore girişini {{PRODUCT_NAME}} ürününden alır. Giriş sağlayıcısı değiştirilebilir, yani corecore bize bağlı değildir.
-- {{PRODUCT_NAME}} ürününün uygulama katmanı corecore SDK ile geliştiriliyor. Uygulama katmanı, yetkilerin ve verilerin durduğu kısımdır. Başkalarına önerdiğimiz alet çantasıyla biz de çalışıyoruz.
+- {{PRODUCT_NAME}} ürününün uygulama katmanı corecore SDK ile kuruludur. Uygulama katmanı, yetkilerin ve verilerin durduğu kısımdır. Başkalarına önerdiğimiz alet çantasıyla biz de çalışıyoruz.
 
 SDK hakkında daha fazlasını [corecore.dev](ext:corecoreDev) sitesinde okuyabilirsiniz. corecore ürününün şirketlere neler kazandırdığını ise [corecore.app](ext:corecoreApp) gösterir.

@@ -1,7 +1,7 @@
 ---
 title: "Products"
 nav: "Products"
-summary: "{{PRODUCT_NAME}} and three modules for organisations, strong sign-in and identity verification. Every capability openly shows its real development status."
+summary: "{{PRODUCT_NAME}} and three modules for organisations, strong sign-in and identity verification."
 path: "/products"
 status: "published"
 demo: true
@@ -16,10 +16,6 @@ Good sign-in goes unnoticed. You type, confirm and get on with your work. Behind
 - **[{{PRODUCT_NAME}} Organisations](product:organisations):** memberships, roles and a company sign-in that your customers can require.
 - **[{{PRODUCT_NAME}} Strong Auth](product:strong-auth):** second step, passkeys, hardware keys for administrators and account recovery.
 - **[{{PRODUCT_NAME}} Verify](product:verify):** identity verification with an ID document and a face check.
-
-## Honest status instead of big promises
-
-Every product page shows each capability with its current status: “Available”, “Final stage” or “Planned”. At a glance you can see what is ready and what comes next. Get the full picture in [Development status](resource:development-status).
 
 ## Open and replaceable
 

@@ -7,6 +7,7 @@ import { formatDate, t } from '../i18n/index.mjs';
 import { fillText, type Locale, type Site, type SiteRecord } from '../lib/content';
 import Icon from './Icon.astro';
 import Status from './Status.astro';
+import { SHOW_STATUS } from '../site.config.mjs';
 
 interface Props {
   section: any;
@@ -142,7 +143,19 @@ const mirror = (i: number, n: number) => `mirror:${i}:${n}`;
                         <span>{t(locale, 'compare.no')}</span>
                       </span>
                     )}
-                    {typeof v === 'string' && STATES.includes(v) && <Status status={v as any} locale={locale} />}
+                    {SHOW_STATUS && typeof v === 'string' && STATES.includes(v) && <Status status={v as any} locale={locale} />}
+                    {!SHOW_STATUS && typeof v === 'string' && STATES.includes(v) && v !== 'planned' && (
+                      <span class="mark yes">
+                        <Icon name="yes" />
+                        <span>{t(locale, 'compare.yes')}</span>
+                      </span>
+                    )}
+                    {!SHOW_STATUS && v === 'planned' && (
+                      <span class="mark no">
+                        <Icon name="no" />
+                        <span>{t(locale, 'compare.no')}</span>
+                      </span>
+                    )}
                     {v && typeof v === 'object' && L(v)}
                   </td>
                 ))}
@@ -157,7 +170,7 @@ const mirror = (i: number, n: number) => `mirror:${i}:${n}`;
   {
     s.type === 'statusboard' && (
       <ul class="board" role="list">
-        {items.map((it) => (
+        {items.filter((it) => SHOW_STATUS || it.state !== 'planned').map((it) => (
           <li data-state={it.state}>
             <div class="board-label">
               <strong>{L(it.label)}</strong>
@@ -171,7 +184,7 @@ const mirror = (i: number, n: number) => `mirror:${i}:${n}`;
   }
 
   {
-    s.type === 'certificates' && (
+    s.type === 'certificates' && SHOW_STATUS && (
       <ul class="certs" role="list">
         {items.map((it, i) => (
           <li class="cert">

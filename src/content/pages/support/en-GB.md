@@ -1,7 +1,7 @@
 ---
 title: "Support"
 nav: "Support"
-summary: "Where to get help with {{PRODUCT_NAME}} today, which support plans apply once it is live and how quickly we respond when something in sign-in goes wrong."
+summary: "Where to get help with {{PRODUCT_NAME}}, which support plans apply and how quickly we respond when something in sign-in goes wrong."
 path: "/support"
 status: "published"
 demo: true
@@ -9,13 +9,13 @@ demo: true
 
 ## Help available today
 
-{{PRODUCT_NAME}} is not live yet, but your questions are welcome already. Ask technical ones as an issue in the [{{PRODUCT_REPO}}](ext:productIssues) repository. An issue is a public entry on GitHub. The project team answers there for everyone to see. So every answer also helps the next person who runs into the same question.
+Your questions are always welcome. Ask technical ones as an issue in the [{{PRODUCT_REPO}}](ext:productIssues) repository. An issue is a public entry on GitHub. The project team answers there for everyone to see. So every answer also helps the next person who runs into the same question.
 
 Please never report a vulnerability as a public issue. Use the confidential route in the [trust centre](page:trust#report) instead.
 
 ## Support plans
 
-Once the product is live, every plan comes with matching support.
+Every plan comes with matching support.
 
 | Plan | Channel | Hours |
 |---|---|---|

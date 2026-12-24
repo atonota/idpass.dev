@@ -1,7 +1,7 @@
 ---
 title: "Destek"
 nav: "Destek"
-summary: "{{PRODUCT_NAME}} için bugün nereden yardım alacağınızı, ürün açıldığında hangi destek planlarının geçerli olacağını ve girişte bir şey takıldığında ne kadar hızlı devreye gireceğimizi anlatıyoruz."
+summary: "{{PRODUCT_NAME}} için nereden yardım alacağınızı, hangi destek planlarının geçerli olduğunu ve girişte bir şey takıldığında ne kadar hızlı devreye girdiğimizi anlatıyoruz."
 path: "/destek"
 status: "published"
 demo: true
@@ -9,13 +9,13 @@ demo: true
 
 ## Bugün nereden yardım alırım?
 
-{{PRODUCT_NAME}} henüz kullanıma açılmadı, ama sorularınızı şimdiden bekliyoruz. Teknik sorularınızı [{{PRODUCT_REPO}}](ext:productIssues) deposunda bir konu olarak açın. Depo, projenin kodunun durduğu yerdir. Konu ise GitHub'da herkesin görebildiği bir kayıttır. Proje ekibi yanıtını orada, herkesin gözü önünde verir. Böylece her yanıt, aynı soruya takılacak bir sonraki kişinin de işine yarar.
+Sorularınızı her zaman bekliyoruz. Teknik sorularınızı [{{PRODUCT_REPO}}](ext:productIssues) deposunda bir konu olarak açın. Depo, projenin kodunun durduğu yerdir. Konu ise GitHub'da herkesin görebildiği bir kayıttır. Proje ekibi yanıtını orada, herkesin gözü önünde verir. Böylece her yanıt, aynı soruya takılacak bir sonraki kişinin de işine yarar.
 
 Bir güvenlik açığını ise asla herkese açık bir konu olarak yazmayın. Bunun için [güven merkezindeki](page:trust#report) gizli bildirim kanalını kullanın.
 
 ## Destek planları
 
-Ürün açıldığında her plan kendine uygun bir destekle gelecek.
+Her plan kendine uygun bir destekle gelir.
 
 | Plan | Kanal | Çalışma saatleri |
 |---|---|---|

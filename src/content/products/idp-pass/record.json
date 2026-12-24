@@ -20,9 +20,9 @@
         "tr-TR": "Bildiğiniz hesapla girersiniz"
       },
       "text": {
-        "de-DE": "Sie werden sich mit Google, Apple oder LinkedIn anmelden können.",
-        "en-GB": "You will be able to sign in with Google, Apple or LinkedIn.",
-        "tr-TR": "Google, Apple ve LinkedIn hesabınızla giriş yapabileceksiniz."
+        "de-DE": "Sie melden sich mit Google, Apple oder LinkedIn an.",
+        "en-GB": "You sign in with Google, Apple or LinkedIn.",
+        "tr-TR": "Google, Apple ya da LinkedIn hesabınızla giriş yaparsınız."
       },
       "note": {
         "de-DE": "Google, Apple und LinkedIn sind im Code fertig. Diese Wege funktionieren, sobald die Plattformkonten eingerichtet sind.",
@@ -592,8 +592,8 @@
         "tr-TR": "Bilgi güvenliği yöneticisi"
       },
       "quote": {
-        "de-DE": "Drei Kundenportale, drei Anmeldungen, drei Baustellen. Im Pilotprojekt hatten wir nach einer Woche nur noch eine einzige Anmeldung. Und weil Anmeldung und Berechtigung getrennt sind, war unsere Prüfung plötzlich übersichtlich.",
-        "en-GB": "Three customer portals, three sign-ins, three headaches. A week into the pilot, we had just one. And because sign-in and permission are kept apart, our audit was suddenly easy to follow.",
+        "de-DE": "Drei Kundenportale, drei Anmeldungen, drei Baustellen. Nach einer Woche hatten wir nur noch eine einzige Anmeldung. Und weil Anmeldung und Berechtigung getrennt sind, war unsere Prüfung plötzlich übersichtlich.",
+        "en-GB": "Three customer portals, three sign-ins, three headaches. A week later, we had just one. And because sign-in and permission are kept apart, our audit was suddenly easy to follow.",
         "tr-TR": "Üç müşteri portalı, üç ayrı giriş, üç ayrı baş ağrısı. Bir hafta sonra tek bir girişimiz vardı. Giriş ile yetki birbirinden ayrıldığı için denetimimiz de bir anda berraklaştı."
       }
     }
