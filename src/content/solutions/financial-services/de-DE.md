@@ -26,4 +26,4 @@ Banken, Zahlungsdienste und Finanzierer arbeiten mit Aktionen, die Geld bewegen.
 
 ## Ihr nächster Schritt
 
-Am Ende soll jede Freigabe auf einer frischen Bestätigung beruhen, nicht auf der Anmeldung vom Morgen. Identitätsprüfung und Wiederherstellung sind noch geplant. Wir empfehlen deshalb, mit dem zweiten Schritt und der Entscheidung über Aktionen zu beginnen. Die [Konfigurations- und Sicherheitsprüfung](service:security-review) prüft Ihre Regeln, bevor Sie live gehen. Danach übernimmt [Betrieb und Überwachung](service:managed-operations) die laufende Kontrolle.
+Am Ende soll jede Freigabe auf einer frischen Bestätigung beruhen, nicht auf der Anmeldung vom Morgen. Zweiter Schritt, Wiederherstellungscodes und die Entscheidung über Aktionen sind heute bereit. Wir empfehlen deshalb, mit diesen dreien zu beginnen. Die Identitätsprüfung mit Dokument und Gesicht steht auf unserer Roadmap. Die [Konfigurations- und Sicherheitsprüfung](service:security-review) prüft Ihre Regeln, bevor Sie live gehen. Danach übernimmt [Betrieb und Überwachung](service:managed-operations) die laufende Kontrolle.

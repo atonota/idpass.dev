@@ -37,6 +37,6 @@ The company provider must report confirmed email addresses. Without that confirm
 
 <div data-embed="capabilities"></div>
 
-## What is still missing
+## Whoever leaves, leaves your applications too
 
-The goal is clear: whoever leaves the company also leaves your applications. There is still work to do before then. The DNS check of the domain is still planned. Until it exists, an exception record requires evidence. Read the background on linking in [Why an email address alone never links accounts](resource:email-linking).
+Whoever leaves the company also leaves your applications. The organisation sends a signed notice. The system closes that person's company account and ends their open sessions. Company sign-in with Microsoft Entra ID is ready as well. A DNS record proves that a domain belongs to you. We are working on a separate check of the organisation's email domain. Until it is done, an exception record requires evidence. Read the background on linking in [Why an email address alone never links accounts](resource:email-linking).

@@ -38,7 +38,7 @@
     "trust": "Vertrauen & Verantwortung",
     "legal": "Rechtliche Hinweise",
     "cookieSettings": "Cookie-Einstellungen",
-    "notLive": "{product} ist noch nicht in Betrieb.",
+    "notLive": "{product} ist noch nicht im kostenpflichtigen Verkauf.",
     "noCookies": "Diese Website setzt keine Cookies und lädt keine Analyse- oder Werbedienste.",
     "checked": "Die Texte wurden am {date} mit der Projektdokumentation abgeglichen.",
     "copyright": "© {year} {company}"
@@ -55,8 +55,8 @@
     "asOf": "Stand der Angaben: {date}. Quelle sind die Statustabellen der Projektdokumentation."
   },
   "notice": {
-    "notLiveTitle": "Noch nicht in Betrieb",
-    "notLive": "{product} ist noch nicht in Betrieb. Sie können das Produkt heute noch nicht nutzen. Jede Funktion auf dieser Website zeigt ihren aktuellen Stand."
+    "notLiveTitle": "Der Anmeldeserver läuft",
+    "notLive": "Der Anmeldeserver von {product} läuft. Der kostenpflichtige Verkauf hat noch nicht begonnen. Jede Funktion auf dieser Website zeigt ihren aktuellen Stand."
   },
   "logo": {
     "name": "Logo von {product}",

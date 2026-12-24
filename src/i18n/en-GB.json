@@ -38,7 +38,7 @@
     "trust": "Trust & responsibility",
     "legal": "Legal notices",
     "cookieSettings": "Cookie settings",
-    "notLive": "{product} is not live yet.",
+    "notLive": "{product} is not yet on paid sale.",
     "noCookies": "This site sets no cookies and loads no analytics or advertising services.",
     "checked": "The texts were checked against the project documents on {date}.",
     "copyright": "© {year} {company}"
@@ -55,8 +55,8 @@
     "asOf": "Status as of {date}. The source is the status tables in the project documents."
   },
   "notice": {
-    "notLiveTitle": "Not live yet",
-    "notLive": "{product} is not live yet. You cannot use the product today. Every capability on this site shows its current status."
+    "notLiveTitle": "The sign-in server is running",
+    "notLive": "The {product} sign-in server is running. Paid sales have not started yet. Every capability on this site shows its current status."
   },
   "logo": {
     "name": "{product} logo",

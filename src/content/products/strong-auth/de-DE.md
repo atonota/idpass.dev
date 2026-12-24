@@ -41,7 +41,7 @@ Strong Auth ergänzt einen Plan von {{PRODUCT_NAME}}. Zweiter Schritt und Passke
 <details>
 <summary>Kann ich Strong Auth heute schon nutzen?</summary>
 
-Noch nicht. {{PRODUCT_NAME}} ist noch nicht in Betrieb. Den zweiten Schritt gibt es bereits im Anmeldeablauf. Wiederherstellung, Geräteverwaltung und Abmeldeumfang sind noch nicht gebaut.
+Der zweite Schritt gehört zum Anmeldeablauf. Authenticator-Apps, Passkeys und Wiederherstellungscodes sind bereit. Auch das Vergessen eines Geräts und die Abmeldung überall sind bereit. Der kostenpflichtige Verkauf hat noch nicht begonnen.
 
 </details>
 

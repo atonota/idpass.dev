@@ -28,4 +28,4 @@ Parolalar unutulur, başka yerlerde yeniden kullanılır, çalınır. İnsanlar�
 
 ## Bugünkü durum ve sonraki adım
 
-Hedef, ne unutulacak bir parolası ne de kötüye kullanılacak yeni bir açığı olan bir giriş yolu. Bağlantı bugün de yalnız bir kez çalışır. Herkese aynı yanıt ve ekrandaki ayrı onay ise henüz denenmedi. Kullanıcılarınızın bugün parolası varsa [Eski giriş sisteminden geçiş](service:migration) hizmeti geçişi planlar. Yeni bir uygulama için [Bağlantı kurulumu](service:onboarding) hizmetiyle başlayın.
+Hedef, ne unutulacak bir parolası ne de kötüye kullanılacak yeni bir açığı olan bir giriş yolu. Bağlantı yalnız bir kez çalışır. Ekrandaki ayrı onay testlerden geçti. Herkese aynı yanıt kuralı üzerinde çalışıyoruz. Bu giriş yolu sunucuda açılınca kullanıma girer. Kullanıcılarınızın bugün parolası varsa [Eski giriş sisteminden geçiş](service:migration) hizmeti geçişi planlar. Yeni bir uygulama için [Bağlantı kurulumu](service:onboarding) hizmetiyle başlayın.

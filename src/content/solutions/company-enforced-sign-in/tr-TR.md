@@ -37,6 +37,6 @@ E-postaya gelen bir bağlantı da hesapları bağlamaz. Adresinizi bilmek kimsen
 
 <div data-embed="capabilities"></div>
 
-## Henüz eksik olanlar
+## Ayrılan kişi, uygulamalardan da ayrılır
 
-Hedef açık: Şirketten ayrılan kişi uygulamalarınızdan da ayrılmalı. Oraya varmadan önce yapılacak işler var. Alan adının DNS ile denetlenmesi şimdilik yalnızca planlandı. DNS, alan adlarının kayıtlarını tutan sistemdir. Bu denetim gelene kadar istisna kaydı bir kanıt ister. Hesap bağlamanın arka planını [E-posta adresi tek başına hesap bağlamaz](resource:email-linking) yazısında okuyun.
+Şirketten ayrılan kişi uygulamalarınızdan da ayrılır. Kurum imzalı bir bildirim gönderir. Sistem o kişinin kurum hesabını kapatır ve açık oturumlarını sonlandırır. Microsoft Entra ID ile kurumsal giriş de hazırdır. Alan adının size ait olduğunu DNS kaydı kanıtlar. DNS, alan adlarının kayıtlarını tutan sistemdir. Kuruluşun e-posta alan adı için ayrı denetim üzerinde çalışıyoruz. Bu denetim bitene kadar istisna kaydı bir kanıt ister. Hesap bağlamanın arka planını [E-posta adresi tek başına hesap bağlamaz](resource:email-linking) yazısında okuyun.

@@ -6,80 +6,572 @@
   "order": 1,
   "status": "progress",
   "demo": true,
-  "demo_note": "Capabilities, statuses and requirement ids are real product facts (guideline status tables, 24 Nov 2026). Cloud prices are provisional. The testimonial is demo content.",
+  "demo_note": "Capabilities, statuses and requirement ids are real product facts (guideline status tables, 24 Dec 2026). Cloud prices are provisional. The testimonial is demo content.",
   "capabilities": [
-    { "id": "social-sign-in", "group": "signIn", "req": "G-159", "status": "progress", "value_prop": true,
-      "title": { "de-DE": "Sie melden sich mit einem bekannten Konto an.", "en-GB": "You sign in with an account you already have", "tr-TR": "Bildiğiniz hesapla girersiniz" },
-      "text": { "de-DE": "Sie werden sich mit Google, Apple oder LinkedIn anmelden können.", "en-GB": "You will be able to sign in with Google, Apple or LinkedIn.", "tr-TR": "Google, Apple ve LinkedIn hesabınızla giriş yapabileceksiniz." },
-      "note": { "de-DE": "Der Code für die Plattformliste ist geschrieben. Echte Plattformkonten sind noch nicht eingerichtet.", "en-GB": "The code for the platform list has been written. Real platform accounts have not been set up yet.", "tr-TR": "Platform listesinin kodu yazıldı. Gerçek platform hesapları henüz açılmadı." } },
-    { "id": "no-email-linking", "group": "account", "req": "G-160", "status": "progress", "value_prop": true,
-      "title": { "de-DE": "Niemand kann in Ihrem Namen ein Konto anlegen.", "en-GB": "Nobody can open an account in your name", "tr-TR": "Başkası sizin adınıza hesap açamaz" },
-      "text": { "de-DE": "Eine E-Mail-Adresse allein verknüpft keine Konten.", "en-GB": "An email address alone never links accounts.", "tr-TR": "E-posta adresi tek başına hesap bağlamaz." },
-      "note": { "de-DE": "Die Regel hat den lokalen Test bestanden. Im Live-Betrieb wurde sie noch nicht geprüft.", "en-GB": "The rule passed the local tests. It has not been tried on a live server.", "tr-TR": "Kural yerel testten geçti. Kural canlı sunucuda denenmedi." } },
-    { "id": "company-sign-in", "group": "account", "req": "G-160", "status": "progress", "value_prop": true,
-      "title": { "de-DE": "Ihr Unternehmen kann seine eigene Anmeldung vorschreiben.", "en-GB": "Your company can require its own sign-in", "tr-TR": "Şirketiniz kendi girişini zorunlu kılabilir" },
-      "text": { "de-DE": "Dann können sich Beschäftigte nicht mit einem privaten Social-Media-Konto anmelden.", "en-GB": "Staff then cannot sign in with a personal social account.", "tr-TR": "O zaman çalışanlar sosyal hesaplarıyla giremez." },
-      "note": { "de-DE": "Der Code für die Prüfung des Identitätsanbieters ist geschrieben. Der Code, der die nötige Rolle vergibt, fehlt noch.", "en-GB": "The check for the company provider has been written. The code that grants the required role is still missing.", "tr-TR": "Şirket sağlayıcısının denetimi yazıldı. Üyeliğe göre rol veren kod henüz yazılmadı." } },
-    { "id": "magic-link", "group": "signIn", "req": "G-162", "status": "progress", "value_prop": true,
-      "title": { "de-DE": "Sie melden sich ohne Passwort an.", "en-GB": "You sign in without a password", "tr-TR": "Parola yazmadan girersiniz" },
-      "text": { "de-DE": "Sie erhalten per E-Mail einen Link, der nur einmal gilt.", "en-GB": "You receive a single-use link by email.", "tr-TR": "E-postanıza tek kullanımlık bir bağlantı gelir." },
-      "note": { "de-DE": "Der Link gilt nur einmal. Die zusätzliche Bestätigung auf dem Bildschirm wurde noch nicht erprobt.", "en-GB": "The link works only once. The separate confirmation on screen has not been tried yet.", "tr-TR": "Bağlantı tek kullanımlıktır. Ekrandaki ayrı onay henüz denenmedi." } },
-    { "id": "second-step", "group": "signIn", "req": "G-163", "status": "progress", "value_prop": true,
-      "title": { "de-DE": "Sie können der Anmeldung einen zweiten Schritt hinzufügen.", "en-GB": "You can add a second step to sign-in", "tr-TR": "Girişe ikinci bir adım ekleyebilirsiniz" },
-      "text": { "de-DE": "Zum Beispiel einen Passkey oder einen Code auf dem Telefon.", "en-GB": "For example a passkey or a code on your phone.", "tr-TR": "Örneğin geçiş anahtarı ya da telefondaki kod kullanılır." },
-      "note": { "de-DE": "Den zweiten Schritt gibt es. Die Kontowiederherstellung gibt es noch nicht.", "en-GB": "The second step exists. Account recovery does not exist yet.", "tr-TR": "İkinci adım var. Hesap kurtarma henüz yok." } },
-    { "id": "action-decision", "group": "permission", "req": "G-161", "status": "progress", "value_prop": true,
-      "title": { "de-DE": "Jede Aktion wird einzeln geprüft.", "en-GB": "Every action is checked on its own", "tr-TR": "Her işlem ayrıca denetlenir" },
-      "text": { "de-DE": "Eine Anmeldung erlaubt noch nicht jede Aktion.", "en-GB": "Signing in does not allow every action.", "tr-TR": "Giriş yapmak her işleme izin vermez." },
-      "note": { "de-DE": "Die Entscheidung ist an die Anwendungsschicht angebunden. Im Live-Betrieb wurde sie noch nicht geprüft.", "en-GB": "The decision is connected to the application layer. It has not been tried on a live server.", "tr-TR": "Karar uygulama katmanına bağlandı. Karar canlı sunucuda denenmedi." } },
-    { "id": "missing-rule", "group": "permission", "req": "G-167", "status": "progress", "value_prop": true,
-      "title": { "de-DE": "Eine fehlende Regel öffnet keine Aktion.", "en-GB": "A missing rule never opens an action", "tr-TR": "Eksik kural işlemi açmaz" },
-      "text": { "de-DE": "Wenn eine Regel keinen Wert hat, stoppt das System die Aktion.", "en-GB": "If a rule has no value, the system stops the action.", "tr-TR": "Bir kuralın değeri boşsa sistem işlemi durdurur." },
-      "note": { "de-DE": "Die Verantwortlichen haben die Werte noch nicht eingetragen.", "en-GB": "The rule owners have not entered the values yet.", "tr-TR": "Kural sahipleri değerleri henüz girmedi." } },
-    { "id": "facebook-x", "group": "signIn", "req": "G-159", "status": "planned",
-      "title": { "de-DE": "Anmeldung mit Facebook und X", "en-GB": "Sign-in with Facebook and X", "tr-TR": "Facebook ve X ile giriş" },
-      "text": { "de-DE": "Diese beiden Plattformen melden nicht, ob die E-Mail-Adresse bestätigt ist.", "en-GB": "These two platforms do not report whether the email address is confirmed.", "tr-TR": "Bu iki platform e-postanın doğrulandığını bildirmez." },
-      "note": { "de-DE": "Eine zusätzliche Prüfung ist noch nicht geschrieben. Bis dahin bleiben beide ausgeschaltet.", "en-GB": "An extra check has not been written yet. Until then both stay switched off.", "tr-TR": "Ek denetim henüz yazılmadı. O zamana kadar ikisi de kapalı kalır." } },
-    { "id": "domain-dns-check", "group": "account", "req": "G-160", "status": "planned",
-      "title": { "de-DE": "DNS-Prüfung der Firmendomain", "en-GB": "DNS check of the company domain", "tr-TR": "Şirket alan adının DNS ile denetlenmesi" },
-      "text": { "de-DE": "Das System soll prüfen, ob eine Domain wirklich zur Organisation gehört.", "en-GB": "The system will check whether a domain really belongs to the organisation.", "tr-TR": "Sistem alan adının gerçekten kuruluşa ait olduğunu denetleyecek." },
-      "note": { "de-DE": "Dieser Code ist noch nicht geschrieben.", "en-GB": "This code has not been written yet.", "tr-TR": "Bu kod henüz yazılmadı." } },
-    { "id": "same-answer", "group": "account", "req": "G-162", "status": "planned",
-      "title": { "de-DE": "Gleiche Antwort für alle und zusätzliche Bestätigung", "en-GB": "The same answer for everyone and a separate confirmation", "tr-TR": "Herkese aynı yanıt ve ekranda ayrı onay" },
-      "text": { "de-DE": "Das System antwortet allen gleich: „Prüfen Sie Ihr E-Mail-Postfach.“ So verrät es nicht, ob ein Konto besteht.", "en-GB": "The system gives everyone the same answer: “Check your email.” So it never reveals whether an account exists.", "tr-TR": "Sistem herkese aynı yanıtı verir. Bu yanıt “E-postanızı kontrol edin.” cümlesidir. Böylece hesabın olup olmadığı anlaşılmaz." },
-      "note": { "de-DE": "Beide Abläufe wurden noch nicht erprobt.", "en-GB": "Neither behaviour has been tried yet.", "tr-TR": "Bu iki davranış henüz denenmedi." } },
-    { "id": "recovery", "group": "account", "req": "G-163", "status": "planned",
-      "title": { "de-DE": "Wiederherstellung, Geräte und Abmeldung", "en-GB": "Recovery, devices and sign-out", "tr-TR": "Kurtarma, cihaz ve çıkış" },
-      "text": { "de-DE": "Die Kontowiederherstellung erhält eine eigene Prüfung. Sie können ein gespeichertes Gerät entfernen und den Umfang der Abmeldung wählen.", "en-GB": "Account recovery will go through a separate review. You will be able to forget a device and choose what sign-out covers.", "tr-TR": "Hesap kurtarma ayrı bir inceleme olacak. Bir cihazı unutabilecek ve çıkışın kapsamını seçebileceksiniz." },
-      "note": { "de-DE": "Diese Abläufe sind noch nicht gebaut.", "en-GB": "These flows have not been built yet.", "tr-TR": "Bu akışlar henüz yapılmadı." } },
-    { "id": "paid-plan-gate", "group": "permission", "req": "G-166", "status": "progress",
-      "title": { "de-DE": "Kein kostenpflichtiger Plan ohne Preisregel", "en-GB": "No paid plan without a price rule", "tr-TR": "Fiyat kuralı yokken ücretli plan açılmaz" },
-      "text": { "de-DE": "Solange die Preisregel leer ist, öffnet das System keinen kostenpflichtigen Plan.", "en-GB": "As long as the price rule is empty, the system does not unlock any paid plan.", "tr-TR": "Fiyat kuralı boş kaldıkça sistem ücretli plan açmaz." },
-      "note": { "de-DE": "Die Preise sind vorläufig. Sie können noch kein kostenpflichtiges Abo abschließen.", "en-GB": "Prices are provisional. Paid subscriptions are not available yet.", "tr-TR": "Fiyatlar henüz kesinleşmedi. Ücretli abonelik henüz başlamadı." } },
-    { "id": "verification-inbox", "group": "verification", "req": "G-164", "status": "progress",
-      "title": { "de-DE": "Prüfmeldungen werden sicher verarbeitet.", "en-GB": "Verification messages are handled safely", "tr-TR": "Doğrulama bildirimleri güvenle işlenir" },
-      "text": { "de-DE": "Eine Meldung mit ungültiger Signatur wird abgewiesen. Dieselbe Meldung wird nie zweimal verarbeitet.", "en-GB": "A message with an invalid signature is rejected. The same message is never processed twice.", "tr-TR": "İmzası geçersiz bildirim reddedilir. Aynı bildirim iki kez işlenmez." },
-      "note": { "de-DE": "Der Empfang ist in der Anwendungsschicht vorhanden. Ein Prüfanbieter ist noch nicht gewählt. Bis dahin weist der Empfang jede Meldung ab.", "en-GB": "The receiving code exists in the application layer. No verification provider has been chosen. Until then it rejects every message.", "tr-TR": "Bildirimleri alan kod uygulama katmanında var. Doğrulama sağlayıcısı henüz seçilmedi. Bu yüzden kod şimdilik her bildirimi geri çevirir." } },
-    { "id": "id-verification", "group": "verification", "req": "G-164", "status": "planned",
-      "title": { "de-DE": "Identitätsprüfung mit Dokument und Gesicht", "en-GB": "Identity verification with a document and a face check", "tr-TR": "Belge ve yüz ile kimlik doğrulama" },
-      "text": { "de-DE": "Ein externer Anbieter wird Ausweis und Gesicht prüfen.", "en-GB": "An external provider will check the ID document and the face.", "tr-TR": "Dış bir sağlayıcı kimlik belgesini ve yüzü inceleyecek." },
-      "note": { "de-DE": "Ein Anbieter ist noch nicht gewählt. Der Code, der die Prüfung startet, fehlt.", "en-GB": "No provider has been chosen. The code that starts the check does not exist yet.", "tr-TR": "Sağlayıcı henüz seçilmedi. Doğrulamayı başlatan kod yok." } },
-    { "id": "brand-screens", "group": "platform", "req": "G-157", "status": "ready",
-      "title": { "de-DE": "Anmeldeseite und E-Mails zeigen den Produktnamen", "en-GB": "The sign-in screen and emails show the product name", "tr-TR": "Giriş ekranı ve e-postalar ürünün adını gösterir" },
-      "text": { "de-DE": "Die heutige Anmeldeseite nutzt das mitgelieferte Theme-System der Identitätsschicht.", "en-GB": "Today's sign-in screen uses the identity layer's own theme structure.", "tr-TR": "Bugünkü giriş ekranı kimlik katmanının kendi tema yapısıyla yazıldı." },
-      "note": { "de-DE": "Der Test lief nur lokal. Im Live-Betrieb wurde der Name noch nicht geprüft.", "en-GB": "The test only ran locally. The name has not been checked on a live server.", "tr-TR": "Test yalnız yerel ortamda geçti. Ad canlı sunucuda denenmedi." } },
-    { "id": "own-sign-in-screens", "group": "platform", "status": "planned",
-      "title": { "de-DE": "Eigene Anmeldeseiten in React", "en-GB": "Our own sign-in screens in React", "tr-TR": "React ile kendi giriş ekranlarımız" },
-      "text": { "de-DE": "Die Anmeldeseiten werden mit einem Werkzeug zur Gestaltung der Anmeldeseiten in React geschrieben. So sehen sie nicht wie die Standardmasken der Identitätsschicht aus. Die Identitätsschicht liefert sie weiter aus und behält die Sicherheitsabläufe.", "en-GB": "The sign-in screens will be written in React with a tool for designing the sign-in pages. So they will not look like the identity layer's stock screens. The identity layer still serves them and keeps the security flows.", "tr-TR": "Giriş ekranlarını React ile yazacağız. Bunun için giriş sayfalarını tasarlamaya yarayan bir araç kullanacağız. Böylece ekranlar kimlik katmanının hazır ekranlarına benzemeyecek. Ekranları yine kimlik katmanı sunacak ve güvenlik akışlarını koruyacak." },
-      "note": { "de-DE": "Diese Seiten sind noch nicht gebaut.", "en-GB": "These screens have not been built yet.", "tr-TR": "Bu ekranlar henüz yapılmadı." } },
-    { "id": "own-domain", "group": "platform", "req": "G-158", "status": "planned",
-      "title": { "de-DE": "Anmeldung unter eigener Adresse", "en-GB": "Sign-in at the product's own address", "tr-TR": "Ürünün kendi adresinden giriş" },
-      "text": { "de-DE": "Die Anmeldeseite wird unter {{LOGIN_HOST}} laufen. Die Adresse kommt aus der Konfiguration.", "en-GB": "The sign-in screen will run at {{LOGIN_HOST}}. The address comes from configuration.", "tr-TR": "Giriş ekranı {{LOGIN_HOST}} adresinde çalışacak. Adres ayardan gelir." },
-      "note": { "de-DE": "Der DNS-Eintrag und ein Test der Live-Adresse fehlen noch.", "en-GB": "The DNS record and a test of the live address are still missing.", "tr-TR": "DNS kaydı ve canlı adres denemesi henüz yapılmadı." } },
-    { "id": "licence-boundary", "group": "platform", "req": "G-157", "status": "ready",
-      "title": { "de-DE": "Produktgrenze und zwei getrennte Lizenzen", "en-GB": "Product boundary and two separate licences", "tr-TR": "Ürün sınırı ve iki ayrı lisans" },
-      "text": { "de-DE": "Unser eigener Code steht unter der MIT-Lizenz. Die Open-Source-Bausteine, auf denen wir aufbauen, behalten ihre eigenen Lizenzen. Die vollständige Liste erhalten Sie auf Anfrage. Ihr Code wird weder kopiert noch verändert.", "en-GB": "The product's own code is MIT licensed. The open-source components it builds on keep their own licences. The full list is available on request. Their code is neither copied nor changed.", "tr-TR": "Ürünün kendi kodu MIT lisanslıdır. Ürün, açık kaynak bileşenler üzerine kurulur. Bu bileşenler kendi lisanslarını korur. Tam listeyi istek üzerine paylaşırız. Bileşenlerin kodu kopyalanmaz ve değiştirilmez." },
-      "note": { "de-DE": "Der Test lief nur lokal.", "en-GB": "The test only ran locally.", "tr-TR": "Test yalnız yerel ortamda geçti." } }
+    {
+      "id": "social-sign-in",
+      "group": "signIn",
+      "req": "G-159",
+      "status": "progress",
+      "value_prop": true,
+      "title": {
+        "de-DE": "Sie melden sich mit einem bekannten Konto an.",
+        "en-GB": "You sign in with an account you already have",
+        "tr-TR": "Bildiğiniz hesapla girersiniz"
+      },
+      "text": {
+        "de-DE": "Sie werden sich mit Google, Apple oder LinkedIn anmelden können.",
+        "en-GB": "You will be able to sign in with Google, Apple or LinkedIn.",
+        "tr-TR": "Google, Apple ve LinkedIn hesabınızla giriş yapabileceksiniz."
+      },
+      "note": {
+        "de-DE": "Der Code für Google, Apple und LinkedIn liegt im Hauptzweig. Diese Wege funktionieren, sobald die Plattformkonten eingerichtet sind.",
+        "en-GB": "The code for Google, Apple and LinkedIn is in the main branch. These routes work once the platform accounts are open.",
+        "tr-TR": "Google, Apple ve LinkedIn bağlantılarının kodu ana dalda. Platform hesapları açılınca bu yollar çalışır."
+      }
+    },
+    {
+      "id": "no-email-linking",
+      "group": "account",
+      "req": "G-160",
+      "status": "progress",
+      "value_prop": true,
+      "title": {
+        "de-DE": "Niemand kann in Ihrem Namen ein Konto anlegen.",
+        "en-GB": "Nobody can open an account in your name",
+        "tr-TR": "Başkası sizin adınıza hesap açamaz"
+      },
+      "text": {
+        "de-DE": "Eine E-Mail-Adresse allein verknüpft keine Konten.",
+        "en-GB": "An email address alone never links accounts.",
+        "tr-TR": "E-posta adresi tek başına hesap bağlamaz."
+      },
+      "note": {
+        "de-DE": "Die Regel liegt im Hauptzweig und hat ihre Tests bestanden.",
+        "en-GB": "The rule is in the main branch and passed its tests.",
+        "tr-TR": "Kural ana dalda ve testlerden geçti."
+      }
+    },
+    {
+      "id": "company-sign-in",
+      "group": "account",
+      "req": "G-160",
+      "status": "progress",
+      "value_prop": true,
+      "title": {
+        "de-DE": "Ihr Unternehmen kann seine eigene Anmeldung vorschreiben.",
+        "en-GB": "Your company can require its own sign-in",
+        "tr-TR": "Şirketiniz kendi girişini zorunlu kılabilir"
+      },
+      "text": {
+        "de-DE": "Dann können sich Beschäftigte nicht mit einem privaten Social-Media-Konto anmelden.",
+        "en-GB": "Staff then cannot sign in with a personal social account.",
+        "tr-TR": "O zaman çalışanlar sosyal hesaplarıyla giremez."
+      },
+      "note": {
+        "de-DE": "Rollen aus Firmengruppen und die Microsoft-Firmenanmeldung liegen im Hauptzweig. Die Anbindung weiterer Firmenanbieter läuft.",
+        "en-GB": "Roles from company groups and Microsoft company sign-in are in the main branch. Work on connecting other company providers continues.",
+        "tr-TR": "Kurum gruplarına bağlı roller ve Microsoft kurumsal girişi ana dalda. Başka kurumsal sağlayıcıları bağlama işi sürüyor."
+      }
+    },
+    {
+      "id": "magic-link",
+      "group": "signIn",
+      "req": "G-162",
+      "status": "progress",
+      "value_prop": true,
+      "title": {
+        "de-DE": "Sie melden sich ohne Passwort an.",
+        "en-GB": "You sign in without a password",
+        "tr-TR": "Parola yazmadan girersiniz"
+      },
+      "text": {
+        "de-DE": "Sie erhalten per E-Mail einen Link, der nur einmal gilt.",
+        "en-GB": "You receive a single-use link by email.",
+        "tr-TR": "E-postanıza tek kullanımlık bir bağlantı gelir."
+      },
+      "note": {
+        "de-DE": "Der Link gilt nur einmal. Die zusätzliche Bestätigung auf dem Bildschirm hat ihre Tests bestanden. Auf dem Server ist dieser Weg noch nicht eingeschaltet.",
+        "en-GB": "The link works only once. The separate confirmation on screen passed its tests. This route is not yet switched on at the server.",
+        "tr-TR": "Bağlantı tek kullanımlıktır. Ekrandaki ayrı onay testlerden geçti. Bu giriş yolu sunucuda henüz açılmadı."
+      }
+    },
+    {
+      "id": "second-step",
+      "group": "signIn",
+      "req": "G-163",
+      "status": "progress",
+      "value_prop": true,
+      "title": {
+        "de-DE": "Sie können der Anmeldung einen zweiten Schritt hinzufügen.",
+        "en-GB": "You can add a second step to sign-in",
+        "tr-TR": "Girişe ikinci bir adım ekleyebilirsiniz"
+      },
+      "text": {
+        "de-DE": "Zum Beispiel einen Passkey oder einen Code auf dem Telefon.",
+        "en-GB": "For example a passkey or a code on your phone.",
+        "tr-TR": "Örneğin geçiş anahtarı ya da telefondaki kod kullanılır."
+      },
+      "note": {
+        "de-DE": "Authenticator-Apps, Passkeys und Wiederherstellungscodes liegen im Hauptzweig. Der Pflichtschritt für Administratoren ist in Arbeit.",
+        "en-GB": "Authenticator apps, passkeys and recovery codes are in the main branch. Work on a required second step for administrators continues.",
+        "tr-TR": "Doğrulama uygulaması, geçiş anahtarı ve kurtarma kodları ana dalda. Yöneticiye zorunlu ikinci adım işi sürüyor."
+      }
+    },
+    {
+      "id": "action-decision",
+      "group": "permission",
+      "req": "G-161",
+      "status": "progress",
+      "value_prop": true,
+      "title": {
+        "de-DE": "Jede Aktion wird einzeln geprüft.",
+        "en-GB": "Every action is checked on its own",
+        "tr-TR": "Her işlem ayrıca denetlenir"
+      },
+      "text": {
+        "de-DE": "Eine Anmeldung erlaubt noch nicht jede Aktion.",
+        "en-GB": "Signing in does not allow every action.",
+        "tr-TR": "Giriş yapmak her işleme izin vermez."
+      },
+      "note": {
+        "de-DE": "Die Entscheidung ist an die Anwendungsschicht angebunden. Diese Schicht stellt corecore bereit.",
+        "en-GB": "The decision is connected to the application layer. corecore provides this layer.",
+        "tr-TR": "Karar uygulama katmanına bağlandı. Bu katmanı corecore sağlar."
+      }
+    },
+    {
+      "id": "missing-rule",
+      "group": "permission",
+      "req": "G-167",
+      "status": "progress",
+      "value_prop": true,
+      "title": {
+        "de-DE": "Eine fehlende Regel öffnet keine Aktion.",
+        "en-GB": "A missing rule never opens an action",
+        "tr-TR": "Eksik kural işlemi açmaz"
+      },
+      "text": {
+        "de-DE": "Wenn eine Regel keinen Wert hat, stoppt das System die Aktion.",
+        "en-GB": "If a rule has no value, the system stops the action.",
+        "tr-TR": "Bir kuralın değeri boşsa sistem işlemi durdurur."
+      },
+      "note": {
+        "de-DE": "Die Verantwortlichen haben die Werte noch nicht eingetragen.",
+        "en-GB": "The rule owners have not entered the values yet.",
+        "tr-TR": "Kural sahipleri değerleri henüz girmedi."
+      }
+    },
+    {
+      "id": "facebook-x",
+      "group": "signIn",
+      "req": "G-159",
+      "status": "progress",
+      "title": {
+        "de-DE": "Anmeldung mit Facebook und X",
+        "en-GB": "Sign-in with Facebook and X",
+        "tr-TR": "Facebook ve X ile giriş"
+      },
+      "text": {
+        "de-DE": "Diese beiden Plattformen melden nicht, ob die E-Mail-Adresse bestätigt ist. Deshalb vertraut das System diesen Adressen nicht.",
+        "en-GB": "These two platforms do not report whether the email address is confirmed. So the system never trusts these addresses.",
+        "tr-TR": "Bu iki platform e-postanın doğrulandığını bildirmez. Bu yüzden sistem bu adreslere güvenmez."
+      },
+      "note": {
+        "de-DE": "Der Code liegt im Hauptzweig. Beide Wege funktionieren, sobald die Plattformkonten eingerichtet sind.",
+        "en-GB": "The code is in the main branch. Both routes work once the platform accounts are open.",
+        "tr-TR": "Kod ana dalda. Platform hesapları açılınca iki yol da çalışır."
+      }
+    },
+    {
+      "id": "domain-dns-check",
+      "group": "account",
+      "req": "G-160",
+      "status": "progress",
+      "title": {
+        "de-DE": "DNS-Prüfung der Firmendomain",
+        "en-GB": "DNS check of the company domain",
+        "tr-TR": "Şirket alan adının DNS ile denetlenmesi"
+      },
+      "text": {
+        "de-DE": "Das System weist per DNS-Eintrag nach, dass eine Domain Ihnen gehört.",
+        "en-GB": "The system proves with a DNS record that a domain belongs to you.",
+        "tr-TR": "Sistem alan adının size ait olduğunu DNS kaydıyla kanıtlar."
+      },
+      "note": {
+        "de-DE": "Der DNS-Nachweis liegt im Hauptzweig und gilt für eine eigene Anmeldeadresse. Eine eigene Prüfung der E-Mail-Domain der Organisation ist in Arbeit.",
+        "en-GB": "The DNS proof is in the main branch and works for a custom sign-in address. A separate check for the organisation's email domain is under way.",
+        "tr-TR": "DNS kanıtı ana dalda ve özel giriş adresi için çalışır. Kuruluşun e-posta alan adı için ayrı denetim sürüyor."
+      }
+    },
+    {
+      "id": "same-answer",
+      "group": "account",
+      "req": "G-162",
+      "status": "progress",
+      "title": {
+        "de-DE": "Gleiche Antwort für alle und zusätzliche Bestätigung",
+        "en-GB": "The same answer for everyone and a separate confirmation",
+        "tr-TR": "Herkese aynı yanıt ve ekranda ayrı onay"
+      },
+      "text": {
+        "de-DE": "Das System antwortet allen gleich: „Prüfen Sie Ihr E-Mail-Postfach.“ So verrät es nicht, ob ein Konto besteht.",
+        "en-GB": "The system gives everyone the same answer: “Check your email.” So it never reveals whether an account exists.",
+        "tr-TR": "Sistem herkese aynı yanıtı verir. Bu yanıt “E-postanızı kontrol edin.” cümlesidir. Böylece hesabın olup olmadığı anlaşılmaz."
+      },
+      "note": {
+        "de-DE": "Die zusätzliche Bestätigung hat ihre Tests bestanden. Die Regel der gleichen Antwort ist in Arbeit.",
+        "en-GB": "The separate confirmation on screen passed its tests. The same-answer rule is under way.",
+        "tr-TR": "Ekrandaki ayrı onay testlerden geçti. Herkese aynı yanıt kuralı sürüyor."
+      }
+    },
+    {
+      "id": "recovery",
+      "group": "account",
+      "req": "G-163",
+      "status": "progress",
+      "title": {
+        "de-DE": "Wiederherstellung, Geräte und Abmeldung",
+        "en-GB": "Recovery, devices and sign-out",
+        "tr-TR": "Kurtarma, cihaz ve çıkış"
+      },
+      "text": {
+        "de-DE": "Mit Wiederherstellungscodes kommen Sie zurück in Ihr Konto. Sie können ein Gerät vergessen und sich auf allen Geräten abmelden.",
+        "en-GB": "Recovery codes bring you back into your account. You can forget a device and sign out of every device.",
+        "tr-TR": "Kurtarma kodlarıyla hesabınıza geri dönersiniz. Bir cihazı unutabilir ve bütün cihazlardan çıkabilirsiniz."
+      },
+      "note": {
+        "de-DE": "Wiederherstellungscodes, das Vergessen eines Geräts und die Abmeldung überall liegen im Hauptzweig. Das Beenden der Sitzung eines verlorenen Telefons ist in Arbeit.",
+        "en-GB": "Recovery codes, forgetting a device and signing out everywhere are in the main branch. Closing the session of a lost phone is under way.",
+        "tr-TR": "Kurtarma kodları, cihaz unutma ve tüm cihazlardan çıkış ana dalda. Kayıp telefonun oturumunu kapatma işi sürüyor."
+      }
+    },
+    {
+      "id": "paid-plan-gate",
+      "group": "permission",
+      "req": "G-166",
+      "status": "progress",
+      "title": {
+        "de-DE": "Kein kostenpflichtiger Plan ohne Preisregel",
+        "en-GB": "No paid plan without a price rule",
+        "tr-TR": "Fiyat kuralı yokken ücretli plan açılmaz"
+      },
+      "text": {
+        "de-DE": "Solange die Preisregel leer ist, öffnet das System keinen kostenpflichtigen Plan.",
+        "en-GB": "As long as the price rule is empty, the system does not unlock any paid plan.",
+        "tr-TR": "Fiyat kuralı boş kaldıkça sistem ücretli plan açmaz."
+      },
+      "note": {
+        "de-DE": "Die Preise sind vorläufig. Sie können noch kein kostenpflichtiges Abo abschließen.",
+        "en-GB": "Prices are provisional. Paid subscriptions are not available yet.",
+        "tr-TR": "Fiyatlar henüz kesinleşmedi. Ücretli abonelik henüz başlamadı."
+      }
+    },
+    {
+      "id": "verification-inbox",
+      "group": "verification",
+      "req": "G-164",
+      "status": "progress",
+      "title": {
+        "de-DE": "Prüfmeldungen werden sicher verarbeitet.",
+        "en-GB": "Verification messages are handled safely",
+        "tr-TR": "Doğrulama bildirimleri güvenle işlenir"
+      },
+      "text": {
+        "de-DE": "Eine Meldung mit ungültiger Signatur wird abgewiesen. Dieselbe Meldung wird nie zweimal verarbeitet.",
+        "en-GB": "A message with an invalid signature is rejected. The same message is never processed twice.",
+        "tr-TR": "İmzası geçersiz bildirim reddedilir. Aynı bildirim iki kez işlenmez."
+      },
+      "note": {
+        "de-DE": "Der Empfang ist in der Anwendungsschicht vorhanden. Ein Prüfanbieter ist noch nicht gewählt. Bis dahin weist der Empfang jede Meldung ab.",
+        "en-GB": "The receiving code exists in the application layer. No verification provider has been chosen. Until then it rejects every message.",
+        "tr-TR": "Bildirimleri alan kod uygulama katmanında var. Doğrulama sağlayıcısı henüz seçilmedi. Bu yüzden kod şimdilik her bildirimi geri çevirir."
+      }
+    },
+    {
+      "id": "id-verification",
+      "group": "verification",
+      "req": "G-164",
+      "status": "planned",
+      "title": {
+        "de-DE": "Identitätsprüfung mit Dokument und Gesicht",
+        "en-GB": "Identity verification with a document and a face check",
+        "tr-TR": "Belge ve yüz ile kimlik doğrulama"
+      },
+      "text": {
+        "de-DE": "Ein externer Anbieter wird Ausweis und Gesicht prüfen.",
+        "en-GB": "An external provider will check the ID document and the face.",
+        "tr-TR": "Dış bir sağlayıcı kimlik belgesini ve yüzü inceleyecek."
+      },
+      "note": {
+        "de-DE": "Ein Anbieter ist noch nicht gewählt. Der Code, der die Prüfung startet, fehlt.",
+        "en-GB": "No provider has been chosen. The code that starts the check does not exist yet.",
+        "tr-TR": "Sağlayıcı henüz seçilmedi. Doğrulamayı başlatan kod yok."
+      }
+    },
+    {
+      "id": "brand-screens",
+      "group": "platform",
+      "req": "G-157",
+      "status": "ready",
+      "title": {
+        "de-DE": "Anmeldeseite und E-Mails zeigen den Produktnamen",
+        "en-GB": "The sign-in screen and emails show the product name",
+        "tr-TR": "Giriş ekranı ve e-postalar ürünün adını gösterir"
+      },
+      "text": {
+        "de-DE": "Anmeldeseite und E-Mails nutzen das Theme-System der Identitätsschicht.",
+        "en-GB": "The sign-in screen and emails use the identity layer's own theme structure.",
+        "tr-TR": "Giriş ekranı ve e-postalar kimlik katmanının kendi tema yapısıyla yazıldı."
+      },
+      "note": {
+        "de-DE": "Anmeldeseite und E-Mails zeigen den Produktnamen auf dem Live-Server.",
+        "en-GB": "The sign-in screen and the emails show the product name on the live server.",
+        "tr-TR": "Giriş ekranı ve e-postalar canlı sunucuda ürün adını gösterir."
+      }
+    },
+    {
+      "id": "own-sign-in-screens",
+      "group": "platform",
+      "status": "planned",
+      "title": {
+        "de-DE": "Eigene Anmeldeseiten in React",
+        "en-GB": "Our own sign-in screens in React",
+        "tr-TR": "React ile kendi giriş ekranlarımız"
+      },
+      "text": {
+        "de-DE": "Die Anmeldeseiten werden mit einem Werkzeug zur Gestaltung der Anmeldeseiten in React geschrieben. So sehen sie nicht wie die Standardmasken der Identitätsschicht aus. Die Identitätsschicht liefert sie weiter aus und behält die Sicherheitsabläufe.",
+        "en-GB": "The sign-in screens will be written in React with a tool for designing the sign-in pages. So they will not look like the identity layer's stock screens. The identity layer still serves them and keeps the security flows.",
+        "tr-TR": "Giriş ekranlarını React ile yazacağız. Bunun için giriş sayfalarını tasarlamaya yarayan bir araç kullanacağız. Böylece ekranlar kimlik katmanının hazır ekranlarına benzemeyecek. Ekranları yine kimlik katmanı sunacak ve güvenlik akışlarını koruyacak."
+      },
+      "note": {
+        "de-DE": "Diese Seiten sind noch nicht gebaut.",
+        "en-GB": "These screens have not been built yet.",
+        "tr-TR": "Bu ekranlar henüz yapılmadı."
+      }
+    },
+    {
+      "id": "own-domain",
+      "group": "platform",
+      "req": "G-158",
+      "status": "ready",
+      "title": {
+        "de-DE": "Anmeldung unter eigener Adresse",
+        "en-GB": "Sign-in at the product's own address",
+        "tr-TR": "Ürünün kendi adresinden giriş"
+      },
+      "text": {
+        "de-DE": "Die Anmeldeseite läuft unter {{LOGIN_HOST}}. Die Adresse kommt aus der Konfiguration.",
+        "en-GB": "The sign-in screen runs at {{LOGIN_HOST}}. The address comes from configuration.",
+        "tr-TR": "Giriş ekranı {{LOGIN_HOST}} adresinde çalışır. Adres ayardan gelir."
+      },
+      "note": {
+        "de-DE": "Die Adresse ist live. Anmeldung, Registrierung und Passwort-Zurücksetzen sind offen.",
+        "en-GB": "The address is live. Sign-in, registration and password reset are open.",
+        "tr-TR": "Adres canlıda çalışır. Giriş, kayıt ve parola sıfırlama açıktır."
+      }
+    },
+    {
+      "id": "licence-boundary",
+      "group": "platform",
+      "req": "G-157",
+      "status": "ready",
+      "title": {
+        "de-DE": "Produktgrenze und zwei getrennte Lizenzen",
+        "en-GB": "Product boundary and two separate licences",
+        "tr-TR": "Ürün sınırı ve iki ayrı lisans"
+      },
+      "text": {
+        "de-DE": "Unser eigener Code steht unter der MIT-Lizenz. Die Open-Source-Bausteine, auf denen wir aufbauen, behalten ihre eigenen Lizenzen. Die vollständige Liste erhalten Sie auf Anfrage. Ihr Code wird weder kopiert noch verändert.",
+        "en-GB": "The product's own code is MIT licensed. The open-source components it builds on keep their own licences. The full list is available on request. Their code is neither copied nor changed.",
+        "tr-TR": "Ürünün kendi kodu MIT lisanslıdır. Ürün, açık kaynak bileşenler üzerine kurulur. Bu bileşenler kendi lisanslarını korur. Tam listeyi istek üzerine paylaşırız. Bileşenlerin kodu kopyalanmaz ve değiştirilmez."
+      },
+      "note": {
+        "de-DE": "Die Lizenzdatei liegt im Hauptzweig.",
+        "en-GB": "The licence file is in the main branch.",
+        "tr-TR": "Lisans dosyası ana dalda."
+      }
+    },
+    {
+      "id": "app-framework",
+      "group": "platform",
+      "status": "ready",
+      "title": {
+        "de-DE": "Fertige Anbindung an das Anwendungs-Framework",
+        "en-GB": "A ready connection to the application framework",
+        "tr-TR": "Uygulama çatısına hazır bağlantı"
+      },
+      "text": {
+        "de-DE": "Anwendungen auf dem Anwendungs-Framework der Plattform verbinden sich über einen fertigen Weg mit {{PRODUCT_NAME}}. Das Verwaltungspaket wird auf einer leeren Site installiert.",
+        "en-GB": "Applications on the platform's application framework connect to {{PRODUCT_NAME}} through a ready path. The admin package installs on an empty site.",
+        "tr-TR": "Platformun uygulama çatısındaki uygulamalar {{PRODUCT_NAME}} ürününe hazır bir yolla bağlanır. Yönetim paketi boş bir siteye kurulur."
+      },
+      "note": {
+        "de-DE": "Installation, Abgleich und Beispielinstallation liegen im Hauptzweig.",
+        "en-GB": "Installation, sync and the sample setup are in the main branch.",
+        "tr-TR": "Kurulum, eşitleme ve örnek kurulum ana dalda."
+      }
+    },
+    {
+      "id": "sdks",
+      "group": "platform",
+      "status": "ready",
+      "title": {
+        "de-DE": "Fertige Beispiele für gängige Sprachen",
+        "en-GB": "Ready examples for common languages",
+        "tr-TR": "Yaygın diller için hazır örnekler"
+      },
+      "text": {
+        "de-DE": "Es gibt Beispiele für React, Vue, Next.js, Django, Flask, FastAPI und Laravel. Dazu kommen Beispiele für Symfony, Go, Java, .NET, Rust, TypeScript und Tauri.",
+        "en-GB": "There are examples for React, Vue, Next.js, Django, Flask, FastAPI and Laravel. There are also examples for Symfony, Go, Java, .NET, Rust, TypeScript and Tauri.",
+        "tr-TR": "React, Vue, Next.js, Django, Flask, FastAPI ve Laravel için örnek vardır. Symfony, Go, Java, .NET, Rust, TypeScript ve Tauri için de örnek vardır."
+      },
+      "note": {
+        "de-DE": "Jedes Beispiel lief in einem leeren Projekt. Capacitor, React Native, Flutter, Kotlin und Swift sind in Arbeit.",
+        "en-GB": "Each example ran in a clean project. Capacitor, React Native, Flutter, Kotlin and Swift are under way.",
+        "tr-TR": "Her örnek temiz bir projede çalıştı. Capacitor, React Native, Flutter, Kotlin ve Swift örnekleri sürüyor."
+      }
+    },
+    {
+      "id": "leaver",
+      "group": "account",
+      "status": "ready",
+      "title": {
+        "de-DE": "Wer geht, verliert den Zugang",
+        "en-GB": "A leaver loses access",
+        "tr-TR": "Ayrılan çalışanın erişimi kapanır"
+      },
+      "text": {
+        "de-DE": "Die Organisation sendet eine signierte Meldung. Das System schließt das Firmenkonto der Person und beendet ihre offenen Sitzungen.",
+        "en-GB": "The organisation sends a signed notice. The system closes that person's company account and ends their open sessions.",
+        "tr-TR": "Kurum imzalı bir bildirim gönderir. Sistem o kişinin kurum hesabını kapatır ve açık oturumlarını sonlandırır."
+      },
+      "note": {
+        "de-DE": "Die Verarbeitung der Meldung liegt im Hauptzweig und hat ihre Tests bestanden.",
+        "en-GB": "The notice handling is in the main branch and passed its tests.",
+        "tr-TR": "Bildirim kodu ana dalda ve testlerden geçti."
+      }
+    },
+    {
+      "id": "account-center",
+      "group": "account",
+      "status": "ready",
+      "title": {
+        "de-DE": "Sie verwalten Ihr Konto selbst",
+        "en-GB": "You manage your own account",
+        "tr-TR": "Hesabınızı kendiniz yönetirsiniz"
+      },
+      "text": {
+        "de-DE": "Sie sehen Ihre Geräte, Ihre Sitzungen und die Freigaben an Anwendungen. Sie laden Ihre Daten herunter, ändern Ihre Adresse oder löschen Ihr Konto.",
+        "en-GB": "You see your devices, your sessions and the permissions you gave to applications. You download your data, change your address or delete your account.",
+        "tr-TR": "Cihazlarınızı, oturumlarınızı ve uygulama izinlerinizi görürsünüz. Verinizi indirir, adresinizi değiştirir ya da hesabınızı silersiniz."
+      },
+      "note": {
+        "de-DE": "Sicherheitsbenachrichtigungen per E-Mail laufen auf dem Live-Server.",
+        "en-GB": "Security notice emails run on the live server.",
+        "tr-TR": "Güvenlik bildirimi e-postaları canlı sunucuda çalışır."
+      }
+    },
+    {
+      "id": "free-start",
+      "group": "platform",
+      "status": "ready",
+      "title": {
+        "de-DE": "Sie starten ohne Karte",
+        "en-GB": "You start without a card",
+        "tr-TR": "Kart vermeden başlarsınız"
+      },
+      "text": {
+        "de-DE": "Sie eröffnen Ihre erste Organisation ohne Kartendaten. Test- und Live-Konten bleiben getrennt.",
+        "en-GB": "You open your first organisation without card details. Trial and live accounts stay apart.",
+        "tr-TR": "İlk kurumunuzu kart bilgisi vermeden açarsınız. Deneme ve canlı hesaplar ayrı durur."
+      },
+      "note": {
+        "de-DE": "Auch der Zähler für die kostenlose Nutzung liegt im Hauptzweig.",
+        "en-GB": "The free usage counter is in the main branch too.",
+        "tr-TR": "Ücretsiz kullanım sayacı da ana dalda."
+      }
+    },
+    {
+      "id": "custom-domain",
+      "group": "platform",
+      "status": "progress",
+      "title": {
+        "de-DE": "Anmeldung unter Ihrer eigenen Domain",
+        "en-GB": "Sign-in at your own domain",
+        "tr-TR": "Kendi alan adınızdan giriş"
+      },
+      "text": {
+        "de-DE": "Die Anmeldeseite läuft unter Ihrer eigenen Domain. Das System weist vorher nach, dass die Domain Ihnen gehört.",
+        "en-GB": "The sign-in screen runs at your own domain. The system first proves that the domain is yours.",
+        "tr-TR": "Giriş ekranı sizin alan adınızda çalışır. Sistem önce alan adının size ait olduğunu kanıtlar."
+      },
+      "note": {
+        "de-DE": "Die Übernahme der Domain liegt im Hauptzweig. Die Zertifikatserneuerung ist in Arbeit.",
+        "en-GB": "Taking over the domain is in the main branch. Certificate renewal is under way.",
+        "tr-TR": "Alan adı devri ana dalda. Sertifika yenileme işi sürüyor."
+      }
+    },
+    {
+      "id": "enterprise",
+      "group": "permission",
+      "status": "ready",
+      "title": {
+        "de-DE": "Unternehmensprotokolle und Aufbewahrung",
+        "en-GB": "Company logging and retention rules",
+        "tr-TR": "Kurumsal kayıt ve saklama kuralları"
+      },
+      "text": {
+        "de-DE": "Ereignisse gehen an das Protokollsystem der Organisation. Jede Organisation hat ihre eigene Aufbewahrungsfrist. Endet der Vertrag, werden die Daten übergeben.",
+        "en-GB": "Events go to the organisation's own logging system. Each organisation has its own retention period. When the contract ends, the data is handed over.",
+        "tr-TR": "Olaylar kurumun kayıt sistemine iletilir. Her kurumun saklama süresi ayrıdır. Sözleşme bitince veri kuruma teslim edilir."
+      },
+      "note": {
+        "de-DE": "Auch befristete Administratorrechte liegen im Hauptzweig.",
+        "en-GB": "Time-limited administrator rights are in the main branch too.",
+        "tr-TR": "Süreli yönetici yetkisi de ana dalda."
+      }
+    },
+    {
+      "id": "dedicated",
+      "group": "platform",
+      "status": "ready",
+      "title": {
+        "de-DE": "Ein eigener Server",
+        "en-GB": "A server of your own",
+        "tr-TR": "Size ayrılmış sunucu"
+      },
+      "text": {
+        "de-DE": "Der Anmeldeverkehr Ihrer Organisation geht nur an den für Sie reservierten Server. Es gibt keinen stillen Rückfall auf den gemeinsamen Server.",
+        "en-GB": "Your organisation's sign-in traffic goes only to the server set aside for you. There is no quiet fall back to the shared server.",
+        "tr-TR": "Kurumunuzun giriş trafiği yalnız size ayrılan sunucuya gider. Ortak sunucuya sessizce geri dönülmez."
+      },
+      "note": {
+        "de-DE": "Der Routing-Code liegt im Hauptzweig und hat seine Tests bestanden.",
+        "en-GB": "The routing code is in the main branch and passed its tests.",
+        "tr-TR": "Yönlendirme kodu ana dalda ve testlerden geçti."
+      }
+    },
+    {
+      "id": "resilience",
+      "group": "platform",
+      "status": "progress",
+      "title": {
+        "de-DE": "Betrieb, der Ausfälle übersteht",
+        "en-GB": "Operations that survive outages",
+        "tr-TR": "Kesintiye dayanıklı işletim"
+      },
+      "text": {
+        "de-DE": "Zwei Anmeldeserver laufen zusammen. Sicherungen werden in einer getrennten Umgebung wiederhergestellt. Die Mail-Warteschlange erholt sich nach einem Ausfall.",
+        "en-GB": "Two sign-in servers run together. Backups are restored in a separate environment. The mail queue recovers after an outage.",
+        "tr-TR": "İki giriş sunucusu birlikte çalışır. Yedek ayrı bir ortamda geri yüklenir. Posta kuyruğu kesintiden sonra kurtarılır."
+      },
+      "note": {
+        "de-DE": "Diese Proben sind bestanden. Die Messung der Last- und Wiederherstellungsziele läuft.",
+        "en-GB": "These drills passed. Measuring the load and recovery targets is under way.",
+        "tr-TR": "Bu sınamalar geçti. Yük ve kurtarma hedeflerinin ölçümü sürüyor."
+      }
+    }
   ],
   "cloudPricing": {
     "freeUsers": 10000,
@@ -89,8 +581,21 @@
     "currency": "USD"
   },
   "testimonials": [
-    { "demo": true, "name": "Lena Hoffmann", "portrait": "portrait-lena-hoffmann", "company": "Nordlicht Logistik GmbH",
-      "role": { "de-DE": "Leiterin IT-Sicherheit", "en-GB": "Head of IT Security", "tr-TR": "Bilgi güvenliği yöneticisi" },
-      "quote": { "de-DE": "Drei Kundenportale, drei Anmeldungen, drei Baustellen. Im Pilotprojekt hatten wir nach einer Woche nur noch eine einzige Anmeldung. Und weil Anmeldung und Berechtigung getrennt sind, war unsere Prüfung plötzlich übersichtlich.", "en-GB": "Three customer portals, three sign-ins, three headaches. A week into the pilot, we had just one. And because sign-in and permission are kept apart, our audit was suddenly easy to follow.", "tr-TR": "Üç müşteri portalı, üç ayrı giriş, üç ayrı baş ağrısı. Bir hafta sonra tek bir girişimiz vardı. Giriş ile yetki birbirinden ayrıldığı için denetimimiz de bir anda berraklaştı." } }
+    {
+      "demo": true,
+      "name": "Lena Hoffmann",
+      "portrait": "portrait-lena-hoffmann",
+      "company": "Nordlicht Logistik GmbH",
+      "role": {
+        "de-DE": "Leiterin IT-Sicherheit",
+        "en-GB": "Head of IT Security",
+        "tr-TR": "Bilgi güvenliği yöneticisi"
+      },
+      "quote": {
+        "de-DE": "Drei Kundenportale, drei Anmeldungen, drei Baustellen. Im Pilotprojekt hatten wir nach einer Woche nur noch eine einzige Anmeldung. Und weil Anmeldung und Berechtigung getrennt sind, war unsere Prüfung plötzlich übersichtlich.",
+        "en-GB": "Three customer portals, three sign-ins, three headaches. A week into the pilot, we had just one. And because sign-in and permission are kept apart, our audit was suddenly easy to follow.",
+        "tr-TR": "Üç müşteri portalı, üç ayrı giriş, üç ayrı baş ağrısı. Bir hafta sonra tek bir girişimiz vardı. Giriş ile yetki birbirinden ayrıldığı için denetimimiz de bir anda berraklaştı."
+      }
+    }
   ]
 }

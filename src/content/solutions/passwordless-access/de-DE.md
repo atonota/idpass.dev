@@ -28,4 +28,4 @@ Gleichzeitig darf eine Anmeldung ohne Passwort keine neue Lücke öffnen. Sie da
 
 ## Ehrlicher Stand und nächster Schritt
 
-Das Ziel: ein Zugang ohne Passwort, das man vergessen könnte, und ohne neue Lücke. Schon heute gilt der Link nur einmal. Die gleiche Antwort für alle und die zusätzliche Bestätigung sind dagegen noch nicht erprobt. Melden sich Ihre Nutzerinnen und Nutzer bisher mit Passwort an, plant die [Migration](service:migration) den Umstieg. Für eine neue Anwendung beginnen Sie mit dem [Integrations-Onboarding](service:onboarding).
+Das Ziel: ein Zugang ohne Passwort, das man vergessen könnte, und ohne neue Lücke. Der Link gilt nur einmal. Die zusätzliche Bestätigung auf dem Bildschirm hat ihre Tests bestanden. An der gleichen Antwort für alle arbeiten wir. Der Weg geht in Betrieb, sobald er auf dem Server eingeschaltet ist. Melden sich Ihre Nutzerinnen und Nutzer bisher mit Passwort an, plant die [Migration](service:migration) den Umstieg. Für eine neue Anwendung beginnen Sie mit dem [Integrations-Onboarding](service:onboarding).

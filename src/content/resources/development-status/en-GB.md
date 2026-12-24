@@ -7,7 +7,7 @@ status: "published"
 
 ## Where {{PRODUCT_NAME}} stands today
 
-{{PRODUCT_NAME}} is not live yet, and no feature has been tried on a live server so far. This report is therefore a stocktake. For every requirement it shows what is available, what is under way and what is still missing.
+The sign-in server runs at `{{LOGIN_HOST}}`. Registration, sign-in, password reset and security notices are live. Paid sales have not started yet. This report is a stocktake. For every requirement it shows what is available, what is under way and what is still missing.
 
 You will look in vain for dates or durations here, and that is deliberate. The order comes from dependencies alone.
 

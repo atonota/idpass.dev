@@ -41,7 +41,7 @@ Strong Auth is an add-on to a {{PRODUCT_NAME}} plan. The second step and passkey
 <details>
 <summary>Can I use Strong Auth today?</summary>
 
-Not yet. {{PRODUCT_NAME}} is not live. The second step already exists in the sign-in flow. Recovery, device management and sign-out scope have not been built yet.
+The second step is part of the sign-in flow. Authenticator apps, passkeys and recovery codes are ready. Forgetting a device and signing out everywhere are ready too. Paid sales have not started yet.
 
 </details>
 

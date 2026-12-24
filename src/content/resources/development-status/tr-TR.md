@@ -7,7 +7,7 @@ status: "published"
 
 ## {{PRODUCT_NAME}} bugün nerede?
 
-{{PRODUCT_NAME}} henüz kullanıma açılmadı ve hiçbir özellik şimdiye kadar canlı bir sunucuda denenmedi. Bu rapor bu yüzden bir envanter sayımıdır. Her gereksinim için neyin hazır olduğunu, neyin üzerinde çalışıldığını ve neyin hâlâ eksik kaldığını tek tek gösterir.
+Giriş sunucusu `{{LOGIN_HOST}}` adresinde çalışır. Kayıt, giriş, parola sıfırlama ve güvenlik bildirimleri canlıdır. Ücretli satış henüz başlamadı. Bu rapor bir envanter sayımıdır. Her gereksinim için neyin hazır olduğunu, neyin üzerinde çalışıldığını ve neyin hâlâ eksik kaldığını tek tek gösterir.
 
 Burada tarih ya da süre aramayın, onları bilerek yazmadık. Sırayı yalnızca bağımlılıklar belirler.
 

@@ -26,7 +26,7 @@ Müşteri portalının kendine ait bir parola alanı var. Bayi portalında ikinc
 - **Kimlik katmanı.** Girişi, giriş yöntemlerini ve oturumları bu katman yönetir. Katmanın koduna dokunulmaz.
 - **Uygulama katmanı.** Üyelikleri bu katman yönetir, işlemler hakkındaki kararı da o verir. Bu katman corecore SDK ile tamamlanacak.
 - **corecore.** corecore, girişini varsayılan olarak {{PRODUCT_NAME}} ürününden alır. Sağlayıcı yine de değiştirilebilir. Ayrıntıları [corecore.dev](ext:corecoreDev) sitesinde bulursunuz.
-- **Adresler.** Giriş ekranı `{{LOGIN_HOST}}` adresinde, API ise `{{API_HOST}}` adresinde çalışacak. İki adres de ayardan gelir. DNS kaydı henüz yok.
+- **Adresler.** Giriş ekranı `{{LOGIN_HOST}}` adresinde çalışır. API `{{API_HOST}}` adresinde çalışacak. İki adres de ayardan gelir.
 
 Bağlantının adım adım nasıl kurulduğunu [Uygulamayı OIDC ile bağlayın](resource:connect-oidc) rehberi gösterir.
 
@@ -43,7 +43,7 @@ Fiyatlar henüz kesinleşmedi. Tutarlar ABD doları cinsindedir. Fiyatlara KDV d
 <details>
 <summary>{{PRODUCT_NAME}} ürününü bugün kullanabilir miyim?</summary>
 
-Henüz değil. Ürün canlıya geçmedi. Bu yüzden sayfadaki her özelliğin yanında bugünkü durumu yazar. Böylece neyin nerede durduğunu her an bilirsiniz.
+Giriş sunucusu `{{LOGIN_HOST}}` adresinde çalışır. Kayıt, giriş ve parola sıfırlama açıktır. Ücretli satış henüz başlamadı. Her özelliğin yanında bugünkü durumu yazar.
 
 </details>
 

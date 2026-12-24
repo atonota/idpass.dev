@@ -118,7 +118,7 @@ export const CONTACT_CHANNELS = {
 };
 
 /** Date of the status records the badges rely on (guideline status sections). */
-export const STATUS_AS_OF = '2026-11-24';
+export const STATUS_AS_OF = '2026-12-24';
 
 /** Date this site's texts were last checked against the guideline. */
 export const CONTENT_AS_OF = '2026-11-30';

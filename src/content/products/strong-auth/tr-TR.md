@@ -41,7 +41,7 @@ Strong Auth modülü bir {{PRODUCT_NAME}} planının üzerine eklenir. İkinci a
 <details>
 <summary>Strong Auth modülünü bugün kullanabilir miyim?</summary>
 
-Henüz değil. {{PRODUCT_NAME}} canlıya geçmedi. İkinci adım giriş akışında zaten yer alıyor. Hesap kurtarma, cihaz yönetimi ve çıkış kapsamı ise henüz yapılmadı.
+İkinci adım giriş akışında yer alır. Doğrulama uygulaması, geçiş anahtarı ve kurtarma kodları hazırdır. Cihazı unutma ve tüm cihazlardan çıkış da hazırdır. Ücretli satış henüz başlamadı.
 
 </details>
 

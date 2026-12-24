@@ -38,7 +38,7 @@
     "trust": "Güven ve sorumluluk",
     "legal": "Yasal metinler",
     "cookieSettings": "Çerez ayarları",
-    "notLive": "{product} henüz canlıda değildir.",
+    "notLive": "{product} ücretli satışa henüz açılmadı.",
     "noCookies": "Bu site çerez kullanmaz. Bu site analiz ya da reklam hizmeti yüklemez.",
     "checked": "Metinler {date} günü proje belgeleriyle karşılaştırıldı.",
     "copyright": "© {year} {company}"
@@ -55,8 +55,8 @@
     "asOf": "Durumlar {date} günkü kayda dayanır. Kaynak, proje belgelerindeki durum tablolarıdır."
   },
   "notice": {
-    "notLiveTitle": "Henüz canlıda değil",
-    "notLive": "{product} henüz canlıda değildir. Ürünü bugün kullanamazsınız. Bu sitedeki her özellik bugünkü durumunu gösterir."
+    "notLiveTitle": "Giriş sunucusu çalışıyor",
+    "notLive": "{product} giriş sunucusu çalışıyor. Ücretli satış henüz başlamadı. Bu sitedeki her özellik bugünkü durumunu gösterir."
   },
   "logo": {
     "name": "{product} logosu",

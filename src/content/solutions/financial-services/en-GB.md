@@ -26,4 +26,4 @@ Banks, payment services and lenders work with actions that move money. A payout,
 
 ## Your next step
 
-In the end, every approval should rest on a fresh confirmation, not on the morning's sign-in. Identity verification and recovery are still planned. So we recommend starting with the second step and the decision on actions. The [Configuration and security review](service:security-review) checks your rules before you go live. After that, [Managed operations and monitoring](service:managed-operations) takes over the ongoing checks.
+In the end, every approval should rest on a fresh confirmation, not on the morning's sign-in. The second step, recovery codes and the decision on actions are ready today. So we recommend starting with these three. Identity verification with a document and a face check is on our roadmap. The [Configuration and security review](service:security-review) checks your rules before you go live. After that, [Managed operations and monitoring](service:managed-operations) takes over the ongoing checks.

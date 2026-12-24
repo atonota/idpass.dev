@@ -26,7 +26,7 @@ Der eigentliche Kniff ist eine klare Trennung. Die IAM-Schicht klärt, wer eine 
 - **Identitätsschicht:** Die Identitäts- und Zugriffsverwaltung (IAM) übernimmt Anmeldung, Anmeldeverfahren und Sitzungen. Deren Code bleibt dabei unverändert.
 - **Anwendungsschicht:** Diese Schicht verwaltet Mitgliedschaften und entscheidet über Aktionen. Sie wird mit dem corecore-SDK vervollständigt.
 - **corecore:** corecore nutzt {{PRODUCT_NAME}} standardmäßig für die Anmeldung. Der Anbieter bleibt austauschbar. Mehr dazu auf [corecore.dev](ext:corecoreDev).
-- **Adressen:** Die Anmeldeseite wird unter `{{LOGIN_HOST}}` laufen, das API-Gateway unter `{{API_HOST}}`. Beide Adressen stammen aus der Konfiguration. Der DNS-Eintrag fehlt noch.
+- **Adressen:** Die Anmeldeseite läuft unter `{{LOGIN_HOST}}`. Das API-Gateway wird unter `{{API_HOST}}` laufen. Beide Adressen stammen aus der Konfiguration.
 
 Wie die Anbindung Schritt für Schritt gelingt, zeigt der Leitfaden [Anwendung per OIDC anbinden](resource:connect-oidc).
 
@@ -43,7 +43,7 @@ Die Preise sind vorläufig und in US-Dollar angegeben. Die Umsatzsteuer kommt hi
 <details>
 <summary>Kann ich {{PRODUCT_NAME}} heute schon nutzen?</summary>
 
-Noch nicht, denn das Produkt ist bisher nicht in Betrieb. Deshalb steht bei jeder Funktion auf dieser Seite ihr aktueller Stand, damit Sie genau wissen, woran Sie sind.
+Der Anmeldeserver läuft unter `{{LOGIN_HOST}}`. Registrierung, Anmeldung und Passwort-Zurücksetzen sind offen. Der kostenpflichtige Verkauf hat noch nicht begonnen. Bei jeder Funktion auf dieser Seite steht ihr aktueller Stand.
 
 </details>
 

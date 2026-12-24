@@ -28,4 +28,4 @@ At the same time, sign-in without a password must not open a new gap. It must no
 
 ## Honest status and next step
 
-The goal is a way in with no password to forget and no new gap to exploit. The link already works only once. The same answer for everyone and the separate confirmation have not been tried yet. If your users have passwords today, [Migration](service:migration) plans the switch. For a new application, start with [Integration onboarding](service:onboarding).
+The goal is a way in with no password to forget and no new gap to exploit. The link works only once. The separate confirmation on screen passed its tests. We are working on the same answer for everyone. The route goes into use once it is switched on at the server. If your users have passwords today, [Migration](service:migration) plans the switch. For a new application, start with [Integration onboarding](service:onboarding).

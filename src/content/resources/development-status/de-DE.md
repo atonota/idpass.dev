@@ -7,7 +7,7 @@ status: "published"
 
 ## Wo {{PRODUCT_NAME}} heute steht
 
-{{PRODUCT_NAME}} ist noch nicht in Betrieb, und keine Funktion wurde bisher auf einem Live-Server geprüft. Dieser Bericht ist deshalb eine Bestandsaufnahme. Er zeigt für jede Anforderung, was verfügbar ist, woran gearbeitet wird und was noch fehlt.
+Der Anmeldeserver läuft unter `{{LOGIN_HOST}}`. Registrierung, Anmeldung, Passwort-Zurücksetzen und Sicherheitsbenachrichtigungen sind live. Der kostenpflichtige Verkauf hat noch nicht begonnen. Dieser Bericht ist eine Bestandsaufnahme. Er zeigt für jede Anforderung, was verfügbar ist, woran gearbeitet wird und was noch fehlt.
 
 Termine und Zeitspannen suchen Sie hier vergeblich, und das mit Absicht. Die Reihenfolge ergibt sich allein aus Abhängigkeiten.
 
