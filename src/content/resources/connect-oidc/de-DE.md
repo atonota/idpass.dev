@@ -1,87 +1,71 @@
 ---
 title: "Anwendung per OIDC anbinden"
-summary: "Wie Ihre Anwendung {{PRODUCT_NAME}} über OIDC anbindet: der Ablauf in klaren Schritten, die zwei Adressen, ein Beispiel für die Konfiguration und der ehrliche Stand von heute."
+summary: "Verbinden Sie eine registrierte Testanwendung mit {{PRODUCT_NAME}}. Testen Sie die Anmeldung und prüfen Sie, ob die alte Sitzung nach der Abmeldung noch Zugriff gewährt."
 slug: "anwendung-per-oidc-anbinden"
 status: "published"
 ---
 
-## Was OIDC ist
+## Was Sie für den Test brauchen
 
-OIDC (OpenID Connect) ist der offene Standard, mit dem Anwendungen eine Anmeldung prüfen. Im Kern ist er eine Arbeitsteilung. Ihre Anwendung speichert keine Passwörter. Sie überlässt die Anmeldung einem eigenen Dienst, hier {{PRODUCT_NAME}}, und erhält am Ende nur das Ergebnis.
+Mit OpenID Connect (OIDC) prüft Ihre Anwendung eine Anmeldung über einen Identitätsanbieter. Ihre Anwendung muss das Passwort der Person nicht abfragen.
 
-Der Ablauf, Schritt für Schritt:
+Für diesen Test brauchen Sie keine Zahlungskarte. **Sie brauchen ein Testkonto und eine bereits registrierte Testanwendung.** OIDC bezeichnet die Anwendung als Client. Ob Kunden ihre Anwendung ohne Unterstützung selbst registrieren können, haben wir noch nicht geprüft.
 
-1. Ihre Anwendung schickt die Person zur Anmeldeseite.
-2. Dort weist die Person nach, wer sie ist, zum Beispiel mit einem Passwort oder einem Google-Konto.
-3. Die Anmeldeseite schickt die Person mit einem einmaligen Code zu Ihrer Anwendung zurück.
-4. Der Server Ihrer Anwendung tauscht diesen Code gegen ein signiertes Token. Das Token sagt, wer die Person ist. Die Signatur wirkt wie ein Siegel: Sie zeigt, dass niemand das Token verändert hat.
+Halten Sie diese Angaben bereit.
 
-Zwei Regeln bewachen diesen Weg:
+- Die registrierte Client-Kennung (`client_id`).
+- Die Rücksprungadresse nach der Anmeldung (`redirect_uri`).
+- Die registrierte Rücksprungadresse nach der Abmeldung, falls Sie diese nutzen (`post_logout_redirect_uri`).
 
-- **PKCE schützt den Code.** PKCE ist ein Schutz gegen einen gestohlenen Anmeldecode. Wer den Code stiehlt, kann ihn allein nicht einlösen.
-- **Die Rücksprungadresse muss genau passen.** Die Anmeldeseite schickt die Person nur an eine erlaubte Adresse zurück. Eine Adresse, die bloß ähnlich aussieht, reicht nicht.
+Jede Rücksprungadresse muss mit dem registrierten Wert genau übereinstimmen. Ohne diese Angaben können Sie zunächst das Konfigurationsdokument des Anbieters prüfen.
 
-## Der Weg einer Anmeldung
+## Anbieter prüfen
 
-Das Bild folgt einer Anmeldung mit Google, von der Schaltfläche in Ihrer Anwendung bis zur Entscheidung in der Anwendungsschicht. Andere Plattformen nehmen denselben Weg.
-
-<div data-embed="flow"></div>
-
-## Die zwei Adressen
-
-{{PRODUCT_NAME}} arbeitet mit zwei Adressen, und jede hat genau eine Aufgabe:
-
-- `{{LOGIN_HOST}}` ist die Anmeldeseite. Hierhin schickt Ihre Anwendung die Person.
-- `{{API_HOST}}` ist das API-Gateway, also die Adresse für Programme. Es hat noch keine öffentlichen Routen.
-
-Beide Adressen kommen aus der Konfiguration und stehen nie fest im Code. So hat jede Umgebung ihre eigenen Adressen:
-
-<div data-embed="environments"></div>
-
-## Beispiel: den Aussteller aus der Konfiguration lesen
-
-Ihre Anwendung liest die Adresse des Anbieters aus einer Umgebungsvariable. Diese Adresse heißt Aussteller (Issuer). Aus ihr baut die Anwendung die Discovery-Adresse. Das Discovery-Dokument ist so etwas wie das Inhaltsverzeichnis des Anbieters: Es nennt alle weiteren Adressen.
-
-```js
-const issuer = process.env.OIDC_ISSUER
-if (!issuer) throw new Error('OIDC_ISSUER is not set')
-
-const discoveryUrl = `${issuer.replace(/\/+$/, '')}/.well-known/openid-configuration`
-const provider = await fetch(discoveryUrl).then((response) => response.json())
-```
-
-Die Umgebungsvariable sieht so aus:
+Tragen Sie die Adresse des Anbieters als `issuer` in die OIDC-Konfiguration Ihrer Anwendung ein.
 
 ```sh
 OIDC_ISSUER=https://{{LOGIN_HOST}}/realms/{{TENANT}}
 ```
 
-Der Anmeldeserver läuft unter dieser Adresse. `{{TENANT}}` im Pfad ist der Name des Mandanten. Ein Mandant ist ein abgegrenzter Bereich mit eigenen Personen und Einstellungen.
+Das Konfigurationsdokument ist unter dieser Adresse erreichbar.
 
-## Was es gibt und was noch offen ist
+```text
+https://{{LOGIN_HOST}}/realms/{{TENANT}}/.well-known/openid-configuration
+```
 
-Diese Teile sind geschrieben und haben die lokalen Tests bestanden:
+Der Wert `issuer` im Dokument muss genau Ihrer Einstellung entsprechen. Ihre OIDC-Bibliothek kann die Adressen für die Anmeldung und Abmeldung aus dem Dokument lesen. Ein abrufbares Dokument bestätigt noch keine Registrierung Ihrer Anwendung.
 
-- Die Liste der Anmeldeplattformen kommt aus Datendateien.
-- Die Regel zur Kontoverknüpfung: Eine E-Mail-Adresse allein verknüpft keine Konten.
-- Die Anwendungsschicht entscheidet über Aktionen.
-- Der Anmeldelink per E-Mail gilt nur einmal.
-- Der Anmeldeablauf hat einen zweiten Schritt.
+<div data-embed="environments"></div>
 
-Diese Punkte sind noch offen:
+## Anmeldung testen
 
-- DNS-Einträge und Live-Adressen.
-- Echte Konten bei Plattformen wie Google.
-- Öffentliche Routen am API-Gateway.
-- Ein dokumentierter Weg, über den externe Anwendungen sich als Client registrieren.
-- Anmeldeseiten mit eigener Gestaltung.
+1. Wählen Sie in der OIDC-Bibliothek den Ablauf mit Autorisierungscode.
+2. Aktivieren Sie PKCE mit `S256` zum Schutz des Codes.
+3. Verwenden Sie den Geltungsbereich `openid` und die registrierte Rücksprungadresse.
+4. Starten Sie die Anmeldung in Ihrer Anwendung.
+5. Melden Sie sich beim Anbieter mit Ihrem Testkonto an.
+6. Prüfen Sie nach der Rückkehr, ob das richtige Testkonto erscheint.
+7. Öffnen Sie eine Seite, die eine Anmeldung voraussetzt.
 
-Keiner dieser Teile wurde bisher auf einem Live-Server geprüft.
+Die Bibliothek muss die Antwort der ursprünglichen Anfrage zuordnen und das ID-Token prüfen. Schlägt eine Prüfung fehl, darf die Anwendung keine Sitzung eröffnen.
 
-## Repositorys und Arbeitsweise
+## So funktioniert die Anmeldung
 
-Der Code liegt heute in einem Ordner des Plattform-Backends. Diesen Stand zeigen wir Ihnen auf Anfrage. Das eigene Repository [{{PRODUCT_REPO}}](ext:productRepo) ist angelegt, wartet aber noch auf seinen Inhalt. corecore liegt in [{{CORECORE_REPO}}](ext:corecoreRepo).
+Die Abbildung zeigt die Anmeldung über Google als Beispiel. Verwenden Sie eine Methode, die für Ihr Testkonto aktiviert ist.
 
-Die Arbeitsweise folgt einer festen Reihenfolge: Jede neue Funktion beginnt mit einem Test, erst danach entsteht der Code. Unser eigener Code steht unter der MIT-Lizenz.
+<div data-embed="flow"></div>
 
-Den Stand jeder Anforderung lesen Sie im Bericht zum [Entwicklungsstand](resource:development-status).
+## Abmeldung und verweigerten Zugriff testen
+
+1. Starten Sie die Abmeldung in Ihrer Anwendung.
+2. Prüfen Sie, ob die Anwendung ihre eigene Sitzung beendet.
+3. Beenden Sie über die OIDC-Bibliothek auch die Sitzung beim Anbieter.
+4. Laden Sie die geschützte Seite ohne erneute Anmeldung neu.
+
+Die Anwendung muss eine neue Anmeldung verlangen oder den Zugriff verweigern. Die alte Sitzung darf keine privaten Daten mehr anzeigen. Die Zurück-Schaltfläche des Browsers allein genügt für diese Prüfung nicht.
+
+## Was Sie heute prüfen können
+
+Das Konfigurationsdokument ist auf dem Server erreichbar. Das Repository [{{PRODUCT_REPO}}](ext:productRepo) enthält den Quellcode und die Tests. Den gesamten Ablauf von der Registrierung bis zur Abmeldung haben wir mit einem neuen Kunden noch nicht geprüft.
+
+Notieren Sie die Version, den getesteten Schritt und das Ergebnis. Geben Sie keine Passwörter, Autorisierungscodes, Sitzungscookies oder Tokens weiter.

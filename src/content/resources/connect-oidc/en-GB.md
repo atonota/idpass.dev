@@ -1,87 +1,71 @@
 ---
 title: "Connect an application over OIDC"
-summary: "How your application connects to {{PRODUCT_NAME}} over OIDC: the flow in clear steps, the two addresses, a configuration example and an honest account of where things stand today."
+summary: "Connect a registered test application to {{PRODUCT_NAME}}. Sign in, sign out and check that the old session can no longer open a protected page."
 slug: "connect-an-application-over-oidc"
 status: "published"
 ---
 
-## What OIDC is
+## What you need for the trial
 
-OIDC (OpenID Connect) is the open standard that applications use to verify a sign-in. At heart it is a division of labour. Your application stores no passwords. It leaves sign-in to a separate service, in this case {{PRODUCT_NAME}}, and receives only the result.
+OpenID Connect (OIDC) lets your application verify a sign-in through an identity provider. Your application never needs to collect the user's password.
 
-The flow, step by step:
+You do not need a payment card for this trial. **You need a test account and a test application that is already registered.** OIDC calls the application a client. We have yet to verify whether customers can register their own applications without assistance.
 
-1. Your application sends the person to the sign-in screen.
-2. There the person proves who they are, for example with a password or a Google account.
-3. The sign-in screen sends the person back to your application with a one-time code.
-4. Your application's server swaps this code for a signed token. The token states who the person is. The signature works like a seal: it shows that nobody has changed the token.
+Have these values ready.
 
-Two rules guard this path:
+- The registered client identifier (`client_id`).
+- The address to return to after sign-in (`redirect_uri`).
+- The registered return address after sign-out, if used (`post_logout_redirect_uri`).
 
-- **PKCE protects the code.** PKCE is a safeguard against a stolen sign-in code. Whoever steals the code cannot redeem it on its own.
-- **The return address must match exactly.** The sign-in screen sends the person back only to an allowed address. An address that merely looks similar is not enough.
+Each return address must match its registered value exactly. Without these details, you can still check the provider's discovery document.
 
-## The path of a sign-in
+## Check the provider
 
-The diagram follows a sign-in with Google, from the button in your application to the decision in the application layer. Other platforms take the same path.
-
-<div data-embed="flow"></div>
-
-## The two addresses
-
-{{PRODUCT_NAME}} works with two addresses, and each has exactly one job:
-
-- `{{LOGIN_HOST}}` is the sign-in screen. Your application sends people here.
-- `{{API_HOST}}` is the API address, the one that software talks to. It has no public routes yet.
-
-Both addresses come from configuration and are never written into code. That way each environment carries its own addresses:
-
-<div data-embed="environments"></div>
-
-## Example: read the issuer from configuration
-
-Your application reads the provider's address from an environment variable. This address is called the issuer. From it, the application builds the discovery address. The discovery document is something like the provider's table of contents: it lists every other address.
-
-```js
-const issuer = process.env.OIDC_ISSUER
-if (!issuer) throw new Error('OIDC_ISSUER is not set')
-
-const discoveryUrl = `${issuer.replace(/\/+$/, '')}/.well-known/openid-configuration`
-const provider = await fetch(discoveryUrl).then((response) => response.json())
-```
-
-The environment variable looks like this:
+Set the issuer in your application's OIDC configuration. This address identifies the provider.
 
 ```sh
 OIDC_ISSUER=https://{{LOGIN_HOST}}/realms/{{TENANT}}
 ```
 
-The sign-in server runs at this address. `{{TENANT}}` in the path is the tenant name. A tenant is a set of people and settings that belong together in the identity layer.
+The live discovery document is available here.
 
-## What exists and what is open
+```text
+https://{{LOGIN_HOST}}/realms/{{TENANT}}/.well-known/openid-configuration
+```
 
-These parts are written and have passed the local tests:
+The document's `issuer` must match your configured value exactly. Your OIDC library can read the sign-in and sign-out endpoints from the document. Opening it does not confirm that your application is registered.
 
-- The list of sign-in platforms comes from data files.
-- The account-linking rule: an email address alone never links accounts.
-- The application layer decides on actions.
-- The email sign-in link works only once.
-- The sign-in flow has a second step.
+<div data-embed="environments"></div>
 
-These items are still open:
+## Test sign-in
 
-- DNS records and live addresses.
-- Real accounts on platforms such as Google.
-- Public routes on the API.
-- A documented way for external applications to register as clients.
-- Our own sign-in screens, built with a tool for designing the sign-in pages.
+1. Select the authorisation code flow in your OIDC library.
+2. Enable PKCE with `S256` to protect the code.
+3. Use the `openid` scope and your registered redirect URI.
+4. Start sign-in from your application.
+5. Sign in with the test account on the provider's page.
+6. Check that the application shows the correct test account on return.
+7. Open a page that requires a session.
 
-None of these parts has been tried on a live server so far.
+Your library must validate the response against the original request and verify the ID token. If either check fails, the application must refuse the session.
 
-## Repositories and how we work
+## How sign-in works
 
-Today the code lives in a folder of the platform's backend repository. We show it on request. The product's own repository [{{PRODUCT_REPO}}](ext:productRepo) exists but is still waiting for its contents. corecore lives in [{{CORECORE_REPO}}](ext:corecoreRepo).
+The diagram uses Google as an example. Use a sign-in method enabled for your test account.
 
-We work in a fixed order: every new feature starts with a test, and only then is the code written. The product's own code is MIT licensed.
+<div data-embed="flow"></div>
 
-Read the status of every requirement in the [development status](resource:development-status) report.
+## Test sign-out and denied access
+
+1. Start sign-out in your application.
+2. Check that the application ends its own session.
+3. Use the OIDC library to end the provider session as well.
+4. Reload the protected page without signing in again.
+
+The application should prompt you to sign in or deny access. The old session must no longer reveal private data. Using the browser's back button alone does not verify this.
+
+## What you can verify today
+
+The discovery document is live. The [{{PRODUCT_REPO}}](ext:productRepo) repository contains the product code and tests. We have yet to verify the entire journey from registration to sign-out with a new customer.
+
+Record the version, the step you tried and the result. Never share passwords, authorisation codes, session cookies or tokens.
