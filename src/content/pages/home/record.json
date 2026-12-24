@@ -244,9 +244,9 @@
             "tr-TR": "Dürüst bir durum tablosu"
           },
           "text": {
-            "de-DE": "Der Anmeldeserver läuft. Bei jeder Funktion steht ihr tatsächlicher Stand: verfügbar, in Entwicklung oder geplant.",
-            "en-GB": "The sign-in server is running. Every feature carries its real status: available, in development or planned.",
-            "tr-TR": "Giriş sunucusu çalışıyor. Her özelliğin yanında gerçek durumu yazar: “Hazır”, “Geliştiriliyor” ya da “Planlandı”."
+            "de-DE": "Der Anmeldeserver läuft. Bei jeder Funktion steht ihr tatsächlicher Stand: verfügbar, in der Endphase oder geplant.",
+            "en-GB": "The sign-in server is running. Every feature carries its real status: available, final stage or planned.",
+            "tr-TR": "Giriş sunucusu çalışıyor. Her özelliğin yanında gerçek durumu yazar: “Hazır”, “Son aşamada” ya da “Planlandı”."
           }
         }
       ]

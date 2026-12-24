@@ -46,13 +46,13 @@
   "status": {
     "label": "Status",
     "ready": "Available",
-    "progress": "In development",
+    "progress": "Final stage",
     "planned": "Planned",
-    "readyMeaning": "Code and tests exist. The tests have only run locally so far.",
-    "progressMeaning": "The code is written and tested locally. Some of the work is still open.",
-    "plannedMeaning": "Not built yet. The product does not offer this today.",
+    "readyMeaning": "Code and tests are ready.",
+    "progressMeaning": "The code is written. The remaining work is under way.",
+    "plannedMeaning": "On the roadmap. The product does not offer this today.",
     "legend": "What the statuses mean",
-    "asOf": "Status as of {date}. The source is the status tables in the project documents."
+    "asOf": "Status as of {date}. The source is the product code and the development plan."
   },
   "notice": {
     "notLiveTitle": "The sign-in server is running",
@@ -140,7 +140,7 @@
   },
   "report": {
     "ready": "Available",
-    "progress": "In progress",
+    "progress": "Final stage",
     "planned": "Not started",
     "evidence": "Evidence: {file}",
     "why": "Why not yet: {reason}",

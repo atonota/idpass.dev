@@ -15,9 +15,9 @@ Diese Bedingungen gelten für die Nutzung dieser Website. Betreiberin ist die Mu
 
 Die Inhalte dieser Website informieren über {{PRODUCT_NAME}}. Sie sind kein verbindliches Angebot. Preise, Pläne und Funktionen können sich bis zum Vertragsschluss ändern. Ein Vertrag entsteht erst durch eine gesonderte Vereinbarung.
 
-## 3. Das Produkt ist noch nicht in Betrieb
+## 3. Der kostenpflichtige Verkauf hat noch nicht begonnen
 
-{{PRODUCT_NAME}} ist noch nicht in Betrieb. Die Website beschreibt auch Funktionen, die geplant sind oder noch entwickelt werden. Den Stand jeder Funktion zeigt die [Produktseite](product:idp-pass).
+{{PRODUCT_NAME}} ist noch nicht im kostenpflichtigen Verkauf. Die Website beschreibt auch Funktionen in der Endphase und geplante Funktionen. Den Stand jeder Funktion zeigt die [Produktseite](product:idp-pass).
 
 ## 4. Keine Gewähr
 

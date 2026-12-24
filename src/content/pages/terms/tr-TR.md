@@ -15,9 +15,9 @@ Bu koşullar bu sitenin kullanımı için geçerlidir. Siteyi Musterfirma GmbH i
 
 Bu sitedeki içerik {{PRODUCT_NAME}} hakkında bilgi verir. İçerik bağlayıcı bir teklif değildir. Fiyat, plan ve özellikler sözleşme yapılana kadar değişebilir. Sözleşme yalnız ayrı bir anlaşmayla kurulur.
 
-## 3. Ürün henüz canlıda değil
+## 3. Ücretli satış henüz başlamadı
 
-{{PRODUCT_NAME}} henüz canlıda değildir. Site, planlanan ve hâlâ geliştirilen özellikleri de anlatır. Her özelliğin durumunu [ürün sayfası](product:idp-pass) gösterir.
+{{PRODUCT_NAME}} ücretli satışa henüz açılmadı. Site, son aşamadaki ve planlanan özellikleri de anlatır. Her özelliğin durumunu [ürün sayfası](product:idp-pass) gösterir.
 
 ## 4. Garanti yok
 

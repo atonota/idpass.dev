@@ -19,7 +19,7 @@ Eine gute Anmeldung fällt niemandem auf. Man tippt, bestätigt und arbeitet. Da
 
 ## Ehrlicher Stand statt großer Versprechen
 
-{{PRODUCT_NAME}} ist noch nicht in Betrieb. Deshalb zeigt jede Produktseite jede Funktion mit ihrem aktuellen Stand: „Verfügbar“, „In Entwicklung“ oder „Geplant“. So sehen Sie auf einen Blick, was im Code schon steht und was noch kommt. Den gesamten Stand lesen Sie im Beitrag [Entwicklungsstand](resource:development-status).
+Jede Produktseite zeigt jede Funktion mit ihrem aktuellen Stand: „Verfügbar“, „In der Endphase“ oder „Geplant“. So sehen Sie auf einen Blick, was fertig ist und was als Nächstes kommt. Den gesamten Stand lesen Sie im Beitrag [Entwicklungsstand](resource:development-status).
 
 ## Offen und austauschbar
 

@@ -17,15 +17,15 @@ Das Produkt gehört zur Phase P7 der Plattform. P7 beginnt erst, wenn P1 und P2 
 
 Die Entwicklung hat bereits begonnen. Der frühe Start verschiebt das Produkt aber nicht: Es bleibt in Phase P7.
 
-## Verfügbar, in Entwicklung, geplant
+## Verfügbar, in der Endphase, geplant
 
-Drei Zustände, drei klare Bedingungen. Eine Funktion ist „Verfügbar“, wenn Code und Test vorhanden sind und der Test lokal bestanden hat. Sie ist „In Entwicklung“, wenn der Code geschrieben und lokal getestet ist, aber noch eine Aufgabe offen ist. Sie ist „Geplant“, wenn das Produkt sie heute nicht bietet.
+Drei Zustände, drei klare Bedingungen. Eine Funktion ist „Verfügbar“, wenn Code und Tests fertig sind. Sie ist „In der Endphase“, wenn der Code geschrieben ist und eine letzte Aufgabe läuft. Sie ist „Geplant“, wenn das Produkt sie heute nicht bietet.
 
 <div data-embed="roadmap"></div>
 
 ## Anforderungen G-157 bis G-167
 
-Die Anforderungen des Produkts tragen die Kennungen G-157 bis G-167. Nur G-157 ist verfügbar. Alle anderen Anforderungen sind in Entwicklung.
+Die Anforderungen des Produkts tragen die Kennungen G-157 bis G-167. G-157 ist verfügbar. Die übrigen Anforderungen sind in der Endphase.
 
 <div data-embed="requirements"></div>
 

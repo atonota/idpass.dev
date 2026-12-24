@@ -15,9 +15,9 @@ These terms apply to the use of this website. The operator is Musterfirma GmbH, 
 
 The content of this website informs you about {{PRODUCT_NAME}}. It is not a binding offer. Prices, plans and features may change until a contract is concluded. A contract is formed only by a separate agreement.
 
-## 3. The product is not live yet
+## 3. Paid sales have not started yet
 
-{{PRODUCT_NAME}} is not live yet. The website also describes features that are planned or still in development. The [product page](product:idp-pass) shows the status of each feature.
+{{PRODUCT_NAME}} is not yet on paid sale. The website also describes features at the final stage and planned features. The [product page](product:idp-pass) shows the status of each feature.
 
 ## 4. No warranty
 

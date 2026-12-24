@@ -25,9 +25,9 @@
         "tr-TR": "Google, Apple ve LinkedIn hesabınızla giriş yapabileceksiniz."
       },
       "note": {
-        "de-DE": "Der Code für Google, Apple und LinkedIn liegt im Hauptzweig. Diese Wege funktionieren, sobald die Plattformkonten eingerichtet sind.",
-        "en-GB": "The code for Google, Apple and LinkedIn is in the main branch. These routes work once the platform accounts are open.",
-        "tr-TR": "Google, Apple ve LinkedIn bağlantılarının kodu ana dalda. Platform hesapları açılınca bu yollar çalışır."
+        "de-DE": "Google, Apple und LinkedIn sind im Code fertig. Diese Wege funktionieren, sobald die Plattformkonten eingerichtet sind.",
+        "en-GB": "Google, Apple and LinkedIn are ready in the code. These routes work once the platform accounts are open.",
+        "tr-TR": "Google, Apple ve LinkedIn bağlantıları kodda hazır. Platform hesapları açılınca bu yollar çalışır."
       }
     },
     {
@@ -47,9 +47,9 @@
         "tr-TR": "E-posta adresi tek başına hesap bağlamaz."
       },
       "note": {
-        "de-DE": "Die Regel liegt im Hauptzweig und hat ihre Tests bestanden.",
-        "en-GB": "The rule is in the main branch and passed its tests.",
-        "tr-TR": "Kural ana dalda ve testlerden geçti."
+        "de-DE": "Die Regel ist im Code fertig und hat ihre Tests bestanden.",
+        "en-GB": "The rule is ready in the code and passed its tests.",
+        "tr-TR": "Kural kodda hazır ve testlerden geçti."
       }
     },
     {
@@ -69,9 +69,9 @@
         "tr-TR": "O zaman çalışanlar sosyal hesaplarıyla giremez."
       },
       "note": {
-        "de-DE": "Rollen aus Firmengruppen und die Microsoft-Firmenanmeldung liegen im Hauptzweig. Die Anbindung weiterer Firmenanbieter läuft.",
-        "en-GB": "Roles from company groups and Microsoft company sign-in are in the main branch. Work on connecting other company providers continues.",
-        "tr-TR": "Kurum gruplarına bağlı roller ve Microsoft kurumsal girişi ana dalda. Başka kurumsal sağlayıcıları bağlama işi sürüyor."
+        "de-DE": "Rollen aus Firmengruppen und die Microsoft-Firmenanmeldung sind im Code fertig. Die Anbindung weiterer Firmenanbieter läuft.",
+        "en-GB": "Roles from company groups and Microsoft company sign-in are ready in the code. Work on connecting other company providers continues.",
+        "tr-TR": "Kurum gruplarına bağlı roller ve Microsoft kurumsal girişi kodda hazır. Başka kurumsal sağlayıcıları bağlama işi sürüyor."
       }
     },
     {
@@ -113,9 +113,9 @@
         "tr-TR": "Örneğin geçiş anahtarı ya da telefondaki kod kullanılır."
       },
       "note": {
-        "de-DE": "Authenticator-Apps, Passkeys und Wiederherstellungscodes liegen im Hauptzweig. Der Pflichtschritt für Administratoren ist in Arbeit.",
-        "en-GB": "Authenticator apps, passkeys and recovery codes are in the main branch. Work on a required second step for administrators continues.",
-        "tr-TR": "Doğrulama uygulaması, geçiş anahtarı ve kurtarma kodları ana dalda. Yöneticiye zorunlu ikinci adım işi sürüyor."
+        "de-DE": "Authenticator-Apps, Passkeys und Wiederherstellungscodes sind im Code fertig. Der Pflichtschritt für Administratoren ist in Arbeit.",
+        "en-GB": "Authenticator apps, passkeys and recovery codes are ready in the code. Work on a required second step for administrators continues.",
+        "tr-TR": "Doğrulama uygulaması, geçiş anahtarı ve kurtarma kodları kodda hazır. Yöneticiye zorunlu ikinci adım işi sürüyor."
       }
     },
     {
@@ -178,9 +178,9 @@
         "tr-TR": "Bu iki platform e-postanın doğrulandığını bildirmez. Bu yüzden sistem bu adreslere güvenmez."
       },
       "note": {
-        "de-DE": "Der Code liegt im Hauptzweig. Beide Wege funktionieren, sobald die Plattformkonten eingerichtet sind.",
-        "en-GB": "The code is in the main branch. Both routes work once the platform accounts are open.",
-        "tr-TR": "Kod ana dalda. Platform hesapları açılınca iki yol da çalışır."
+        "de-DE": "Der Code ist fertig. Beide Wege funktionieren, sobald die Plattformkonten eingerichtet sind.",
+        "en-GB": "The code is ready. Both routes work once the platform accounts are open.",
+        "tr-TR": "Kod hazır. Platform hesapları açılınca iki yol da çalışır."
       }
     },
     {
@@ -199,9 +199,9 @@
         "tr-TR": "Sistem alan adının size ait olduğunu DNS kaydıyla kanıtlar."
       },
       "note": {
-        "de-DE": "Der DNS-Nachweis liegt im Hauptzweig und gilt für eine eigene Anmeldeadresse. Eine eigene Prüfung der E-Mail-Domain der Organisation ist in Arbeit.",
-        "en-GB": "The DNS proof is in the main branch and works for a custom sign-in address. A separate check for the organisation's email domain is under way.",
-        "tr-TR": "DNS kanıtı ana dalda ve özel giriş adresi için çalışır. Kuruluşun e-posta alan adı için ayrı denetim sürüyor."
+        "de-DE": "Der DNS-Nachweis ist im Code fertig und gilt für eine eigene Anmeldeadresse. Eine eigene Prüfung der E-Mail-Domain der Organisation ist in Arbeit.",
+        "en-GB": "The DNS proof is ready in the code and works for a custom sign-in address. A separate check for the organisation's email domain is under way.",
+        "tr-TR": "DNS kanıtı kodda hazır ve özel giriş adresi için çalışır. Kuruluşun e-posta alan adı için ayrı denetim sürüyor."
       }
     },
     {
@@ -241,9 +241,9 @@
         "tr-TR": "Kurtarma kodlarıyla hesabınıza geri dönersiniz. Bir cihazı unutabilir ve bütün cihazlardan çıkabilirsiniz."
       },
       "note": {
-        "de-DE": "Wiederherstellungscodes, das Vergessen eines Geräts und die Abmeldung überall liegen im Hauptzweig. Das Beenden der Sitzung eines verlorenen Telefons ist in Arbeit.",
-        "en-GB": "Recovery codes, forgetting a device and signing out everywhere are in the main branch. Closing the session of a lost phone is under way.",
-        "tr-TR": "Kurtarma kodları, cihaz unutma ve tüm cihazlardan çıkış ana dalda. Kayıp telefonun oturumunu kapatma işi sürüyor."
+        "de-DE": "Wiederherstellungscodes, das Vergessen eines Geräts und die Abmeldung überall sind im Code fertig. Das Beenden der Sitzung eines verlorenen Telefons ist in Arbeit.",
+        "en-GB": "Recovery codes, forgetting a device and signing out everywhere are ready in the code. Closing the session of a lost phone is under way.",
+        "tr-TR": "Kurtarma kodları, cihaz unutma ve tüm cihazlardan çıkış kodda hazır. Kayıp telefonun oturumunu kapatma işi sürüyor."
       }
     },
     {
@@ -387,9 +387,9 @@
         "tr-TR": "Ürünün kendi kodu MIT lisanslıdır. Ürün, açık kaynak bileşenler üzerine kurulur. Bu bileşenler kendi lisanslarını korur. Tam listeyi istek üzerine paylaşırız. Bileşenlerin kodu kopyalanmaz ve değiştirilmez."
       },
       "note": {
-        "de-DE": "Die Lizenzdatei liegt im Hauptzweig.",
-        "en-GB": "The licence file is in the main branch.",
-        "tr-TR": "Lisans dosyası ana dalda."
+        "de-DE": "Die Lizenzdatei liegt im Repository.",
+        "en-GB": "The licence file is part of the repository.",
+        "tr-TR": "Lisans dosyası depoda yer alır."
       }
     },
     {
@@ -407,9 +407,9 @@
         "tr-TR": "Platformun uygulama çatısındaki uygulamalar {{PRODUCT_NAME}} ürününe hazır bir yolla bağlanır. Yönetim paketi boş bir siteye kurulur."
       },
       "note": {
-        "de-DE": "Installation, Abgleich und Beispielinstallation liegen im Hauptzweig.",
-        "en-GB": "Installation, sync and the sample setup are in the main branch.",
-        "tr-TR": "Kurulum, eşitleme ve örnek kurulum ana dalda."
+        "de-DE": "Installation, Abgleich und Beispielinstallation sind im Code fertig.",
+        "en-GB": "Installation, sync and the sample setup are ready in the code.",
+        "tr-TR": "Kurulum, eşitleme ve örnek kurulum kodda hazır."
       }
     },
     {
@@ -447,9 +447,9 @@
         "tr-TR": "Kurum imzalı bir bildirim gönderir. Sistem o kişinin kurum hesabını kapatır ve açık oturumlarını sonlandırır."
       },
       "note": {
-        "de-DE": "Die Verarbeitung der Meldung liegt im Hauptzweig und hat ihre Tests bestanden.",
-        "en-GB": "The notice handling is in the main branch and passed its tests.",
-        "tr-TR": "Bildirim kodu ana dalda ve testlerden geçti."
+        "de-DE": "Die Verarbeitung der Meldung ist im Code fertig und hat ihre Tests bestanden.",
+        "en-GB": "The notice handling is ready in the code and passed its tests.",
+        "tr-TR": "Bildirim kodu hazır ve testlerden geçti."
       }
     },
     {
@@ -487,9 +487,9 @@
         "tr-TR": "İlk kurumunuzu kart bilgisi vermeden açarsınız. Deneme ve canlı hesaplar ayrı durur."
       },
       "note": {
-        "de-DE": "Auch der Zähler für die kostenlose Nutzung liegt im Hauptzweig.",
-        "en-GB": "The free usage counter is in the main branch too.",
-        "tr-TR": "Ücretsiz kullanım sayacı da ana dalda."
+        "de-DE": "Auch der Zähler für die kostenlose Nutzung ist im Code fertig.",
+        "en-GB": "The free usage counter is ready in the code too.",
+        "tr-TR": "Ücretsiz kullanım sayacı da kodda hazır."
       }
     },
     {
@@ -507,9 +507,9 @@
         "tr-TR": "Giriş ekranı sizin alan adınızda çalışır. Sistem önce alan adının size ait olduğunu kanıtlar."
       },
       "note": {
-        "de-DE": "Die Übernahme der Domain liegt im Hauptzweig. Die Zertifikatserneuerung ist in Arbeit.",
-        "en-GB": "Taking over the domain is in the main branch. Certificate renewal is under way.",
-        "tr-TR": "Alan adı devri ana dalda. Sertifika yenileme işi sürüyor."
+        "de-DE": "Die Übernahme der Domain ist im Code fertig. Die Zertifikatserneuerung ist in Arbeit.",
+        "en-GB": "Taking over the domain is ready in the code. Certificate renewal is under way.",
+        "tr-TR": "Alan adı devri kodda hazır. Sertifika yenileme işi sürüyor."
       }
     },
     {
@@ -527,9 +527,9 @@
         "tr-TR": "Olaylar kurumun kayıt sistemine iletilir. Her kurumun saklama süresi ayrıdır. Sözleşme bitince veri kuruma teslim edilir."
       },
       "note": {
-        "de-DE": "Auch befristete Administratorrechte liegen im Hauptzweig.",
-        "en-GB": "Time-limited administrator rights are in the main branch too.",
-        "tr-TR": "Süreli yönetici yetkisi de ana dalda."
+        "de-DE": "Auch befristete Administratorrechte sind im Code fertig.",
+        "en-GB": "Time-limited administrator rights are ready in the code too.",
+        "tr-TR": "Süreli yönetici yetkisi de kodda hazır."
       }
     },
     {
@@ -547,9 +547,9 @@
         "tr-TR": "Kurumunuzun giriş trafiği yalnız size ayrılan sunucuya gider. Ortak sunucuya sessizce geri dönülmez."
       },
       "note": {
-        "de-DE": "Der Routing-Code liegt im Hauptzweig und hat seine Tests bestanden.",
-        "en-GB": "The routing code is in the main branch and passed its tests.",
-        "tr-TR": "Yönlendirme kodu ana dalda ve testlerden geçti."
+        "de-DE": "Der Routing-Code ist fertig und hat seine Tests bestanden.",
+        "en-GB": "The routing code is ready and passed its tests.",
+        "tr-TR": "Yönlendirme kodu hazır ve testlerden geçti."
       }
     },
     {

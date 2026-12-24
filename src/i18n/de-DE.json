@@ -46,13 +46,13 @@
   "status": {
     "label": "Stand",
     "ready": "Verfügbar",
-    "progress": "In Entwicklung",
+    "progress": "In der Endphase",
     "planned": "Geplant",
-    "readyMeaning": "Code und Tests sind vorhanden. Die Tests liefen bisher nur lokal.",
-    "progressMeaning": "Der Code ist geschrieben und lokal getestet. Ein Teil der Arbeit ist noch offen.",
-    "plannedMeaning": "Noch nicht umgesetzt. Das Produkt bietet dies heute nicht an.",
+    "readyMeaning": "Code und Tests sind fertig.",
+    "progressMeaning": "Der Code ist geschrieben. Die restliche Arbeit läuft.",
+    "plannedMeaning": "Auf der Roadmap. Das Produkt bietet dies heute nicht an.",
     "legend": "Was die Statusangaben bedeuten",
-    "asOf": "Stand der Angaben: {date}. Quelle sind die Statustabellen der Projektdokumentation."
+    "asOf": "Stand der Angaben: {date}. Quelle sind der Produktcode und der Entwicklungsplan."
   },
   "notice": {
     "notLiveTitle": "Der Anmeldeserver läuft",
@@ -140,7 +140,7 @@
   },
   "report": {
     "ready": "Verfügbar",
-    "progress": "In Entwicklung",
+    "progress": "In der Endphase",
     "planned": "Geplant",
     "evidence": "Nachweis: {file}",
     "why": "Warum noch nicht: {reason}",

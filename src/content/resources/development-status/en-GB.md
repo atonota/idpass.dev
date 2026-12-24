@@ -17,15 +17,15 @@ The product belongs to phase P7 of the platform. P7 opens only once P1 and P2 ar
 
 Development has already started. The early start does not move the product, though: it stays in phase P7.
 
-## Available, in development, planned
+## Available, final stage, planned
 
-Three states, each with a clear condition. A feature is “Available” when code and a test exist and the test has passed locally. It is “In development” when the code is written and tested locally but one task is still open. It is “Planned” when the product does not offer it today.
+Three states, each with a clear condition. A feature is “Available” when its code and tests are ready. It is at the “Final stage” when the code is written and one last task is under way. It is “Planned” when the product does not offer it today.
 
 <div data-embed="roadmap"></div>
 
 ## Requirements G-157 to G-167
 
-The product's requirements carry the IDs G-157 to G-167. Only G-157 is available. All other requirements are in development.
+The product's requirements carry the IDs G-157 to G-167. G-157 is available. The other requirements are at the final stage.
 
 <div data-embed="requirements"></div>
 

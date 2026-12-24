@@ -19,7 +19,7 @@ demo: true
 
 ## Büyük söz yerine gerçek durum
 
-{{PRODUCT_NAME}} henüz canlıya geçmedi. Bu yüzden her ürün sayfası, her özelliği bugünkü durumuyla gösterir: “Hazır”, “Geliştiriliyor” ya da “Planlandı”. Neyin kodda zaten var olduğunu, neyin henüz yolda olduğunu bir bakışta görürsünüz. Tablonun tamamını [Geliştirme durumu](resource:development-status) yazısında bulursunuz.
+Her ürün sayfası, her özelliği bugünkü durumuyla gösterir: “Hazır”, “Son aşamada” ya da “Planlandı”. Neyin hazır olduğunu ve neyin sırada olduğunu bir bakışta görürsünüz. Tablonun tamamını [Geliştirme durumu](resource:development-status) yazısında bulursunuz.
 
 ## Açık ve değiştirilebilir
 

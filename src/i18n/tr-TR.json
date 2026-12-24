@@ -46,13 +46,13 @@
   "status": {
     "label": "Durum",
     "ready": "Hazır",
-    "progress": "Geliştiriliyor",
+    "progress": "Son aşamada",
     "planned": "Planlandı",
-    "readyMeaning": "Kodu ve testi var. Testler şimdilik yalnız yerel ortamda geçti.",
-    "progressMeaning": "Kodu yazıldı ve yerel testten geçti. Ama kalan bir iş var.",
-    "plannedMeaning": "Henüz yapılmadı. Ürün bunu bugün sunmaz.",
+    "readyMeaning": "Kodu ve testi hazır.",
+    "progressMeaning": "Kodu yazıldı. Kalan iş sürüyor.",
+    "plannedMeaning": "Yol haritasında. Ürün bunu bugün sunmaz.",
     "legend": "Durumlar ne anlatır?",
-    "asOf": "Durumlar {date} günkü kayda dayanır. Kaynak, proje belgelerindeki durum tablolarıdır."
+    "asOf": "Durumlar {date} günkü kayda dayanır. Kaynak, ürünün kodu ve geliştirme planıdır."
   },
   "notice": {
     "notLiveTitle": "Giriş sunucusu çalışıyor",
@@ -140,7 +140,7 @@
   },
   "report": {
     "ready": "Hazır",
-    "progress": "Sürüyor",
+    "progress": "Son aşamada",
     "planned": "Başlamadı",
     "evidence": "Kanıt dosyası: {file}",
     "why": "Neden henüz yok? {reason}",

@@ -19,7 +19,7 @@ Good sign-in goes unnoticed. You type, confirm and get on with your work. Behind
 
 ## Honest status instead of big promises
 
-{{PRODUCT_NAME}} is not live yet. So every product page shows each capability with its current status: “Available”, “In development” or “Planned”. At a glance you can see what already exists in code and what is still to come. Get the full picture in [Development status](resource:development-status).
+Every product page shows each capability with its current status: “Available”, “Final stage” or “Planned”. At a glance you can see what is ready and what comes next. Get the full picture in [Development status](resource:development-status).
 
 ## Open and replaceable
 
