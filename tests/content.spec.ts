@@ -74,9 +74,14 @@ test('outside links point only to known hosts; e-mail links only to example doma
   }
 });
 
-test('legal drafts say at the top that they await legal review', async ({ page }) => {
+test('legal pages carry no draft note (owner decision, 24 Dec 2026); a flagged draft would say so at the top', async ({ page }) => {
+  for (const id of ['privacy', 'terms', 'impressum', 'cookies', 'accessibility']) {
+    for (const route of ROUTES.filter((x) => x.key === `page:${id}`)) {
+      await open(page, route.path);
+      await expect(page.locator('main [data-draft]')).toHaveCount(0);
+    }
+  }
   const legal = RECORDS.filter((r: any) => r.legal_draft);
-  expect(legal.length).toBeGreaterThanOrEqual(5);
   for (const r of legal) {
     for (const route of ROUTES.filter((x) => x.key === `page:${r.id}`)) {
       await open(page, route.path);

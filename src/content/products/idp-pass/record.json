@@ -178,7 +178,7 @@
         "tr-TR": "Bu iki platform e-postanın doğrulandığını bildirmez. Bu yüzden sistem bu adreslere güvenmez."
       },
       "note": {
-        "de-DE": "Der Code ist fertig. Beide Wege funktionieren, sobald die Plattformkonten eingerichtet sind.",
+        "de-DE": "Der Code steht bereit. Beide Wege funktionieren, sobald die Plattformkonten eingerichtet sind.",
         "en-GB": "The code is ready. Both routes work once the platform accounts are open.",
         "tr-TR": "Kod hazır. Platform hesapları açılınca iki yol da çalışır."
       }
@@ -418,7 +418,7 @@
       "status": "ready",
       "title": {
         "de-DE": "Fertige Beispiele für gängige Sprachen",
-        "en-GB": "Ready examples for common languages",
+        "en-GB": "Examples for common languages",
         "tr-TR": "Yaygın diller için hazır örnekler"
       },
       "text": {
@@ -547,7 +547,7 @@
         "tr-TR": "Kurumunuzun giriş trafiği yalnız size ayrılan sunucuya gider. Ortak sunucuya sessizce geri dönülmez."
       },
       "note": {
-        "de-DE": "Der Routing-Code ist fertig und hat seine Tests bestanden.",
+        "de-DE": "Der Routing-Code steht bereit und hat seine Tests bestanden.",
         "en-GB": "The routing code is ready and passed its tests.",
         "tr-TR": "Yönlendirme kodu hazır ve testlerden geçti."
       }

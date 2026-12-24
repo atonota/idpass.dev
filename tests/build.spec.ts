@@ -129,18 +129,19 @@ test('no content or message file uses an old status word', () => {
   expect(hits).toEqual([]);
 });
 
-test('product texts do not claim the sign-in address is live (G-158 is planned)', () => {
+// Owner's decision, 24 Dec 2026: the sign-in address is live, so the product page says it runs there.
+test('the product page says the sign-in address runs (G-158 is live)', () => {
   const root = join(ROOT, 'src/content/products');
   const hits: string[] = [];
   for (const product of readdirSync(root)) {
     for (const file of ['de-DE.md', 'en-GB.md', 'tr-TR.md']) {
       const text = readFileSync(join(root, product, file), 'utf8');
       for (const line of text.split('\n')) {
-        if (/\{\{(LOGIN|API)_HOST\}\}/.test(line) && /läuft unter|\bruns at\b|adresinde çalışır\b/.test(line)) hits.push(`${product}/${file}`);
+        if (/\{\{LOGIN_HOST\}\}/.test(line) && /läuft unter|\bruns at\b|adresinde çalışır\b/.test(line)) hits.push(`${product}/${file}`);
       }
     }
   }
-  expect(hits).toEqual([]);
+  for (const file of ['de-DE.md', 'en-GB.md', 'tr-TR.md']) expect(hits, file).toContain(`idp-pass/${file}`);
 });
 
 test('the site makes no claim that guideline addresses differ from the configured ones', () => {
