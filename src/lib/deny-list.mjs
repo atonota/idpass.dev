@@ -6,7 +6,9 @@
 // or a digit, and also kept whole with "-" and "_", so compound names are caught too.
 import { createHash } from 'node:crypto';
 
-/** Stack, vendor, hosting and repository names: banned everywhere. */
+/** Stack, vendor, hosting and repository names: banned everywhere.
+ * Owner's decision, 24 Dec 2026: the issuer path word of the live sign-in server was removed from
+ * this list, so the OIDC guide can show the real issuer. Its singular form stays banned. */
 export const CORE = new Set([
   '88ccab686a7b6a5c5615cf91f96036853635b6a7c3bc29521dd1622f882af9e0',
   '8d8d62adcb814af2fe1223b9b68274ca9d5cee76522d14588b93f43189741150',
@@ -31,7 +33,6 @@ export const CORE = new Set([
   'e0d4978b05069c0415c952b49081b33e37190dd59539fcdcfe0e0248a61a5528',
   '5e041e7a553dbc332b8387934c5d06fb7d61cc3c2575498c681658e8d2e449fe',
   '7d4e02d31a7eb0f8b57992fdfae152c8ee1af94a31725a0d27f2006de891104a',
-  '124681186178b907a18fbe0029ddabc29bf09e37641ce15d8baa27342d76bf15',
 ]);
 
 /** AI vendor and crawler names: allowed only where crawlers are named (robots.txt, ai.txt). */

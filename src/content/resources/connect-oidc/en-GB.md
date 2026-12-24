@@ -53,10 +53,10 @@ const provider = await fetch(discoveryUrl).then((response) => response.json())
 The environment variable looks like this:
 
 ```sh
-OIDC_ISSUER=https://{{LOGIN_HOST}}/t/{{TENANT}}
+OIDC_ISSUER=https://{{LOGIN_HOST}}/realms/{{TENANT}}
 ```
 
-This address does not work yet, because the DNS records and live addresses are still missing. `{{TENANT}}` in the path is the tenant name. A tenant is a set of people and settings that belong together in the identity layer.
+The sign-in server runs at this address. `{{TENANT}}` in the path is the tenant name. A tenant is a set of people and settings that belong together in the identity layer.
 
 ## What exists and what is open
 
