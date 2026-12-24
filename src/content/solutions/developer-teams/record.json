@@ -1,0 +1,26 @@
+{
+  "id": "developer-teams",
+  "type": "solution",
+  "owner": "marketing",
+  "image": "home-developer-screens",
+  "order": 5,
+  "kind": "use_case",
+  "status": "progress",
+  "product_ids": [
+    "idp-pass"
+  ],
+  "service_ids": [
+    "onboarding"
+  ],
+  "capability_ids": [
+    "sdks",
+    "app-framework",
+    "own-domain",
+    "brand-screens"
+  ],
+  "industry": {
+    "de-DE": "Softwareentwicklung",
+    "en-GB": "Software development",
+    "tr-TR": "Yazılım geliştirme"
+  }
+}

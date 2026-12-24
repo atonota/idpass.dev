@@ -48,11 +48,11 @@ export const SITE_BASE = (() => {
 })();
 
 /**
- * Search engine indexing (owner's decision, 1 Dec 2026). While false, every page carries
- * <meta name="robots" content="noindex, nofollow"> and the same for googlebot; robots.txt still allows
- * crawling so crawlers can read that tag. Set it to true when the owner says the site may be indexed.
+ * Search engine indexing. Owner's decision, 24 Dec 2026: the site is open to search engines.
+ * While false, every page carries <meta name="robots" content="noindex, nofollow"> and the same for
+ * googlebot. While true, only the thank you, 404 and root redirect pages say noindex.
  */
-export const SEARCH_INDEXING = false;
+export const SEARCH_INDEXING = true;
 
 /**
  * IndexNow key (Bing, Yandex and other engines). The key file public/<key>.txt holds the same value.

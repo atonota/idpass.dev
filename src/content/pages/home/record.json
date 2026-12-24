@@ -154,9 +154,9 @@
         "tr-TR": "Elime ne geçer?"
       },
       "lead": {
-        "de-DE": "Sechs Gedanken, auf denen {{PRODUCT_NAME}} gebaut wird. Zu jedem nennen wir ehrlich den aktuellen Stand, denn noch ist nichts in Betrieb.",
-        "en-GB": "Six ideas on which {{PRODUCT_NAME}} is being built. Each one carries its honest status, because nothing is live yet.",
-        "tr-TR": "{{PRODUCT_NAME}} altı fikrin üzerine kuruluyor. Henüz hiçbiri canlıda değil. Bu yüzden her birinin yanında gerçek durumu yazıyor."
+        "de-DE": "Sechs Gedanken, auf denen {{PRODUCT_NAME}} gebaut ist. Zu jedem nennen wir den aktuellen Stand.",
+        "en-GB": "Six ideas on which {{PRODUCT_NAME}} is built. Each one carries its current status.",
+        "tr-TR": "{{PRODUCT_NAME}} altı fikrin üzerine kurulu. Her birinin yanında bugünkü durumu yazıyor."
       },
       "items": [
         {
@@ -244,9 +244,9 @@
             "tr-TR": "Dürüst bir durum tablosu"
           },
           "text": {
-            "de-DE": "Noch ist nichts davon in Betrieb. Bei jeder Funktion steht ihr tatsächlicher Stand: verfügbar, in Entwicklung oder geplant.",
-            "en-GB": "None of it is live yet. Every feature carries its real status: available, in development or planned.",
-            "tr-TR": "Bunların hiçbiri henüz canlıda değil. Her özelliğin yanında gerçek durumu yazar: “Hazır”, “Geliştiriliyor” ya da “Planlandı”."
+            "de-DE": "Der Anmeldeserver läuft. Bei jeder Funktion steht ihr tatsächlicher Stand: verfügbar, in Entwicklung oder geplant.",
+            "en-GB": "The sign-in server is running. Every feature carries its real status: available, in development or planned.",
+            "tr-TR": "Giriş sunucusu çalışıyor. Her özelliğin yanında gerçek durumu yazar: “Hazır”, “Geliştiriliyor” ya da “Planlandı”."
           }
         }
       ]
@@ -428,14 +428,14 @@
         },
         {
           "q": {
-            "de-DE": "Ist {{PRODUCT_NAME}} schon in Betrieb?",
-            "en-GB": "Is {{PRODUCT_NAME}} live yet?",
-            "tr-TR": "{{PRODUCT_NAME}} canlıda mı?"
+            "de-DE": "Läuft {{PRODUCT_NAME}} schon?",
+            "en-GB": "Is {{PRODUCT_NAME}} running?",
+            "tr-TR": "{{PRODUCT_NAME}} çalışıyor mu?"
           },
           "a": {
-            "de-DE": "Nein. {{PRODUCT_NAME}} ist noch nicht in Betrieb. Jede Funktion zeigt auf dieser Website offen ihren aktuellen Stand.",
-            "en-GB": "No. {{PRODUCT_NAME}} is not live yet. Every feature shows its current status openly on this website.",
-            "tr-TR": "Hayır. {{PRODUCT_NAME}} henüz canlıda değil. Bu sitede her özellik güncel durumunu açıkça gösterir."
+            "de-DE": "Ja. Der Anmeldeserver läuft, und Registrierung, Anmeldung und Passwort-Zurücksetzen sind offen. Der kostenpflichtige Verkauf hat noch nicht begonnen.",
+            "en-GB": "Yes. The sign-in server is running, and registration, sign-in and password reset are open. Paid sales have not started yet.",
+            "tr-TR": "Evet. Giriş sunucusu çalışıyor. Kayıt, giriş ve parola sıfırlama açık. Ücretli satış henüz başlamadı."
           }
         },
         {
@@ -499,9 +499,9 @@
         "tr-TR": "İlk tanıtım için yerinizi ayırtın"
       },
       "lead": {
-        "de-DE": "Eine Vorführung ist möglich, sobald {{PRODUCT_NAME}} in Betrieb ist. Tragen Sie sich schon heute ein, und Sie gehören zu den Ersten, bei denen wir uns melden.",
-        "en-GB": "A demo becomes possible once {{PRODUCT_NAME}} is live. Put your name down today, and you will be among the first we contact.",
-        "tr-TR": "{{PRODUCT_NAME}} canlıya geçtiğinde tanıtım yapılabilecek. Adınızı bugünden yazdırın, ilk haber verdiklerimiz arasında siz de olun."
+        "de-DE": "Wir zeigen Ihnen {{PRODUCT_NAME}} gern. Tragen Sie sich ein, und wir melden uns bei Ihnen.",
+        "en-GB": "We are glad to show you {{PRODUCT_NAME}}. Put your name down, and we will get in touch.",
+        "tr-TR": "{{PRODUCT_NAME}} ürününü size göstermekten memnuniyet duyarız. Adınızı yazdırın, size haber verelim."
       },
       "action": {
         "de-DE": "Vormerken lassen",

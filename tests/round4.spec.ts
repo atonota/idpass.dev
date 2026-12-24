@@ -341,9 +341,9 @@ test.describe('legal pages', () => {
     }
   });
 
-  test('the cookie policy covers the six services, GDPR and KVKK, and is a flagged draft', async ({ page }) => {
+  test('the cookie policy covers the six services, GDPR and KVKK', async ({ page }) => {
     const record: any = RECORDS.find((r: any) => r.id === 'cookies');
-    expect(record.legal_draft).toBe(true);
+    expect(record.legal_draft).toBe(false);
     expect(record.demo).toBe(true);
     for (const { code } of LOCALES) {
       const route = routeOf('page:cookies', code);

@@ -15,8 +15,8 @@ Bu yüzden çözümlerimiz ürünümüzle değil, sizin sorununuzla başlar. Her
 
 ## Sektörler ve kullanım durumları
 
-- **Sektörler.** [SaaS şirketleri](solution:saas-providers) ve [Finans hizmetleri](solution:financial-services) için çözümlerimiz var.
-- **Kullanım durumları.** [Zorunlu şirket girişi](solution:company-enforced-sign-in) ve [Parolasız giriş](solution:passwordless-access) için çözümlerimiz var.
+- **Sektörler.** [SaaS şirketleri](solution:saas-providers), [Finans hizmetleri](solution:financial-services), [Kurumsal şirketler](solution:enterprises) ve [Girişimler ve küçük ekipler](solution:start-ups) için çözümlerimiz var.
+- **Kullanım durumları.** [Zorunlu şirket girişi](solution:company-enforced-sign-in), [Parolasız giriş](solution:passwordless-access), [Geliştirici ekipleri](solution:developer-teams) ve [Hesap merkezi](solution:account-centre) için çözümlerimiz var.
 
 ## Her çözümde gerçek durum
 

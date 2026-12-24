@@ -1,0 +1,27 @@
+{
+  "id": "account-centre",
+  "type": "solution",
+  "owner": "marketing",
+  "image": "home-sign-in-cafe",
+  "order": 7,
+  "kind": "use_case",
+  "status": "progress",
+  "product_ids": [
+    "idp-pass",
+    "strong-auth"
+  ],
+  "service_ids": [
+    "onboarding"
+  ],
+  "capability_ids": [
+    "account-center",
+    "recovery",
+    "second-step",
+    "no-email-linking"
+  ],
+  "industry": {
+    "de-DE": "Alle Branchen",
+    "en-GB": "All industries",
+    "tr-TR": "Bütün sektörler"
+  }
+}

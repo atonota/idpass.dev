@@ -15,8 +15,8 @@ Unsere Lösungen beginnen deshalb bei Ihrem Problem, nicht bei unserem Produkt. 
 
 ## Branchen und Anwendungsfälle
 
-- **Branchen:** [SaaS-Anbieter](solution:saas-providers) und [Finanzdienstleister](solution:financial-services).
-- **Anwendungsfälle:** [Verpflichtende Firmenanmeldung](solution:company-enforced-sign-in) und [Anmeldung ohne Passwort](solution:passwordless-access).
+- **Branchen:** [SaaS-Anbieter](solution:saas-providers), [Finanzdienstleister](solution:financial-services), [Großunternehmen](solution:enterprises) sowie [Start-ups und kleine Teams](solution:start-ups).
+- **Anwendungsfälle:** [Verpflichtende Firmenanmeldung](solution:company-enforced-sign-in), [Anmeldung ohne Passwort](solution:passwordless-access), [Entwicklerteams](solution:developer-teams) und die [Kontozentrale](solution:account-centre).
 
 ## Echter Stand in jeder Lösung
 

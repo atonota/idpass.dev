@@ -1,0 +1,29 @@
+{
+  "id": "enterprises",
+  "type": "solution",
+  "owner": "marketing",
+  "image": "home-audience-business",
+  "order": 6,
+  "kind": "industry",
+  "status": "progress",
+  "product_ids": [
+    "idp-pass",
+    "organisations"
+  ],
+  "service_ids": [
+    "migration",
+    "managed-operations"
+  ],
+  "capability_ids": [
+    "company-sign-in",
+    "leaver",
+    "enterprise",
+    "dedicated",
+    "resilience"
+  ],
+  "industry": {
+    "de-DE": "Großunternehmen",
+    "en-GB": "Large organisations",
+    "tr-TR": "Büyük kurumlar"
+  }
+}

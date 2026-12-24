@@ -102,7 +102,7 @@ test.describe('search indexing switch', () => {
   });
 
   test('both states of the switch give the right robots directives', () => {
-    // Switch off (today): every page is "noindex, nofollow".
+    // Switch off: every page is "noindex, nofollow".
     expect(robotsContent({ indexable: true, searchIndexing: false })).toBe('noindex, nofollow');
     expect(robotsContent({ indexable: false, searchIndexing: false })).toBe('noindex, nofollow');
     // Switch on: normal pages allow large image previews; thank you, 404 and the redirect stay noindex.
@@ -114,15 +114,19 @@ test.describe('search indexing switch', () => {
     expect(txt).toContain('Sitemap: https://idpass.dev/sitemap.xml');
   });
 
-  test('while the switch is off, every built page says noindex, nofollow to robots and googlebot', () => {
-    expect(SEARCH_INDEXING, 'the owner has not allowed indexing yet').toBe(false);
+  test('the owner allowed indexing: pages may be indexed, the thank you, 404 and redirect pages may not', () => {
+    // Owner's decision, 24 Dec 2026: the site is open to search engines.
+    expect(SEARCH_INDEXING, 'the owner allowed indexing').toBe(true);
     const pages = builtPages();
     expect(pages.length).toBeGreaterThan(150);
     for (const file of pages) {
       const html = readFileSync(file, 'utf8');
       const where = file.slice(DIST.length + 1);
-      expect(html.match(/<meta name="robots" content="[^"]*">/g) ?? [], `${where}: robots`).toEqual(['<meta name="robots" content="noindex, nofollow">']);
-      expect(html.match(/<meta name="googlebot" content="[^"]*">/g) ?? [], `${where}: googlebot`).toEqual(['<meta name="googlebot" content="noindex, nofollow">']);
+      const robots = html.match(/<meta name="robots" content="[^"]*">/g) ?? [];
+      const googlebot = html.match(/<meta name="googlebot" content="[^"]*">/g) ?? [];
+      expect(robots.length, `${where}: one robots tag`).toBe(1);
+      expect(googlebot, `${where}: googlebot matches robots`).toEqual(robots.map((t) => t.replace('name="robots"', 'name="googlebot"')));
+      expect(robots[0], `${where}: robots`).toMatch(/^<meta name="robots" content="(max-image-preview:large|noindex)">$/);
       expect(html, `${where}: no notice bar`).not.toContain('data-demo-notice');
     }
     const robots = readFileSync(join(DIST, 'robots.txt'), 'utf8');
