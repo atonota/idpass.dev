@@ -56,6 +56,20 @@ test.describe('publishing at the domain root', () => {
     expect(stale).toEqual([]);
   });
 
+  test('the OIDC guide gives the live sign-in issuer path', () => {
+    // Owner's decision, 24 Dec 2026: the live issuer is https://pass.idpass.dev/realms/platform.
+    const stale: string[] = [];
+    const guides: string[] = [];
+    for (const file of builtPages()) {
+      const html = readFileSync(file, 'utf8');
+      if (/pass\.idpass\.dev\/t\//.test(html)) stale.push(file.slice(DIST.length + 1));
+      if (html.includes('OIDC_ISSUER=')) guides.push(file.slice(DIST.length + 1));
+    }
+    expect(stale).toEqual([]);
+    expect(guides.length).toBeGreaterThanOrEqual(3);
+    for (const file of guides) expect(readFileSync(join(DIST, file), 'utf8')).toContain('https://pass.idpass.dev/realms/platform');
+  });
+
   test('no built page refers to the old project path', () => {
     const bad: string[] = [];
     for (const file of builtPages()) {

@@ -53,10 +53,10 @@ const provider = await fetch(discoveryUrl).then((response) => response.json())
 Ortam değişkeni şöyle görünür:
 
 ```sh
-OIDC_ISSUER=https://{{LOGIN_HOST}}/t/{{TENANT}}
+OIDC_ISSUER=https://{{LOGIN_HOST}}/realms/{{TENANT}}
 ```
 
-Bu adres henüz çalışmaz, çünkü DNS kayıtları ve canlı adresler daha ortada yok. Yoldaki `{{TENANT}}` kısmı kiracının adıdır. Kiracı, kimlik ve erişim yönetimi (IAM) katmanında bir araya getirilmiş kullanıcılar ve ayarlar kümesidir.
+Giriş sunucusu bu adreste çalışıyor. Yoldaki `{{TENANT}}` kısmı kiracının adıdır. Kiracı, kimlik ve erişim yönetimi (IAM) katmanında bir araya getirilmiş kullanıcılar ve ayarlar kümesidir.
 
 ## Neler hazır, neler eksik?
 

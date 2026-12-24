@@ -53,10 +53,10 @@ const provider = await fetch(discoveryUrl).then((response) => response.json())
 Die Umgebungsvariable sieht so aus:
 
 ```sh
-OIDC_ISSUER=https://{{LOGIN_HOST}}/t/{{TENANT}}
+OIDC_ISSUER=https://{{LOGIN_HOST}}/realms/{{TENANT}}
 ```
 
-Diese Adresse funktioniert noch nicht, denn die DNS-Einträge und die Live-Adressen fehlen noch. `{{TENANT}}` im Pfad ist der Name des Mandanten. Ein Mandant ist ein abgegrenzter Bereich mit eigenen Personen und Einstellungen.
+Der Anmeldeserver läuft unter dieser Adresse. `{{TENANT}}` im Pfad ist der Name des Mandanten. Ein Mandant ist ein abgegrenzter Bereich mit eigenen Personen und Einstellungen.
 
 ## Was es gibt und was noch offen ist
 

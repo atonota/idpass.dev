@@ -34,6 +34,13 @@ test('a listed word is found in text, attributes and URLs, without naming it', (
   }
 });
 
+test('the issuer path of the live sign-in server is allowed', () => {
+  // Owner's decision, 24 Dec 2026: the OIDC guide shows the real issuer path. Only this one path word
+  // is allowed. The singular form and every other stack name stay banned.
+  expect(deniedIn('https://pass.idpass.dev/realms/platform')).toEqual([]);
+  expect(CORE.size).toBeGreaterThanOrEqual(15);
+});
+
 test('sources and public files carry no banned name', () => {
   expect([...scan('src', { root: '.' }), ...scan('public')]).toEqual([]);
 });
