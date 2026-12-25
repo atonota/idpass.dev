@@ -7,15 +7,14 @@ status: "published"
 demo: true
 ---
 
-Güven, iddia edilerek kazanılmaz. Herkesin denetleyebildiği kurallardan filizlenir. Bu sayfa, {{PRODUCT_NAME}} ürününü hangi ilkelerle kurduğumuzu ve işleteceğimizi açıkça ortaya koyar. {{PRODUCT_NAME}} henüz kullanıma açılmadı. Bu yüzden aşağıdaki kurallar çalışan bir hizmetin tarifi değil, ürünün gereksinimleridir. Gereksinim, ürünün karşılaması gereken koşuldur.
+Güven, iddia edilerek kazanılmaz. Herkesin denetleyebildiği kurallardan filizlenir. Bu sayfa, {{PRODUCT_NAME}} ürününü hangi ilkelerle kurduğumuzu ve işlettiğimizi açıkça ortaya koyar.
 
 ## Bilgi güvenliği yaklaşımımız
 
-Güvenlik kuralları, yönerge belgelerindeki ürün çözümlemesinden gelir. Bu belgeleri istek üzerine paylaşırız. Her özelliğin bugün hangi aşamada olduğunu [ürün sayfası](product:idp-pass) gösterir.
+Güvenlik kuralları, yönerge belgelerindeki ürün çözümlemesinden gelir. Bu belgeleri istek üzerine paylaşırız. [Ürün sayfası](product:idp-pass) her özelliği anlatır.
 
 - **E-posta bağlantısı hesabı ele vermez.** Bağlantı isteyen herkes her seferinde aynı cümleyi okur: “E-postanızı kontrol edin.” Böylece kimse o adresin ardında bir hesap olup olmadığını öğrenemez.
 - **Yöneticiler güçlü bir yöntemle giriş yapar.** Bunun için bir geçiş anahtarı ya da donanım anahtarı kullanırlar. Geçiş anahtarı, parolanın yerini alan dijital bir anahtardır. Hassas işlemlerden önce kimliklerini yeniden doğrularlar.
-- **Hesap kurtarma ayrı bir incelemedir.** E-posta kutusuna erişim tek başına hiçbir hesabı kurtarmaz. Yüz eşleştirmesi de tek başına yetmez.
 - **Kayıtlı bir cihaz kimlik kanıtı değildir.** Bir cihazı unutan kişi, o cihazdaki bütün oturumları da kapatmış olur.
 - **Hesap değiştirmek kimlikleri birleştirmez.** Açık kalan bir sekme, önceki hesabın yetkileriyle çalışmayı sürdüremez.
 - **Destek ekibi zorunlu bir koşulu atlayamaz.** Bir koşul eksikse istek ne kadar acil görünürse görünsün, destek de “hazır” sonucunu veremez.
@@ -30,13 +29,13 @@ Bir zayıf nokta mı fark ettiniz? Lütfen onu herkese açık bir konu olarak de
 
 ## Veri koruma
 
-Platformun verileri Almanya'daki veri merkezlerinde (AB) durur. Kimlik belgelerinden ve yüz görüntülerinden gelen ham veriler karar kaydına asla girmez. Karar kaydı, doğrulamanın sonucunu tutan kayıttır. Dış doğrulama sağlayıcısı kendi verilerini ayrı tutar. Verilerin hangi bölgede saklanacağı, sağlayıcı seçildiğinde belli olacak.
+Platformun verileri Almanya'daki veri merkezlerinde (AB) durur.
 
 Müşterilerimiz adına veriyi nasıl işlediğimizi [veri işleme sözleşmesi](page:data_processing) özetler. Bu işe katkıda bulunan hizmet sağlayıcıları [alt veri işleyenler](page:subprocessors) listesinde tek tek bulabilirsiniz.
 
 ## İşletim ve destek
 
-Her değişiklik dört ortamdan basamak basamak geçer: alpha, beta, rc ve en sonunda canlı ortam. Ürün kullanıma açıldığında işletim için şu hedefler geçerli olacak:
+Her değişiklik dört ortamdan basamak basamak geçer: alpha, beta, rc ve en sonunda canlı ortam. İşletim için şu hedefler geçerlidir:
 
 | Hedef | İşletme | Kurumsal |
 |---|---|---|
@@ -46,16 +45,6 @@ Her değişiklik dört ortamdan basamak basamak geçer: alpha, beta, rc ve en so
 | En fazla veri kaybı | 1 saatlik veri | 15 dakikalık veri |
 
 İşletimle ilgili sorularınızı [destek ekibimiz](page:support) yanıtlar.
-
-## Sertifikalar ve denetimler
-
-Ürün kullanıma açıldığında bağımsız kuruluşların güvenlik yönetimimizi düzenli olarak denetlemesini hedefliyoruz.
-
-- **ISO/IEC 27001 (Demo).** Bilgi güvenliği yönetim sistemi.
-- **ISO/IEC 27701 (Demo).** Kişisel verilerin korunmasına yönelik yönetim sistemi.
-- **Sızma testi (Demo).** Dış bir uzman, sistemi yılda bir kez saldırgan gözüyle sınar.
-
-Denetimler başladığında müşterilerimiz denetim raporlarını isteyebilecek. Raporları gizlilik sözleşmesi imzalandıktan sonra paylaşırız.
 
 <h2 id="licences">Lisanslar</h2>
 

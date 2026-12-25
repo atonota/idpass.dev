@@ -259,7 +259,7 @@ test.describe('content sections', () => {
       await open(page, pathOf(key, 'de-DE'));
       for (const type of await page.locator('[data-section]').evaluateAll((els) => els.map((e) => e.getAttribute('data-section')))) seen.add(type!);
     }
-    for (const type of ['icons', 'steps', 'faq', 'bento', 'compare', 'statusboard', 'certificates', 'tabs', 'pullquote', 'stats', 'logos', 'cta']) expect(seen.has(type), type).toBe(true);
+    for (const type of ['icons', 'steps', 'faq', 'bento', 'compare', 'statusboard', 'tabs', 'pullquote', 'stats', 'logos', 'cta']) expect(seen.has(type), type).toBe(true);
     await open(page, pathOf('page:trust', 'en-GB'));
     const graph = JSON.parse((await page.locator('script[type="application/ld+json"]').textContent())!)['@graph'];
     const node = graph.find((n: any) => n['@type'] === 'FAQPage');
@@ -341,9 +341,9 @@ test.describe('legal pages', () => {
     }
   });
 
-  test('the cookie policy covers the six services, GDPR and KVKK, and is a flagged draft', async ({ page }) => {
+  test('the cookie policy covers the six services, GDPR and KVKK', async ({ page }) => {
     const record: any = RECORDS.find((r: any) => r.id === 'cookies');
-    expect(record.legal_draft).toBe(true);
+    expect(record.legal_draft).toBe(false);
     expect(record.demo).toBe(true);
     for (const { code } of LOCALES) {
       const route = routeOf('page:cookies', code);

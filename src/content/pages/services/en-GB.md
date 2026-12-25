@@ -1,7 +1,7 @@
 ---
 title: "Services"
 nav: "Services"
-summary: "From the first connection to day-to-day operations: four packages with a fixed scope, clear steps and a fixed price in euros. Until {{PRODUCT_NAME}} goes live, they run as pilot projects."
+summary: "From the first connection to day-to-day operations: four packages with a fixed scope, clear steps and a fixed price in euros."
 path: "/services"
 status: "published"
 demo: true
@@ -24,4 +24,4 @@ You can also book each package on its own.
 
 Every package has a fixed scope and a fixed price in euros. At the end you hold a written result that you can pass on internally.
 
-{{PRODUCT_NAME}} is not live yet. Until it is, we run the packages as pilot projects in a test environment. Would you like a package shaped to your situation? [Talk to our team](page:contact?intent=sales&product_id=idp-pass).
+Would you like a package shaped to your situation? [Talk to our team](page:contact?intent=sales&product_id=idp-pass).

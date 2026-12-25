@@ -5,7 +5,7 @@ import { getImage } from 'astro:assets';
 import glossary from '../i18n/glossary.json';
 import { LOCALES } from '../i18n/locales.mjs';
 import { t } from '../i18n/index.mjs';
-import { COMPANY, CONTENT_AS_OF, PRODUCT_NAME, SITE_ROOT_URL, SITE_URL } from '../site.config.mjs';
+import { COMPANY, CONTENT_AS_OF, PRODUCT_NAME, SHOW_STATUS, SITE_ROOT_URL, SITE_URL } from '../site.config.mjs';
 import { fillText, keyOf, type Locale, type Route, type Site, type SiteRecord } from './content';
 import { crumbsFor } from './crumbs';
 import { gravityOf, photo } from './photos';
@@ -116,7 +116,13 @@ export async function pageMeta(site: Site, route: Route | null, record: SiteReco
     published: isArticle && (tr?.date || (record as any)?.date) ? date : null,
   };
 
-  const subject = (glossary.terms as Array<Record<string, string>>).map((term) => term[locale]).filter(Boolean).join('; ');
+  // Status words stay out of the page subject while the status system is hidden (SHOW_STATUS).
+  const STATUS_TERMS = new Set(['not-live', 'ready', 'in-development', 'planned']);
+  const subject = (glossary.terms as Array<Record<string, string>>)
+    .filter((term) => SHOW_STATUS || !STATUS_TERMS.has(term.id))
+    .map((term) => term[locale])
+    .filter(Boolean)
+    .join('; ');
   const dc = {
     title,
     description,

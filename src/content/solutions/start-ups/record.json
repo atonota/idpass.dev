@@ -1,0 +1,26 @@
+{
+  "id": "start-ups",
+  "type": "solution",
+  "owner": "marketing",
+  "image": "home-team-table",
+  "order": 8,
+  "kind": "industry",
+  "status": "progress",
+  "product_ids": [
+    "idp-pass"
+  ],
+  "service_ids": [
+    "onboarding"
+  ],
+  "capability_ids": [
+    "free-start",
+    "paid-plan-gate",
+    "custom-domain",
+    "sdks"
+  ],
+  "industry": {
+    "de-DE": "Start-ups",
+    "en-GB": "Start-ups",
+    "tr-TR": "Girişimler"
+  }
+}

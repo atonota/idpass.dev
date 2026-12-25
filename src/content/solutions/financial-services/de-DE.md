@@ -1,6 +1,6 @@
 ---
 title: "Finanzdienstleister"
-summary: "Eine zusätzliche Prüfung genau dort, wo Geld bewegt wird: ein zweiter Schritt vor jeder Freigabe, eine Entscheidung über jede einzelne Aktion und später eine Identitätsprüfung für neue Kunden."
+summary: "Eine zusätzliche Prüfung genau dort, wo Geld bewegt wird: ein zweiter Schritt vor jeder Freigabe und eine Entscheidung über jede einzelne Aktion."
 slug: "finanzdienstleister"
 status: "published"
 demo: true
@@ -17,8 +17,7 @@ Banken, Zahlungsdienste und Finanzierer arbeiten mit Aktionen, die Geld bewegen.
 1. **Sensible Aktionen benennen:** Sie legen fest, welche Aktionen eine zusätzliche Prüfung brauchen.
 2. **Zweiten Schritt verlangen:** Vor einer sensiblen Aktion fragt das System erneut nach dem zweiten Schritt. Administratorinnen und Administratoren nutzen einen Passkey oder einen Hardwareschlüssel. Das bietet [{{PRODUCT_NAME}} Strong Auth](product:strong-auth).
 3. **Jede Aktion einzeln entscheiden:** Die Entscheidung prüft Mitgliedschaft, Rolle und aktuellen Nachweis. Ein Nachweis ohne Ablaufzeit zählt nicht.
-4. **Identität bei Bedarf prüfen:** Für neue Kunden kommt später [{{PRODUCT_NAME}} Verify](product:verify) hinzu. Ein externer Anbieter wird dann Ausweis und Gesicht prüfen.
-5. **Wiederherstellung absichern:** Ein verlorenes Gerät führt zu einer eigenen Prüfung. Der Zugriff auf das E-Mail-Postfach allein reicht nicht.
+4. **Wiederherstellung absichern:** Die Person kann die Sitzung eines verlorenen Telefons schließen. Wiederherstellungscodes dienen dann als zweiter Schritt.
 
 ## Welche Funktionen diese Lösung nutzt
 
@@ -26,4 +25,4 @@ Banken, Zahlungsdienste und Finanzierer arbeiten mit Aktionen, die Geld bewegen.
 
 ## Ihr nächster Schritt
 
-Am Ende soll jede Freigabe auf einer frischen Bestätigung beruhen, nicht auf der Anmeldung vom Morgen. Identitätsprüfung und Wiederherstellung sind noch geplant. Wir empfehlen deshalb, mit dem zweiten Schritt und der Entscheidung über Aktionen zu beginnen. Die [Konfigurations- und Sicherheitsprüfung](service:security-review) prüft Ihre Regeln, bevor Sie live gehen. Danach übernimmt [Betrieb und Überwachung](service:managed-operations) die laufende Kontrolle.
+Jede Freigabe beruht auf einer frischen Bestätigung, nicht auf der Anmeldung vom Morgen. Wir empfehlen, mit drei Bausteinen zu beginnen: zweiter Schritt, Wiederherstellungscodes und die Entscheidung über Aktionen. Die [Konfigurations- und Sicherheitsprüfung](service:security-review) prüft Ihre Regeln, bevor Sie live gehen. Danach übernimmt [Betrieb und Überwachung](service:managed-operations) die laufende Kontrolle.

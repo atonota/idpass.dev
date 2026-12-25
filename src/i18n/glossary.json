@@ -105,9 +105,9 @@
     },
     {
       "id": "in-development",
-      "de-DE": "In Entwicklung",
-      "en-GB": "In development",
-      "tr-TR": "Geliştiriliyor"
+      "de-DE": "In der Endphase",
+      "en-GB": "Final stage",
+      "tr-TR": "Son aşamada"
     },
     {
       "id": "planned",

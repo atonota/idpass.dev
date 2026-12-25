@@ -13,7 +13,7 @@ Bireysel bir kullanıcı çoğu zaman tek bir şey ister: hızla içeri girmek. 
 ## Hesaplar ve platformlar
 
 1. **Hesapları yalnızca e-posta adresine bakarak bağlamayın.** Bağlarsanız adresi sizden önce kaydeden bir yabancı, başkasının hesabına el koyabilir. Aynı adres, kimlik kartının yerini tutmaz. Arka planı [E-posta adresi tek başına hesap bağlamaz](resource:email-linking) rehberi anlatır.
-2. **Yalnızca doğrulanmış e-posta adresi bildiren platformları kabul edin.** Facebook ve X tam da bu yüzden {{PRODUCT_NAME}} ürününde şimdilik kapalı kalır.
+2. **Yalnızca doğrulanmış e-posta adresi bildiren platformları kabul edin.**
 3. **Platform listesini kodda değil, veride tutun.** Yeni bir platform için yeni bir dosya yetmeli. Kodu baştan kurmak gerekmemeli.
 
 ## Kuruluşlar ve şirket girişi
@@ -36,4 +36,4 @@ Bireysel bir kullanıcı çoğu zaman tek bir şey ister: hızla içeri girmek. 
 
 ## {{PRODUCT_NAME}} nasıl yardım eder?
 
-{{PRODUCT_NAME}} bu maddeleri tek bir ortak girişte toplar. Böylece hiçbir ekip bu dersleri sıfırdan öğrenmek zorunda kalmaz. Açık konuşalım: ürün henüz kullanıma açılmadı. Bazı kurallar yazıldı ve yerel testlerden geçti, bazıları ise planlandı. Her özelliğin hangi aşamada olduğunu [ürün sayfası](product:idp-pass) gösterir. SaaS sağlayıcılarının ürünü nasıl kullanabileceğini [SaaS sağlayıcıları için çözüm](solution:saas-providers) sayfasında okuyabilirsiniz.
+{{PRODUCT_NAME}} bu maddeleri tek bir ortak girişte toplar. Böylece hiçbir ekip bu dersleri sıfırdan öğrenmek zorunda kalmaz. Bütün özellikleri [ürün sayfası](product:idp-pass) anlatır. SaaS sağlayıcılarının ürünü nasıl kullanabileceğini [SaaS sağlayıcıları için çözüm](solution:saas-providers) sayfasında okuyabilirsiniz.

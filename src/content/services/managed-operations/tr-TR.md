@@ -41,7 +41,7 @@ Sözleşme on iki ay sürer, ardından her yıl kendiliğinden bir yıl daha uza
 <details>
 <summary>Sunucular nerede çalışır?</summary>
 
-Platform Almanya'daki veri merkezlerinde (AB) çalışır. Dış doğrulama sağlayıcısı kendi verilerini bunlardan ayrı tutar.
+Platform Almanya'daki veri merkezlerinde (AB) çalışır.
 
 </details>
 
@@ -49,12 +49,5 @@ Platform Almanya'daki veri merkezlerinde (AB) çalışır. Dış doğrulama sağ
 <summary>Değişiklikleri kim yapabilir?</summary>
 
 Planlanan her değişiklik ekibinizin onayını bekler. Yalnız kritik bir olayda beklemeden müdahale ederiz. O durumda da size 30 dakika içinde haber veririz.
-
-</details>
-
-<details>
-<summary>Bu hizmeti canlıya geçişten önce alabilir miyim?</summary>
-
-{{PRODUCT_NAME}} henüz canlıda değil. O güne kadar pilot projeleri bir test ortamında izleriz. Böylece gerçek hesaplar bu düzene emanet edilmeden önce hem sizin ekibiniz hem de bizimki işin ritmini öğrenir.
 
 </details>

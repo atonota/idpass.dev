@@ -20,7 +20,7 @@ Viele Teams bauen dafür eine eigene Anmeldung. Sie speichern Passwörter, pfleg
 2. **Organisationen getrennt halten:** Mit [{{PRODUCT_NAME}} Organisations](product:organisations) hat jede Person in jeder Organisation eine eigene Mitgliedschaft und Rolle.
 3. **Berechtigung getrennt prüfen:** Jede Aktion wird einzeln entschieden. Eine Anmeldung allein öffnet keine Aktion.
 4. **Firmenanmeldung anbieten:** Kunden mit eigenem Identitätsanbieter können ihn für ihre Organisation vorschreiben.
-5. **Eine feste Adresse:** Die Anmeldeseite wird unter der eigenen Adresse des Produkts laufen, `{{LOGIN_HOST}}`. Die Adresse kommt aus der Konfiguration.
+5. **Eine feste Adresse:** Die Anmeldeseite läuft unter der eigenen Adresse des Produkts, `{{LOGIN_HOST}}`. Die Adresse kommt aus der Konfiguration.
 
 Warum die Trennung so viel ausmacht, erklärt der Beitrag [Anmeldung ist keine Berechtigung](resource:signing-in-not-permission).
 
@@ -30,4 +30,4 @@ Warum die Trennung so viel ausmacht, erklärt der Beitrag [Anmeldung ist keine B
 
 ## Ihr nächster Schritt
 
-Das Ziel: Ein neuer Kunde mit eigenen Regeln soll eine Frage der Einrichtung sein, kein neues Projekt. Für den Einstieg empfehlen wir das [Integrations-Onboarding](service:onboarding). Betreiben Sie heute schon eine eigene Anmeldung, plant die [Migration](service:migration) den Umzug Ihrer Konten. Die technischen Einzelheiten stehen im Leitfaden [Anwendung per OIDC anbinden](resource:connect-oidc).
+Ein neuer Kunde mit eigenen Regeln ist eine Frage der Einrichtung, kein neues Projekt. Für den Einstieg empfehlen wir das [Integrations-Onboarding](service:onboarding). Betreiben Sie heute schon eine eigene Anmeldung, plant die [Migration](service:migration) den Umzug Ihrer Konten. Die technischen Einzelheiten stehen im Leitfaden [Anwendung per OIDC anbinden](resource:connect-oidc).

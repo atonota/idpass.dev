@@ -1,6 +1,6 @@
 ---
 title: "Finans hizmetleri"
-summary: "Paranın hareket ettiği yerde ek bir denetim. Her onaydan önce ikinci adım, her işleme ayrı bir karar ve ileride yeni müşteriler için kimlik doğrulama."
+summary: "Paranın hareket ettiği yerde ek bir denetim. Her onaydan önce ikinci adım ve her işleme ayrı bir karar."
 slug: "finans-hizmetleri"
 status: "published"
 demo: true
@@ -17,8 +17,7 @@ Bankalar, ödeme kuruluşları ve finansman şirketleri para hareket ettiren iş
 1. **Hassas işlemleri belirleyin.** Hangi işlemin ek doğrulama gerektirdiğine siz karar verirsiniz.
 2. **İkinci adımı isteyin.** Hassas bir işlemden önce sistem ikinci adımı yeniden ister. Yöneticiler geçiş anahtarı ya da donanım anahtarı kullanır. Geçiş anahtarı, cihazınızda duran ve parolanın yerini alan bir anahtardır. Bunu [{{PRODUCT_NAME}} Strong Auth](product:strong-auth) modülü sağlar.
 3. **Her işleme ayrı karar verin.** Karar üyeliğe, role ve güncel kanıta bakar. Bitiş zamanı olmayan kanıt geçerli sayılmaz.
-4. **Gerektiğinde kimliği doğrulayın.** Yeni müşteriler için [{{PRODUCT_NAME}} Verify](product:verify) modülü ileride eklenecek. O zaman dış bir sağlayıcı kimlik belgesini ve yüzü inceleyecek.
-5. **Hesap kurtarmayı sağlama alın.** Kaybolan bir cihaz ayrı bir incelemeyi başlatacak. E-posta kutusuna erişmek tek başına yetmeyecek.
+4. **Hesap kurtarmayı sağlama alın.** Kullanıcı kaybolan telefonunun oturumunu kapatabilir. Bu durumda kurtarma kodları ikinci adımın yerini alır.
 
 ## Bu çözümün kullandığı özellikler
 
@@ -26,4 +25,4 @@ Bankalar, ödeme kuruluşları ve finansman şirketleri para hareket ettiren iş
 
 ## Sonraki adımınız
 
-Varılacak yer belli: Her onay sabahki girişe değil, taze bir doğrulamaya dayanmalı. Kimlik doğrulama ve hesap kurtarma ise henüz planlama aşamasında. Bu yüzden ikinci adımla ve işlem kararıyla başlamanızı öneririz. [Ayar ve güvenlik incelemesi](service:security-review) canlıya geçmeden önce kurallarınızı gözden geçirir. Ardından [İşletim ve izleme](service:managed-operations) hizmeti günlük denetimleri üstlenir.
+Her onay sabahki girişe değil, taze bir doğrulamaya dayanır. Üç parçayla başlamanızı öneririz. Bu parçalar ikinci adım, kurtarma kodları ve işlem kararıdır. [Ayar ve güvenlik incelemesi](service:security-review) canlıya geçmeden önce kurallarınızı gözden geçirir. Ardından [İşletim ve izleme](service:managed-operations) hizmeti günlük denetimleri üstlenir.

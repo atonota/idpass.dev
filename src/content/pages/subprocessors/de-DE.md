@@ -18,10 +18,6 @@ Für einige Aufgaben setzen wir spezialisierte Dienstleister ein. Sie verarbeite
 | Fernhill Support Systems Ltd. | Werkzeug für Supportanfragen | Irland |
 | Kuura Backup Oy | Speicher für verschlüsselte Sicherungen | Finnland |
 
-## Identitätsprüfung
-
-Für die Prüfung von Ausweis und Gesicht ist noch kein Anbieter gewählt. Sobald ein Anbieter feststeht, erscheint er hier mit seinem Standort. Seine Daten bleiben von den Daten der Plattform getrennt.
-
 ## Änderungen an dieser Liste
 
 Einen neuen Unterauftragsverarbeiter kündigen wir 30 Tage vorher an. Kunden können in dieser Frist widersprechen. Die Regeln dazu stehen im [Auftragsverarbeitungsvertrag](page:data_processing).

@@ -27,7 +27,7 @@ Many gaps in a sign-in hide not in the code but in a single setting: a return ad
 
 The review takes five working days. The fixed price is €6,500 excluding VAT, and one follow-up review within 60 days is included.
 
-We recommend the review before every go-live and after every major change. Our reviewers work to ISO/IEC 27001 (Demo).
+We recommend the review before every go-live and after every major change.
 
 ## Frequently asked questions
 

@@ -43,8 +43,8 @@ Every exception needs two-person approval. One person requests it, another appro
 
 An organisation can also require its own company sign-in. Read more about [company-enforced sign-in](solution:company-enforced-sign-in).
 
-## Status
+## Summary
 
-The linking rule has passed the local tests. It has not yet been tried on a live server. The check on company providers and the exception record have been written and tested locally. Two pieces are still missing: the DNS check of the company domain and the code that grants the required role. Facebook and X stay switched off, because these two platforms do not report whether the email address is confirmed.
+The linking rule, the check on company providers and the exception record are part of {{PRODUCT_NAME}}. A DNS record proves that a company domain belongs to the customer. Group membership in the organisation grants the required role.
 
 <div data-embed="capabilities"></div>

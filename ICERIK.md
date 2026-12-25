@@ -72,7 +72,7 @@ Bugün iki kayıt bir dilde taslaktır:
 Her özellik bugünkü durumunu bir etiketle gösterir. Etiketler üç dilde şöyledir:
 
 - Hazır özelliğin etiketi “Verfügbar”, “Available” ve “Hazır” olur.
-- Süren işin etiketi “In Entwicklung”, “In development” ve “Geliştiriliyor” olur.
+- Süren işin etiketi “In der Endphase”, “Final stage” ve “Son aşamada” olur.
 - Planlanan işin etiketi “Geplant”, “Planned” ve “Planlandı” olur.
 
 Etiketler bu listede Almanca, İngilizce ve Türkçe sırasıyla yazar.

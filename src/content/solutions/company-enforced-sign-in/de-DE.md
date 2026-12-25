@@ -16,7 +16,7 @@ Diese Lücke kennt jedes Unternehmen, das steuern will, wie sich seine Beschäft
 
 ### Firmenanmeldung vorschreiben
 
-Ihre Organisation schreibt in {{PRODUCT_NAME}} die eigene Firmenanmeldung vor. Damit ist die Anmeldung mit einem privaten Social-Media-Konto für Ihre Beschäftigten gesperrt. Sperrt die IT ein Firmenkonto, soll damit auch der letzte Weg hinein verschlossen sein. Die Regel hängt an einer Rolle. Der Code, der diese Rolle aus der Mitgliedschaft vergibt, fehlt noch.
+Ihre Organisation schreibt in {{PRODUCT_NAME}} die eigene Firmenanmeldung vor. Damit ist die Anmeldung mit einem privaten Social-Media-Konto für Ihre Beschäftigten gesperrt. Sperrt die IT ein Firmenkonto, ist damit auch der letzte Weg hinein verschlossen. Die Regel hängt an einer Rolle in der Organisation.
 
 ### Konten nie über die E-Mail-Adresse verknüpfen
 
@@ -37,6 +37,6 @@ Der Firmenanbieter muss bestätigte E-Mail-Adressen melden. Fehlt diese Regel, b
 
 <div data-embed="capabilities"></div>
 
-## Was noch fehlt
+## Wer geht, verlässt auch Ihre Anwendungen
 
-Das Ziel ist klar: Wer das Unternehmen verlässt, verlässt auch Ihre Anwendungen. Bis dahin ist noch Arbeit zu tun. Die DNS-Prüfung der Domain ist noch geplant. Bis sie steht, verlangt ein Ausnahmeeintrag einen Nachweis. Die Hintergründe zur Verknüpfung lesen Sie im Beitrag [Warum eine E-Mail-Adresse allein keine Konten verknüpft](resource:email-linking).
+Wer das Unternehmen verlässt, verlässt auch Ihre Anwendungen. Die Organisation sendet eine signierte Meldung. Das System schließt das Firmenkonto der Person und beendet ihre offenen Sitzungen. Die Firmenanmeldung mit Microsoft Entra ID ist ebenfalls bereit. Ein DNS-Eintrag weist nach, dass eine Domain Ihnen gehört. Ein Ausnahmeeintrag verlangt einen Nachweis. Die Hintergründe zur Verknüpfung lesen Sie im Beitrag [Warum eine E-Mail-Adresse allein keine Konten verknüpft](resource:email-linking).

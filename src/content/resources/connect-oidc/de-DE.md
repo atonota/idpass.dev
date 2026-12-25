@@ -9,7 +9,7 @@ status: "published"
 
 Mit OpenID Connect (OIDC) prüft Ihre Anwendung eine Anmeldung über einen Identitätsanbieter. Ihre Anwendung muss das Passwort der Person nicht abfragen.
 
-Für diesen Test brauchen Sie keine Zahlungskarte. **Sie brauchen ein Testkonto und eine bereits registrierte Testanwendung.** OIDC bezeichnet die Anwendung als Client. Ob Kunden ihre Anwendung ohne Unterstützung selbst registrieren können, haben wir noch nicht geprüft.
+Für diesen Test brauchen Sie keine Zahlungskarte. **Sie brauchen ein Testkonto und eine bereits registrierte Testanwendung.** OIDC bezeichnet die Anwendung als Client.
 
 Halten Sie diese Angaben bereit.
 
@@ -64,8 +64,8 @@ Die Abbildung zeigt die Anmeldung über Google als Beispiel. Verwenden Sie eine 
 
 Die Anwendung muss eine neue Anmeldung verlangen oder den Zugriff verweigern. Die alte Sitzung darf keine privaten Daten mehr anzeigen. Die Zurück-Schaltfläche des Browsers allein genügt für diese Prüfung nicht.
 
-## Was Sie heute prüfen können
+## Was Sie prüfen können
 
-Das Konfigurationsdokument ist auf dem Server erreichbar. Das Repository [{{PRODUCT_REPO}}](ext:productRepo) enthält den Quellcode und die Tests. Den gesamten Ablauf von der Registrierung bis zur Abmeldung haben wir mit einem neuen Kunden noch nicht geprüft.
+Das Konfigurationsdokument ist auf dem Server erreichbar. Das Repository [{{PRODUCT_REPO}}](ext:productRepo) enthält den Quellcode und die Tests.
 
 Notieren Sie die Version, den getesteten Schritt und das Ergebnis. Geben Sie keine Passwörter, Autorisierungscodes, Sitzungscookies oder Tokens weiter.

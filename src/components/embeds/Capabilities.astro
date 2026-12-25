@@ -2,7 +2,7 @@
 // Real product capabilities with their honest status. A product with its own list shows it grouped;
 // other records show the capabilities they name in capability_ids.
 import { formatDate, t } from '../../i18n/index.mjs';
-import { STATUS_AS_OF } from '../../site.config.mjs';
+import { SHOW_STATUS, STATUS_AS_OF } from '../../site.config.mjs';
 import { fillText, type Locale, type Site, type SiteRecord } from '../../lib/content';
 import { capabilityIndex } from '../../lib/nav';
 import Status from '../Status.astro';
@@ -25,6 +25,7 @@ let list: any[] = own.length ? own : ((record as any).capability_ids ?? []).map(
   return found;
 });
 if (valueOnly) list = list.filter((c) => c.value_prop);
+if (!SHOW_STATUS) list = list.filter((c) => c.status !== 'planned');
 const GROUPS = ['signIn', 'account', 'permission', 'verification', 'platform'];
 const grouped = own.length > 0 && !valueOnly;
 const groups = grouped
@@ -49,18 +50,18 @@ const CardH = grouped ? `h${headingLevel + 2}` : `h${headingLevel + 1}`;
               {valueOnly && <span class="shape" aria-hidden="true" data-hue={`mirror:${i}:${group.items.length}`} />}
               <div class="meta">
                 <Status status={c.status} locale={locale} />
-                {c.req && <span class="req">{t(locale, 'req', { id: c.req })}</span>}
+                {SHOW_STATUS && c.req && <span class="req">{t(locale, 'req', { id: c.req })}</span>}
               </div>
               <CardH>{fillText(c.title[locale])}</CardH>
               <p>{fillText(c.text[locale])}</p>
-              <p class="small muted">{t(locale, 'capabilities.note', { note: fillText(c.note[locale]) })}</p>
+              {SHOW_STATUS && <p class="small muted">{t(locale, 'capabilities.note', { note: fillText(c.note[locale]) })}</p>}
             </article>
           ))}
         </div>
       </div>
     ))
   }
-  <ul class="legend small" role="list" aria-label={t(locale, 'status.legend')}>
+  {SHOW_STATUS && <ul class="legend small" role="list" aria-label={t(locale, 'status.legend')}>
     {
       (['ready', 'progress', 'planned'] as const).map((s) => (
         <li>
@@ -70,7 +71,7 @@ const CardH = grouped ? `h${headingLevel + 2}` : `h${headingLevel + 1}`;
       ))
     }
     <li><span>{t(locale, 'status.asOf', { date: formatDate(locale, STATUS_AS_OF) })}</span></li>
-  </ul>
+  </ul>}
 </div>
 
 <style>

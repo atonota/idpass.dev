@@ -1,7 +1,7 @@
 ---
 title: "Dienstleistungen"
 nav: "Dienstleistungen"
-summary: "Von der ersten Anbindung bis zum laufenden Betrieb: vier Pakete mit festem Umfang, klaren Schritten und Festpreis in Euro. Bis {{PRODUCT_NAME}} in Betrieb geht, laufen sie als Pilotprojekte."
+summary: "Von der ersten Anbindung bis zum laufenden Betrieb: vier Pakete mit festem Umfang, klaren Schritten und Festpreis in Euro."
 path: "/dienstleistungen"
 status: "published"
 demo: true
@@ -24,4 +24,4 @@ Jedes Paket können Sie auch einzeln buchen.
 
 Jedes Paket hat einen festen Umfang und einen Festpreis in Euro. Am Ende halten Sie ein schriftliches Ergebnis in der Hand, das Sie intern weitergeben können.
 
-{{PRODUCT_NAME}} ist noch nicht in Betrieb. Bis dahin führen wir die Pakete als Pilotprojekte in einer Testumgebung durch. Soll ein Paket besser zu Ihrer Lage passen? [Sprechen Sie mit unserem Team](page:contact?intent=sales&product_id=idp-pass).
+Soll ein Paket besser zu Ihrer Lage passen? [Sprechen Sie mit unserem Team](page:contact?intent=sales&product_id=idp-pass).

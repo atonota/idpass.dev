@@ -165,13 +165,13 @@ test('llms.txt lists every published page; llms-full.txt carries their text; the
   for (const src of images) expect(existsSync(join(DIST, new URL(src).pathname)), src).toBe(true);
 });
 
-test('IndexNow: the key file is published, and nothing is sent while indexing is off', async () => {
+test('IndexNow: the key file is published, and the test only does a dry run', async () => {
   const { INDEXNOW_KEY, SEARCH_INDEXING } = await import('../src/site.config.mjs');
   expect(INDEXNOW_KEY).toMatch(/^[a-f0-9]{32}$/);
   expect(readFileSync(join(DIST, `${INDEXNOW_KEY}.txt`), 'utf8')).toBe(INDEXNOW_KEY);
   const { execFileSync } = await import('node:child_process');
-  const out = execFileSync('node', ['scripts/indexnow.mjs'], { cwd: join(DIST, '..') }).toString();
-  if (!SEARCH_INDEXING) expect(out).toContain('Nothing was sent');
+  const out = execFileSync('node', ['scripts/indexnow.mjs', '--dry-run'], { cwd: join(DIST, '..') }).toString();
+  expect(out).toContain(SEARCH_INDEXING ? 'dry run' : 'Nothing was sent');
   const workflow = readFileSync(join(DIST, '..', '.github/workflows/deploy.yml'), 'utf8');
   expect(workflow.indexOf('node scripts/indexnow.mjs')).toBeGreaterThan(workflow.indexOf('actions/deploy-pages@'));
 });

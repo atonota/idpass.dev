@@ -18,10 +18,6 @@ Bazı işler için uzman şirketlerle çalışırız. Bu şirketlere alt veri i�
 | Fernhill Support Systems Ltd. | Destek talepleri için yazılım | İrlanda |
 | Kuura Backup Oy | Şifreli yedeklerin saklanması | Finlandiya |
 
-## Kimlik doğrulama
-
-Belge ve yüz doğrulaması için sağlayıcı henüz seçilmedi. Sağlayıcı seçilince bu listeye konumuyla eklenir. Bu sağlayıcının verileri platformun verilerinden ayrı durur.
-
 ## Listedeki değişiklikler
 
 Yeni bir alt veri işleyeni 30 gün önceden duyururuz. Müşteriler bu süre içinde itiraz edebilir. Kurallar [veri işleme sözleşmesinde](page:data_processing) yazılıdır.

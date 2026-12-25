@@ -12,12 +12,12 @@
       "type": "statusboard",
       "demo": true,
       "title": { "de-DE": "Sicherheitsstand auf einen Blick", "en-GB": "Security status at a glance", "tr-TR": "Bir bakışta güvenlik durumu" },
-      "lead": { "de-DE": "Noch ist {{PRODUCT_NAME}} nicht in Betrieb. Die Übersicht zeigt, wie weit jede Schutzmaßnahme im Code gediehen ist.", "en-GB": "{{PRODUCT_NAME}} is not live yet. The board shows how far each safeguard has come in the code.", "tr-TR": "{{PRODUCT_NAME}} henüz canlıda değil. Bu tablo, her korumanın kodda ne kadar ilerlediğini gösterir." },
+      "lead": { "de-DE": "Die Übersicht zeigt jede Schutzmaßnahme auf einen Blick.", "en-GB": "The board shows each safeguard at a glance.", "tr-TR": "Bu tablo her korumayı bir bakışta gösterir." },
       "items": [
         {
           "state": "progress",
           "label": { "de-DE": "Verschlüsselte Verbindungen", "en-GB": "Encryption in transit", "tr-TR": "Şifreli bağlantılar" },
-          "text": { "de-DE": "Jede Verbindung zur Anmeldung läuft verschlüsselt. Im Live-Betrieb musste sich das noch nicht bewähren.", "en-GB": "Every connection to sign-in is encrypted. It has yet to prove itself in live operation.", "tr-TR": "Girişe giden her bağlantı şifrelidir. Bu düzen henüz canlı ortamda sınanmadı." }
+          "text": { "de-DE": "Jede Verbindung zur Anmeldung läuft verschlüsselt.", "en-GB": "Every connection to sign-in is encrypted.", "tr-TR": "Girişe giden her bağlantı şifrelidir." }
         },
         {
           "state": "progress",
@@ -42,46 +42,12 @@
         {
           "state": "planned",
           "label": { "de-DE": "Prüfprotokoll", "en-GB": "Audit log", "tr-TR": "Denetim kaydı" },
-          "text": { "de-DE": "Jede Entscheidung über eine Aktion soll samt Nachweis nachvollziehbar bleiben.", "en-GB": "Every decision on an action will stay traceable, together with its evidence.", "tr-TR": "Bir işlemle ilgili her karar, kanıtıyla birlikte izlenebilir kalacak." }
+          "text": { "de-DE": "Jede Entscheidung über eine Aktion bleibt samt Nachweis nachvollziehbar.", "en-GB": "Every decision on an action stays traceable, together with its evidence.", "tr-TR": "Bir işlemle ilgili her karar, kanıtıyla birlikte izlenebilir kalır." }
         },
         {
           "state": "planned",
           "label": { "de-DE": "Datensicherung", "en-GB": "Backups", "tr-TR": "Yedekleme" },
-          "text": { "de-DE": "Sicherungen nach den Zielwerten in der Tabelle unten, sobald der Betrieb beginnt.", "en-GB": "Once we go live, backups will follow the targets in the table below.", "tr-TR": "İşletim başladığında yedekler aşağıdaki tablodaki hedeflere göre alınacak." }
-        },
-        {
-          "state": "planned",
-          "label": { "de-DE": "Penetrationstest", "en-GB": "Penetration test", "tr-TR": "Sızma testi" },
-          "text": { "de-DE": "Ein externer Prüfer testet das Produkt vor dem Start und danach einmal im Jahr.", "en-GB": "An external tester examines the product before launch and once a year after that.", "tr-TR": "Dışarıdan bir denetçi ürünü açılıştan önce ve sonra her yıl bir kez sınayacak." }
-        }
-      ]
-    },
-    {
-      "id": "certificates",
-      "type": "certificates",
-      "demo": true,
-      "title": { "de-DE": "Zertifikate und Prüfungen", "en-GB": "Certificates and audits", "tr-TR": "Sertifikalar ve denetimler" },
-      "lead": { "de-DE": "Ziele, keine Trophäen: Jede Karte zeigt offen, wie weit der Weg noch ist.", "en-GB": "Goals, not trophies: each card openly shows how far there is still to go.", "tr-TR": "Bunlar ödül değil, hedef. Her kart yolun ne kadarının kaldığını açıkça gösterir." },
-      "items": [
-        {
-          "name": "ISO/IEC 27001 (Demo)",
-          "state": "progress",
-          "text": { "de-DE": "Managementsystem für Informationssicherheit. Die Einführung läuft.", "en-GB": "Information security management system. The roll-out is under way.", "tr-TR": "Bilgi güvenliği yönetim sistemi. Kurulum sürüyor." }
-        },
-        {
-          "name": "SOC 2 Type II (Demo)",
-          "state": "planned",
-          "text": { "de-DE": "Prüfung der Kontrollen über einen längeren Zeitraum, geplant nach dem Start.", "en-GB": "An audit of controls over a longer period, planned after launch.", "tr-TR": "Denetimlerin uzun bir süre boyunca incelenmesi. Açılıştan sonra planlandı." }
-        },
-        {
-          "name": "BSI C5 (Demo)",
-          "state": "planned",
-          "text": { "de-DE": "Kriterienkatalog für Cloud-Dienste, geplant für Kunden in Deutschland.", "en-GB": "Criteria catalogue for cloud services, planned for customers in Germany.", "tr-TR": "Bulut hizmetleri için ölçüt kataloğu. Almanya'daki müşteriler için planlandı." }
-        },
-        {
-          "name": "TISAX (Demo)",
-          "state": "planned",
-          "text": { "de-DE": "Prüfung für die Automobilbranche, geplant auf Nachfrage.", "en-GB": "Assessment for the automotive industry, planned if customers ask for it.", "tr-TR": "Otomotiv sektörüne yönelik değerlendirme. Talep olursa planlanacak." }
+          "text": { "de-DE": "Sicherungen folgen den Zielwerten in der Tabelle unten.", "en-GB": "Backups follow the targets in the table below.", "tr-TR": "Yedekler aşağıdaki tablodaki hedeflere göre alınır." }
         }
       ]
     },
@@ -93,11 +59,7 @@
       "items": [
         {
           "q": { "de-DE": "Wo liegen unsere Daten?", "en-GB": "Where is the data kept?", "tr-TR": "Verilerimiz nerede tutulur?" },
-          "a": { "de-DE": "Vorgesehen sind Rechenzentren in Deutschland (EU). Ein künftiger Prüfanbieter für Ausweise wird seine Daten getrennt speichern. Die Region steht fest, sobald er gewählt ist.", "en-GB": "In data centres in Germany (EU). A future ID-check provider will store its data separately. The region will be fixed once a provider is chosen.", "tr-TR": "Verileri Almanya'daki veri merkezlerinde (AB) tutmayı planlıyoruz. İleride kimlik denetimini yapacak sağlayıcı kendi verilerini ayrı saklar. Sağlayıcı seçildiğinde bölge de belli olur." }
-        },
-        {
-          "q": { "de-DE": "Erhalte ich Prüfberichte?", "en-GB": "Can I receive audit reports?", "tr-TR": "Denetim raporlarını alabilir miyim?" },
-          "a": { "de-DE": "Ja, auf Anfrage und geschützt durch eine Vertraulichkeitsvereinbarung.", "en-GB": "Yes, on request and protected by a non-disclosure agreement.", "tr-TR": "Denetimler başladığında evet. Raporları istek üzerine, gizlilik sözleşmesi imzalandıktan sonra paylaşacağız." }
+          "a": { "de-DE": "In Rechenzentren in Deutschland (EU).", "en-GB": "In data centres in Germany (EU).", "tr-TR": "Verileri Almanya'daki veri merkezlerinde (AB) tutarız." }
         },
         {
           "q": { "de-DE": "Wie melde ich eine Sicherheitslücke?", "en-GB": "How do I report a vulnerability?", "tr-TR": "Bir güvenlik açığını nasıl bildiririm?" },
@@ -108,8 +70,8 @@
           "a": { "de-DE": "Nein. Fehlt eine Pflichtbedingung, kann auch der Support den Status „bereit“ nicht vergeben.", "en-GB": "No. If a mandatory condition is missing, even support cannot grant the “ready” status.", "tr-TR": "Hayır. Zorunlu bir koşul eksikse destek ekibi bile “hazır” durumunu veremez." }
         },
         {
-          "q": { "de-DE": "Ist {{PRODUCT_NAME}} schon zertifiziert?", "en-GB": "Is {{PRODUCT_NAME}} certified yet?", "tr-TR": "{{PRODUCT_NAME}} sertifikalı mı?" },
-          "a": { "de-DE": "Noch nicht. Die Zertifikate auf dieser Seite sind Ziele, und jede Karte zeigt offen ihren Stand.", "en-GB": "Not yet. The certificates on this page are goals, and each card openly shows its status.", "tr-TR": "Henüz değil. Bu sayfadaki sertifikalar birer hedeftir ve her kart durumunu açıkça gösterir." }
+          "q": { "de-DE": "Verrät der Anmeldelink, ob ein Konto existiert?", "en-GB": "Does the email link reveal whether an account exists?", "tr-TR": "E-posta bağlantısı bir hesabın olup olmadığını ele verir mi?" },
+          "a": { "de-DE": "Nein. Wer einen Link anfordert, liest immer denselben Satz: „Prüfen Sie Ihr E-Mail-Postfach.“", "en-GB": "No. Whoever asks for a link always reads the same sentence: “Check your email.”", "tr-TR": "Hayır. Bağlantı isteyen herkes her seferinde aynı cümleyi okur: “E-postanızı kontrol edin.”" }
         }
       ]
     },

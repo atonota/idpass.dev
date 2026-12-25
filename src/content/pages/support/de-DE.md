@@ -1,7 +1,7 @@
 ---
 title: "Support"
 nav: "Support"
-summary: "Wo Sie heute Hilfe zu {{PRODUCT_NAME}} bekommen, welche Supportpläne nach dem Start gelten und wie schnell wir reagieren, wenn bei der Anmeldung etwas klemmt."
+summary: "Wo Sie Hilfe zu {{PRODUCT_NAME}} bekommen, welche Supportpläne gelten und wie schnell wir reagieren, wenn bei der Anmeldung etwas klemmt."
 path: "/support"
 status: "published"
 demo: true
@@ -9,13 +9,13 @@ demo: true
 
 ## Hilfe, die es heute gibt
 
-{{PRODUCT_NAME}} ist noch nicht in Betrieb, doch Ihre Fragen sind schon heute willkommen. Technische Fragen stellen Sie als Issue im Repository [{{PRODUCT_REPO}}](ext:productIssues). Ein Issue ist ein öffentlicher Eintrag auf GitHub. Das Projektteam antwortet dort für alle sichtbar. So hilft jede Antwort auch der nächsten Person, die vor derselben Frage steht.
+Ihre Fragen sind jederzeit willkommen. Technische Fragen stellen Sie als Issue im Repository [{{PRODUCT_REPO}}](ext:productIssues). Ein Issue ist ein öffentlicher Eintrag auf GitHub. Das Projektteam antwortet dort für alle sichtbar. So hilft jede Antwort auch der nächsten Person, die vor derselben Frage steht.
 
 Eine Sicherheitslücke melden Sie bitte nie als öffentliches Issue. Dafür gibt es den vertraulichen Weg im [Trust Center](page:trust#report).
 
 ## Supportpläne
 
-Nach dem Start bringt jeder Plan den passenden Support mit.
+Jeder Plan bringt den passenden Support mit.
 
 | Plan | Kanal | Erreichbarkeit |
 |---|---|---|

@@ -22,7 +22,7 @@
         {
           "icon": "layers",
           "title": { "de-DE": "Eigene Testumgebung", "en-GB": "Your own test environment", "tr-TR": "Size ait deneme ortamı" },
-          "text": { "de-DE": "Für Vorführungen bei Ihrer Kundschaft, sobald Testumgebungen bereitstehen.", "en-GB": "For demonstrations to your customers, once test environments are ready.", "tr-TR": "Deneme ortamları hazır olduğunda müşterilerinize tanıtım yapmanız için." }
+          "text": { "de-DE": "Für Vorführungen bei Ihrer Kundschaft.", "en-GB": "For demonstrations to your customers.", "tr-TR": "Müşterilerinize tanıtım yapmanız için." }
         },
         {
           "icon": "users",
@@ -75,8 +75,8 @@
       "type": "cta",
       "intent": "partnership",
       "demo": true,
-      "title": { "de-DE": "Werden Sie Partner der ersten Stunde", "en-GB": "Become an early partner", "tr-TR": "Erken iş ortağımız olun" },
-      "lead": { "de-DE": "Frühe Partner sitzen von Anfang an mit am Tisch und erhalten Testumgebungen, sobald sie bereitstehen.", "en-GB": "Early partners have a seat at the table from the start and receive test environments as soon as they are ready.", "tr-TR": "Erken iş ortakları en baştan masada yer alır. Deneme ortamları hazır olur olmaz onlara açılır." },
+      "title": { "de-DE": "Werden Sie unser Partner", "en-GB": "Partner with us", "tr-TR": "İş ortağımız olun" },
+      "lead": { "de-DE": "Partner sitzen von Anfang an mit am Tisch und erhalten eine eigene Testumgebung.", "en-GB": "Partners have a seat at the table from the start and receive their own test environment.", "tr-TR": "İş ortakları en baştan masada yer alır. Kendi deneme ortamlarını da alırlar." },
       "action": { "de-DE": "Partner werden", "en-GB": "Become a partner", "tr-TR": "Ortaklık için başvur" }
     }
   ]

@@ -27,7 +27,7 @@ Viele Lücken in einer Anmeldung stecken nicht im Code, sondern in einer einzige
 
 Die Prüfung dauert fünf Arbeitstage. Der Festpreis beträgt 6.500 € zuzüglich Umsatzsteuer, eine Nachprüfung innerhalb von 60 Tagen ist enthalten.
 
-Wir empfehlen die Prüfung vor jeder Inbetriebnahme und nach jeder größeren Änderung. Unser Prüfteam arbeitet nach ISO/IEC 27001 (Demo).
+Wir empfehlen die Prüfung vor jeder Inbetriebnahme und nach jeder größeren Änderung.
 
 ## Häufige Fragen
 

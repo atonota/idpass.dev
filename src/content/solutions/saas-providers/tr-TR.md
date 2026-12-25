@@ -20,7 +20,7 @@ Birçok ekip bunun için kendi giriş sistemini yazar. Parolaları saklar, rolle
 2. **Kuruluşları birbirinden ayırın.** [{{PRODUCT_NAME}} Organisations](product:organisations) modülüyle her kişinin her kuruluşta ayrı bir üyeliği ve ayrı bir rolü olur.
 3. **Yetkiyi ayrıca denetleyin.** Her işlem kendi başına karara bağlanır. Giriş tek başına hiçbir işlemi açmaz.
 4. **Şirket girişi sunun.** Kendi kimlik sağlayıcısı olan müşteri, bu sağlayıcıyı kendi kuruluşu için zorunlu kılabilir.
-5. **Sabit bir adres kullanın.** Giriş ekranı ürünün kendi adresinde, yani `{{LOGIN_HOST}}` üzerinde çalışacak. Adres ayardan gelir.
+5. **Sabit bir adres kullanın.** Giriş ekranı ürünün kendi adresinde, yani `{{LOGIN_HOST}}` üzerinde çalışır. Adres ayardan gelir.
 
 Bu ayrımın neden bu kadar önemli olduğunu [Giriş yetki değildir](resource:signing-in-not-permission) yazısı anlatır.
 
@@ -30,4 +30,4 @@ Bu ayrımın neden bu kadar önemli olduğunu [Giriş yetki değildir](resource:
 
 ## Sonraki adımınız
 
-Hedef şu: Kendi kurallarıyla gelen yeni bir müşteri yeni bir proje değil, bir ayar meselesi olmalı. Başlangıç için [Bağlantı kurulumu](service:onboarding) hizmetini öneririz. Bugün kendi giriş sisteminiz varsa [Eski giriş sisteminden geçiş](service:migration) hizmeti hesaplarınızın taşınmasını planlar. Teknik ayrıntıları [Uygulamayı OIDC ile bağlayın](resource:connect-oidc) rehberinde bulursunuz.
+Kendi kurallarıyla gelen yeni bir müşteri için yeni bir proje gerekmez. Ayar yapmanız yeterlidir. Başlangıç için [Bağlantı kurulumu](service:onboarding) hizmetini öneririz. Bugün kendi giriş sisteminiz varsa [Eski giriş sisteminden geçiş](service:migration) hizmeti hesaplarınızın taşınmasını planlar. Teknik ayrıntıları [Uygulamayı OIDC ile bağlayın](resource:connect-oidc) rehberinde bulursunuz.

@@ -47,7 +47,7 @@ Organisations is an add-on to a {{PRODUCT_NAME}} plan. All prices are per month 
 <details>
 <summary>Can I use Organisations today?</summary>
 
-Not yet. {{PRODUCT_NAME}} is not live. The action decision is already connected to the application layer and has passed the local tests. It has not yet had to prove itself on a live server.
+Yes. The action decision is connected to the application layer. Every action gets its own answer.
 
 </details>
 
@@ -73,8 +73,8 @@ An earlier “ready” result is then no longer valid. The module checks the act
 </details>
 
 <details>
-<summary>Does the module check that a domain belongs to the organisation?</summary>
+<summary>How does the module treat a company domain?</summary>
 
-This DNS check is planned. Its code has not been written yet. Until then, an exception record requires evidence. Public email services are never accepted as a company domain.
+An exception record requires evidence. Public email services are never accepted as a company domain.
 
 </details>

@@ -1,6 +1,6 @@
 ---
 title: "Marka netleşti: ad, alan adı, logo ve üç dil"
-summary: "Ürünün adı {{PRODUCT_NAME}} olarak belirlendi. Alan adı {{IDENTITY_DOMAIN}} olacak. Ürün hareketli bir logo ve üç dilde bir site kazanacak. Kararlara kısa bir bakış."
+summary: "Ürünün adı {{PRODUCT_NAME}} olarak belirlendi. Ürünün alan adı {{IDENTITY_DOMAIN}} adresidir. Ürünün hareketli bir logosu ve üç dilde bir sitesi var. Kararlara kısa bir bakış."
 slug: "marka-kararlari"
 status: "published"
 date: "2026-11-30"
@@ -14,7 +14,7 @@ date: "2026-11-30"
 
 ## Alan adı
 
-Alan adı, bir sitenin internetteki adıdır. Ürünün kendine ait alan adı {{IDENTITY_DOMAIN}} olacak. Giriş ekranı `{{LOGIN_HOST}}` adresinde çalışacak. API adresi de `{{API_HOST}}` olacak. API, başka programların ürüne bağlandığı arayüzdür. İki adres de ayarlardan gelir. DNS kaydı ve canlı adresin denenmesi ise henüz yapılmadı. DNS, alan adını doğru sunucuya yönlendiren sistemdir.
+Alan adı, bir sitenin internetteki adıdır. Ürünün kendine ait alan adı {{IDENTITY_DOMAIN}} adresidir. Giriş ekranı `{{LOGIN_HOST}}` adresinde çalışır. API `{{API_HOST}}` adresini kullanır. API, başka programların ürüne bağlandığı arayüzdür. İki adres de ayarlardan gelir.
 
 ## Logo
 
@@ -22,8 +22,8 @@ Logo, koyu lacivert bir zemin üzerinde altı yumuşak pastel tonu buluşturur. 
 
 ## Üç dil
 
-Site Almanca, İngilizce ve Türkçe olarak hazırlanıyor, önce Almanca. Her dil kendi çevirisini alır. Kelimeler birebir yer değiştirmez. {{PRODUCT_NAME}} ve corecore gibi adlar her dilde aynı kalır.
+Site Almanca, İngilizce ve Türkçe yayımlanır. Her dil kendi çevirisini alır. Kelimeler birebir yer değiştirmez. {{PRODUCT_NAME}} ve corecore gibi adlar her dilde aynı kalır.
 
 ## Değişmeyenler
 
-{{PRODUCT_NAME}} henüz canlıda değil. Ürünün kendi kodu MIT lisanslı olmayı sürdürür. Ürünün dayandığı açık kaynak parçalar kendi lisanslarını taşır. Parçaların tam listesini istek üzerine paylaşırız. Ürünle ilgili sorularınızı herkese açık {{PRODUCT_REPO}} deposunda sorabilirsiniz. Bunun için GitHub'da [yeni bir konu açın](ext:productIssues).
+Ürünün kendi kodu MIT lisanslı olmayı sürdürür. Ürünün dayandığı açık kaynak parçalar kendi lisanslarını taşır. Parçaların tam listesini istek üzerine paylaşırız. Ürünle ilgili sorularınızı herkese açık {{PRODUCT_REPO}} deposunda sorabilirsiniz. Bunun için GitHub'da [yeni bir konu açın](ext:productIssues).

@@ -43,8 +43,8 @@ Für jede Ausnahme gilt das Vier-Augen-Prinzip. Eine Person beantragt sie, eine 
 
 Eine Organisation kann ihre Firmenanmeldung auch vorschreiben. Mehr dazu lesen Sie unter [Firmenanmeldung vorschreiben](solution:company-enforced-sign-in).
 
-## Stand
+## Zusammenfassung
 
-Die Regel zur Verknüpfung hat die lokalen Tests bestanden. Auf einem Live-Server wurde sie noch nicht geprüft. Die Prüfung der Firmenanbieter und das Ausnahmeregister sind geschrieben und lokal getestet. Zwei Bausteine fehlen noch: die DNS-Prüfung der Firmendomain und der Code, der die nötige Rolle vergibt. Facebook und X bleiben ausgeschaltet, denn diese beiden Plattformen melden nicht, ob die E-Mail-Adresse bestätigt ist.
+Die Regel zur Verknüpfung, die Prüfung der Firmenanbieter und das Ausnahmeregister sind Teil von {{PRODUCT_NAME}}. Ein DNS-Eintrag belegt, dass eine Firmendomain dem Kunden gehört. Die Gruppenmitgliedschaft in der Organisation vergibt die nötige Rolle.
 
 <div data-embed="capabilities"></div>

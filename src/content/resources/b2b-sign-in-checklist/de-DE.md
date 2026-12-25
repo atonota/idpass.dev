@@ -13,7 +13,7 @@ Ein Privatkunde will vor allem schnell hinein. Ein Geschäftskunde kommt mit ein
 ## Konten und Plattformen
 
 1. **Verknüpfen Sie Konten nie über die E-Mail-Adresse allein.** Sonst kann eine fremde Person, die die Adresse zuerst registriert, ein Konto übernehmen. Dieselbe Adresse ist eben kein Ausweis. Die Hintergründe erklärt der Leitfaden [Warum eine E-Mail-Adresse allein keine Konten verknüpft](resource:email-linking).
-2. **Lassen Sie nur Plattformen zu, die eine bestätigte E-Mail-Adresse melden.** Aus genau diesem Grund bleiben Facebook und X bei {{PRODUCT_NAME}} vorerst ausgeschaltet.
+2. **Lassen Sie nur Plattformen zu, die eine bestätigte E-Mail-Adresse melden.**
 3. **Pflegen Sie die Plattformliste als Daten, nicht als Code.** Eine neue Plattform sollte eine neue Datei brauchen, keinen Umbau.
 
 ## Organisationen und Firmenanmeldung
@@ -36,4 +36,4 @@ Ein Privatkunde will vor allem schnell hinein. Ein Geschäftskunde kommt mit ein
 
 ## Wie {{PRODUCT_NAME}} hilft
 
-{{PRODUCT_NAME}} bündelt diese Punkte in einer gemeinsamen Anmeldung, damit nicht jedes Team sie neu erfinden muss. Zur Ehrlichkeit gehört: Das Produkt ist noch nicht in Betrieb. Einige Regeln sind gebaut und lokal getestet, andere sind geplant. Wo jede Funktion steht, zeigt die [Produktseite](product:idp-pass). Wie SaaS-Anbieter das Produkt einsetzen können, lesen Sie unter [Lösungen für SaaS-Anbieter](solution:saas-providers).
+{{PRODUCT_NAME}} bündelt diese Punkte in einer gemeinsamen Anmeldung, damit nicht jedes Team sie neu erfinden muss. Alle Funktionen beschreibt die [Produktseite](product:idp-pass). Wie SaaS-Anbieter das Produkt einsetzen können, lesen Sie unter [Lösungen für SaaS-Anbieter](solution:saas-providers).

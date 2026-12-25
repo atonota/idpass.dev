@@ -1,7 +1,7 @@
 ---
 title: "Solutions"
 nav: "Solutions"
-summary: "Solutions for industries and use cases. Each solution shows which {{PRODUCT_NAME}} capabilities it uses and how far along they already are."
+summary: "Solutions for industries and use cases. Each solution shows which {{PRODUCT_NAME}} capabilities it uses."
 path: "/solutions"
 status: "published"
 demo: true
@@ -15,9 +15,5 @@ That is why our solutions start with your problem, not with our product. Each so
 
 ## Industries and use cases
 
-- **Industries:** [SaaS providers](solution:saas-providers) and [Financial services](solution:financial-services).
-- **Use cases:** [Company-enforced sign-in](solution:company-enforced-sign-in) and [Passwordless access](solution:passwordless-access).
-
-## The real status in every solution
-
-{{PRODUCT_NAME}} is not live yet. So every solution shows the real status of the capabilities it uses. You can see up front what has already been written in code and what is still planned, with no small print.
+- **Industries:** [SaaS providers](solution:saas-providers), [Financial services](solution:financial-services), [Large organisations](solution:enterprises) and [Start-ups and small teams](solution:start-ups).
+- **Use cases:** [Company-enforced sign-in](solution:company-enforced-sign-in), [Passwordless access](solution:passwordless-access), [Developer teams](solution:developer-teams) and the [Account centre](solution:account-centre).

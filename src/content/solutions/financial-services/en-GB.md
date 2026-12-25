@@ -1,6 +1,6 @@
 ---
 title: "Financial services"
-summary: "An extra check exactly where money moves: a second step before every approval, a decision on every single action and, later, identity verification for new customers."
+summary: "An extra check exactly where money moves: a second step before every approval and a decision on every single action."
 slug: "financial-services"
 status: "published"
 demo: true
@@ -17,8 +17,7 @@ Banks, payment services and lenders work with actions that move money. A payout,
 1. **Name the sensitive actions:** you decide which actions need an extra check.
 2. **Ask for a second step:** before a sensitive action, the system asks for the second step again. Administrators use a passkey or a hardware key. [{{PRODUCT_NAME}} Strong Auth](product:strong-auth) provides this.
 3. **Decide each action on its own:** the decision checks membership, role and current evidence. Evidence without an expiry time does not count.
-4. **Verify identity where needed:** for new customers, [{{PRODUCT_NAME}} Verify](product:verify) will be added later. An external provider will then check the ID document and the face.
-5. **Secure recovery:** a lost device leads to a separate review. Access to the email inbox alone is not enough.
+4. **Secure recovery:** the user can close the session of a lost phone. Recovery codes then serve as the second step.
 
 ## Capabilities this solution uses
 
@@ -26,4 +25,4 @@ Banks, payment services and lenders work with actions that move money. A payout,
 
 ## Your next step
 
-In the end, every approval should rest on a fresh confirmation, not on the morning's sign-in. Identity verification and recovery are still planned. So we recommend starting with the second step and the decision on actions. The [Configuration and security review](service:security-review) checks your rules before you go live. After that, [Managed operations and monitoring](service:managed-operations) takes over the ongoing checks.
+Every approval rests on a fresh confirmation, not on the morning's sign-in. We recommend starting with three building blocks: the second step, recovery codes and the decision on actions. The [Configuration and security review](service:security-review) checks your rules before you go live. After that, [Managed operations and monitoring](service:managed-operations) takes over the ongoing checks.

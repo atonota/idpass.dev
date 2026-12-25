@@ -41,7 +41,7 @@ Der Vertrag läuft zwölf Monate und verlängert sich danach um jeweils ein Jahr
 <details>
 <summary>Wo laufen die Server?</summary>
 
-Die Plattform läuft auf Servern in Rechenzentren in Deutschland (EU). Ein externer Prüfanbieter speichert seine Daten getrennt davon.
+Die Plattform läuft auf Servern in Rechenzentren in Deutschland (EU).
 
 </details>
 
@@ -49,12 +49,5 @@ Die Plattform läuft auf Servern in Rechenzentren in Deutschland (EU). Ein exter
 <summary>Wer darf Änderungen vornehmen?</summary>
 
 Jede geplante Änderung braucht die Freigabe Ihres Teams. Nur bei einem kritischen Vorfall greifen wir sofort ein. Dann informieren wir Sie innerhalb von 30 Minuten.
-
-</details>
-
-<details>
-<summary>Kann ich den Dienst vor der Inbetriebnahme buchen?</summary>
-
-{{PRODUCT_NAME}} ist noch nicht in Betrieb. Bis es so weit ist, überwachen wir Pilotprojekte in einer Testumgebung. So lernen Ihr Team und unseres die Abläufe kennen, bevor echte Konten daran hängen.
 
 </details>

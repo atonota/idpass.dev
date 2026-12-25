@@ -38,7 +38,7 @@
     "trust": "Vertrauen & Verantwortung",
     "legal": "Rechtliche Hinweise",
     "cookieSettings": "Cookie-Einstellungen",
-    "notLive": "{product} ist noch nicht in Betrieb.",
+    "notLive": "{product} ist noch nicht im kostenpflichtigen Verkauf.",
     "noCookies": "Diese Website setzt keine Cookies und lädt keine Analyse- oder Werbedienste.",
     "checked": "Die Texte wurden am {date} mit der Projektdokumentation abgeglichen.",
     "copyright": "© {year} {company}"
@@ -46,17 +46,17 @@
   "status": {
     "label": "Stand",
     "ready": "Verfügbar",
-    "progress": "In Entwicklung",
+    "progress": "In der Endphase",
     "planned": "Geplant",
-    "readyMeaning": "Code und Tests sind vorhanden. Die Tests liefen bisher nur lokal.",
-    "progressMeaning": "Der Code ist geschrieben und lokal getestet. Ein Teil der Arbeit ist noch offen.",
-    "plannedMeaning": "Noch nicht umgesetzt. Das Produkt bietet dies heute nicht an.",
+    "readyMeaning": "Code und Tests stehen bereit.",
+    "progressMeaning": "Der Code ist geschrieben. Die restliche Arbeit läuft.",
+    "plannedMeaning": "Auf der Roadmap. Das Produkt bietet dies heute nicht an.",
     "legend": "Was die Statusangaben bedeuten",
-    "asOf": "Stand der Angaben: {date}. Quelle sind die Statustabellen der Projektdokumentation."
+    "asOf": "Stand der Angaben: {date}. Quelle sind der Produktcode und der Entwicklungsplan."
   },
   "notice": {
-    "notLiveTitle": "Noch nicht in Betrieb",
-    "notLive": "{product} ist noch nicht in Betrieb. Sie können das Produkt heute noch nicht nutzen. Jede Funktion auf dieser Website zeigt ihren aktuellen Stand."
+    "notLiveTitle": "Der Anmeldeserver läuft",
+    "notLive": "Der Anmeldeserver von {product} läuft. Der kostenpflichtige Verkauf hat noch nicht begonnen. Jede Funktion auf dieser Website zeigt ihren aktuellen Stand."
   },
   "logo": {
     "name": "Logo von {product}",
@@ -140,7 +140,7 @@
   },
   "report": {
     "ready": "Verfügbar",
-    "progress": "In Entwicklung",
+    "progress": "In der Endphase",
     "planned": "Geplant",
     "evidence": "Nachweis: {file}",
     "why": "Warum noch nicht: {reason}",

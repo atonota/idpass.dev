@@ -16,7 +16,7 @@
     { "id": "strong-plus", "price": 180, "highlight": true, "demo": true,
       "name": { "de-DE": "Plus", "en-GB": "Plus", "tr-TR": "Gelişmiş" },
       "description": { "de-DE": "Für Teams, bei denen Sicherheit keine Nebensache ist.", "en-GB": "For teams for whom security is never an afterthought.", "tr-TR": "Güvenliği hiçbir zaman ikinci plana atmayan ekipler için." },
-      "features": { "de-DE": ["Hardwareschlüssel für bis zu 100 Administratoren", "Ihre eigene Liste sensibler Aktionen", "Wiederherstellung mit eigener Prüfung", "Abmeldung auf allen Geräten mit einem Klick"], "en-GB": ["Hardware keys for up to 100 administrators", "Your own list of sensitive actions", "Recovery with a separate review", "Sign-out on every device in one click"], "tr-TR": ["En çok 100 yönetici için donanım anahtarı", "Kendi hassas işlem listeniz", "Ayrı bir incelemeyle hesap kurtarma", "Tek tıkla bütün cihazlardan çıkış"] } },
+      "features": { "de-DE": ["Hardwareschlüssel für bis zu 100 Administratoren", "Ihre eigene Liste sensibler Aktionen", "Abmeldung auf allen Geräten mit einem Klick"], "en-GB": ["Hardware keys for up to 100 administrators", "Your own list of sensitive actions", "Sign-out on every device in one click"], "tr-TR": ["En çok 100 yönetici için donanım anahtarı", "Kendi hassas işlem listeniz", "Tek tıkla bütün cihazlardan çıkış"] } },
     { "id": "strong-enterprise", "price": null, "demo": true,
       "name": { "de-DE": "Enterprise", "en-GB": "Enterprise", "tr-TR": "Kurumsal" },
       "description": { "de-DE": "Für Unternehmen, die ihre Prüfungen nach eigenen Vorgaben führen.", "en-GB": "For companies that run their audits by their own rules.", "tr-TR": "Denetimlerini kendi kurallarıyla yürüten şirketler için." },

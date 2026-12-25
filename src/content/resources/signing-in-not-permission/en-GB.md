@@ -43,8 +43,8 @@ Four firm rules follow from this. An unknown mandatory condition never opens an 
 
 The server trusts only what it knows itself. It collects evidence from its own records. It never reads roles or evidence sent by the browser. It checks every protected request again instead of relying on an old role in the token. A token is the short proof the application receives after sign-in.
 
-## Status
+## Two endpoints
 
-The decision is wired into the application layer, which has two endpoints for it. An endpoint is an address that other software calls. The first endpoint says whether an action is allowed now. The second opens a paid plan. Both have passed the local tests. They have not yet been tried on a live server.
+The decision is wired into the application layer, which has two endpoints for it. An endpoint is an address that other software calls. The first endpoint says whether an action is allowed now. The second opens a paid plan.
 
 <div data-embed="capabilities"></div>

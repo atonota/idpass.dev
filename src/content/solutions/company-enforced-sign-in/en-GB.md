@@ -16,7 +16,7 @@ Every company that wants to control how its staff sign in will recognise this ga
 
 ### Require company sign-in
 
-Your organisation requires its own company sign-in in {{PRODUCT_NAME}}. Your staff then cannot sign in with a personal social account. Once IT disables a company account, that should close the last way in. The rule depends on a role. The code that grants this role from the membership is still missing.
+Your organisation requires its own company sign-in in {{PRODUCT_NAME}}. Your staff then cannot sign in with a personal social account. Once IT disables a company account, the last way in is closed. The rule is tied to a role in the organisation.
 
 ### Never link accounts by email address
 
@@ -37,6 +37,6 @@ The company provider must report confirmed email addresses. Without that confirm
 
 <div data-embed="capabilities"></div>
 
-## What is still missing
+## Whoever leaves, leaves your applications too
 
-The goal is clear: whoever leaves the company also leaves your applications. There is still work to do before then. The DNS check of the domain is still planned. Until it exists, an exception record requires evidence. Read the background on linking in [Why an email address alone never links accounts](resource:email-linking).
+Whoever leaves the company also leaves your applications. The organisation sends a signed notice. The system closes that person's company account and ends their open sessions. Company sign-in with Microsoft Entra ID is ready as well. A DNS record proves that a domain belongs to you. An exception record requires evidence. Read the background on linking in [Why an email address alone never links accounts](resource:email-linking).

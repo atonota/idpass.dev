@@ -155,9 +155,9 @@
       "date": "2026-07-14",
       "demo": true,
       "text": {
-        "de-DE": "AtonotA beteiligt sich mit 4,8 Mio. €. Der größte Teil fließt in die Entwicklung, der Rest in Team und Märkte.",
-        "en-GB": "AtonotA invests €4.8 million. Most of it goes into development, the rest into the team and our markets.",
-        "tr-TR": "AtonotA 4,8 milyon avro yatırım yaptı. Paranın büyük kısmı geliştirmeye, kalanı ekibe ve pazarlara gidiyor."
+        "de-DE": "AtonotA beteiligt sich mit 4,8 Mio. €. Der größte Teil fließt in das Produkt, der Rest in Team und Märkte.",
+        "en-GB": "AtonotA invests €4.8 million. Most of it goes into the product, the rest into the team and our markets.",
+        "tr-TR": "AtonotA 4,8 milyon avro yatırım yaptı. Paranın büyük kısmı ürüne, kalanı ekibe ve pazarlara gidiyor."
       }
     },
     {
@@ -172,9 +172,9 @@
     {
       "date": "2026-11-23",
       "text": {
-        "de-DE": "Die Produktentscheidungen sind getroffen. Die Entwicklung von {{PRODUCT_NAME}} beginnt.",
-        "en-GB": "The product decisions are taken. Development of {{PRODUCT_NAME}} begins.",
-        "tr-TR": "Ürün kararları alındı. {{PRODUCT_NAME}} ürününün geliştirmesi başladı."
+        "de-DE": "Die Produktentscheidungen sind getroffen. Die Arbeit an {{PRODUCT_NAME}} beginnt.",
+        "en-GB": "The product decisions are taken. Work on {{PRODUCT_NAME}} begins.",
+        "tr-TR": "Ürün kararları alındı. {{PRODUCT_NAME}} ürünü üzerindeki çalışma başladı."
       }
     },
     {
@@ -190,7 +190,7 @@
       "text": {
         "de-DE": "Die Marke steht fest: der Produktname, die Domain {{IDENTITY_DOMAIN}}, das bewegte Logo und eine Website auf Deutsch, Englisch und Türkisch.",
         "en-GB": "The brand is set: the product name, the domain {{IDENTITY_DOMAIN}}, the moving logo and a website in German, English and Turkish.",
-        "tr-TR": "Marka kararları alındı. Ürünün adı, {{IDENTITY_DOMAIN}} alan adı ve hareketli logo belirlendi. Site Almanca, İngilizce ve Türkçe olacak."
+        "tr-TR": "Marka kararları alındı. Ürünün adı, {{IDENTITY_DOMAIN}} alan adı ve hareketli logo belirlendi. Site Almanca, İngilizce ve Türkçe hazırlandı."
       }
     }
   ],

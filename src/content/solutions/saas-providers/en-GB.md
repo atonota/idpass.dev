@@ -20,7 +20,7 @@ Many teams build their own sign-in for this. They store passwords, keep roles in
 2. **Keep organisations apart:** with [{{PRODUCT_NAME}} Organisations](product:organisations), each person has a separate membership and role in each organisation.
 3. **Check permission separately:** every action is decided on its own. Signing in alone never opens an action.
 4. **Offer company sign-in:** customers with their own identity provider can require it for their organisation.
-5. **One fixed address:** the sign-in screen will run at the product's own address, `{{LOGIN_HOST}}`. The address comes from configuration.
+5. **One fixed address:** the sign-in screen runs at the product's own address, `{{LOGIN_HOST}}`. The address comes from configuration.
 
 The article [Signing in is not permission](resource:signing-in-not-permission) explains why this separation matters so much.
 
@@ -30,4 +30,4 @@ The article [Signing in is not permission](resource:signing-in-not-permission) e
 
 ## Your next step
 
-The goal: a new customer with rules of their own should be a matter of configuration, not a new project. To get started, we recommend [Integration onboarding](service:onboarding). If you already run your own sign-in today, [Migration](service:migration) plans the move of your accounts. The technical details are in the guide [Connect an application over OIDC](resource:connect-oidc).
+A new customer with rules of their own is a matter of configuration, not a new project. To get started, we recommend [Integration onboarding](service:onboarding). If you already run your own sign-in today, [Migration](service:migration) plans the move of your accounts. The technical details are in the guide [Connect an application over OIDC](resource:connect-oidc).

@@ -1,6 +1,6 @@
 ---
 title: "{{PRODUCT_NAME}} Strong Auth"
-summary: "Ein zweiter Schritt, Passkeys und Hardwareschlüssel für Administratoren. Dazu eine Anmeldung ohne Passwort und eine Kontowiederherstellung mit eigener Prüfung."
+summary: "Ein zweiter Schritt, Passkeys und Hardwareschlüssel für Administratoren. Dazu eine Anmeldung ohne Passwort und eine Kontowiederherstellung mit Wiederherstellungscodes."
 slug: "strong-auth"
 status: "published"
 demo: true
@@ -8,7 +8,7 @@ demo: true
 
 ## Was ist {{PRODUCT_NAME}} Strong Auth?
 
-{{PRODUCT_NAME}} Strong Auth ist das Modul für eine stärkere Anmeldung mit zweitem Schritt, Passkeys und Hardwareschlüsseln für Administratorinnen und Administratoren. Dazu kommen eine Anmeldung ohne Passwort und eine Kontowiederherstellung mit eigener Prüfung.
+{{PRODUCT_NAME}} Strong Auth ist das Modul für eine stärkere Anmeldung mit zweitem Schritt, Passkeys und Hardwareschlüsseln für Administratorinnen und Administratoren. Dazu kommen eine Anmeldung ohne Passwort und eine Kontowiederherstellung mit Wiederherstellungscodes.
 
 ## Mehr Schutz, wo er zählt
 
@@ -22,13 +22,13 @@ Für Administratorinnen und Administratoren gelten strengere Regeln: Sie nutzen 
 
 ## Anmeldung ohne Passwort
 
-Wer kein Passwort möchte, erhält einen Anmeldelink per E-Mail. Der Link gilt nur einmal. Geplant ist außerdem eine einheitliche Antwort für alle: „Prüfen Sie Ihr E-Mail-Postfach.“ So verrät das System nicht, ob zu einer Adresse ein Konto besteht. Mehr dazu in der Lösung [Anmeldung ohne Passwort](solution:passwordless-access).
+Wer kein Passwort möchte, erhält einen Anmeldelink per E-Mail. Der Link gilt nur einmal. Nach dem Öffnen bestätigen Sie die Anmeldung noch einmal auf dem Bildschirm. Das System gibt allen dieselbe Antwort: „Prüfen Sie Ihr E-Mail-Postfach.“ So verrät das System nicht, ob zu einer Adresse ein Konto besteht. Mehr dazu in der Lösung [Anmeldung ohne Passwort](solution:passwordless-access).
 
 ## Wiederherstellung und Geräte
 
-Die Kontowiederherstellung erhält eine eigene Prüfung. Der Zugriff auf das E-Mail-Postfach allein stellt kein Konto wieder her, ein Gesichtsabgleich allein ebenso wenig. Wer ein Konto zurückholen will, muss mehr vorweisen als einen einzigen Beleg.
+Mit Wiederherstellungscodes kommen Sie zurück in Ihr Konto.
 
-Ein gespeichertes Gerät ist kein Identitätsnachweis. Entfernen Sie ein solches Gerät, enden alle Sitzungen, die darauf laufen. Bei der Abmeldung wählen Sie den Umfang: diese Sitzung, eine andere Sitzung oder alle Geräte. Diese Abläufe sind noch geplant.
+Ein gespeichertes Gerät ist kein Identitätsnachweis. Entfernen Sie ein solches Gerät, enden alle Sitzungen, die darauf laufen. Bei der Abmeldung wählen Sie den Umfang: diese Sitzung, eine andere Sitzung oder alle Geräte.
 
 ## Preise
 
@@ -39,9 +39,9 @@ Strong Auth ergänzt einen Plan von {{PRODUCT_NAME}}. Zweiter Schritt und Passke
 ## Häufige Fragen
 
 <details>
-<summary>Kann ich Strong Auth heute schon nutzen?</summary>
+<summary>Kann ich Strong Auth heute nutzen?</summary>
 
-Noch nicht. {{PRODUCT_NAME}} ist noch nicht in Betrieb. Den zweiten Schritt gibt es bereits im Anmeldeablauf. Wiederherstellung, Geräteverwaltung und Abmeldeumfang sind noch nicht gebaut.
+Der zweite Schritt gehört zum Anmeldeablauf. Authenticator-Apps, Passkeys und Wiederherstellungscodes sind bereit. Auch das Vergessen eines Geräts und die Abmeldung überall sind bereit.
 
 </details>
 
@@ -55,14 +55,14 @@ Einen Passkey oder einen Code auf dem Telefon. Administratorinnen und Administra
 <details>
 <summary>Was passiert, wenn ich mein Telefon verliere?</summary>
 
-Dann beginnt eine eigene Prüfung zur Wiederherstellung. Der Zugriff auf Ihr E-Mail-Postfach allein reicht dafür nicht. Diese Prüfung ist noch geplant.
+Mit Ihren Wiederherstellungscodes kommen Sie zurück in Ihr Konto. Danach vergessen Sie das verlorene Telefon und melden sich auf allen Geräten ab.
 
 </details>
 
 <details>
 <summary>Ist der Anmeldelink per E-Mail sicher?</summary>
 
-Der Link gilt nur einmal. Geplant ist eine zusätzliche Bestätigung auf dem Bildschirm, nachdem Sie den Link geöffnet haben. Und ein Link verknüpft nie zwei Konten.
+Der Link gilt nur einmal. Nachdem Sie den Link geöffnet haben, bestätigen Sie noch einmal auf dem Bildschirm. Und ein Link verknüpft nie zwei Konten.
 
 </details>
 

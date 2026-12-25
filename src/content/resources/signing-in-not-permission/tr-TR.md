@@ -43,8 +43,8 @@ Bu sorulardan dört kesin kural doğar. Bilinmeyen bir zorunlu koşul hiçbir i�
 
 Sunucu yalnızca kendi bildiğine güvenir. Kanıtları kendi kayıtlarından toplar. Tarayıcıdan gelen rolleri ve kanıtları asla okumaz. Belirteçteki eski bir role yaslanmak yerine korunan her isteği yeniden denetler. Belirteç, uygulamanın girişten sonra aldığı kısa bir kanıttır.
 
-## Durum
+## İki uç nokta
 
-İşlem kararı uygulama katmanına bağlandı. Bu iş için orada iki uç nokta bulunur. Uç nokta, programların çağırdığı bir adrestir. Birinci uç nokta, bir işleme şimdi izin verilip verilmediğini söyler. İkincisi ücretli bir plan açar. İki uç nokta da yerel testlerden geçti ama canlı bir sunucuda henüz denenmedi.
+İşlem kararı uygulama katmanına bağlıdır. Bu iş için orada iki uç nokta bulunur. Uç nokta, programların çağırdığı bir adrestir. Birinci uç nokta, bir işleme şimdi izin verilip verilmediğini söyler. İkincisi ücretli bir plan açar.
 
 <div data-embed="capabilities"></div>

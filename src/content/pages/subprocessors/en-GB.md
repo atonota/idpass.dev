@@ -18,10 +18,6 @@ We use specialist service providers for some tasks. They process personal data o
 | Fernhill Support Systems Ltd | Support desk tool | Ireland |
 | Kuura Backup Oy | Storage for encrypted backups | Finland |
 
-## Identity verification
-
-No provider has been chosen yet for checking ID documents and faces. Once a provider is chosen, it will appear here with its location. Its data stays separate from platform data.
-
 ## Changes to this list
 
 We announce a new sub-processor 30 days in advance. Customers may object within that period. The rules are set out in the [data processing agreement](page:data_processing).

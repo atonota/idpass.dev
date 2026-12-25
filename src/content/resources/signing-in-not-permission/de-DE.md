@@ -43,8 +43,8 @@ Daraus folgen vier harte Regeln. Eine unbekannte Pflichtbedingung öffnet nie ei
 
 Der Server verlässt sich nur auf das, was er selbst weiß. Er sammelt die Nachweise aus seinen eigenen Daten. Rollen und Nachweise aus dem Browser liest er nie. Jede geschützte Anfrage prüft er neu, statt sich auf eine alte Rolle im Token zu verlassen. Ein Token ist der kurze Nachweis, den die Anwendung nach der Anmeldung erhält.
 
-## Stand
+## Zwei Endpunkte
 
-Die Entscheidung ist an die Anwendungsschicht angebunden. Dafür gibt es dort zwei Endpunkte. Ein Endpunkt ist eine Adresse, die Programme aufrufen. Der erste Endpunkt sagt, ob eine Aktion jetzt erlaubt ist. Der zweite öffnet einen kostenpflichtigen Plan. Beide haben die lokalen Tests bestanden. Auf einem Live-Server wurden sie noch nicht geprüft.
+Die Entscheidung ist an die Anwendungsschicht angebunden. Dafür gibt es dort zwei Endpunkte. Ein Endpunkt ist eine Adresse, die Programme aufrufen. Der erste Endpunkt sagt, ob eine Aktion jetzt erlaubt ist. Der zweite öffnet einen kostenpflichtigen Plan.
 
 <div data-embed="capabilities"></div>

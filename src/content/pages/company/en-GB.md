@@ -1,7 +1,7 @@
 ---
 title: "About us"
 nav: "About us"
-summary: "We are building {{PRODUCT_NAME}}: one shared sign-in for many applications. Open code, a test before every new feature, and foundations of proven open-source software."
+summary: "{{PRODUCT_NAME}} is our product: one shared sign-in for many applications. Open code, a test before every new feature, and foundations of proven open-source software."
 path: "/company"
 status: "published"
 demo: true
@@ -11,7 +11,7 @@ demo: true
 
 Almost every application has its own home-made lock on the door: its own password field, its own rules, its own weak spots. We are a software company for identity and access, and we want to replace all those locks with one that anyone can inspect. Our product {{PRODUCT_NAME}} gives applications one shared, secure sign-in. It is built on a proven open-source identity and access management (IAM) layer and keeps apart two questions that are often blurred: who are you, and what may you do? Signing in alone does not grant permission to act.
 
-We are building {{PRODUCT_NAME}} for SaaS providers and for companies that run several applications. Those teams have better things to do than reinvent passwords, sign-in methods and rules in every application. {{PRODUCT_NAME}} is not live yet. The [product page](product:idp-pass) gives an unvarnished account of how far each capability has come.
+{{PRODUCT_NAME}} is made for SaaS providers and for companies that run several applications. Those teams have better things to do than reinvent passwords, sign-in methods and rules in every application. The [product page](product:idp-pass) describes every capability.
 
 <div data-embed="section:mission"></div>
 
@@ -32,7 +32,7 @@ A small leadership team is responsible for product, engineering and operations. 
 
 ## Offices and regions
 
-We work from three offices: in Germany, the United Kingdom and Türkiye. Many colleagues also work from home, because where someone sits says little about how well they work. Platform data will be kept in data centres in Germany (EU).
+We work from three offices: in Germany, the United Kingdom and Türkiye. Many colleagues also work from home, because where someone sits says little about how well they work. Platform data is kept in data centres in Germany (EU).
 
 <div data-embed="offices"></div>
 
@@ -44,7 +44,7 @@ A few numbers that show who we are today.
 
 ## Milestones
 
-Development of {{PRODUCT_NAME}} began on {{date:2026-11-23}}. Since that day we have recorded every important step in writing, and the list below grows with each decision.
+Work on {{PRODUCT_NAME}} began on {{date:2026-11-23}}. Since that day we have recorded every important step in writing.
 
 <div data-embed="timeline"></div>
 
@@ -59,6 +59,6 @@ Why AtonotA invested, what the money pays for and how governance is arranged are
 corecore is an open-source SDK for SaaS applications built on an application framework. An SDK is a toolkit that developers use to build their own software. The two products interlock by design:
 
 - corecore takes its sign-in from {{PRODUCT_NAME}}. The provider can be replaced, so corecore is not tied to us.
-- The application layer of {{PRODUCT_NAME}} is being built with the corecore SDK. We work with the very toolkit we recommend to others.
+- The application layer of {{PRODUCT_NAME}} is built with the corecore SDK. We work with the very toolkit we recommend to others.
 
 Read more about the SDK on [corecore.dev](ext:corecoreDev). [corecore.app](ext:corecoreApp) shows what corecore does for businesses.

@@ -91,10 +91,6 @@
         {
           "q": { "de-DE": "Arbeiten Sie vor Ort?", "en-GB": "Do you work on site?", "tr-TR": "Yerinde çalışıyor musunuz?" },
           "a": { "de-DE": "Meist arbeiten wir aus der Ferne. Für Workshops kommen wir gern zu Ihnen, in Deutschland, im Vereinigten Königreich und in der Türkei.", "en-GB": "Mostly we work remotely. For workshops, we are happy to come to you, in Germany, the United Kingdom and Türkiye.", "tr-TR": "Çoğunlukla uzaktan çalışırız. Atölye çalışmaları için Almanya, Birleşik Krallık ve Türkiye'de memnuniyetle yanınıza geliriz." }
-        },
-        {
-          "q": { "de-DE": "Was geschieht, wenn eine Funktion noch nicht fertig ist?", "en-GB": "What happens if a feature is not finished yet?", "tr-TR": "Bir özellik henüz bitmemişse ne olur?" },
-          "a": { "de-DE": "Wir sagen Ihnen vorher offen, welche Funktion noch in Entwicklung ist. Ein Paket startet nur mit dem, was wirklich steht.", "en-GB": "We tell you openly beforehand which feature is still in development. A package starts only with what is actually ready.", "tr-TR": "Hangi özelliğin hâlâ geliştirildiğini size önceden açıkça söyleriz. Bir paket yalnız gerçekten hazır olanla başlar." }
         }
       ]
     },

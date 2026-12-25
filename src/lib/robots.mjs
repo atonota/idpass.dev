@@ -26,7 +26,7 @@ export function robotsTxt({ siteRoot }) {
   return [
     `# robots.txt for ${siteRoot}`,
     '# Search engines and assistants that open pages for a person may read the whole site.',
-    '# Every page still says "noindex, nofollow" until the owner allows indexing.',
+    '# Pages that must never be indexed (thank you, 404, the root redirect) say "noindex".',
     ...SEARCH_BOTS.map((bot) => `User-agent: ${bot}`),
     'User-agent: *',
     'Allow: /',

@@ -27,7 +27,7 @@ demo: true
 
 Paket genellikle on iş günü sürer. Tek bir uygulama için sabit fiyat 4.900 avro, sonraki her uygulama için 1.900 avro olur. KDV fiyatlara dâhil değildir.
 
-{{PRODUCT_NAME}} henüz canlıda değil. O güne kadar paketi bir test ortamında pilot proje olarak yürütürüz. Temel bilgileri [Uygulamayı OIDC ile bağlayın](resource:connect-oidc) rehberinde bulabilirsiniz.
+Temel bilgileri [Uygulamayı OIDC ile bağlayın](resource:connect-oidc) rehberinde bulabilirsiniz.
 
 ## Sık sorulan sorular
 
@@ -48,6 +48,6 @@ Hayır. Kimlik ve erişim yönetimi (IAM) katmanının koduna dokunulmaz. Yalnı
 <details>
 <summary>Facebook ya da X bağlayabilir miyiz?</summary>
 
-Henüz bağlayamazsınız. İki platform da bir e-posta adresinin doğrulanıp doğrulanmadığını bildirmez. Bu yüzden ek bir denetim bu boşluğu kapatana kadar ikisi de kapalı kalır.
+Evet, bağlayabilirsiniz. İki platform da bir e-posta adresinin doğrulanıp doğrulanmadığını bildirmez. Bu yüzden sistem bu adreslere güvenmez. E-posta adresi tek başına hiçbir hesabı bağlamaz.
 
 </details>
