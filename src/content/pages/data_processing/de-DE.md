@@ -24,7 +24,7 @@ Der Vertrag gilt so lange wie Ihr Hauptvertrag über {{PRODUCT_NAME}}. Er endet 
 - Die Daten jeder Organisation sind logisch voneinander getrennt.
 - Rohdaten aus Ausweisdokumenten und Gesichtsaufnahmen gelangen nie in den Entscheidungsdatensatz.
 - Wir sichern die Daten täglich und bewahren jede Sicherung 30 Tage auf.
-- Eine Verletzung des Schutzes personenbezogener Daten melden wir Ihnen innerhalb von 24 Stunden.
+- Eine Verletzung des Schutzes personenbezogener Daten melden wir Ihnen unverzüglich.
 
 ## 4. Unterauftragsverarbeiter
 

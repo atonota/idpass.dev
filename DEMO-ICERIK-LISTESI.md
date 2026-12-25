@@ -180,7 +180,7 @@ Fotoğrafların kaynakları `GORSEL-KAYNAKLARI.md` dosyasındadır. Fotoğrafı 
 
 ### pages/data_processing
 
-- [ ] Kayıt verisi: `src/content/pages/data_processing/record.json`. İçinde 3 demo liste öğesi var. Not: The whole agreement summary is demo content (periods, notice times, audit rules, backup and deletion periods). Real: raw document and face data stay out of the decision record, administrators sign in with a passkey or hardware key.
+- [ ] Kayıt verisi: `src/content/pages/data_processing/record.json`. İçinde 3 demo liste öğesi var. Not: The whole agreement summary is demo content (periods, notice times, audit rules, backup and deletion periods). Real: raw document and face data stay out of the decision record, administrators sign in with a passkey or hardware key. Real: breach notice without undue delay, matching the e-mail and DNS providers' public DPAs (checked 25 Dec 2026, IP-B38).
 - [ ] Almanca metin (yayında): `src/content/pages/data_processing/de-DE.md`
 - [ ] İngilizce metin (yayında): `src/content/pages/data_processing/en-GB.md`
 - [ ] Türkçe metin (yayında): `src/content/pages/data_processing/tr-TR.md`
@@ -272,7 +272,7 @@ Fotoğrafların kaynakları `GORSEL-KAYNAKLARI.md` dosyasındadır. Fotoğrafı 
 
 ### pages/subprocessors
 
-- [ ] Kayıt verisi: `src/content/pages/subprocessors/record.json`. İçinde 3 demo liste öğesi var. Not: Real: data centres in Germany (EU) host the platform, the verification provider is not chosen yet, the website is served by the configured host. Demo: the e-mail, support desk and backup companies (fictional), the 30-day notice period.
+- [ ] Kayıt verisi: `src/content/pages/subprocessors/record.json`. İçinde 3 demo liste öğesi var. Not: Real: a data centre operator in Germany (EU) hosts the sign-in server, Resend sends e-mail from its EU region, Cloudflare holds the DNS records, the website is served by the configured host, the verification provider is not chosen yet. Demo: the 30-day notice period and the GDPR Article 28 contract sentence. The e-mail provider gives only 14 days notice of its own sub-processors (IP-B38).
 - [ ] Almanca metin (yayında): `src/content/pages/subprocessors/de-DE.md`
 - [ ] İngilizce metin (yayında): `src/content/pages/subprocessors/en-GB.md`
 - [ ] Türkçe metin (yayında): `src/content/pages/subprocessors/tr-TR.md`

@@ -26,7 +26,7 @@ Sözleşme, {{PRODUCT_NAME}} için yaptığınız ana sözleşme kadar sürer. A
 - Her kuruluşun verileri ayrı tutulur.
 - Ham belge ve yüz verisi karar kaydına girmez.
 - Verilerin yedeğini her gün alırız. Her yedeği 30 gün saklarız.
-- Bir veri ihlali olursa size 24 saat içinde haber veririz. Veri ihlali, verilerin izinsiz kişilerin eline geçmesidir.
+- Bir veri ihlali olursa size gecikmeden haber veririz. Veri ihlali, verilerin izinsiz kişilerin eline geçmesidir.
 
 ## 4. Alt veri işleyenler
 
