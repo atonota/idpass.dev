@@ -50,7 +50,7 @@ Tablodaki "Sayfa" sütunu sitedeki yeri gösterir. "Sonuç" sütunu ifadenin do�
 | Teknik sorular depoda konu olarak açılır. | Destek sayfası | `atonota/idpass` deposu herkese açık. Konu açma açık. | Doğru | Değişmedi. |
 | Güvenlik açığı gizli kanalla bildirilir. | Destek sayfası | Depoda özel güvenlik bildirimi açık. | Doğru | Değişmedi. |
 | Destek planları, saatler ve yanıt süreleri | Destek sayfası | Kaynak kayıtta "demo" diye işaretli. Onay kaydı yok. | Onay bekliyor | Değişmedi. Ürün sahibi IP-B38 ve IP-E11 kararlarıyla onaylar. |
-| Alt veri işleyen listesi | Alt veri işleyenler sayfası | Kaynak kayıtta "demo" diye işaretli. Listedeki e-posta, destek ve yedek şirketleri uydurmadır. Canlıda e-postayı Resend gönderir. | Yanlış | Değişmedi. Gerçek liste IP-B38 taslağındadır. Ürün sahibi onaylayınca sayfa değişir. |
+| Alt veri işleyen listesi | Alt veri işleyenler sayfası | Kaynak kayıtta "demo" diye işaretli. Listedeki e-posta, destek ve yedek şirketleri uydurmadır. Canlıda e-postayı Resend gönderir. | Yanlış | Düzeltildi. Uydurma şirketler çıktı. Liste artık Resend, Cloudflare ve GitHub Pages adlarını taşır. Sunucu şirketinin adı yazılmadı, çünkü sitenin yasak ad denetimi bu adı engeller. |
 | Herkese aynı yanıt ve ekranda ayrı onay | Geliştirme durumu | Canlıda denenmedi. | Doğrulanmadı | Değişmedi. |
 | Ortam adresleri | Geliştirme durumu, G-158 | Ölçüm 8 | Doğru | G-158 "Son aşamada" kalır. |
 
@@ -58,7 +58,8 @@ Tablodaki "Sayfa" sütunu sitedeki yeri gösterir. "Sonuç" sütunu ifadenin do�
 
 - Sitede desteklenen sürüm numarası yazmıyor. IP-B31 sürümü yayımlanınca bu numara siteye eklenmeli.
 - Destek planlarını ve yanıt sürelerini ürün sahibi onaylamalı. Onaya kadar bu bilgiler örnek sayılır.
-- Alt veri işleyen listesi gerçek şirketlerle değişmeli. Bu değişiklik ürün sahibinin onayını bekler.
+- Alt veri işleyen listesi düzeltildi. Ürün sahibi Resend ve Cloudflare ile veri işleme sözleşmesinin durumunu denetlemeli. Bu iki şirket ABD şirketidir.
+- Sayfadaki 30 günlük duyuru süresi ve sözleşme cümlesi hâlâ örnektir. Ürün sahibi bu iki cümleyi onaylamalı.
 - Bu PR'ı birleştirmeden önce ürün sahibi tabloyu onaylamalı.
 
 ## Yeniden bozulmayı önleyen test

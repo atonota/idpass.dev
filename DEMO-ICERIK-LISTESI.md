@@ -272,7 +272,7 @@ Fotoğrafların kaynakları `GORSEL-KAYNAKLARI.md` dosyasındadır. Fotoğrafı 
 
 ### pages/subprocessors
 
-- [ ] Kayıt verisi: `src/content/pages/subprocessors/record.json`. İçinde 3 demo liste öğesi var. Not: Real: data centres in Germany (EU) host the platform, the verification provider is not chosen yet, the website is served by the configured host. Demo: the e-mail, support desk and backup companies (fictional), the 30-day notice period.
+- [ ] Kayıt verisi: `src/content/pages/subprocessors/record.json`. İçinde 3 demo liste öğesi var. Not: Real: a data centre operator in Germany (EU) hosts the sign-in server, Resend sends e-mail from its EU region, Cloudflare holds the DNS records, the website is served by the configured host, the verification provider is not chosen yet. Demo: the 30-day notice period and the GDPR Article 28 contract sentence.
 - [ ] Almanca metin (yayında): `src/content/pages/subprocessors/de-DE.md`
 - [ ] İngilizce metin (yayında): `src/content/pages/subprocessors/en-GB.md`
 - [ ] Türkçe metin (yayında): `src/content/pages/subprocessors/tr-TR.md`
