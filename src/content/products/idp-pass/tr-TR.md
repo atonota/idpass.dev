@@ -26,7 +26,7 @@ Müşteri portalının kendine ait bir parola alanı var. Bayi portalında ikinc
 - **Kimlik katmanı.** Girişi, giriş yöntemlerini ve oturumları bu katman yönetir. Katmanın koduna dokunulmaz.
 - **Uygulama katmanı.** Üyelikleri bu katman yönetir, işlemler hakkındaki kararı da o verir. Bu katman corecore SDK ile yazıldı.
 - **corecore.** corecore, girişini varsayılan olarak {{PRODUCT_NAME}} ürününden alır. Sağlayıcı yine de değiştirilebilir. Ayrıntıları [corecore.dev](ext:corecoreDev) sitesinde bulursunuz.
-- **Adresler.** Giriş ekranı `{{LOGIN_HOST}}` adresinde çalışır. API `{{API_HOST}}` adresinde çalışır. İki adres de ayardan gelir.
+- **Adresler.** Giriş ekranı `{{LOGIN_HOST}}` adresinde çalışır. API için `{{API_HOST}}` adresi ayrıldı. Bu adres henüz açılmadı. İki adres de ayardan gelir.
 
 Bağlantının adım adım nasıl kurulduğunu [Uygulamayı OIDC ile bağlayın](resource:connect-oidc) rehberi gösterir.
 

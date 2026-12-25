@@ -14,7 +14,7 @@ date: "2026-11-30"
 
 ## Alan adı
 
-Alan adı, bir sitenin internetteki adıdır. Ürünün kendine ait alan adı {{IDENTITY_DOMAIN}} adresidir. Giriş ekranı `{{LOGIN_HOST}}` adresinde çalışır. API `{{API_HOST}}` adresini kullanır. API, başka programların ürüne bağlandığı arayüzdür. İki adres de ayarlardan gelir.
+Alan adı, bir sitenin internetteki adıdır. Ürünün kendine ait alan adı {{IDENTITY_DOMAIN}} adresidir. Giriş ekranı `{{LOGIN_HOST}}` adresinde çalışır. API için `{{API_HOST}}` adresi ayrıldı. Bu adres henüz açılmadı. API, başka programların ürüne bağlandığı arayüzdür. İki adres de ayarlardan gelir.
 
 ## Logo
 
