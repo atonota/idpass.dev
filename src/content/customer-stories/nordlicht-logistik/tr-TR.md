@@ -19,7 +19,7 @@ Yıllar içinde her portal küçük bir adaya dönüşmüştü: kendi hesapları
 
 Nordlicht {{date:2026-08-03}} tarihinde bir test ortamında pilot proje başlattı. [Bağlantı kurulumu](service:onboarding) sırasında üç portal, OIDC istemcisi olarak {{PRODUCT_NAME}} ürününe bağlandı. Müşteriler ve ortaklar için pek bir şey değişmedi: onlar yine parolayla ya da zaten tanıdıkları bir hesapla giriş yapıyor.
 
-Kendi çalışanları içinse Nordlicht net bir çizgi çekti. Şirket, [{{PRODUCT_NAME}} Organisations](product:organisations) ile şirket girişini zorunlu kılıyor. Nordlicht'in şirket kimlik sağlayıcısı doğrulanmış e-posta adreslerini bildirdiği için istisna kaydına gerek kalmadı. Yine de bir boşluk kaldı: gereken rolü ekip pilot projede elle verdi, çünkü bu işi yapacak kod henüz yazılmadı. Son olarak [Ayar ve güvenlik incelemesi](service:security-review) bütün istemcileri ve kuralları elden geçirdi.
+Kendi çalışanları içinse Nordlicht net bir çizgi çekti. Şirket, [{{PRODUCT_NAME}} Organisations](product:organisations) ile şirket girişini zorunlu kılıyor. Nordlicht'in şirket kimlik sağlayıcısı doğrulanmış e-posta adreslerini bildirdiği için istisna kaydına gerek kalmadı. Pilot projede ekip gereken rolü elle verdi. Son olarak [Ayar ve güvenlik incelemesi](service:security-review) bütün istemcileri ve kuralları elden geçirdi.
 
 ## Sonuçlar
 

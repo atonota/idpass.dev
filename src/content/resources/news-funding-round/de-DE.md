@@ -12,13 +12,13 @@ Musterstadt, {{date:2026-07-14}}. Die Holding AtonotA beteiligt sich mit 4,8 Mio
 ## Wofür wir das Kapital einsetzen
 
 - **Produkt:** Organisationen, starke Anmeldung und selbst gestaltete Anmeldeseiten.
-- **Sicherheit:** Unabhängige Fachleute prüfen unsere Software regelmäßig, vor dem Start und danach.
+- **Sicherheit:** Unabhängige Fachleute prüfen unsere Software regelmäßig.
 - **Team:** Wir wachsen auf 24 Personen und eröffnen ein weiteres Büro in Örnekkent in der Türkei.
 - **Märkte:** Deutschland, Österreich und die Schweiz, das Vereinigte Königreich und die Türkei, mit sorgfältigen Texten in drei Sprachen.
 
 ## Was sich ändert und was nicht
 
-AtonotA erhält einen Sitz in unserem dreiköpfigen Beirat und umfassende Informationsrechte. Über Fahrplan, Funktionen und Preise entscheidet weiterhin unsere Geschäftsführung. {{PRODUCT_NAME}} bleibt markenneutral und offen für jede Anwendung, auch für solche, die nichts mit corecore zu tun haben. Unser eigener Code steht weiter unter der MIT-Lizenz, und die Open-Source-Komponenten, auf denen wir aufbauen, bleiben unverändert. Und eines ändert sich ebenfalls nicht: {{PRODUCT_NAME}} ist noch nicht in Betrieb.
+AtonotA erhält einen Sitz in unserem dreiköpfigen Beirat und umfassende Informationsrechte. Über Fahrplan, Funktionen und Preise entscheidet weiterhin unsere Geschäftsführung. {{PRODUCT_NAME}} bleibt markenneutral und offen für jede Anwendung, auch für solche, die nichts mit corecore zu tun haben. Unser eigener Code steht weiter unter der MIT-Lizenz, und die Open-Source-Komponenten, auf denen wir aufbauen, bleiben unverändert.
 
 ## Stimmen zur Beteiligung
 

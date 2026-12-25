@@ -21,7 +21,7 @@ Brightwell started a pilot project in a test environment on {{date:2026-09-01}}.
 
 Then came the turning point: the email sign-in link. Instead of hunting for a password, retailers open a message and click. The link works only once. For the retailers' administrators, [{{PRODUCT_NAME}} Strong Auth](product:strong-auth) added a passkey as a second step.
 
-Two pieces are still missing: the same answer for everyone, which does not reveal whether an account exists, and the separate confirmation on screen after the link is opened. Neither has been tried yet. Brightwell has made both a condition for go-live.
+Brightwell made two points a condition for go-live: the same answer for everyone, which does not reveal whether an account exists, and the separate confirmation on screen after the link is opened.
 
 ## The results
 

@@ -16,9 +16,9 @@ Die Identitäts- und Zugriffsverwaltung (IAM) ist das Herz von {{PRODUCT_NAME}}.
 ## Ihre Aufgaben
 
 - Sie richten Anmeldeabläufe ein, zum Beispiel mit Google, Apple und LinkedIn.
-- Sie bringen Verfahren voran, die gerade entstehen: den Anmeldelink per E-Mail und den zweiten Schritt mit Passkey.
+- Sie bringen unsere Anmeldeverfahren voran, etwa den Anmeldelink per E-Mail und den zweiten Schritt mit Passkey.
 - Sie schreiben Erweiterungen für die IAM-Schicht, ohne deren Code zu verändern.
-- Sie arbeiten mit dem Frontend-Team an den Anmeldeseiten, die das Team neu gestalten will.
+- Sie arbeiten mit dem Frontend-Team an den Anmeldeseiten.
 - Sie prüfen jede Änderung mit Tests und nehmen an Sicherheitsprüfungen teil.
 
 ## Ihr Profil

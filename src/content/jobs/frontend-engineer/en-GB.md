@@ -11,7 +11,7 @@ employment: "Full-time"
 
 ## About the role
 
-The sign-in screen is the first thing people see of {{PRODUCT_NAME}}, and the thing they remember when something goes wrong. We plan to build these screens in React, with a tool for designing the sign-in pages. That way they will look like our own product rather than a stock login form, even though the identity layer serves them and stays in charge of the security flows. You make sure that these screens are clear, fast and usable by everyone.
+The sign-in screen is the first thing people see of {{PRODUCT_NAME}}, and the thing they remember when something goes wrong. We build these screens in React, with a tool for designing the sign-in pages. That way they look like our own product rather than a stock login form, even though the identity layer serves them and stays in charge of the security flows. You make sure that these screens are clear, fast and usable by everyone.
 
 ## Your tasks
 

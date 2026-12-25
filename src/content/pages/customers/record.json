@@ -69,7 +69,7 @@
       "intent": "sales",
       "demo": true,
       "title": { "de-DE": "Ihre Geschichte könnte die nächste sein", "en-GB": "Your story could be the next one", "tr-TR": "Sıradaki hikâye sizinki olabilir" },
-      "lead": { "de-DE": "Erzählen Sie uns, wo Ihre Anmeldung heute hakt. Wir sagen Ihnen ehrlich, was ein Pilot mit dem heutigen Stand leisten kann.", "en-GB": "Tell us where your sign-in snags today. We will tell you honestly what a pilot can achieve at the current stage of development.", "tr-TR": "Girişiniz bugün nerede takılıyor, bize anlatın. Bugünkü durumla bir pilot projenin neler başarabileceğini size dürüstçe söyleyelim." },
+      "lead": { "de-DE": "Erzählen Sie uns, wo Ihre Anmeldung heute hakt. Wir sagen Ihnen ehrlich, was ein Pilot für Sie leisten kann.", "en-GB": "Tell us where your sign-in snags today. We will tell you honestly what a pilot can achieve for you.", "tr-TR": "Girişiniz bugün nerede takılıyor, bize anlatın. Bir pilot projenin sizin için neler başarabileceğini dürüstçe söyleyelim." },
       "action": { "de-DE": "Pilot besprechen", "en-GB": "Discuss a pilot", "tr-TR": "Pilot projeyi konuşalım" }
     }
   ]

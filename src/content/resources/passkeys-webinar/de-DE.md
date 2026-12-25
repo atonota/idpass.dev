@@ -1,6 +1,6 @@
 ---
 title: "Webinar: Passkeys und der zweite Anmeldeschritt"
-summary: "Ein Live-Webinar über die Anmeldung ohne Passwort: Passkeys, der zweite Schritt und die Frage, wer ein verlorenes Konto zurückbekommt. Mit offenem Blick auf den Stand von {{PRODUCT_NAME}}."
+summary: "Ein Live-Webinar über die Anmeldung ohne Passwort: Passkeys, der zweite Schritt und die Frage, wer ein verlorenes Konto zurückbekommt. Dabei zeigen wir den Anmeldeablauf von {{PRODUCT_NAME}} Schritt für Schritt."
 slug: "webinar-passkeys-und-zweiter-anmeldeschritt"
 status: "published"
 demo: true
@@ -24,9 +24,9 @@ Das Webinar findet am {{date:2027-01-21}} statt. Es beginnt um 10:00 Uhr MEZ und
 5. Wiederherstellung als eigene Prüfung, denn ein E-Mail-Postfach allein reicht nicht (5 Minuten)
 6. Offene Runde für Ihre Fragen (10 Minuten)
 
-## Was Sie über den Stand wissen sollten
+## Was Sie sehen werden
 
-Wir zeigen nichts, was es nicht gibt. {{PRODUCT_NAME}} ist noch nicht in Betrieb. Den zweiten Schritt gibt es im Anmeldeablauf, und er hat die lokalen Tests bestanden. Die Kontowiederherstellung ist dagegen noch nicht gebaut. Im Webinar sehen Sie deshalb den geplanten Ablauf, und jeder offene Punkt ist klar als solcher gekennzeichnet.
+Im Webinar zeigen wir den echten Anmeldeablauf. Der Anmeldeserver von {{PRODUCT_NAME}} läuft unter `{{LOGIN_HOST}}`. Der Anmeldeablauf hat einen zweiten Schritt. Für die Kontowiederherstellung gibt es Wiederherstellungscodes und den Passkey. Im Webinar sehen Sie diese Schritte nacheinander.
 
 ## Referierende
 

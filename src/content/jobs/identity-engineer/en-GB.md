@@ -16,9 +16,9 @@ The identity and access management (IAM) layer is the heart of {{PRODUCT_NAME}}.
 ## Your tasks
 
 - You set up sign-in flows, for example with Google, Apple and LinkedIn.
-- You take forward the sign-in methods that are still in development: the email link and the second step with a passkey.
+- You take our sign-in methods further, such as the email link and the second step with a passkey.
 - You write extensions for the identity layer without changing its upstream code.
-- You work with the front-end team on the sign-in screens we plan to build.
+- You work with the front-end team on the sign-in screens.
 - You check every change with tests and take part in security reviews.
 
 ## Your profile

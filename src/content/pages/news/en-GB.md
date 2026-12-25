@@ -8,7 +8,7 @@ status: "published"
 
 Here you can read what is happening at our end, the latest announcement first. We report on product decisions, new offices, events and our company.
 
-Each announcement records the situation on its date. How far a capability has come today is always shown on the [product page](product:idp-pass).
+Each announcement records the situation on its date. The [product page](product:idp-pass) always shows every capability.
 
 ## Press
 

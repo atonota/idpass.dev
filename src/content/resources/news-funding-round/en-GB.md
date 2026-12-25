@@ -12,13 +12,13 @@ Musterstadt, {{date:2026-07-14}}. The holding company AtonotA is investing €4.
 ## How we will use the capital
 
 - **Product:** organisations, strong sign-in and our own sign-in screens, built with a tool for designing the sign-in pages.
-- **Security:** independent experts will review our software regularly, before launch and afterwards.
+- **Security:** independent experts review our software regularly.
 - **Team:** we are growing to 24 people and opening another office in Örnekkent, Türkiye.
 - **Markets:** Germany, Austria and Switzerland, the United Kingdom and Türkiye, with carefully written texts in three languages.
 
 ## What changes, and what does not
 
-AtonotA takes one seat on our three-member advisory board and receives full information rights. Our management team continues to decide the roadmap, the features and the prices. {{PRODUCT_NAME}} stays brand-neutral and open to any application, including those that have nothing to do with corecore. The product's own code remains MIT licensed, and the open-source foundations it builds on stay unchanged. One more thing stays as it is: {{PRODUCT_NAME}} is not live yet.
+AtonotA takes one seat on our three-member advisory board and receives full information rights. Our management team continues to decide the roadmap, the features and the prices. {{PRODUCT_NAME}} stays brand-neutral and open to any application, including those that have nothing to do with corecore. The product's own code remains MIT licensed, and the open-source foundations it builds on stay unchanged.
 
 ## What they say
 

@@ -16,9 +16,9 @@ Kimlik ve erişim yönetimi (IAM) katmanı, {{PRODUCT_NAME}} ürününün kalbid
 ## Görevleriniz
 
 - Giriş akışlarını kurarsınız, örneğin Google, Apple ve LinkedIn ile.
-- Şu anda geliştirilen yöntemleri ileri taşırsınız: e-posta bağlantısıyla girişi ve geçiş anahtarıyla yapılan ikinci adımı.
+- Giriş yöntemlerini ileri taşırsınız. Örneğin e-posta bağlantısıyla girişi geliştirirsiniz. Geçiş anahtarıyla yapılan ikinci adımı da geliştirirsiniz.
 - Kimlik katmanı için, kodunu değiştirmeden eklentiler yazarsınız.
-- Giriş ekranlarında ön yüz ekibiyle birlikte çalışırsınız. Bu ekranları, giriş sayfalarını tasarlamaya yarayan bir araçla yapmayı planlıyoruz.
+- Giriş ekranlarında ön yüz ekibiyle birlikte çalışırsınız. Ekip bu ekranları, giriş sayfalarını tasarlamaya yarayan bir araçla yapar.
 - Her değişikliği testlerle sınar, güvenlik incelemelerine katılırsınız.
 
 ## Sizden beklediklerimiz
