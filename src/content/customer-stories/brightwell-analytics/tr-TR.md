@@ -21,7 +21,7 @@ Brightwell {{date:2026-09-01}} tarihinde bir test ortamında pilot proje başlat
 
 Ardından dönüm noktası geldi: e-posta bağlantısı. Perakendeciler artık parola aramak yerine bir iletiyi açıp içindeki bağlantıya tıklıyor. Bağlantı yalnız bir kez geçerlidir. Perakendecilerin yöneticileri için [{{PRODUCT_NAME}} Strong Auth](product:strong-auth) ikinci adım olarak bir geçiş anahtarı ekledi.
 
-İki parça hâlâ eksik. Biri, bir hesabın var olup olmadığını ele vermeyen ve herkese aynı biçimde verilen yanıt. Öteki, bağlantı açıldıktan sonra ekranda istenen ayrı onay. İkisi de henüz denenmedi. Brightwell bu ikisini, sistemi canlıya almanın koşulu olarak kayda geçirdi.
+Brightwell iki noktayı canlıya geçişin koşulu olarak kayda geçirdi. Birincisi, herkese aynı biçimde verilen yanıttır. Bu yanıt, bir hesabın var olup olmadığını ele vermez. İkincisi, bağlantı açıldıktan sonra ekranda istenen ayrı onaydır.
 
 ## Sonuçlar
 

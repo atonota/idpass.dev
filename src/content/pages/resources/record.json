@@ -25,7 +25,7 @@
         },
         {
           "q": { "de-DE": "Wie aktuell sind die Angaben?", "en-GB": "How up to date is the information?", "tr-TR": "Bilgiler ne kadar güncel?" },
-          "a": { "de-DE": "Jeder Beitrag nennt sein Datum. Der Beitrag zum Entwicklungsstand wird mit jedem größeren Schritt erneuert.", "en-GB": "Every article states its date. The article on development status is updated with every major step.", "tr-TR": "Her yazı kendi tarihini taşır. Geliştirme durumu yazısı her büyük adımda yenilenir." }
+          "a": { "de-DE": "Jeder Beitrag nennt sein Datum.", "en-GB": "Every article states its date.", "tr-TR": "Her yazı kendi tarihini taşır." }
         }
       ]
     },

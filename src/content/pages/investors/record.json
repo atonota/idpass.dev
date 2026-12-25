@@ -203,9 +203,9 @@
             "tr-TR": "Güvenlik"
           },
           "text": {
-            "de-DE": "Regelmäßige Prüfungen durch unabhängige Fachleute, bevor {{PRODUCT_NAME}} in Betrieb geht, und danach in festem Rhythmus.",
-            "en-GB": "Regular reviews by independent experts before {{PRODUCT_NAME}} goes live, and on a fixed schedule afterwards.",
-            "tr-TR": "{{PRODUCT_NAME}} kullanıma açılmadan önce ve sonrasında belirli aralıklarla bağımsız uzmanların yaptığı denetimler."
+            "de-DE": "Regelmäßige Prüfungen durch unabhängige Fachleute in festem Rhythmus.",
+            "en-GB": "Regular reviews by independent experts on a fixed schedule.",
+            "tr-TR": "Bağımsız uzmanların belirli aralıklarla yaptığı düzenli denetimler."
           }
         },
         {

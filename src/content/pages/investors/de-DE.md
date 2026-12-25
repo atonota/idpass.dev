@@ -9,7 +9,7 @@ demo: true
 
 ## Auf einen Blick
 
-Wir bauen {{PRODUCT_NAME}} als SaaS-Produkt. Andere Unternehmen sollen es gegen eine monatliche Gebühr für ihre eigenen Anwendungen nutzen. Noch ist das Produkt nicht in Betrieb: Es folgt im Fahrplan als Phase P7 auf das corecore-SDK. Den Stand jeder Funktion zeigt die [Produktseite](product:idp-pass), Zeile für Zeile.
+{{PRODUCT_NAME}} ist ein SaaS-Produkt. Andere Unternehmen können es gegen eine monatliche Gebühr für ihre eigenen Anwendungen nutzen. Der Anmeldeserver läuft unter `{{LOGIN_HOST}}`. Jede Funktion beschreibt die [Produktseite](product:idp-pass), Zeile für Zeile.
 
 Am {{date:2026-07-14}} hat sich AtonotA mit 4,8 Mio. € an uns beteiligt. Seitdem hat die Geschichte von {{PRODUCT_NAME}} einen zweiten Erzähler: eine Holding, die lieber Fundamente gießt als Fassaden streicht.
 
@@ -36,7 +36,7 @@ Mehr über die Holding, ihre Haltung und ihre anderen Beteiligungen lesen Sie au
 
 ## Chancen und Risiken
 
-Wir sprechen offen über Risiken. Das Produkt ist noch nicht in Betrieb, deshalb erzielt {{PRODUCT_NAME}} noch keine Umsätze. Wir bauen auf etablierten Open-Source-Projekten auf und verfolgen sie genau, denn ihre Entwicklung prägt auch unsere. Der Markt für Anmeldelösungen ist hart umkämpft und von großen Anbietern besetzt. Wir halten mit offenem Code dagegen und mit der klaren Trennung von Anmeldung und Berechtigung.
+Wir sprechen offen über Risiken. Wir bauen auf etablierten Open-Source-Projekten auf und verfolgen sie genau, denn ihre Entwicklung prägt auch unsere. Der Markt für Anmeldelösungen ist hart umkämpft und von großen Anbietern besetzt. Wir halten mit offenem Code dagegen und mit der klaren Trennung von Anmeldung und Berechtigung.
 
 Auch die Nähe zu corecore hat zwei Seiten. Sie bringt Nutzung, kann aber den Eindruck erwecken, {{PRODUCT_NAME}} sei nur ein Baustein von corecore. Deshalb bleibt unser Produkt markenneutral, austauschbar und offen für jede Anwendung. Und weil AtonotA heute unser einziger Investor ist, hängt unsere Finanzierung an einer Hand. Die Governance oben soll dafür sorgen, dass diese Hand unterstützt, ohne zu lenken.
 

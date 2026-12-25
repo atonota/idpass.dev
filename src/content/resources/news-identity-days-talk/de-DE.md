@@ -24,4 +24,4 @@ Rund 300 Fachleute aus Sicherheit und Entwicklung verfolgten den Vortrag. In der
 
 ## Mehr erfahren
 
-Wie unser Produkt diese Grundsätze umsetzt und wie weit jede Funktion ist, zeigt die [Produktseite](product:idp-pass).
+Wie unser Produkt diese Grundsätze umsetzt, zeigt die [Produktseite](product:idp-pass).

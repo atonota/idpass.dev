@@ -11,7 +11,7 @@ employment: "Vollzeit"
 
 ## Über die Rolle
 
-{{PRODUCT_NAME}} ist noch nicht in Betrieb. Sobald es so weit ist, brauchen die ersten Unternehmen jemanden, der den Weg kennt und sie nicht allein lässt. Diese Person sind Sie. Sie helfen Kundinnen und Kunden, ihre Anwendungen anzubinden, und sorgen dafür, dass sie den Nutzen schnell spüren. Bis zum Start bereiten Sie mit dem Produktteam alles vor, was diese ersten Wochen leicht macht.
+{{PRODUCT_NAME}} ist in Betrieb. Neue Unternehmen brauchen jemanden, der den Weg kennt und sie nicht allein lässt. Diese Person sind Sie. Sie helfen Kundinnen und Kunden, ihre Anwendungen anzubinden, und sorgen dafür, dass sie den Nutzen schnell spüren. Mit dem Produktteam bereiten Sie alles vor, was diese ersten Wochen leicht macht.
 
 ## Ihre Aufgaben
 

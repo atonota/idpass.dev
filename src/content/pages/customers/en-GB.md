@@ -9,7 +9,7 @@ demo: true
 
 ## Lessons from pilot projects
 
-{{PRODUCT_NAME}} is not live yet. That is why our first customers are trying out the product in pilot projects in a test environment. The stories below tell what worked, where things still snag and what the teams learnt along the way.
+Our first customers tried out {{PRODUCT_NAME}} in pilot projects. The stories below tell what worked and what the teams learnt along the way.
 
 ## Three companies, three tasks
 

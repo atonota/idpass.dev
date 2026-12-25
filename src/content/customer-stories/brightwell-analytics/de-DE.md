@@ -21,7 +21,7 @@ Am {{date:2026-09-01}} startete Brightwell ein Pilotprojekt in einer Testumgebun
 
 Dann kam der Wendepunkt: der Anmeldelink per E-Mail. Statt nach einem Passwort zu suchen, öffnen die Händler eine Nachricht und klicken. Der Link gilt nur einmal. Für die Administratorinnen und Administratoren der Händler kam mit [{{PRODUCT_NAME}} Strong Auth](product:strong-auth) ein Passkey als zweiter Schritt hinzu.
 
-Zwei Bausteine fehlen noch: die gleiche Antwort für alle, die nicht verrät, ob ein Konto besteht, und die eigene Bestätigungsseite, die nach dem Öffnen des Links erscheint. Beide sind noch nicht erprobt. Brightwell hat sie als Bedingung für den Livegang festgehalten.
+Zwei Punkte hat Brightwell als Bedingung für den Livegang festgehalten: die gleiche Antwort für alle, die nicht verrät, ob ein Konto besteht, und die eigene Bestätigungsseite, die nach dem Öffnen des Links erscheint.
 
 ## Die Ergebnisse
 

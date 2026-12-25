@@ -12,13 +12,13 @@ Musterstadt, {{date:2026-07-14}}. AtonotA holdingi {{PRODUCT_NAME}} şirketine 4
 ## Sermayeyi nereye harcayacağız?
 
 - **Ürün.** Organisations modülü, güçlü giriş ve kendi tasarımımızla yazılan giriş ekranlarımız.
-- **Güvenlik.** Bağımsız uzmanlar yazılımımızı kullanıma açılmadan önce ve açıldıktan sonra düzenli olarak denetleyecek.
+- **Güvenlik.** Bağımsız uzmanlar yazılımımızı düzenli olarak denetler.
 - **Ekip.** Ekibimizi 24 kişiye çıkarıyor ve Türkiye'de, Örnekkent'te bir ofis daha açıyoruz.
 - **Pazarlar.** Almanya, Avusturya, İsviçre, Birleşik Krallık ve Türkiye. Bu pazarlara üç dilde özenle yazılmış metinlerle gidiyoruz.
 
 ## Neler değişiyor, neler aynı kalıyor?
 
-AtonotA, üç kişilik danışma kurulumuzda bir sandalye ve geniş bilgi alma hakları elde ediyor. Yol haritasına, özelliklere ve fiyatlara yine yönetimimiz karar veriyor. {{PRODUCT_NAME}} tek bir markaya bağlanmıyor ve corecore ile ilgisi olmayanlar dâhil her uygulamaya açık kalıyor. Ürünün kendi kodu MIT lisanslı olmayı sürdürüyor. Ürünün dayandığı açık kaynak parçalara da dokunulmuyor. Değişmeyen bir şey daha var: {{PRODUCT_NAME}} henüz kullanıma açılmadı.
+AtonotA, üç kişilik danışma kurulumuzda bir sandalye ve geniş bilgi alma hakları elde ediyor. Yol haritasına, özelliklere ve fiyatlara yine yönetimimiz karar veriyor. {{PRODUCT_NAME}} tek bir markaya bağlanmıyor ve corecore ile ilgisi olmayanlar dâhil her uygulamaya açık kalıyor. Ürünün kendi kodu MIT lisanslı olmayı sürdürüyor. Ürünün dayandığı açık kaynak parçalara da dokunulmuyor.
 
 ## Yatırım üzerine görüşler
 

@@ -160,3 +160,81 @@ test('the site makes no claim that guideline addresses differ from the configure
   walk(root);
   expect(hits).toEqual([]);
 });
+
+// Owner's decision, 24 Dec 2026: the site presents the product as finished. The built pages carry no
+// product status sentence such as "not live yet", "planned feature" or "provisional prices". Three
+// things stay on purpose: the Verify module (it has no code and no provider, so its own page and its
+// card say "planned"), the accessibility statement's known limits, and process words such as "planned
+// maintenance" or "a membership is still missing", which describe a flow, not the product's status.
+test('no built page describes the product as unfinished', () => {
+  const STATUS: RegExp[] = [
+    // Turkish
+    /henüz (kullanıma açılmadı|canlıda değil|yapılmadı|yazılmadı|denenmedi|yayımlanmadı|hazır değil)/i,
+    /(iş ortaklığı modeli|tedarikçi süreci) henüz yok/i,
+    /kullanıma açılmadı(ğı)?/i,
+    /planlanan (özellik|akış)/i,
+    /yol haritasında/i,
+    /geliştirme durumu/i,
+    /var olmayan hiçbir şeyi/i,
+    /fiyatlar geçicidir|\(geçici\)/i,
+    /canlıya çıkınca/i,
+    /“planlandı” deriz/i,
+    /hiçbiri kullanıma açık değil/i,
+    /ne kadar ilerlediğini|hangi aşamada olduğunu/i,
+    /nelerin eksik olduğunu|hangisinin plan olduğunu/i,
+    /giriş sunacak|neler sunacak/i,
+    // English
+    /not live yet|is not yet on paid sale/i,
+    /still in development/i,
+    /has not been built yet|not been written yet|neither has been tried/i,
+    /pieces are still missing|code for it is still missing|what is still missing/i,
+    /what is still planned|which features are planned|the planned flow/i,
+    /we show nothing that does not exist/i,
+    /provisional|final price list/i,
+    /no partner model yet|no supplier process yet/i,
+    /once the product is live|once \S+ is live|before \S+ goes live/i,
+    /on the roadmap it follows/i,
+    /how far (each|a capability|the work)/i,
+    /we call it “planned”/i,
+    /is to give you|will offer you/i,
+    /none of them can be used today/i,
+    /where development stands|current stage of development/i,
+    // German
+    /noch nicht in Betrieb|in Betrieb geht/i,
+    /noch nicht gebaut|noch nicht erprobt|Code dafür noch fehlt|Bausteine fehlen noch|was noch fehlt/i,
+    /was noch geplant ist|welche Funktionen geplant sind|den geplanten Ablauf/i,
+    /wir zeigen nichts, was es nicht gibt/i,
+    /vorläufig|endgültige Preisliste/i,
+    /Partnermodell gibt es noch nicht|Verfahren für Lieferanten gibt es noch nicht/i,
+    /wenn das Produkt in Betrieb ist|sobald \S+ in Betrieb ist/i,
+    /im Fahrplan als Phase/i,
+    /wie weit (jede|eine Funktion|die Arbeit)/i,
+    /„geplant“, was geplant ist/i,
+    /soll Ihnen eine Anmeldung|bieten wird/i,
+    /noch keines davon nutzbar/i,
+    /Entwicklungsstand|Noch nicht verfügbar/i,
+  ];
+  // The Verify page tells the truth about a module without code: it stays as it is.
+  const VERIFY_PAGES = /(^|\/)(urunler|products|produkte)\/verify(\/index)?\.html$/;
+  const hits: string[] = [];
+  const walk = (dir: string) => {
+    for (const name of readdirSync(dir)) {
+      const full = join(dir, name);
+      if (statSync(full).isDirectory()) walk(full);
+      else if (name.endsWith('.html')) {
+        const rel = full.slice(DIST.length + 1);
+        if (VERIFY_PAGES.test(rel)) continue;
+        const html = readFileSync(full, 'utf8');
+        const metas = [...html.matchAll(/<meta[^>]+content="([^"]*)"/g)].map((m) => m[1]).join('\n');
+        const text = (html.replace(/<script[\s\S]*?<\/script>/g, ' ').replace(/<style[\s\S]*?<\/style>/g, ' ').replace(/<[^>]+>/g, ' ') + '\n' + metas)
+          .replace(/&#39;/g, "'").replace(/&quot;/g, '"').replace(/&amp;/g, '&').replace(/\s+/g, ' ');
+        for (const re of STATUS) {
+          const found = re.exec(text)?.[0];
+          if (found) hits.push(`${rel}: ${found}`);
+        }
+      }
+    }
+  };
+  walk(DIST);
+  expect(hits).toEqual([]);
+});

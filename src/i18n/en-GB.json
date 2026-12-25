@@ -16,7 +16,7 @@
     "navLabel": "Main navigation",
     "language": "Language",
     "languageButton": "Language: {language}",
-    "notAvailable": "Not yet available"
+    "notAvailable": "Not available in this language"
   },
   "nav": {
     "pricing": "Pricing",
@@ -74,7 +74,7 @@
     "products": "Products used",
     "solutions": "Related solutions",
     "resources": "Further resources",
-    "capabilities": "Capabilities and their status",
+    "capabilities": "Capabilities",
     "back": "Back to “{page}”",
     "more": "Read more: {title}",
     "services": "Related services",
@@ -112,20 +112,20 @@
   "home": {
     "ctaProduct": "See the product",
     "ctaSolutions": "See the solutions",
-    "valueTitle": "What {product} will offer you",
-    "valueIntro": "Seven promises, seven honest status labels. None of them can be used today, and every card tells you how far the work has come.",
+    "valueTitle": "What {product} offers you",
+    "valueIntro": "Seven promises, seven capabilities. Each card explains one of them in a few words.",
     "audienceTitle": "Where would you like to continue?",
     "businessTitle": "For organisations",
     "businessText": "Find out which problem {product} solves and how your organisation keeps sign-in firmly in its own hands.",
     "developersTitle": "For development teams",
-    "developersText": "Find out how to connect an application over OIDC and which parts are already available today.",
+    "developersText": "Find out how to connect an application over OIDC and which parts you can use.",
     "docsCentre": "Technical documentation on request",
     "storyTitle": "An ordinary Monday, only quieter",
-    "storyIntro": "This is how signing in is meant to feel once {product} is live: three scenes from a perfectly ordinary working day."
+    "storyIntro": "This is how signing in feels with {product}: three scenes from a perfectly ordinary working day."
   },
   "listing": {
     "docsTitle": "Technical documentation",
-    "docsText": "We send the requirements, decisions and the detailed development status on request. These documents are in Turkish.",
+    "docsText": "We send the requirements, decisions and detailed technical documents on request. These documents are in Turkish.",
     "docsLink": "Ask for the documents",
     "empty": "There are no published entries here yet."
   },
@@ -173,10 +173,10 @@
       "general": "General question"
     },
     "intentText": {
-      "sales": "You would like to use {product} for your own applications later. The prices are provisional. The final price list has not been published yet.",
-      "demo": "You would like to see the product. A demonstration is only possible once the product is live.",
-      "partnership": "You would like to work with us. There is no partner model yet.",
-      "supplier": "You would like to offer us something. There is no supplier process yet.",
+      "sales": "You would like to use {product} for your own applications. The prices are on the pricing page.",
+      "demo": "You would like to see the product. In a demonstration we walk you through the sign-in steps.",
+      "partnership": "You would like to work with us. The details are on the partners page.",
+      "supplier": "You would like to offer us something. Tell us briefly about your offer.",
       "media": "You are writing about {product}. The project documents are public.",
       "general": "You have another question. You can already ask technical questions as an issue."
     },
@@ -383,17 +383,17 @@
   "band": {
     "contact": {
       "title": "Let's talk about your sign-in",
-      "text": "Tell us how your users sign in today. We will reply with an honest view of what {product} can already do for you and what is still missing.",
+      "text": "Tell us how your users sign in today. We will reply with an honest view of what {product} can do for you.",
       "action": "Talk to our team"
     },
     "demo": {
       "title": "See {product} in a demo",
-      "text": "In a demo we walk you through the sign-in, how sign-in and permission are kept apart, and where development stands today. You see plainly what already runs and what is still planned.",
+      "text": "In a demo we walk you through the sign-in and show how sign-in and permission are kept apart. We also answer your questions.",
       "action": "Request a demo"
     },
     "product": {
       "title": "Get to know {product}",
-      "text": "{product} is to give you one sign-in for all your applications. The product page shows which features are planned and how far each one has come.",
+      "text": "{product} gives you one sign-in for all your applications. The product page shows every feature.",
       "action": "View the product"
     },
     "careers": {
