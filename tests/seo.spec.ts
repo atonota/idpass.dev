@@ -141,6 +141,13 @@ test('every detail page links back to its listing page', async ({ page }) => {
 
 test('relations show on both sides', async ({ page }) => {
   const fields: Record<string, string> = { product: 'product_ids', service: 'service_ids', solution: 'solution_ids' };
+  // Page path -> paths it must link to. Each page opens once: opening it per relation (416 loads
+  // for 73 pages) ran past the test timeout on the slower CI runner.
+  const expected = new Map<string, Set<string>>();
+  const add = (from: string, to: string) => {
+    if (!expected.has(from)) expected.set(from, new Set());
+    expected.get(from)!.add(to);
+  };
   for (const l of LOCALES) {
     for (const r of RECORDS) {
       for (const [type, field] of Object.entries(fields)) {
@@ -148,13 +155,17 @@ test('relations show on both sides', async ({ page }) => {
           const from = routeOf(`${r.type}:${r.id}`, l.code);
           const to = routeOf(`${type}:${targetId}`, l.code);
           if (!from || !to || r.kind === 'news') continue;
-          await open(page, from.path);
-          await expect(page.locator(`main a[href="${SITE_BASE}/${to.path}"]`).first(), `${from.path} -> ${to.path}`).toBeAttached();
-          await open(page, to.path);
-          await expect(page.locator(`main a[href="${SITE_BASE}/${from.path}"]`).first(), `${to.path} -> ${from.path}`).toBeAttached();
+          add(from.path, to.path);
+          add(to.path, from.path);
         }
       }
     }
+  }
+  expect(expected.size, 'records with relations').toBeGreaterThan(0);
+  for (const [path, targets] of expected) {
+    await open(page, path);
+    const hrefs = await page.locator('main a[href]').evaluateAll((els) => els.map((e) => e.getAttribute('href')));
+    for (const target of targets) expect(hrefs, `${path} -> ${target}`).toContain(`${SITE_BASE}/${target}`);
   }
 });
 
