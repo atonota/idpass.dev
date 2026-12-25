@@ -6,5 +6,5 @@
   "parent": "trust",
   "legal_draft": false,
   "demo": true,
-  "demo_note": "The whole agreement summary is demo content (periods, notice times, audit rules, backup and deletion periods). Real: raw document and face data stay out of the decision record, administrators sign in with a passkey or hardware key."
+  "demo_note": "The whole agreement summary is demo content (periods, notice times, audit rules, backup and deletion periods). Real: raw document and face data stay out of the decision record, administrators sign in with a passkey or hardware key. Unbacked: the 24-hour breach notice. The e-mail and DNS providers promise notice only without undue delay, with no fixed time (their public DPAs, checked 25 Dec 2026, IP-B38)."
 }

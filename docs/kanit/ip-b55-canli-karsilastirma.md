@@ -60,6 +60,7 @@ Tablodaki "Sayfa" sütunu sitedeki yeri gösterir. "Sonuç" sütunu ifadenin do�
 - Destek planlarını ve yanıt sürelerini ürün sahibi onaylamalı. Onaya kadar bu bilgiler örnek sayılır.
 - Alt veri işleyen listesi düzeltildi. Ürün sahibi Resend ve Cloudflare ile veri işleme sözleşmesinin durumunu denetlemeli. Bu iki şirket ABD şirketidir.
 - Sayfadaki 30 günlük duyuru süresi ve sözleşme cümlesi hâlâ örnektir. Ürün sahibi bu iki cümleyi onaylamalı.
+- Veri işleme sayfası ihlali 24 saat içinde bildirmeyi söz verir. Resend ve Cloudflare kesin süre vermez. Bu söz kayıt notunda "dayanaksız" diye işaretlendi. Ayrıntı IP-B38 kararındadır.
 - Bu PR'ı birleştirmeden önce ürün sahibi tabloyu onaylamalı.
 
 ## Yeniden bozulmayı önleyen test
