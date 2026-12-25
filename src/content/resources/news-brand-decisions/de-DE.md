@@ -14,7 +14,7 @@ Das Produkt heißt {{PRODUCT_NAME}}. Wir schreiben den Namen immer klein und mit
 
 ## Die Domain
 
-Die eigene Domain des Produkts ist {{IDENTITY_DOMAIN}}. Die Anmeldeseite läuft unter `{{LOGIN_HOST}}`. Die Adresse des API-Gateways ist `{{API_HOST}}`. Beide Adressen stammen aus der Konfiguration.
+Die eigene Domain des Produkts ist {{IDENTITY_DOMAIN}}. Die Anmeldeseite läuft unter `{{LOGIN_HOST}}`. Die Adresse `{{API_HOST}}` ist für das API-Gateway reserviert. Sie ist noch nicht freigeschaltet. Beide Adressen stammen aus der Konfiguration.
 
 ## Das Logo
 

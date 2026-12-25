@@ -26,7 +26,7 @@ The real trick is a clean separation. The identity layer establishes who a perso
 - **Identity layer:** this layer handles sign-in, sign-in methods and sessions. It builds on open-source IAM software whose code stays unchanged.
 - **Application layer:** this layer manages memberships and decides on actions. It is built with the corecore SDK.
 - **corecore:** corecore uses {{PRODUCT_NAME}} as its default sign-in. The provider remains replaceable. Read more on [corecore.dev](ext:corecoreDev).
-- **Addresses:** the sign-in screen runs at `{{LOGIN_HOST}}`. The API runs at `{{API_HOST}}`. Both addresses come from configuration.
+- **Addresses:** the sign-in screen runs at `{{LOGIN_HOST}}`. The address `{{API_HOST}}` is reserved for the API. It is not open yet. Both addresses come from configuration.
 
 The guide [Connect an application over OIDC](resource:connect-oidc) walks you through the connection step by step.
 

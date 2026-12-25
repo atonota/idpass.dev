@@ -14,7 +14,7 @@ The product is called {{PRODUCT_NAME}}. We always write the name in lower case, 
 
 ## The domain
 
-The product's own domain is {{IDENTITY_DOMAIN}}. The sign-in screen runs at `{{LOGIN_HOST}}`. The API address is `{{API_HOST}}`. Both addresses come from configuration.
+The product's own domain is {{IDENTITY_DOMAIN}}. The sign-in screen runs at `{{LOGIN_HOST}}`. The address `{{API_HOST}}` is reserved for the API. It is not open yet. Both addresses come from configuration.
 
 ## The logo
 
