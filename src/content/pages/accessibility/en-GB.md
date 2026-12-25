@@ -27,7 +27,7 @@ Automated checks are like a net: some barriers slip through the mesh.
 
 These are the limits we know of today:
 
-- We have not yet tested the website on real devices. Tests with screen readers are also still outstanding.
+- Our team tested the website on real devices in December 2026. The test found two problems, and we fixed both: the logo did not show in Safari, and tables did not fit on phones. Tests with screen readers are still outstanding.
 - The logo on the home page moves. You can pause the movement with a button. If your system asks for reduced motion, the logo stays still.
 - The technical documentation in our guideline is available in Turkish only.
 

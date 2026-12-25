@@ -201,7 +201,8 @@
   },
   "body": {
     "code": "Codebeispiel",
-    "table": "Tabelle"
+    "table": "Tabelle",
+    "tableClose": "Schließen"
   },
   "cloud": {
     "currency": "{value} US-Dollar",

@@ -27,7 +27,7 @@ Automatische Prüfungen gleichen einem Netz: Manche Barriere schlüpft durch die
 
 Diese Grenzen kennen wir heute:
 
-- Wir haben die Website noch nicht auf echten Geräten getestet. Auch Tests mit Screenreadern stehen noch aus.
+- Unser Team hat die Website im Dezember 2026 auf echten Geräten getestet. Dabei fanden wir zwei Fehler und haben beide behoben: Das Logo fehlte in Safari, und Tabellen passten nicht auf Telefone. Tests mit Screenreadern stehen noch aus.
 - Das Logo auf der Startseite bewegt sich. Mit einer Schaltfläche können Sie die Bewegung anhalten. Verlangt Ihr System reduzierte Bewegung, steht das Logo still.
 - Die technische Dokumentation gibt es nur auf Türkisch. Sie erhalten sie auf Anfrage.
 
