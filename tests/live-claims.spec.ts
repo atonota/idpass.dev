@@ -80,4 +80,16 @@ test.describe('sub-processor list matches the IP-B38 decision', () => {
       for (const name of ['Kranichpost', 'Fernhill', 'Kuura']) expect(page(l), l).not.toContain(name);
     }
   });
+
+  test('the breach notice promises no fixed time the providers do not back', () => {
+    // The e-mail and DNS providers' public DPAs (checked 25 Dec 2026) promise breach notice only
+    // without undue delay. A fixed 24-hour promise would not be backed. Evidence: IP-B38 decision.
+    const promises = { 'tr-TR': 'gecikmeden haber veririz', 'en-GB': 'without undue delay', 'de-DE': 'unverzüglich' };
+    for (const l of LOCALES) {
+      const f = `src/content/pages/data_processing/${l}.md`;
+      const text = read(f);
+      expect(text, f).not.toMatch(/24 (saat|hours|Stunden)/);
+      expect(text, f).toContain(promises[l]);
+    }
+  });
 });

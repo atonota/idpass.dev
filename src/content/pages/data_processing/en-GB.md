@@ -24,7 +24,7 @@ The agreement runs for as long as your main contract for {{PRODUCT_NAME}}. It en
 - Each organisation's data is kept logically separate.
 - Raw document and face data never enters the decision record.
 - We back up the data daily and keep each backup for 30 days.
-- We report a personal data breach to you within 24 hours.
+- We report a personal data breach to you without undue delay.
 
 ## 4. Sub-processors
 
