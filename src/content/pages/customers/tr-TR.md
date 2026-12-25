@@ -9,7 +9,7 @@ demo: true
 
 ## Pilot projelerden dersler
 
-{{PRODUCT_NAME}} henüz canlıda değil. Bu yüzden ilk müşterilerimiz ürünü bir test ortamında, pilot projelerle sınıyor. Aşağıdaki hikâyeler neyin yolunda gittiğini, nerede hâlâ pürüz kaldığını ve ekiplerin yol boyunca neler öğrendiğini anlatıyor.
+İlk müşterilerimiz {{PRODUCT_NAME}} ürününü pilot projelerle sınadı. Aşağıdaki hikâyeler neyin yolunda gittiğini anlatır. Ekiplerin yol boyunca neler öğrendiğini de anlatır.
 
 ## Üç şirket, üç ayrı görev
 

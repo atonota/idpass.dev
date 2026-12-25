@@ -24,4 +24,4 @@ Around 300 experts from security and development followed the talk. In the quest
 
 ## Find out more
 
-The [product page](product:idp-pass) shows how our product puts these principles into practice, and how far each capability has come.
+The [product page](product:idp-pass) shows how our product puts these principles into practice.

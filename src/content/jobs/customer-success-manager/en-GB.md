@@ -11,7 +11,7 @@ employment: "Full-time"
 
 ## About the role
 
-{{PRODUCT_NAME}} is not live yet. Once it is, the first companies will need someone who knows the way and does not leave them to find it alone. That someone is you. You help customers connect their applications and make sure they feel the benefit quickly. Until launch, you work with the product team to prepare everything that will make those first weeks easy.
+{{PRODUCT_NAME}} is live. New companies need someone who knows the way and does not leave them to find it alone. That someone is you. You help customers connect their applications and make sure they feel the benefit quickly. With the product team, you prepare everything that makes those first weeks easy.
 
 ## Your tasks
 

@@ -8,7 +8,7 @@ status: "published"
 
 Hier lesen Sie, was sich bei uns bewegt, die neueste Meldung zuerst. Wir berichten über Produktentscheidungen, neue Standorte, Veranstaltungen und unser Unternehmen.
 
-Jede Meldung hält den Stand an ihrem Datum fest. Wie weit eine Funktion heute ist, zeigt immer die [Produktseite](product:idp-pass).
+Jede Meldung hält den Stand an ihrem Datum fest. Alle Funktionen zeigt immer die [Produktseite](product:idp-pass).
 
 ## Presse
 

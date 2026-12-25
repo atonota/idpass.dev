@@ -16,7 +16,7 @@
     "navLabel": "Ana menü",
     "language": "Dil",
     "languageButton": "Dil: {language}",
-    "notAvailable": "Henüz hazır değil"
+    "notAvailable": "Bu dilde yok"
   },
   "nav": {
     "pricing": "Fiyatlar",
@@ -74,7 +74,7 @@
     "products": "Kullanılan ürünler",
     "solutions": "İlgili çözümler",
     "resources": "İlgili kaynaklar",
-    "capabilities": "Özellikler ve durumları",
+    "capabilities": "Özellikler",
     "back": "“{page}” sayfasına dön",
     "more": "Devamını oku: {title}",
     "services": "İlgili hizmetler",
@@ -112,20 +112,20 @@
   "home": {
     "ctaProduct": "Ürünü incele",
     "ctaSolutions": "Çözümleri incele",
-    "valueTitle": "{product} bana neler sunacak?",
-    "valueIntro": "Yedi vaat, yedi dürüst durum etiketi. Bugün hiçbiri kullanıma açık değil. Her kart işin ne kadar ilerlediğini size açıkça söylüyor.",
+    "valueTitle": "{product} bana neler sunar?",
+    "valueIntro": "Yedi vaat ve yedi özellik var. Her kart bir özelliği kısaca anlatır.",
     "audienceTitle": "Nereden devam etmek istersiniz?",
     "businessTitle": "Şirketler için",
     "businessText": "{product} ürününün hangi sorunu çözdüğünü ve şirketinizin girişi nasıl sıkıca elinde tutacağını okuyun.",
     "developersTitle": "Geliştirici ekipler için",
-    "developersText": "Bir uygulamayı OIDC ile nasıl bağlayacağınızı ve hangi parçaların bugün hazır olduğunu okuyun.",
+    "developersText": "Bir uygulamayı OIDC ile nasıl bağlayacağınızı ve hangi parçaları kullanabileceğinizi okuyun.",
     "docsCentre": "Teknik belgeler istek üzerine",
     "storyTitle": "Sıradan bir pazartesi, yalnızca daha sakin",
-    "storyIntro": "{product} çalışmaya başladığında giriş işte böyle olacak: sıradan bir iş gününden üç sahne."
+    "storyIntro": "{product} ile giriş işte böyle olur: sıradan bir iş gününden üç sahne."
   },
   "listing": {
     "docsTitle": "Teknik belgeler",
-    "docsText": "Gereksinimleri, kararları ve ayrıntılı geliştirme durumunu istek üzerine gönderiyoruz.",
+    "docsText": "Gereksinimleri, kararları ve ayrıntılı teknik belgeleri istek üzerine gönderiyoruz.",
     "docsLink": "Belgeleri isteyin",
     "empty": "Burada henüz yayımlanmış bir kayıt yok."
   },
@@ -173,10 +173,10 @@
       "general": "Genel soru"
     },
     "intentText": {
-      "sales": "{product} ürününü ileride kendi uygulamalarınızda kullanmak istiyorsunuz. Fiyatlar geçicidir. Kesin fiyat listesi henüz yayımlanmadı.",
-      "demo": "Ürünü görmek istiyorsunuz. Tanıtım ancak ürün canlıya çıkınca yapılabilir.",
-      "partnership": "Bizimle birlikte çalışmak istiyorsunuz. Bir iş ortaklığı modeli henüz yok.",
-      "supplier": "Bize bir şey sunmak istiyorsunuz. Tedarikçi süreci henüz yok.",
+      "sales": "{product} ürününü kendi uygulamalarınızda kullanmak istiyorsunuz. Fiyatlar fiyat sayfasındadır.",
+      "demo": "Ürünü görmek istiyorsunuz. Tanıtımda size giriş adımlarını gösteririz.",
+      "partnership": "Bizimle birlikte çalışmak istiyorsunuz. Ayrıntılar iş ortaklığı sayfasındadır.",
+      "supplier": "Bize bir şey sunmak istiyorsunuz. Teklifinizi kısaca anlatın.",
       "media": "{product} hakkında yazıyorsunuz. Proje belgeleri herkese açıktır.",
       "general": "Başka bir sorunuz var. Teknik sorularınızı bugün konu açarak sorabilirsiniz."
     },
@@ -383,17 +383,17 @@
   "band": {
     "contact": {
       "title": "Giriş düzeninizi konuşalım",
-      "text": "Kullanıcılarınızın bugün nasıl giriş yaptığını bize yazın. Size dürüst bir değerlendirme göndeririz. {product} ürününün şimdiden neler yapabildiğini ve nelerin eksik olduğunu açıkça söyleriz.",
+      "text": "Kullanıcılarınızın bugün nasıl giriş yaptığını bize yazın. Size dürüst bir değerlendirme göndeririz. {product} ürününün sizin için neler yapabileceğini açıkça söyleriz.",
       "action": "Ekibimizle konuşun"
     },
     "demo": {
       "title": "{product} ürününü bir tanıtımda görün",
-      "text": "Tanıtımda size giriş adımlarını gösteririz. Giriş ile yetkinin nasıl ayrıldığını da gösteririz. Hangi parçanın çalıştığını ve hangisinin plan olduğunu açıkça söyleriz.",
+      "text": "Tanıtımda size giriş adımlarını gösteririz. Giriş ile yetkinin nasıl ayrıldığını da gösteririz. Sorularınızı da yanıtlarız.",
       "action": "Tanıtım iste"
     },
     "product": {
       "title": "{product} ürününü tanıyın",
-      "text": "{product} bütün uygulamalarınız için tek bir giriş sunacak. Ürün sayfası planlanan özellikleri gösterir. Her özelliğin ne kadar ilerlediğini de gösterir.",
+      "text": "{product} bütün uygulamalarınız için tek bir giriş sunar. Ürün sayfası bütün özellikleri gösterir.",
       "action": "Ürün sayfasına git"
     },
     "careers": {

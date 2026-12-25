@@ -163,9 +163,9 @@
         },
         {
           "label": {
-            "de-DE": "Einstiegspreis pro Monat (vorläufig)",
-            "en-GB": "Entry price per month (provisional)",
-            "tr-TR": "Aylık başlangıç fiyatı (geçici)"
+            "de-DE": "Einstiegspreis pro Monat",
+            "en-GB": "Entry price per month",
+            "tr-TR": "Aylık başlangıç fiyatı"
           },
           "values": [
             {

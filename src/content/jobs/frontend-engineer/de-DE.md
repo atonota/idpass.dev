@@ -11,7 +11,7 @@ employment: "Vollzeit"
 
 ## Über die Rolle
 
-Die Anmeldeseite ist das Erste, was Menschen von {{PRODUCT_NAME}} sehen, und das, woran sie sich erinnern, wenn etwas hakt. Wir planen, diese Seiten mit React und einem Werkzeug zur Gestaltung der Anmeldeseiten zu bauen. So werden sie nicht wie fertige Standardseiten aussehen, auch wenn die Identitätsschicht sie ausliefert und die Sicherheitsabläufe in der Hand behält. Sie sorgen dafür, dass diese Seiten klar, schnell und für alle nutzbar sind.
+Die Anmeldeseite ist das Erste, was Menschen von {{PRODUCT_NAME}} sehen, und das, woran sie sich erinnern, wenn etwas hakt. Wir bauen diese Seiten mit React und einem Werkzeug zur Gestaltung der Anmeldeseiten. So sehen sie nicht wie fertige Standardseiten aus, auch wenn die Identitätsschicht sie ausliefert und die Sicherheitsabläufe in der Hand behält. Sie sorgen dafür, dass diese Seiten klar, schnell und für alle nutzbar sind.
 
 ## Ihre Aufgaben
 

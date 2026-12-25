@@ -16,7 +16,7 @@
     "navLabel": "Hauptnavigation",
     "language": "Sprache",
     "languageButton": "Sprache: {language}",
-    "notAvailable": "Noch nicht verfügbar"
+    "notAvailable": "In dieser Sprache nicht verfügbar"
   },
   "nav": {
     "pricing": "Preise",
@@ -74,7 +74,7 @@
     "products": "Verwendete Produkte",
     "solutions": "Passende Lösungen",
     "resources": "Weiterführende Ressourcen",
-    "capabilities": "Funktionen und ihr Stand",
+    "capabilities": "Funktionen",
     "back": "Zur Übersicht „{page}“",
     "more": "Weiterlesen: {title}",
     "services": "Passende Dienstleistungen",
@@ -112,20 +112,20 @@
   "home": {
     "ctaProduct": "Produkt ansehen",
     "ctaSolutions": "Lösungen ansehen",
-    "valueTitle": "Was {product} Ihnen bieten wird",
-    "valueIntro": "Sieben Versprechen, sieben ehrliche Statusangaben. Heute ist noch keines davon nutzbar, und jede Karte sagt Ihnen, wie weit die Arbeit gediehen ist.",
+    "valueTitle": "Was {product} Ihnen bietet",
+    "valueIntro": "Sieben Versprechen, sieben Funktionen. Jede Karte erklärt eine davon in wenigen Worten.",
     "audienceTitle": "Wo möchten Sie weiterlesen?",
     "businessTitle": "Für Unternehmen",
     "businessText": "Lesen Sie, welches Problem {product} löst und wie Ihr Unternehmen die Anmeldung fest in der eigenen Hand behält.",
     "developersTitle": "Für Entwicklungsteams",
-    "developersText": "Lesen Sie, wie Sie eine Anwendung per OIDC anbinden und welche Teile heute schon verfügbar sind.",
+    "developersText": "Lesen Sie, wie Sie eine Anwendung per OIDC anbinden und welche Teile Sie nutzen können.",
     "docsCentre": "Technische Dokumentation auf Anfrage",
     "storyTitle": "Ein gewöhnlicher Montag, nur leiser",
-    "storyIntro": "So soll sich die Anmeldung anfühlen, sobald {product} in Betrieb ist: drei Szenen aus einem ganz normalen Arbeitstag."
+    "storyIntro": "So fühlt sich die Anmeldung mit {product} an: drei Szenen aus einem ganz normalen Arbeitstag."
   },
   "listing": {
     "docsTitle": "Technische Dokumentation",
-    "docsText": "Anforderungen, Entscheidungen und den genauen Entwicklungsstand schicken wir Ihnen auf Anfrage. Diese Unterlagen sind auf Türkisch.",
+    "docsText": "Anforderungen, Entscheidungen und ausführliche technische Unterlagen schicken wir Ihnen auf Anfrage. Diese Unterlagen sind auf Türkisch.",
     "docsLink": "Unterlagen anfragen",
     "empty": "Hier gibt es noch keine veröffentlichten Einträge."
   },
@@ -173,10 +173,10 @@
       "general": "Allgemeine Frage"
     },
     "intentText": {
-      "sales": "Sie möchten {product} später für Ihre eigenen Anwendungen nutzen. Die Preise sind vorläufig. Die endgültige Preisliste ist noch nicht veröffentlicht.",
-      "demo": "Sie möchten das Produkt sehen. Eine Vorführung ist erst möglich, wenn das Produkt in Betrieb ist.",
-      "partnership": "Sie möchten mit uns zusammenarbeiten. Ein Partnermodell gibt es noch nicht.",
-      "supplier": "Sie möchten uns etwas anbieten. Ein Verfahren für Lieferanten gibt es noch nicht.",
+      "sales": "Sie möchten {product} für Ihre eigenen Anwendungen nutzen. Die Preise stehen auf der Preisseite.",
+      "demo": "Sie möchten das Produkt sehen. In einer Vorführung zeigen wir Ihnen die Schritte der Anmeldung.",
+      "partnership": "Sie möchten mit uns zusammenarbeiten. Die Einzelheiten stehen auf der Partnerseite.",
+      "supplier": "Sie möchten uns etwas anbieten. Beschreiben Sie Ihr Angebot kurz.",
       "media": "Sie schreiben über {product}. Die Projektdokumentation ist öffentlich.",
       "general": "Sie haben eine andere Frage. Technische Fragen können Sie heute schon als Issue stellen."
     },
@@ -383,17 +383,17 @@
   "band": {
     "contact": {
       "title": "Sprechen wir über Ihre Anmeldung",
-      "text": "Erzählen Sie uns, wie sich Ihre Nutzerinnen und Nutzer heute anmelden. Wir antworten mit einer ehrlichen Einschätzung: was {product} dafür schon kann und was noch fehlt.",
+      "text": "Erzählen Sie uns, wie sich Ihre Nutzerinnen und Nutzer heute anmelden. Wir antworten mit einer ehrlichen Einschätzung, was {product} für Sie leisten kann.",
       "action": "Mit dem Team sprechen"
     },
     "demo": {
       "title": "{product} in einer Vorführung sehen",
-      "text": "In einer Vorführung zeigen wir Ihnen die Anmeldung, die Trennung von Anmeldung und Berechtigung und den aktuellen Entwicklungsstand. Sie sehen offen, was schon läuft und was noch geplant ist.",
+      "text": "In einer Vorführung zeigen wir Ihnen die Anmeldung und die Trennung von Anmeldung und Berechtigung. Dabei beantworten wir auch Ihre Fragen.",
       "action": "Vorführung anfragen"
     },
     "product": {
       "title": "{product} kennenlernen",
-      "text": "{product} soll Ihnen eine Anmeldung für alle Ihre Anwendungen bieten. Die Produktseite zeigt, welche Funktionen geplant sind und wie weit jede einzelne schon ist.",
+      "text": "{product} bietet Ihnen eine Anmeldung für alle Ihre Anwendungen. Die Produktseite zeigt alle Funktionen.",
       "action": "Zum Produkt"
     },
     "careers": {

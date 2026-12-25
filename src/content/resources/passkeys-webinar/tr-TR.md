@@ -1,6 +1,6 @@
 ---
 title: "Web semineri: geçiş anahtarları ve ikinci adım"
-summary: "Parolasız giriş üzerine canlı bir web semineri: geçiş anahtarları, ikinci adım ve kaybolan bir hesabı kimin geri alacağı sorusu. {{PRODUCT_NAME}} ürününün bugünkü durumuna da açık yüreklilikle bakıyoruz."
+summary: "Parolasız giriş üzerine canlı bir web semineri: geçiş anahtarları, ikinci adım ve kaybolan bir hesabı kimin geri alacağı sorusu. {{PRODUCT_NAME}} giriş akışını da adım adım gösteriyoruz."
 slug: "web-semineri-gecis-anahtari-ve-ikinci-adim"
 status: "published"
 demo: true
@@ -24,9 +24,9 @@ Seminer {{date:2027-01-21}} günü yapılacak. Orta Avrupa saatiyle 10.00'da ba�
 5. Ayrı bir inceleme olarak hesap kurtarma: e-posta kutusuna erişim neden tek başına yetmez? (5 dakika)
 6. Sorularınıza ayrılan açık oturum (10 dakika)
 
-## Durum hakkında bilmeniz gerekenler
+## Seminerde neler göreceksiniz?
 
-Var olmayan hiçbir şeyi göstermiyoruz. {{PRODUCT_NAME}} henüz kullanıma açılmadı. Giriş akışında ikinci adım var ve bu adım yerel testlerden geçti. Hesap kurtarma ise henüz yapılmadı. Bu yüzden seminerde planlanan akışı göreceksiniz ve eksik kalan her nokta açıkça işaretli olacak.
+Seminerde gerçek giriş akışını gösteriyoruz. {{PRODUCT_NAME}} giriş sunucusu `{{LOGIN_HOST}}` adresinde çalışır. Giriş akışında ikinci adım vardır. Hesap kurtarma için kurtarma kodları ve geçiş anahtarı kullanılır. Seminerde bu adımları sırayla göreceksiniz.
 
 ## Konuşmacılar
 

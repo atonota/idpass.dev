@@ -28,8 +28,8 @@
         },
         {
           "icon": "eye",
-          "title": { "de-DE": "Ehrlich über den Stand", "en-GB": "Honest about status", "tr-TR": "Durumu olduğu gibi söyleriz" },
-          "text": { "de-DE": "Wir nennen „geplant“, was geplant ist, auch wenn „fertig“ schöner klänge.", "en-GB": "If something is planned, we call it “planned”, even when “done” would sound nicer.", "tr-TR": "Planlanan işe “planlandı” deriz, “bitti” kulağa daha hoş gelse bile." }
+          "title": { "de-DE": "Offene Worte", "en-GB": "Plain speaking", "tr-TR": "Açık konuşuruz" },
+          "text": { "de-DE": "Wir benennen Probleme offen und beschönigen nichts.", "en-GB": "We name problems plainly and do not dress them up.", "tr-TR": "Sorunları açıkça söyleriz. Onları süslemeyiz." }
         },
         {
           "icon": "globe",

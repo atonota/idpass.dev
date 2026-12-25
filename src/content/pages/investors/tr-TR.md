@@ -9,7 +9,7 @@ demo: true
 
 ## Bir bakışta
 
-{{PRODUCT_NAME}} ürününü bir SaaS ürünü olarak geliştiriyoruz. Başka şirketler onu aylık bir ücret karşılığında kendi uygulamalarında kullanabilecek. Ürün henüz kullanıma açılmadı. Yol haritasında P7 aşaması olarak corecore SDK'nın ardından gelir. Her özelliğin durumunu [ürün sayfası](product:idp-pass) satır satır gösterir.
+{{PRODUCT_NAME}} bir SaaS ürünüdür. Başka şirketler onu aylık bir ücret karşılığında kendi uygulamalarında kullanabilir. Giriş sunucusu `{{LOGIN_HOST}}` adresinde çalışır. Bütün özellikleri [ürün sayfası](product:idp-pass) satır satır anlatır.
 
 AtonotA, {{date:2026-07-14}} günü şirketimize 4,8 milyon avro yatırım yaptı. O günden beri {{PRODUCT_NAME}} hikâyesinin ikinci bir anlatıcısı var: cephe boyamaktansa temel atmayı seçen bir holding.
 
@@ -36,7 +36,7 @@ Holdingin bakış açısını ve öteki ortaklıklarını [atonota.com](ext:aton
 
 ## Fırsatlar ve riskler
 
-Riskleri açıkça konuşuruz. Henüz kullanıma açılmadığı için {{PRODUCT_NAME}} şimdilik gelir elde etmiyor. Ürünü bu iki açık kaynak proje üzerine kuruyoruz ve ikisini de yakından izliyoruz, çünkü onların gidişatı bizimkini de biçimlendirir. Giriş pazarında rekabet çetindir ve büyük sağlayıcılar meydanı çoktan doldurmuştur. Biz bu kalabalığın karşısına açık kodla ve girişi yetkiden net biçimde ayıran yapımızla çıkıyoruz.
+Riskleri açıkça konuşuruz. Ürünü bu iki açık kaynak proje üzerine kuruyoruz ve ikisini de yakından izliyoruz, çünkü onların gidişatı bizimkini de biçimlendirir. Giriş pazarında rekabet çetindir ve büyük sağlayıcılar meydanı çoktan doldurmuştur. Biz bu kalabalığın karşısına açık kodla ve girişi yetkiden net biçimde ayıran yapımızla çıkıyoruz.
 
 corecore ile yakınlığımızın da iki yüzü var. Bir yandan bu yakınlık ürünümüze kullanıcı kazandırır. Öte yandan {{PRODUCT_NAME}} ürününün yalnızca corecore'un bir parçası olduğu izlenimini de uyandırabilir. Bu yüzden ürünümüz hiçbir markaya bağlanmaz, değiştirilebilir kalır ve her uygulamaya açıktır. Bugün tek yatırımcımız AtonotA olduğu için finansmanımız da tek bir ele bağlıdır. Yukarıda anlattığımız yönetişim kuralları, bu elin yön vermeden destek olmasını güvenceye alır.
 

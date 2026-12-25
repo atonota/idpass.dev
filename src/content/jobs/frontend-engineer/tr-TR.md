@@ -11,7 +11,7 @@ employment: "Tam zamanlı"
 
 ## Görev hakkında
 
-Giriş ekranı, insanların {{PRODUCT_NAME}} ürününden gördüğü ilk şeydir. Bir şey takıldığında akıllarında kalan da odur. Bu ekranları React'te, giriş sayfalarını tasarlamaya yarayan bir araçla yazmayı planlıyoruz. Ekranları yine kimlik ve erişim yönetimi (IAM) katmanı sunacak. Güvenlik akışlarını da bu katman yönetecek. Ama ekranlar katmanın hazır görünümüne benzemeyecek. Bu ekranların açık, hızlı ve herkes için kullanılabilir olmasından siz sorumlusunuz.
+Giriş ekranı, insanların {{PRODUCT_NAME}} ürününden gördüğü ilk şeydir. Bir şey takıldığında akıllarında kalan da odur. Bu ekranları React'te, giriş sayfalarını tasarlamaya yarayan bir araçla yazıyoruz. Ekranları yine kimlik ve erişim yönetimi (IAM) katmanı sunar. Güvenlik akışlarını da bu katman yönetir. Ama ekranlar katmanın hazır görünümüne benzemez. Bu ekranların açık, hızlı ve herkes için kullanılabilir olmasından siz sorumlusunuz.
 
 ## Görevleriniz
 

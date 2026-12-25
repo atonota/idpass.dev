@@ -9,7 +9,7 @@ demo: true
 
 ## At a glance
 
-We are building {{PRODUCT_NAME}} as a SaaS product. Other companies will be able to use it for their own applications for a monthly fee. The product is not live yet: on the roadmap it follows the corecore SDK as phase P7. The [product page](product:idp-pass) shows the status of every capability, line by line.
+{{PRODUCT_NAME}} is a SaaS product. Other companies can use it for their own applications for a monthly fee. The sign-in server runs at `{{LOGIN_HOST}}`. The [product page](product:idp-pass) describes every capability, line by line.
 
 On {{date:2026-07-14}}, AtonotA invested €4.8 million in us. Since then the story of {{PRODUCT_NAME}} has had a second narrator: a holding company that would rather pour foundations than paint façades.
 
@@ -36,7 +36,7 @@ You can read more about the holding company, its outlook and its other investmen
 
 ## Opportunities and risks
 
-We talk openly about risks. The product is not live yet, so {{PRODUCT_NAME}} does not generate any revenue yet. We build on an open-source identity layer and an open-source application framework and follow both projects closely, because their direction shapes ours. The market for sign-in is fiercely contested and crowded with large providers. Our answer is open code and a clear separation of sign-in and permission.
+We talk openly about risks. We build on an open-source identity layer and an open-source application framework and follow both projects closely, because their direction shapes ours. The market for sign-in is fiercely contested and crowded with large providers. Our answer is open code and a clear separation of sign-in and permission.
 
 Our closeness to corecore cuts both ways, too. It brings us users, but it can create the impression that {{PRODUCT_NAME}} is merely a component of corecore. That is why our product stays brand-neutral, replaceable and open to any application. And because AtonotA is our only investor today, our funding rests in a single pair of hands. The governance set out above is meant to ensure that those hands support without steering.
 

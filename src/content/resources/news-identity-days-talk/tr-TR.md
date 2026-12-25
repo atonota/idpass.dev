@@ -24,4 +24,4 @@ Güvenlik ve yazılım geliştirme alanından yaklaşık 300 uzman konuşmayı i
 
 ## Ürün hakkında daha fazla bilgi
 
-Ürünümüzün bu ilkeleri nasıl hayata geçirdiğini ve her özelliğin bugün hangi aşamada olduğunu [ürün sayfasında](product:idp-pass) görebilirsiniz.
+Ürünümüzün bu ilkeleri nasıl hayata geçirdiğini [ürün sayfasında](product:idp-pass) görebilirsiniz.

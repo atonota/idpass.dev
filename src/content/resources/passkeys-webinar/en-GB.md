@@ -1,6 +1,6 @@
 ---
 title: "Webinar: passkeys and the second sign-in step"
-summary: "A live webinar on signing in without a password: passkeys, the second step and the question of who gets a lost account back. With a candid look at where {{PRODUCT_NAME}} stands."
+summary: "A live webinar on signing in without a password: passkeys, the second step and the question of who gets a lost account back. We also walk through the {{PRODUCT_NAME}} sign-in flow step by step."
 slug: "webinar-passkeys-and-the-second-sign-in-step"
 status: "published"
 demo: true
@@ -24,9 +24,9 @@ The webinar takes place on {{date:2027-01-21}}. It starts at 10:00 CET and ends 
 5. Recovery as a separate review, because access to a mailbox alone is not enough (5 minutes)
 6. Open floor for your questions (10 minutes)
 
-## What you should know about the status
+## What you will see
 
-We show nothing that does not exist. {{PRODUCT_NAME}} is not live yet. The sign-in flow has a second step, and it has passed the local tests. Account recovery, on the other hand, has not been built yet. So in the webinar you will see the planned flow, with every open point clearly marked as such.
+In the webinar we show the real sign-in flow. The {{PRODUCT_NAME}} sign-in server runs at `{{LOGIN_HOST}}`. The sign-in flow has a second step. Account recovery uses recovery codes and a passkey. In the webinar you will see these steps one after the other.
 
 ## Speakers
 

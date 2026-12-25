@@ -9,7 +9,7 @@ demo: true
 
 ## Erfahrungen aus Pilotprojekten
 
-{{PRODUCT_NAME}} ist noch nicht in Betrieb. Unsere ersten Kunden erproben das Produkt deshalb in Pilotprojekten in einer Testumgebung. Die folgenden Geschichten erzählen, was dabei gelang, wo es noch hakt und was die Teams gelernt haben.
+Unsere ersten Kunden haben {{PRODUCT_NAME}} in Pilotprojekten erprobt. Die folgenden Geschichten erzählen, was dabei gelang und was die Teams gelernt haben.
 
 ## Drei Unternehmen, drei Aufgaben
 

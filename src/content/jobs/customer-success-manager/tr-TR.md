@@ -11,7 +11,7 @@ employment: "Tam zamanlı"
 
 ## Görev hakkında
 
-{{PRODUCT_NAME}} henüz kullanıma açılmadı. O gün geldiğinde ilk şirketlerin, yolu bilen ve onları yalnız bırakmayan birine ihtiyacı olacak. O kişi siz olacaksınız. Müşterilerin uygulamalarını bağlamasına yardım eder, ürünün yararını kısa sürede hissetmelerini sağlarsınız. Başlangıca kadar da ürün ekibiyle birlikte, o ilk haftaları kolaylaştıracak her şeyi hazırlarsınız.
+{{PRODUCT_NAME}} kullanımda. Yeni şirketlerin, yolu bilen ve onları yalnız bırakmayan birine ihtiyacı var. O kişi siz olacaksınız. Müşterilerin uygulamalarını bağlamasına yardım eder, ürünün yararını kısa sürede hissetmelerini sağlarsınız. Ürün ekibiyle birlikte, ilk haftaları kolaylaştıracak her şeyi hazırlarsınız.
 
 ## Görevleriniz
 
