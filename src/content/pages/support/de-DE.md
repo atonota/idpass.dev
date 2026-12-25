@@ -1,7 +1,7 @@
 ---
 title: "Support"
 nav: "Support"
-summary: "Wo Sie Hilfe zu {{PRODUCT_NAME}} bekommen, welche Supportpläne gelten und wie schnell wir reagieren, wenn bei der Anmeldung etwas klemmt."
+summary: "Wo Sie Hilfe zu {{PRODUCT_NAME}} bekommen, und in welcher Reihenfolge wir Anfragen bearbeiten."
 path: "/support"
 status: "published"
 demo: true
@@ -13,28 +13,16 @@ Ihre Fragen sind jederzeit willkommen. Technische Fragen stellen Sie als Issue i
 
 Eine Sicherheitslücke melden Sie bitte nie als öffentliches Issue. Dafür gibt es den vertraulichen Weg im [Trust Center](page:trust#report).
 
-## Supportpläne
+## So bearbeiten wir Anfragen
 
-Jeder Plan bringt den passenden Support mit.
+Wir bearbeiten Anfragen nach Schwere:
 
-| Plan | Kanal | Erreichbarkeit |
-|---|---|---|
-| Starter | Issues im Repository | ohne feste Zeiten |
-| Business | Supportformular und E-Mail | Montag bis Freitag, 8 bis 18 Uhr |
-| Enterprise | Persönliche Ansprechperson und Telefon | rund um die Uhr bei kritischen Störungen |
+1. **Kritisch:** Niemand kann sich anmelden.
+2. **Hoch:** Eine Anmeldeart fällt aus.
+3. **Normal:** Eine Einstellung wirkt nicht wie erwartet.
+4. **Niedrig:** Eine Frage oder ein Wunsch.
 
-Alle Zeitangaben beziehen sich auf die deutsche Ortszeit (MEZ oder MESZ).
-
-## Reaktionszeiten
-
-Die Uhr läuft ab dem Eingang Ihrer Anfrage. Wie schnell wir reagieren, hängt davon ab, wie schwer das Problem wiegt.
-
-| Priorität | Beispiel | Business | Enterprise |
-|---|---|---|---|
-| Kritisch | Niemand kann sich anmelden. | 4 Stunden | 30 Minuten |
-| Hoch | Eine Anmeldeart fällt aus. | 8 Stunden | 2 Stunden |
-| Normal | Eine Einstellung wirkt nicht wie erwartet. | 2 Werktage | 1 Werktag |
-| Niedrig | Frage oder Wunsch | 5 Werktage | 2 Werktage |
+Eine kritische Störung kommt immer zuerst. Eine feste Reaktionszeit sagen wir nicht zu.
 
 ## So erhalten Sie schneller eine Lösung
 
@@ -56,13 +44,13 @@ Unser Team antwortet auf Deutsch, Englisch und Türkisch.
 <details>
 <summary>Ist der Support im Preis enthalten?</summary>
 
-Ja. Der Support gehört zu jedem Plan. Im Enterprise-Plan vereinbaren wir zusätzlich feste Ansprechpersonen und feste Zeiten.
+Ja. Der Support gehört zu jedem Plan.
 
 </details>
 
 <details>
 <summary>Was tue ich bei einer Störung außerhalb der Geschäftszeiten?</summary>
 
-Im Enterprise-Plan erreichen Sie uns bei kritischen Störungen rund um die Uhr per Telefon. In den anderen Plänen nehmen wir Ihre Anfrage am nächsten Werktag in Arbeit.
+Legen Sie Ihre Anfrage als Issue im Repository an. Schreiben Sie „Kritisch“ in den Titel. Kritische Störungen bearbeiten wir immer zuerst.
 
 </details>

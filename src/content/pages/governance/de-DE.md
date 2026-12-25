@@ -27,7 +27,7 @@ Die Geschäftsführung leitet das Unternehmen. Ein Beirat aus drei unabhängigen
 ## Richtlinien
 
 - **Verhaltenskodex:** Er gilt für alle Beschäftigten und ebenso für die Geschäftsführung.
-- **Informationssicherheit:** Unser Managementsystem folgt ISO/IEC 27001 (Demo).
+- **Informationssicherheit:** Wir halten unsere Regeln zur Informationssicherheit schriftlich fest und wenden sie an.
 - **Datenschutz:** Wir verarbeiten personenbezogene Daten nach der DSGVO und für die Türkei nach dem KVKK.
 - **Korruption und Interessenkonflikte:** Wir lehnen Bestechung ab und legen Interessenkonflikte offen.
 - **Lieferanten:** Unsere Anforderungen an Lieferanten stehen auf der Seite [Lieferanten](page:suppliers).

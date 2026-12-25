@@ -1,7 +1,7 @@
 ---
 title: "Destek"
 nav: "Destek"
-summary: "{{PRODUCT_NAME}} için nereden yardım alacağınızı, hangi destek planlarının geçerli olduğunu ve girişte bir şey takıldığında ne kadar hızlı devreye girdiğimizi anlatıyoruz."
+summary: "{{PRODUCT_NAME}} için nereden yardım alacağınızı, talepleri hangi sırayla ele aldığımızı anlatıyoruz."
 path: "/destek"
 status: "published"
 demo: true
@@ -13,28 +13,16 @@ Sorularınızı her zaman bekliyoruz. Teknik sorularınızı [{{PRODUCT_REPO}}](
 
 Bir güvenlik açığını ise asla herkese açık bir konu olarak yazmayın. Bunun için [güven merkezindeki](page:trust#report) gizli bildirim kanalını kullanın.
 
-## Destek planları
+## Talepleri nasıl ele alırız?
 
-Her plan kendine uygun bir destekle gelir.
+Talepleri önem sırasıyla ele alırız. Önem sırası şöyledir:
 
-| Plan | Kanal | Çalışma saatleri |
-|---|---|---|
-| Başlangıç | Depoda konu açma | Belirli saat yok |
-| İşletme | Destek formu ve e-posta | Pazartesiden cumaya, 08.00 ile 18.00 arası |
-| Kurumsal | Size özel sorumlu kişi ve telefon | Kritik arızalarda gece gündüz |
+1. **Kritik:** Kimse giriş yapamıyor.
+2. **Yüksek:** Bir giriş yöntemi çalışmıyor.
+3. **Normal:** Bir ayar beklendiği gibi çalışmıyor.
+4. **Düşük:** Bir soru ya da istek var.
 
-Saatler Almanya saatine göredir.
-
-## Yanıt hedefleri
-
-Saat, talebiniz bize ulaştığı anda işlemeye başlar. Ne kadar hızlı yanıt vereceğimiz, sorunun ne kadar ağır olduğuna bağlıdır.
-
-| Öncelik | Örnek | İşletme | Kurumsal |
-|---|---|---|---|
-| Kritik | Kimse giriş yapamıyor. | 4 saat | 30 dakika |
-| Yüksek | Bir giriş yöntemi çalışmıyor. | 8 saat | 2 saat |
-| Normal | Bir ayar beklendiği gibi çalışmıyor. | 2 iş günü | 1 iş günü |
-| Düşük | Soru ya da istek | 5 iş günü | 2 iş günü |
+Kritik bir arıza her zaman önce gelir. Yanıt süresi için sabit bir söz vermeyiz.
 
 ## Daha hızlı yanıt için
 
@@ -56,13 +44,13 @@ Ekibimiz Almanca, İngilizce ve Türkçe yanıt verir.
 <details>
 <summary>Destek fiyata dâhil mi?</summary>
 
-Evet. Destek her planın parçasıdır. Kurumsal planda bunun yanında size özel sorumlu kişileri ve sabit saatleri birlikte belirleriz.
+Evet. Destek her planın parçasıdır.
 
 </details>
 
 <details>
 <summary>Mesai dışında bir arıza olursa ne yaparım?</summary>
 
-Kurumsal planda kritik arızalarda bize gece gündüz telefonla ulaşabilirsiniz. Öteki planlarda talebinizi bir sonraki iş günü ele alırız.
+Talebinizi depoda bir konu olarak açın. Konunun başlığına "Kritik" yazın. Kritik arızaları her zaman önce ele alırız.
 
 </details>

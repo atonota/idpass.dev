@@ -34,7 +34,7 @@ Yalnız [alt veri işleyenler](page:subprocessors) listesindeki şirketlerle ça
 
 ## 5. Denetim
 
-Sözleşmeye uyup uymadığımızı denetleyebilirsiniz. Önce size güncel denetim raporlarını veririz. Örneğin ISO/IEC 27001 (Demo) raporunu veririz. Raporlar yetmezse yılda bir kez yerinde denetim yapabilirsiniz. Denetimi en az 30 gün önce bize bildirin.
+Sözleşmeye uyup uymadığımızı denetleyebilirsiniz. Önce size kurumunuzun giriş raporunu ve olay dökümünü veririz. Raporlar yetmezse yılda bir kez yerinde denetim yapabilirsiniz. Denetimi en az 30 gün önce bize bildirin.
 
 ## 6. Silme ve iade
 

@@ -35,14 +35,16 @@ Müşterilerimiz adına veriyi nasıl işlediğimizi [veri işleme sözleşmesi]
 
 ## İşletim ve destek
 
-Her değişiklik dört ortamdan basamak basamak geçer: alpha, beta, rc ve en sonunda canlı ortam. İşletim için şu hedefler geçerlidir:
+Her değişiklik önce ayrı bir deneme ortamında denenir. Sonra canlı ortama geçer. İşletim için şu hedefler geçerlidir:
 
-| Hedef | İşletme | Kurumsal |
-|---|---|---|
-| Aylık çalışma oranı | %99,9 | %99,95 |
-| Planlı bakım duyurusu | 7 gün önce | 14 gün önce |
-| Kesintiden sonra yeniden açılma süresi | 4 saat | 1 saat |
-| En fazla veri kaybı | 1 saatlik veri | 15 dakikalık veri |
+| Hedef | Değer |
+|---|---|
+| Aylık çalışma oranı | En az %99,5 |
+| Planlı bakım duyurusu | 7 gün önce |
+| Kesintiden sonra yeniden açılma süresi | En çok 4 saat |
+| En fazla veri kaybı | En çok 24 saatlik veri |
+
+Bu hedefler deneme ortamındaki yük ve kurtarma ölçümüne dayanır.
 
 İşletimle ilgili sorularınızı [destek ekibimiz](page:support) yanıtlar.
 

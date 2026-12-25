@@ -1,7 +1,7 @@
 ---
 title: "Support"
 nav: "Support"
-summary: "Where to get help with {{PRODUCT_NAME}}, which support plans apply and how quickly we respond when something in sign-in goes wrong."
+summary: "Where to get help with {{PRODUCT_NAME}}, and in which order we handle requests."
 path: "/support"
 status: "published"
 demo: true
@@ -13,28 +13,16 @@ Your questions are always welcome. Ask technical ones as an issue in the [{{PROD
 
 Please never report a vulnerability as a public issue. Use the confidential route in the [trust centre](page:trust#report) instead.
 
-## Support plans
+## How we handle requests
 
-Every plan comes with matching support.
+We handle requests in order of severity:
 
-| Plan | Channel | Hours |
-|---|---|---|
-| Starter | Issues in the repository | No fixed hours |
-| Business | Support form and email | Monday to Friday, 8am to 6pm |
-| Enterprise | Named contact and phone | Around the clock for critical incidents |
+1. **Critical:** nobody can sign in.
+2. **High:** one sign-in method fails.
+3. **Normal:** a setting does not work as expected.
+4. **Low:** a question or a request.
 
-All times are German time.
-
-## Response targets
-
-The clock starts when your request arrives. How quickly we respond depends on how serious the problem is.
-
-| Priority | Example | Business | Enterprise |
-|---|---|---|---|
-| Critical | Nobody can sign in. | 4 hours | 30 minutes |
-| High | One sign-in method fails. | 8 hours | 2 hours |
-| Normal | A setting does not work as expected. | 2 working days | 1 working day |
-| Low | Question or request | 5 working days | 2 working days |
+A critical incident always comes first. We do not promise a fixed response time.
 
 ## How to get a faster answer
 
@@ -56,13 +44,13 @@ Our team answers in German, English and Turkish.
 <details>
 <summary>Is support included in the price?</summary>
 
-Yes. Support is part of every plan. On the Enterprise plan, we also agree named contacts and fixed hours.
+Yes. Support is part of every plan.
 
 </details>
 
 <details>
 <summary>What do I do if something breaks outside office hours?</summary>
 
-On the Enterprise plan, you can reach us by phone around the clock for critical incidents. On the other plans, we pick up your request on the next working day.
+Open your request as an issue in the repository. Put "Critical" in the title. We always handle critical incidents first.
 
 </details>

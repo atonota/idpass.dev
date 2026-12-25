@@ -35,14 +35,16 @@ The [data processing agreement](page:data_processing) summarises how we process 
 
 ## Service continuity and support
 
-Every change passes through four environments, one stage at a time: alpha, beta, rc and finally production. These operating targets apply:
+Every change is first tested in a separate staging environment. Then it moves to production. These operating targets apply:
 
-| Target | Business | Enterprise |
-|---|---|---|
-| Availability per month | 99.9% | 99.95% |
-| Notice of planned maintenance | 7 days ahead | 14 days ahead |
-| Recovery after an outage | 4 hours | 1 hour |
-| Maximum data loss | 1 hour | 15 minutes |
+| Target | Value |
+|---|---|
+| Availability per month | At least 99.5% |
+| Notice of planned maintenance | 7 days ahead |
+| Recovery after an outage | At most 4 hours |
+| Maximum data loss | At most 24 hours of data |
+
+These targets are based on load and recovery measurements in the staging environment.
 
 Our [support](page:support) team answers questions about operations.
 
