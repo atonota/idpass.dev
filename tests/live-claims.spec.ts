@@ -45,3 +45,39 @@ test.describe('site claims match the live service', () => {
     }
   });
 });
+
+// IP-B38: the sub-processor pages list the real providers, never invented company names.
+// The real list is the IP-B38 decision in atonota/idpass: docs/kararlar/ip-b38-veri-ve-destek-kosullari.md.
+test.describe('sub-processor list matches the IP-B38 decision', () => {
+  test.beforeEach(({}, info) => {
+    test.skip(info.project.name !== 'chromium', 'Static check.');
+  });
+
+  const page = (l: string) => read(`src/content/pages/subprocessors/${l}.md`);
+  const nameColumn = (text: string) =>
+    text
+      .split('\n')
+      .filter((line) => line.startsWith('| ') && !line.startsWith('|---'))
+      .slice(1)
+      .map((line) => line.split('|')[1].trim());
+
+  // The hosting provider's name is on the white label deny list (src/lib/deny-list.mjs), so the
+  // first row describes it by its data centre location instead of naming it.
+  const HOSTING_ROW: Record<(typeof LOCALES)[number], string> = {
+    'tr-TR': "Almanya'daki veri merkezi işletmecisi (AB)",
+    'en-GB': 'Hosting provider with data centres in Germany (EU)',
+    'de-DE': 'Rechenzentrumsbetreiber in Deutschland (EU)',
+  };
+
+  test('every language lists the hosting provider, Resend, Cloudflare and GitHub Pages and nothing else', () => {
+    for (const l of LOCALES) {
+      expect(nameColumn(page(l)), l).toEqual([HOSTING_ROW[l], 'Resend', 'Cloudflare', 'GitHub Pages']);
+    }
+  });
+
+  test('no invented company name is left', () => {
+    for (const l of LOCALES) {
+      for (const name of ['Kranichpost', 'Fernhill', 'Kuura']) expect(page(l), l).not.toContain(name);
+    }
+  });
+});

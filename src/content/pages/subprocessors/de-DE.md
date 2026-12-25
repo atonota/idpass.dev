@@ -13,10 +13,10 @@ Für einige Aufgaben setzen wir spezialisierte Dienstleister ein. Sie verarbeite
 
 | Name | Zweck | Standort |
 |---|---|---|
-| Rechenzentrumsbetreiber in Deutschland (EU) | Hosting der Plattform | Deutschland |
-| Kranichpost Mailversand GmbH | Versand von E-Mails, zum Beispiel Anmeldelinks | Deutschland |
-| Fernhill Support Systems Ltd. | Werkzeug für Supportanfragen | Irland |
-| Kuura Backup Oy | Speicher für verschlüsselte Sicherungen | Finnland |
+| Rechenzentrumsbetreiber in Deutschland (EU) | Hosting des Anmeldeservers | Deutschland |
+| Resend | Versand von E-Mails, zum Beispiel Anmeldelinks | Europäische Region |
+| Cloudflare | DNS-Einträge der Domain | |
+| GitHub Pages | Bereitstellung dieser Website | |
 
 ## Änderungen an dieser Liste
 
@@ -24,4 +24,4 @@ Einen neuen Unterauftragsverarbeiter kündigen wir 30 Tage vorher an. Kunden kö
 
 Diese Website selbst wird von {{HOSTING_NAME}} bereitgestellt. Was dabei geschieht, erklärt der [Datenschutzhinweis](page:privacy).
 
-Stand der Liste: {{date:2026-11-30}}
+Stand der Liste: {{date:2026-12-25}}
