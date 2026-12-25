@@ -146,3 +146,29 @@ test.describe('without JavaScript', () => {
     expect(await img.evaluate((el: HTMLImageElement) => el.complete && el.naturalWidth > 0)).toBe(true);
   });
 });
+
+// iPhone Safari drew the header logo as an empty navy pill: the mark had no width of its own.
+// The mark now carries an explicit width, so every engine draws the whole logo.
+test('the header and footer logos keep their full width on a narrow phone', async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  await open(page, pathOf('page:home', 'tr-TR'));
+  for (const scope of ['header', 'footer']) {
+    const mark = page.locator(`${scope} [data-logo-mark]`);
+    await mark.scrollIntoViewIfNeeded();
+    const box = await mark.boundingBox();
+    expect(box, `${scope} logo is drawn`).not.toBeNull();
+    expect(box!.width / box!.height, `${scope} logo keeps the 420 / 160 shape`).toBeCloseTo(420 / 160, 1);
+    const img = await mark.locator('img').boundingBox();
+    expect(img!.width, `${scope} picture fills the mark`).toBeCloseTo(box!.width, 0);
+  }
+  // Playwright's WebKit draws the logo even without the fix; iPhone Safari 26 does not.
+  // So the rule itself is checked: the mark sets its own width and does not shrink in the header row.
+  const rule = await page.locator('header [data-logo-mark]').evaluate((el) => {
+    const cs = getComputedStyle(el);
+    return { width: parseFloat(cs.width), height: parseFloat(cs.height), shrink: cs.flexShrink, minWidth: cs.minWidth };
+  });
+  expect(rule.width / rule.height).toBeCloseTo(420 / 160, 1);
+  const source = readFileSync(new URL('../src/components/LogoMark.astro', import.meta.url), 'utf8');
+  expect(source).toMatch(/\.logo-mark \{[^}]*inline-size: calc\(1\.9em \* 420 \/ 160\);[^}]*flex: none;/s);
+});

@@ -23,10 +23,14 @@ const LOGO = { path: 'brand/idp-pass-logo.svg', width: 420, height: 160 };
 </span>
 
 <style>
+  /* The width is written out. iPhone Safari 26 gave the mark no width inside the header's
+     inline-flex link and drew an empty navy pill. "flex: none" keeps the row from shrinking it. */
   .logo-mark {
     position: relative;
     display: block;
     block-size: 1.9em;
+    inline-size: calc(1.9em * 420 / 160);
+    flex: none;
     aspect-ratio: 420 / 160;
   }
 
