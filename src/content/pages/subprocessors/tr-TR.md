@@ -13,10 +13,10 @@ Bazı işler için uzman şirketlerle çalışırız. Bu şirketlere alt veri i�
 
 | Ad | Amaç | Konum |
 |---|---|---|
-| Almanya'daki veri merkezi işletmecisi (AB) | Platformun sunucuları | Almanya |
-| Kranichpost Mailversand GmbH | E-posta gönderimi, örneğin giriş bağlantıları | Almanya |
-| Fernhill Support Systems Ltd. | Destek talepleri için yazılım | İrlanda |
-| Kuura Backup Oy | Şifreli yedeklerin saklanması | Finlandiya |
+| Almanya'daki veri merkezi işletmecisi (AB) | Giriş sunucusunun barındırılması | Almanya |
+| Resend | E-posta gönderimi, örneğin giriş bağlantıları | Avrupa bölgesi |
+| Cloudflare | Alan adının DNS kayıtları | |
+| GitHub Pages | Bu sitenin yayını | |
 
 ## Listedeki değişiklikler
 
@@ -24,4 +24,4 @@ Yeni bir alt veri işleyeni 30 gün önceden duyururuz. Müşteriler bu süre i�
 
 Bu siteyi {{HOSTING_NAME}} yayınlar. Bunun ne anlama geldiğini [gizlilik bildirimi](page:privacy) anlatır.
 
-Liste en son {{date:2026-11-30}} tarihinde güncellendi.
+Liste en son {{date:2026-12-25}} tarihinde güncellendi.

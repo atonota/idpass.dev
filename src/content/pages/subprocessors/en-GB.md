@@ -13,10 +13,10 @@ We use specialist service providers for some tasks. They process personal data o
 
 | Name | Purpose | Location |
 |---|---|---|
-| Hosting provider with data centres in Germany (EU) | Platform hosting | Germany |
-| Kranichpost Mailversand GmbH | Sending emails, such as sign-in links | Germany |
-| Fernhill Support Systems Ltd | Support desk tool | Ireland |
-| Kuura Backup Oy | Storage for encrypted backups | Finland |
+| Hosting provider with data centres in Germany (EU) | Hosting the sign-in server | Germany |
+| Resend | Sending emails, such as sign-in links | European region |
+| Cloudflare | DNS records of the domain | |
+| GitHub Pages | Serving this website | |
 
 ## Changes to this list
 
@@ -24,4 +24,4 @@ We announce a new sub-processor 30 days in advance. Customers may object within 
 
 This website itself is served by {{HOSTING_NAME}}. The [privacy notice](page:privacy) explains what that involves.
 
-List last updated on {{date:2026-11-30}}.
+List last updated on {{date:2026-12-25}}.
