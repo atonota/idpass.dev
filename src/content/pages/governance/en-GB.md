@@ -27,7 +27,7 @@ The management runs the company. An Advisory Board of three independent members 
 ## Policies
 
 - **Code of conduct:** it applies to all employees and equally to the management.
-- **Information security:** our management system follows ISO/IEC 27001 (Demo).
+- **Information security:** we keep our information security rules in writing and apply them.
 - **Data protection:** we process personal data under the GDPR and, for Türkiye, under the KVKK.
 - **Bribery and conflicts of interest:** we reject bribery and disclose conflicts of interest.
 - **Suppliers:** our requirements for suppliers are on the [Suppliers](page:suppliers) page.

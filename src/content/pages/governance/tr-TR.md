@@ -27,7 +27,7 @@ Bir giriş hizmeti işleten, pek çok evin anahtarını elinde tutar. Bu iş iyi
 ## Politikalarımız
 
 - **Davranış kuralları.** Bu kurallar bütün çalışanlar için geçerlidir, yönetim ekibi için de aynen.
-- **Bilgi güvenliği.** Bilgi güvenliği yönetim sistemimiz ISO/IEC 27001 standardını izler (Demo).
+- **Bilgi güvenliği.** Bilgi güvenliği kurallarımızı yazılı olarak tutar ve uygularız.
 - **Kişisel veriler.** Kişisel verileri Avrupa Birliği Genel Veri Koruma Tüzüğü'ne, Türkiye için de KVKK'ya göre işleriz. KVKK, Türkiye'nin kişisel verileri koruma kanunudur.
 - **Rüşvet ve çıkar çatışması.** Rüşveti reddeder, çıkar çatışmalarını açıkça bildiririz.
 - **Tedarikçiler.** Tedarikçilerden beklediklerimiz [Tedarikçiler](page:suppliers) sayfasında yazılıdır.

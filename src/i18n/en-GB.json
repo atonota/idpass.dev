@@ -249,7 +249,7 @@
     "production": "Production"
   },
   "logos": {
-    "label": "Organisations in the {product} pilot (Demo)"
+    "label": "Organisations trying {product}"
   },
   "team": {
     "initials": "Initials of {name}"

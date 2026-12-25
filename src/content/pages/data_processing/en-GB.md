@@ -32,7 +32,7 @@ We use only the service providers on the list of [sub-processors](page:subproces
 
 ## 5. Inspections and audits
 
-You may check that we comply with the agreement. First, we provide current audit reports, for example on ISO/IEC 27001 (Demo). If that is not enough, an on-site audit is possible once a year. You announce it at least 30 days in advance.
+You may check that we comply with the agreement. First, we provide your organisation's sign-in report and event export. If that is not enough, an on-site audit is possible once a year. You announce it at least 30 days in advance.
 
 ## 6. Deletion and return
 

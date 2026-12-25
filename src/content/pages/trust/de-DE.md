@@ -35,14 +35,16 @@ Wie wir Daten im Auftrag unserer Kunden verarbeiten, fasst der [Auftragsverarbei
 
 ## Betrieb und Support
 
-Jede Änderung durchläuft vier Umgebungen, Stufe für Stufe: alpha, beta, rc und schließlich Produktion. Für den Betrieb gelten diese Zielwerte:
+Jede Änderung wird zuerst in einer getrennten Testumgebung geprüft. Danach geht sie in die Produktion. Für den Betrieb gelten diese Zielwerte:
 
-| Zielwert | Business | Enterprise |
-|---|---|---|
-| Verfügbarkeit pro Monat | 99,9 % | 99,95 % |
-| Ankündigung geplanter Wartung | 7 Tage vorher | 14 Tage vorher |
-| Wiederherstellung nach einem Ausfall | 4 Stunden | 1 Stunde |
-| Höchster Datenverlust | 1 Stunde | 15 Minuten |
+| Zielwert | Wert |
+|---|---|
+| Verfügbarkeit pro Monat | mindestens 99,5 % |
+| Ankündigung geplanter Wartung | 7 Tage vorher |
+| Wiederherstellung nach einem Ausfall | höchstens 4 Stunden |
+| Höchster Datenverlust | höchstens 24 Stunden an Daten |
+
+Diese Zielwerte beruhen auf Last- und Wiederherstellungsmessungen in der Testumgebung.
 
 Fragen zum Betrieb beantwortet unser [Support](page:support).
 

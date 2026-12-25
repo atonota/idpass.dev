@@ -32,7 +32,7 @@ Wir setzen nur die Dienstleister ein, die in der Liste der [Unterauftragsverarbe
 
 ## 5. Kontrollen und Audits
 
-Sie dürfen prüfen, ob wir den Vertrag einhalten. Zuerst stellen wir Ihnen aktuelle Prüfberichte bereit, zum Beispiel zu ISO/IEC 27001 (Demo). Reicht das nicht aus, ist einmal im Jahr eine Prüfung vor Ort möglich. Sie kündigen diese Prüfung mindestens 30 Tage vorher an.
+Sie dürfen prüfen, ob wir den Vertrag einhalten. Zuerst stellen wir Ihnen den Anmeldebericht und den Ereignisexport Ihrer Organisation bereit. Reicht das nicht aus, ist einmal im Jahr eine Prüfung vor Ort möglich. Sie kündigen diese Prüfung mindestens 30 Tage vorher an.
 
 ## 6. Löschung und Rückgabe
 
