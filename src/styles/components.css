@@ -447,7 +447,11 @@
 .roles-block:has([data-level-filter='junior']:checked) tbody tr:not([data-level='junior']),
 .roles-block:has([data-level-filter='mid']:checked) tbody tr:not([data-level='mid']),
 .roles-block:has([data-level-filter='senior']:checked) tbody tr:not([data-level='senior']),
-.roles-block:has([data-level-filter='lead']:checked) tbody tr:not([data-level='lead']) {
+.roles-block:has([data-level-filter='lead']:checked) tbody tr:not([data-level='lead']),
+.roles-block:has([data-level-filter='junior']:checked) .table-list li:not([data-level='junior']),
+.roles-block:has([data-level-filter='mid']:checked) .table-list li:not([data-level='mid']),
+.roles-block:has([data-level-filter='senior']:checked) .table-list li:not([data-level='senior']),
+.roles-block:has([data-level-filter='lead']:checked) .table-list li:not([data-level='lead']) {
   display: none;
 }
 

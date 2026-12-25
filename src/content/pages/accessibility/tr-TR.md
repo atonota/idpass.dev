@@ -27,7 +27,7 @@ Otomatik denetim bir ağa benzer: bazı engeller ağın gözlerinden kayıp gide
 
 Bugün bildiğimiz sınırlar şunlardır:
 
-- Siteyi henüz gerçek cihazlarda denemedik. Ekran okuyucuyla yapılacak denemeler de hâlâ sırada bekliyor. Ekran okuyucu, ekrandaki yazıyı sesli okuyan programdır.
+- Ekibimiz siteyi Aralık 2026'da gerçek cihazlarda denedi. Denemede iki sorun bulduk ve ikisini de düzelttik. Safari'de logo görünmüyordu. Telefonda tablolar ekrana sığmıyordu. Ekran okuyucuyla yapılacak denemeler hâlâ sırada bekliyor. Ekran okuyucu, ekrandaki yazıyı sesli okuyan programdır.
 - Ana sayfadaki logo hareket eder. Hareketi bir düğmeyle durdurabilirsiniz. Sisteminiz az hareket isterse logo kıpırdamadan durur.
 - Teknik belgeleri istek üzerine paylaşırız. Bu belgeler yalnızca Türkçedir. Türkçe bilmeyen okurlar için bu bir sınırdır.
 

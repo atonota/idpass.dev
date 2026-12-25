@@ -1639,3 +1639,166 @@ main:has(> .band:last-child) + footer.site-footer {
 :root.js:not(.header-tall) {
   scroll-padding-top: calc(var(--header-h, 0px) - var(--header-tuck) + var(--sp-3));
 }
+
+/* ---------- Tables on narrow screens (owner's decision, 25 December 2026) ----------
+   A table that does not fit is never scrolled sideways. The script puts a list of its rows in front
+   of it, and the table moves out of sight but stays measurable. An item opens a sheet from the bottom
+   that covers 80% of the screen and shows the row's columns. Without script the table scrolls. */
+.table-wrap.is-listed {
+  block-size: 0;
+  overflow: hidden;
+  visibility: hidden;
+  margin: 0;
+}
+
+.table-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-radius: var(--r-md);
+  background: var(--c-surface);
+}
+
+.table-list > li + li {
+  border-block-start: 1px solid var(--c-line);
+}
+
+.table-list__item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-3);
+  inline-size: 100%;
+  min-block-size: var(--hit);
+  padding: var(--sp-4);
+  border: 0;
+  background: transparent;
+  color: var(--c-ink);
+  font: inherit;
+  font-weight: var(--fw-strong);
+  text-align: start;
+  cursor: pointer;
+  transition: background-color var(--dur-fast) var(--ease);
+}
+
+.table-list__item:hover {
+  background: var(--c-surface-2);
+}
+
+.table-list__label {
+  min-inline-size: 0;
+}
+
+/* The turned square is wider than its box, so a small inline margin keeps its corner inside the row. */
+.table-list__chevron {
+  flex: none;
+  inline-size: 0.6em;
+  block-size: 0.6em;
+  margin-inline-end: 0.2em;
+  border-inline-end: 2px solid currentColor;
+  border-block-end: 2px solid currentColor;
+  transform: rotate(-45deg);
+}
+
+.table-list__chevron:dir(rtl) {
+  transform: rotate(135deg);
+}
+
+/* Keyboard focus: the bottom bar of the site, never a ring. */
+:root[data-kbd] .table-list__item:focus-visible {
+  outline: none;
+  box-shadow: inset 0 calc(-1 * var(--focus-bar)) 0 var(--c-ink);
+}
+
+.table-sheet {
+  position: fixed;
+  inset: auto 0 0;
+  inline-size: 100%;
+  max-inline-size: 100%;
+  block-size: 80dvh;
+  max-block-size: 80dvh;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-start-start-radius: var(--r-lg);
+  border-start-end-radius: var(--r-lg);
+  background: var(--c-surface);
+  color: var(--c-ink);
+  transform: translateY(100%);
+  transition: transform var(--dur) var(--ease);
+}
+
+.table-sheet[open] {
+  display: flex;
+  flex-direction: column;
+}
+
+.table-sheet.is-open {
+  transform: translateY(0);
+}
+
+.table-sheet::backdrop {
+  background: var(--scrim-color);
+  -webkit-backdrop-filter: blur(var(--scrim-blur));
+  backdrop-filter: blur(var(--scrim-blur));
+}
+
+.table-sheet__bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-3);
+  padding: var(--sp-4) var(--sp-4) var(--sp-3);
+  border-block-end: 1px solid var(--c-line);
+}
+
+.table-sheet__title {
+  margin: 0;
+  font-size: var(--fs-lead);
+}
+
+.table-sheet__close {
+  flex: none;
+  min-block-size: var(--hit);
+  min-inline-size: var(--hit);
+  padding-inline: var(--sp-4);
+  border: 0;
+  border-radius: var(--r-pill);
+  background: var(--c-surface-2);
+  color: var(--c-ink);
+  font: inherit;
+  font-weight: var(--fw-strong);
+  cursor: pointer;
+}
+
+:root[data-kbd] .table-sheet__close:focus-visible {
+  outline: none;
+  box-shadow: inset 0 calc(-1 * var(--focus-bar)) 0 var(--c-ink);
+  border-end-start-radius: 0;
+  border-end-end-radius: 0;
+}
+
+.table-sheet__list {
+  flex: 1;
+  margin: 0;
+  padding: var(--sp-4) var(--sp-4) max(var(--sp-6), env(safe-area-inset-bottom));
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+.table-sheet__list dt {
+  color: var(--c-ink-2);
+  font-size: var(--fs-small);
+  font-weight: var(--fw-strong);
+}
+
+.table-sheet__list dd {
+  margin: var(--sp-1) 0 var(--sp-4);
+}
+
+@media (forced-colors: active) {
+  :root[data-kbd] .table-list__item:focus-visible,
+  :root[data-kbd] .table-sheet__close:focus-visible {
+    outline: 2px solid CanvasText;
+  }
+}

@@ -9,6 +9,7 @@ import { setupScrim } from './scrim';
 import { setupContents, setupReveal } from './reveal';
 import { setupStickyHeader } from './header';
 import { setupTabs } from './tabs';
+import { setupTableLists } from './table-list';
 
 type Theme = 'auto' | 'light' | 'dark';
 
@@ -232,6 +233,7 @@ setupTheme();
 setupBands();
 setupMenus();
 setupScrollBoxes();
+setupTableLists();
 setupForms();
 setupComboboxes();
 setupTabs();

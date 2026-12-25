@@ -201,7 +201,8 @@
   },
   "body": {
     "code": "Kod örneği",
-    "table": "Tablo"
+    "table": "Tablo",
+    "tableClose": "Kapat"
   },
   "cloud": {
     "currency": "{value} ABD doları",
