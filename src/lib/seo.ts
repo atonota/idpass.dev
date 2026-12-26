@@ -6,7 +6,7 @@ import { breadcrumbList, graph as jsonLdGraph, jsonLdJson, offer, organization, 
 import glossary from '../i18n/glossary.json';
 import { LOCALES } from '../i18n/locales.mjs';
 import { t } from '../i18n/index.mjs';
-import { COMPANY, CONTENT_AS_OF, GITHUB_ORG, PRODUCT_NAME, SHOW_STATUS, SITE_ROOT_URL, SITE_URL } from '../site.config.mjs';
+import { COMPANY, CONTENT_AS_OF, GITHUB_ORG_URL, PRODUCT_NAME, SHOW_STATUS, SITE_ROOT_URL, SITE_URL } from '../site.config.mjs';
 import { fillText, keyOf, type Locale, type Route, type Site, type SiteRecord } from './content';
 import { crumbsFor } from './crumbs';
 import { gravityOf, photo } from './photos';
@@ -149,7 +149,7 @@ export async function pageMeta(site: Site, route: Route | null, record: SiteReco
       name: publisherName(),
       url: SITE_ROOT_URL,
       logo: { url: absoluteOf(BRAND_ICON.path), width: BRAND_ICON.width, height: BRAND_ICON.height },
-      github: `https://github.com/${GITHUB_ORG}`,
+      github: GITHUB_ORG_URL,
       sameAs: COMPANY.social_links.map((l: any) => l.url),
     }),
     website({ id: SITE_ID, url: SITE_ROOT_URL, name: PRODUCT_NAME, inLanguage: LOCALES.map((l) => l.code), publisher: ORG_ID }),

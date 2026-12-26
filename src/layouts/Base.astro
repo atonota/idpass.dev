@@ -108,7 +108,7 @@ const icon = hrefOf('brand/favicon-48.png');
     <a class="skip-link" href="#main">{t(locale, 'skip')}</a>
     {/* The consent banner sits at the end of <body>, after the main content, so crawlers and screen
         readers meet the page first. While the banner is shown, this second skip link leads to it. */}
-    <a class="skip-link" href="#consent-title" data-consent-skip hidden>{t(locale, 'consent.skip')}</a>
+    <a class="consent-skip" href="#consent-title" data-consent-skip hidden>{t(locale, 'consent.skip')}</a>
     <Header site={site} locale={locale} routeKey={routeKey} />
     <main id="main" tabindex="-1">
       <slot />

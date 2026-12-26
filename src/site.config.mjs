@@ -65,6 +65,7 @@ export const SITE_ROOT_URL = `${SITE_URL}${SITE_BASE}/`;
 
 const GITHUB = 'https://github.com';
 export const GITHUB_ORG = 'atonota';
+export const GITHUB_ORG_URL = `${GITHUB}/${GITHUB_ORG}`;
 
 export const REPOS = {
   // The product's own repository. On 30 Nov 2026 it was public, empty, with issues switched on.
