@@ -7,6 +7,7 @@
   "kind": "article",
   "status": "progress",
   "demo": true,
+  "sample_only": true,
   "demo_note": "The article framing and the number of interviewed teams (42) are demo content. The product facts in the checklist and in the last section are real.",
   "product_ids": ["idp-pass"],
   "solution_ids": ["saas-providers", "company-enforced-sign-in"]

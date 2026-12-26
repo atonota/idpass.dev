@@ -9,7 +9,7 @@ demo: true
 
 ## 1. Geltungsbereich
 
-Diese Bedingungen gelten für die Nutzung dieser Website. Betreiberin ist die Musterfirma GmbH, Musterstraße 1, 12345 Musterstadt, Deutschland. Für die Nutzung von {{PRODUCT_NAME}} gelten eigene Verträge.
+Diese Bedingungen gelten für die Nutzung dieser Website. Betreiberin ist die AtonotA Arge Teknolojileri A.Ş., Woop Point Hazır Ofis Hizmetleri A.Ş. Deposite Şubesi, İkitelli OSB Mah., Giyim Sanatkarları 1A Blok Sk., Giyim Sanatkarları Tic. Merkezi 1A Blok No:1 A-Blok 1B023, 34490 Başakşehir, İstanbul, Türkiye. Für die Nutzung von {{PRODUCT_NAME}} gelten eigene Verträge.
 
 ## 2. Nur Information, kein Angebot
 

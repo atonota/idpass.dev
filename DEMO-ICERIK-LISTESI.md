@@ -6,13 +6,11 @@ Sitede örnek içerik vardır. Örnek içerik gerçek değildir. Yayından önce
 
 Bu liste bir yayın engeli değildir. Liste, gerçek bilgiyle değiştirmeniz gereken içeriği gösterir.
 
-Listede 263 madde var.
+Listede 261 madde var.
 
 ## Ayarlar
 
 - [ ] Form adresi boştur. Formlar bu yüzden hiçbir şey göndermez. Adresi `src/site.config.mjs` dosyasında `CONTACT_CHANNELS.form_endpoint` alanına yazın.
-- [ ] Şirket bilgisi boştur: `COMPANY.legal_company_name`. Bu bilgiyi `src/site.config.mjs` dosyasında `COMPANY` alanına yazın.
-- [ ] Şirket bilgisi boştur: `COMPANY.registered_address`. Bu bilgiyi `src/site.config.mjs` dosyasında `COMPANY` alanına yazın.
 
 ## Görseller
 
@@ -293,7 +291,7 @@ Fotoğrafların kaynakları `GORSEL-KAYNAKLARI.md` dosyasındadır. Fotoğrafı 
 
 ### pages/terms
 
-- [ ] Kayıt verisi: `src/content/pages/terms/record.json`. İçinde 3 demo liste öğesi var. Not: The operator (Musterfirma GmbH and its address) is demo content. Real: the site only informs, the product is not live, the site code is MIT licensed.
+- [ ] Kayıt verisi: `src/content/pages/terms/record.json`. İçinde 3 demo liste öğesi var. Not: Real since 26 Dec 2026: the operator AtonotA Arge Teknolojileri A.Ş. and its address (owner's data). Real: the site only informs, the site code is MIT licensed. Check the rest with a lawyer.
 - [ ] Almanca metin (yayında): `src/content/pages/terms/de-DE.md`
 - [ ] İngilizce metin (yayında): `src/content/pages/terms/en-GB.md`
 - [ ] Türkçe metin (yayında): `src/content/pages/terms/tr-TR.md`
@@ -307,14 +305,14 @@ Fotoğrafların kaynakları `GORSEL-KAYNAKLARI.md` dosyasındadır. Fotoğrafı 
 
 ### pages/trust
 
-- [ ] Kayıt verisi: `src/content/pages/trust/record.json`. İçinde 7 demo liste öğesi var. Not: Real: the security principles (guideline product page, section Güvenlik kuralları), session cookie, PKCE and exact return address, hosting in data centres in Germany (EU), raw document and face data kept out of the decision record, the separate verification provider, the four environments and all licences. Demo: the availability and recovery targets, the certificates, the penetration test and the offer of audit reports.
+- [ ] Kayıt verisi: `src/content/pages/trust/record.json`. İçinde 6 demo liste öğesi var. Not: Real: the security principles (guideline product page, section Güvenlik kuralları), session cookie, PKCE and exact return address, hosting in data centres in Germany (EU), raw document and face data kept out of the decision record, the separate verification provider, the four environments and all licences. Demo: the availability and recovery targets, the certificates, the penetration test and the offer of audit reports.
 - [ ] Almanca metin (yayında): `src/content/pages/trust/de-DE.md`
 - [ ] İngilizce metin (yayında): `src/content/pages/trust/en-GB.md`
 - [ ] Türkçe metin (yayında): `src/content/pages/trust/tr-TR.md`
 
 ### products/idp-pass
 
-- [ ] Kayıt verisi: `src/content/products/idp-pass/record.json`. İçinde 4 demo liste öğesi var. Not: Capabilities, statuses and requirement ids are real product facts (guideline status tables, 24 Nov 2026). Cloud prices are provisional. The testimonial is demo content.
+- [ ] Kayıt verisi: `src/content/products/idp-pass/record.json`. İçinde 4 demo liste öğesi var. Not: Capabilities, statuses and requirement ids are real product facts (guideline status tables, 24 Dec 2026). Cloud prices are provisional. The testimonial is demo content.
 - [ ] Almanca metin (yayında): `src/content/products/idp-pass/de-DE.md`
 - [ ] İngilizce metin (yayında): `src/content/products/idp-pass/en-GB.md`
 - [ ] Türkçe metin (yayında): `src/content/products/idp-pass/tr-TR.md`

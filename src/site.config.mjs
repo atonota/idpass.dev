@@ -65,12 +65,28 @@ export const SITE_ROOT_URL = `${SITE_URL}${SITE_BASE}/`;
 
 const GITHUB = 'https://github.com';
 export const GITHUB_ORG = 'atonota';
+/** The GitHub organisation: the public home of the code (schema.org sameAs). */
+export const GITHUB_ORG_URL = `${GITHUB}/${GITHUB_ORG}`;
 
 export const REPOS = {
   // The product's own repository. On 30 Nov 2026 it was public, empty, with issues switched on.
   product: { name: `${GITHUB_ORG}/idpass`, url: `${GITHUB}/${GITHUB_ORG}/idpass` },
   corecore: { name: `${GITHUB_ORG}/corecore`, url: `${GITHUB}/${GITHUB_ORG}/corecore` },
   site: { name: `${GITHUB_ORG}/idpass.dev`, url: `${GITHUB}/${GITHUB_ORG}/idpass.dev` },
+};
+
+/**
+ * Commit of the product repository that the fact pages were checked against (26 Dec 2026). Source
+ * links on those pages point to files at this commit, so a link always shows what was checked.
+ */
+export const PRODUCT_FACTS_COMMIT = 'f1813a69e1db87e31a5157e602192a47852ebf55';
+
+/** Official documentation of the services the comparison page names (checked 26 Dec 2026). */
+export const VENDOR_DOCS = {
+  auth0: 'https://auth0.com/docs',
+  oktaDeveloper: 'https://developer.okta.com/docs',
+  oktaHelp: 'https://help.okta.com',
+  okta: 'https://www.okta.com',
 };
 
 /** GitHub private vulnerability reporting form of the product repository. */
@@ -99,10 +115,12 @@ export const ATONOTA = { name: 'AtonotA', url: 'https://atonota.com' };
  * the footer and the pages show a field only when it holds a verified value.
  */
 export const COMPANY = {
-  legal_company_name: '',
-  registered_address: '',
+  // Owner's data, relayed on 26 Dec 2026: the same legal name as the corecore sites (atonota/corecore.dev).
+  legal_company_name: 'AtonotA Arge Teknolojileri A.Ş.',
+  registered_address:
+    'Woop Point Hazır Ofis Hizmetleri A.Ş. Deposite Şubesi, İkitelli OSB Mah., Giyim Sanatkarları 1A Blok Sk., Giyim Sanatkarları Tic. Merkezi 1A Blok No:1 A-Blok 1B023, 34490 Başakşehir, İstanbul, Türkiye',
   /** Real profile addresses only, for example { label: 'GitHub', url: '…' }. */
-  social_links: [],
+  social_links: [{ label: 'GitHub', url: GITHUB_ORG_URL }],
   /** Optional external status page. Shown in the trust centre only when set. */
   status_page_url: '',
 };
@@ -123,6 +141,12 @@ export const CONTACT_CHANNELS = {
  * left out of the lists. Set to true to show the status system again.
  */
 export const SHOW_STATUS = false;
+
+/**
+ * Sample (demo) content never publishes (src/lib/samples.mjs). SHOW_SAMPLE_CONTENT=1 at build time shows
+ * the full template with its sample pages, items and sections for a local preview only.
+ */
+export const SHOW_SAMPLE_CONTENT = env.SHOW_SAMPLE_CONTENT === '1';
 
 /** Date of the status records the badges rely on (guideline status sections). */
 export const STATUS_AS_OF = '2026-12-24';
@@ -153,6 +177,8 @@ export const PLACEHOLDERS = {
   API_HOST,
   TENANT,
   PRODUCT_REPO: REPOS.product.name,
+  /** The SDK package name of the product (docs/surum/0.1.0.md in the product repository). */
+  SDK_PACKAGE: `@${GITHUB_ORG}/idpass`,
   CORECORE_REPO: REPOS.corecore.name,
   HOSTING_NAME: HOSTING.name,
 };
@@ -168,4 +194,12 @@ export const EXTERNAL_LINKS = {
   securityReport: SECURITY_REPORT_URL,
   hostingPrivacy: HOSTING.privacyUrl,
   atonota: ATONOTA.url,
+  // Fact pages: ext:productFile/<path> opens a file of the product repository at PRODUCT_FACTS_COMMIT.
+  productFile: `${REPOS.product.url}/blob/${PRODUCT_FACTS_COMMIT}`,
+  productPull: `${REPOS.product.url}/pull`,
+  productRelease: `${REPOS.product.url}/releases/tag/v0.1.0`,
+  auth0Docs: VENDOR_DOCS.auth0,
+  oktaDeveloper: VENDOR_DOCS.oktaDeveloper,
+  oktaHelp: VENDOR_DOCS.oktaHelp,
+  okta: VENDOR_DOCS.okta,
 };

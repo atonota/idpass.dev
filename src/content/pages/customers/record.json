@@ -5,6 +5,7 @@
   "image": "head-customers",
   "order": 5,
   "demo": true,
+  "sample_only": true,
   "demo_note": "All customer stories, companies and figures are fictional demo content.",
   "sections": [
     {

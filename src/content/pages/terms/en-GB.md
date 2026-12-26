@@ -9,7 +9,7 @@ demo: true
 
 ## 1. Scope
 
-These terms apply to the use of this website. The operator is Musterfirma GmbH, Musterstraße 1, 12345 Musterstadt, Germany. Separate contracts govern the use of {{PRODUCT_NAME}}.
+These terms apply to the use of this website. The operator is AtonotA Arge Teknolojileri A.Ş., Woop Point Hazır Ofis Hizmetleri A.Ş. Deposite Şubesi, İkitelli OSB Mah., Giyim Sanatkarları 1A Blok Sk., Giyim Sanatkarları Tic. Merkezi 1A Blok No:1 A-Blok 1B023, 34490 Başakşehir, İstanbul, Türkiye. Separate contracts govern the use of {{PRODUCT_NAME}}.
 
 ## 2. Information only, no offer
 

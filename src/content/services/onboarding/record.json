@@ -5,6 +5,7 @@
   "image": "service-onboarding",
   "order": 1,
   "demo": true,
+  "sample_only": true,
   "demo_note": "The service package, its steps, duration and price are demo content. The product rules it names (OIDC, PKCE, sign-in platforms, unchanged code of the identity layer) are real.",
   "product_ids": ["idp-pass", "organisations", "strong-auth"]
 }

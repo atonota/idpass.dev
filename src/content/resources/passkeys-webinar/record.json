@@ -7,6 +7,7 @@
   "kind": "event",
   "status": "progress",
   "demo": true,
+  "sample_only": true,
   "demo_note": "The webinar, its date, time, seat count, agenda and speakers are demo content. The product statements (second step exists and is tested locally, recovery is not built, not live) are real.",
   "date": "2027-01-21",
   "product_ids": ["idp-pass"],
