@@ -1,7 +1,7 @@
 import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 import { expect, test } from '@playwright/test';
-import { AI_TRAINING_CRAWLERS as TRAINING_BOTS, SEARCH_CRAWLERS as SEARCH_BOTS, robotsTxt } from 'bulunabilirlik/crawlers';
+import { AI_CRAWLERS, AI_TRAINING_CRAWLERS as TRAINING_BOTS, SEARCH_CRAWLERS as SEARCH_BOTS, robotsTxt } from 'bulunabilirlik/crawlers';
 import { CONTEXT_PARAMS, robotsContent } from '../src/lib/robots.mjs';
 
 // Owner's decision, 26 Dec 2026: every AI crawler may read, quote and learn from the site. These model
@@ -140,7 +140,8 @@ test.describe('search indexing switch', () => {
     // Groups (RFC 9309): search crawlers, AI training and dataset crawlers and * may read everything.
     const groups = robots.split(/\n\s*\n/).map((block) => block.split('\n').filter((l) => l && !l.startsWith('#')));
     const groupOf = (bot: string) => groups.find((g) => g.includes(`User-agent: ${bot}`));
-    expect(TRAINING_BOTS).toEqual(expect.arrayContaining(AI_TRAINING_BOTS));
+    // The package names every crawler of the decision (Amazonbot is in its AI search list).
+    expect(AI_CRAWLERS).toEqual(expect.arrayContaining(AI_TRAINING_BOTS));
     for (const bot of [...SEARCH_BOTS, ...AI_TRAINING_BOTS, ...TRAINING_BOTS, '*']) expect(groupOf(bot), bot).toContain('Allow: /');
     expect(robots, 'no crawler is blocked').not.toMatch(/^Disallow:/m);
     expect(robots).toMatch(/^Clean-param: intent&product_id&service_id&solution_id&job_id \/$/m);

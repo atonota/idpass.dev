@@ -228,7 +228,8 @@ test('machine files: sitemap.txt, ai.txt, no TDM reservation and humans.txt', as
   expect(ai).toMatch(/Photos from other sources keep the licence of their source/);
   // W3C TDM Reservation Protocol: 0 means no reservation, and there is no policy link.
   const tdm = JSON.parse(readFileSync(join(DIST, '.well-known/tdmrep.json'), 'utf8'));
-  expect(tdm).toEqual([{ location: '/', 'tdm-reservation': 0 }]);
+  // The bulunabilirlik package writes one rule for every path: no reservation.
+  expect(tdm).toEqual([{ location: '/*', 'tdm-reservation': 0 }]);
   const humans = readFileSync(join(DIST, 'humans.txt'), 'utf8');
   const llms = readFileSync(join(DIST, 'llms.txt'), 'utf8');
   for (const file of [ai, humans, llms]) expect(file).not.toMatch(/may not be used to train|not licensed for (AI )?training|tdm-reservation/i);
