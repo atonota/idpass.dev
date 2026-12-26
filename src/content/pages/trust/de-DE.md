@@ -31,7 +31,7 @@ Sie sind auf eine Schwachstelle gestoßen? Dann melden Sie sie bitte vertraulich
 
 Die Daten der Plattform liegen in Rechenzentren in Deutschland (EU).
 
-<!-- demo -->Wie wir Daten im Auftrag unserer Kunden verarbeiten, fasst der [Auftragsverarbeitungsvertrag](page:data_processing) zusammen.<!-- /demo --> Welche Dienstleister daran mitwirken, nennt die Liste der [Unterauftragsverarbeiter](page:subprocessors).
+Welche Dienstleister an der Verarbeitung mitwirken, nennt die Liste der [Unterauftragsverarbeiter](page:subprocessors). <!-- demo -->Wie wir Daten im Auftrag unserer Kunden verarbeiten, fasst der [Auftragsverarbeitungsvertrag](page:data_processing) zusammen.<!-- /demo -->
 
 ## Betrieb und Support
 

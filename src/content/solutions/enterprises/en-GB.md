@@ -25,4 +25,4 @@ A company runs hundreds of applications. Each keeps its own user list. When some
 
 ## Your next step
 
-When a contract ends, your organisation's data is handed over to you. Administrator rights are time-limited and lapse on their own. If you run your own sign-in today, [Migration](service:migration) plans the move. For day-to-day running, see [Managed operations and monitoring](service:managed-operations).
+When a contract ends, your organisation's data is handed over to you. Administrator rights are time-limited and lapse on their own. <!-- demo -->If you run your own sign-in today, [Migration](service:migration) plans the move.<!-- /demo --> <!-- demo -->For day-to-day running, see [Managed operations and monitoring](service:managed-operations).<!-- /demo -->

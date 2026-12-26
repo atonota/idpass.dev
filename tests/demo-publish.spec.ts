@@ -20,7 +20,7 @@ const ROOT = new URL('..', import.meta.url).pathname;
 const DIST = join(ROOT, 'dist');
 const RAW = readRecords();
 // Addresses as they are without the production filter: what the demo records would get.
-const ALL_ROUTES = buildRoutes(RAW);
+const ALL_ROUTES = buildRoutes(RAW, { showDemo: true });
 const HIDDEN = RAW.filter((r: any) => r.demo_whole === true);
 
 const decode = (s: string) =>
@@ -33,8 +33,10 @@ const decode = (s: string) =>
     .replace(/&gt;/g, '>')
     .replace(/&nbsp;/g, ' ')
     .replace(/&amp;/g, '&');
+/** Typographic quotes and dashes (the Markdown renderer makes them) compare as plain ones. */
+const plainPunctuation = (s: string) => s.replace(/[‘’‚]/g, "'").replace(/[“”„]/g, '"').replace(/[–—]/g, '-');
 /** Visible and machine-readable text of a built file, without tags, with entities decoded. */
-const textOf = (s: string) => decode(s.replace(/<[^>]+>/g, ' ')).replace(/\s+/g, ' ');
+const textOf = (s: string) => plainPunctuation(decode(s.replace(/<[^>]+>/g, ' '))).replace(/\s+/g, ' ');
 
 /** Every text file of the build that a crawler or a language model reads. */
 function builtFiles() {
@@ -107,25 +109,27 @@ test('no built file shows a person or company from a list item marked demo', () 
   expect(found.slice(0, 40), `${found.length} findings`).toEqual([]);
 });
 
-const MARKED = /<!-- demo -->([\s\S]*?)<!-- \/demo -->/g;
+const MARKED = /<!--\s*demo\s*-->([\s\S]*?)<!--\s*\/\s*demo\s*-->/gi;
 
 /** Plain sentences of a Markdown passage: one per sentence, headings and list items on their own. */
 const sentencesOf = (markdown: string) =>
   markdown
     .replace(/<[^>]+>/g, '\n')
     .replace(/\[([^\]]*)\]\([^)]*\)/g, '$1')
-    .replace(/\*\*|`/g, '')
+    .replace(/\*\*|__|`/g, '')
+    .replace(/(^|[\s(])[*_]([^*_\n]+)[*_]/g, '$1$2')
     .split('\n')
     .map((line) => line.replace(/^\s*(#+|-|\d+\.)\s+/, '').trim())
     .flatMap((line) => line.split(/(?<=[.!?])\s+/))
-    .map((s) => s.replace(/\s+/g, ' ').trim());
+    .map((s) => plainPunctuation(s).replace(/\s+/g, ' ').trim());
 
 /** Plain sentences of the passages a body marks as demo, per locale. */
 function demoSentences() {
   const out: Array<{ record: string; locale: string; sentence: string }> = [];
-  // A sentence the content also states outside a marked passage is a real statement (for example
-  // where platform data is kept), so it is not a demo sentence.
-  const unmarked = (code: string) => RAW.map((r: any) => r.bodies[code].replace(MARKED, '')).join('\n');
+  // A sentence the content also states outside a marked passage (in a body or in record.json) is a
+  // real statement, for example where platform data is kept, so it is not a demo sentence.
+  const unmarked = (code: string) =>
+    plainPunctuation(RAW.map((r: any) => `${r.bodies[code].replace(MARKED, '')}\n${readFileSync(r.recordFile, 'utf8')}`).join('\n'));
   for (const { code } of LOCALES) {
     const real = unmarked(code);
     for (const r of RAW as any[]) {
@@ -145,5 +149,16 @@ test('no built file carries a sentence from a passage marked demo', () => {
   expect(sentences.length, 'marked passages').toBeGreaterThan(0);
   const found: string[] = [];
   for (const { record, locale, sentence } of sentences) for (const f of FILES) if (f.text.includes(sentence)) found.push(`${f.file}: ${record} ${locale} "${sentence.slice(0, 60)}"`);
+  expect(found.slice(0, 40), `${found.length} findings`).toEqual([]);
+});
+
+test('stripping leaves no demo mark, no raw Markdown link and no unresolved record link behind', () => {
+  const found: string[] = [];
+  for (const f of FILES.filter((x) => x.file.endsWith('.html'))) {
+    if (/<!--\s*\/?\s*demo\s*-->/i.test(f.raw)) found.push(`${f.file}: demo mark`);
+    if (/\]\((page|product|service|solution|customer_story|resource|job|ext):/.test(f.raw)) found.push(`${f.file}: Markdown link`);
+    if (/href="(page|product|service|solution|customer_story|resource|job|ext):/.test(f.raw)) found.push(`${f.file}: record link`);
+    if (/<a\b[^>]*data-demo-link/.test(f.raw)) found.push(`${f.file}: unwrapped link left`);
+  }
   expect(found.slice(0, 40), `${found.length} findings`).toEqual([]);
 });

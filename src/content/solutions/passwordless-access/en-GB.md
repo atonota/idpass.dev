@@ -28,4 +28,4 @@ At the same time, sign-in without a password must not open a new gap. It must no
 
 ## Your next step
 
-You get a way in with no password to forget and no new gap to exploit. The link works only once. A separate confirmation on screen protects every sign-in. Everyone gets the same answer. If your users have passwords today, [Migration](service:migration) plans the switch. For a new application, start with [Integration onboarding](service:onboarding).
+You get a way in with no password to forget and no new gap to exploit. The link works only once. A separate confirmation on screen protects every sign-in. Everyone gets the same answer. <!-- demo -->If your users have passwords today, [Migration](service:migration) plans the switch.<!-- /demo --> <!-- demo -->For a new application, start with [Integration onboarding](service:onboarding).<!-- /demo -->

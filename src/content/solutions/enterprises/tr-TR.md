@@ -25,4 +25,4 @@ Bir şirkette yüzlerce uygulama vardır. Her biri kendi kullanıcı listesini t
 
 ## Sonraki adımınız
 
-Sözleşme biterse kurumunuzun verisi size teslim edilir. Yönetici yetkisi süreli verilir ve süre bitince kendiliğinden düşer. Bugün kendi giriş sisteminiz varsa [Eski giriş sisteminden geçiş](service:migration) hizmeti taşımayı planlar. Günlük işletim için [İşletim ve izleme](service:managed-operations) hizmetine bakın.
+Sözleşme biterse kurumunuzun verisi size teslim edilir. Yönetici yetkisi süreli verilir ve süre bitince kendiliğinden düşer. <!-- demo -->Bugün kendi giriş sisteminiz varsa [Eski giriş sisteminden geçiş](service:migration) hizmeti taşımayı planlar.<!-- /demo --> <!-- demo -->Günlük işletim için [İşletim ve izleme](service:managed-operations) hizmetine bakın.<!-- /demo -->

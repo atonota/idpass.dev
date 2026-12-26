@@ -52,15 +52,17 @@ Die Arbeit an {{PRODUCT_NAME}} begann am {{date:2026-11-23}}. Seit diesem Tag ha
 
 <div data-embed="timeline"></div>
 
-<!-- demo -->
-
 ## Unser Investor
+
+<!-- demo -->
 
 Seit dem Sommer 2026 ist AtonotA an uns beteiligt, eine Holding, die in offene, in Europa gebaute Infrastruktur investiert und auch corecore hält. AtonotA gibt uns Kapital und einen langen Atem. Über Fahrplan, Funktionen und Preise entscheiden weiterhin wir, und {{PRODUCT_NAME}} bleibt ein eigenständiges, markenneutrales Produkt für jede Anwendung.
 
-Warum AtonotA investiert hat, wofür das Geld arbeitet und wie die Governance geregelt ist, lesen Sie unter [Investor Relations](page:investors). Die Holding selbst stellt sich auf [atonota.com](ext:atonota) vor.
+Warum AtonotA investiert hat, wofür das Geld arbeitet und wie die Governance geregelt ist, lesen Sie unter [Investor Relations](page:investors).
 
 <!-- /demo -->
+
+AtonotA ist die Holding von {{PRODUCT_NAME}} und corecore. Die Holding selbst stellt sich auf [atonota.com](ext:atonota) vor.
 
 ## {{PRODUCT_NAME}} und corecore
 

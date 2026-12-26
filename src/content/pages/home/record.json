@@ -254,7 +254,6 @@
     {
       "id": "for-whom",
       "type": "tabs",
-      "demo": true,
       "title": {
         "de-DE": "Für wen",
         "en-GB": "Who it is for",
@@ -407,7 +406,6 @@
     {
       "id": "faq",
       "type": "faq",
-      "demo": true,
       "title": {
         "de-DE": "Häufige Fragen",
         "en-GB": "Frequently asked questions",

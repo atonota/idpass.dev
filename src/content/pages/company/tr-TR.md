@@ -52,15 +52,17 @@ Bugün kim olduğumuzu birkaç sayıyla anlatalım.
 
 <div data-embed="timeline"></div>
 
-<!-- demo -->
-
 ## Yatırımcımız
+
+<!-- demo -->
 
 2026 yazından beri AtonotA şirketimizin ortağıdır. AtonotA, Avrupa'da geliştirilen açık altyapı yazılımlarına yatırım yapan bir holdingdir ve corecore'un da ortağıdır. Bize sermaye ve uzun soluklu bir destek verir. Yol haritasına, özelliklere ve fiyatlara yine biz karar veririz. {{PRODUCT_NAME}} de her uygulamaya açık, hiçbir markaya bağlı olmayan bağımsız bir ürün olarak kalır.
 
-AtonotA'nın neden yatırım yaptığını, paranın neye harcandığını ve yönetişimin nasıl düzenlendiğini [Yatırımcı ilişkileri](page:investors) sayfasında okuyabilirsiniz. Holding kendini [atonota.com](ext:atonota) adresinde tanıtır.
+AtonotA'nın neden yatırım yaptığını, paranın neye harcandığını ve yönetişimin nasıl düzenlendiğini [Yatırımcı ilişkileri](page:investors) sayfasında okuyabilirsiniz.
 
 <!-- /demo -->
+
+AtonotA, {{PRODUCT_NAME}} ve corecore ürünlerinin holding şirketidir. Holding kendini [atonota.com](ext:atonota) adresinde tanıtır.
 
 ## {{PRODUCT_NAME}} ve corecore
 

@@ -52,15 +52,17 @@ Work on {{PRODUCT_NAME}} began on {{date:2026-11-23}}. Since that day we have re
 
 <div data-embed="timeline"></div>
 
-<!-- demo -->
-
 ## Our investor
+
+<!-- demo -->
 
 Since the summer of 2026 we have been backed by AtonotA, a holding company that invests in open, European-built infrastructure and also holds corecore. AtonotA gives us capital and staying power. We still decide the roadmap, the features and the prices, and {{PRODUCT_NAME}} remains an independent, brand-neutral product for any application.
 
-Why AtonotA invested, what the money pays for and how governance is arranged are set out under [Investor relations](page:investors). You can find out more about the holding company at [atonota.com](ext:atonota).
+Why AtonotA invested, what the money pays for and how governance is arranged are set out under [Investor relations](page:investors).
 
 <!-- /demo -->
+
+AtonotA is the holding company of {{PRODUCT_NAME}} and corecore. You can find out more about the holding company at [atonota.com](ext:atonota).
 
 ## {{PRODUCT_NAME}} and corecore
 
