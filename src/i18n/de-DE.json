@@ -1,4 +1,7 @@
 {
+  "entity": {
+    "description": "{product} ist ein gemeinsamer Anmeldedienst für Anwendungen."
+  },
   "meta": {
     "description": "{product} ist ein Anmeldeprodukt für Identitäts- und Zugriffsverwaltung. Diese Website beschreibt Produkt, Lösungen und Entwicklungsstand.",
     "languageName": "Deutsch",
@@ -84,6 +87,7 @@
   },
   "kind": {
     "guide": "Leitfaden",
+    "facts": "Faktenblatt",
     "report": "Bericht",
     "article": "Artikel",
     "event": "Veranstaltung",

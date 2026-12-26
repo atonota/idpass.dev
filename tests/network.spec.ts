@@ -1,13 +1,15 @@
 import { gzipSync } from 'node:zlib';
 import { expect, test, type Page } from '@playwright/test';
-import { pathOf, ready } from './helpers';
+import { isPublished, pathOf, ready } from './helpers';
 
 // First-view budgets in gzip bytes (zlib default level). The moving logo is counted on its own line.
 // Photos are counted in transferred bytes (gzip does not apply): at most 200 KB in the first view of a
 // phone (320 and 390 px), 400 KB at 1366 px, and no single image file above 250 KB (owner's rule,
 // DEMO-ICERIK.md section 6). The browser runs at device pixel ratio 1, as in every project here.
 const KB = 1024;
-const BUDGET = { js: 10 * KB, css: 30 * KB, font: 90 * KB, html: 40 * KB, logo: 21 * KB };
+// Fonts 100 KB (was 90 KB until 26 Dec 2026): the real company name, AtonotA Arge Teknolojileri A.Ş., sits in
+// the footer of every page, so every language now needs the latin-ext file of Outfit (14.5 KB) too.
+const BUDGET = { js: 10 * KB, css: 30 * KB, font: 100 * KB, html: 40 * KB, logo: 21 * KB };
 const IMAGE_BUDGET = (width: number) => (width < 768 ? 200 : 400) * KB;
 const IMAGE_FILE_MAX = 250 * KB;
 const META_BUDGET = 16 * KB;
@@ -70,7 +72,9 @@ const CASES = [
   { key: 'page:company', locale: 'en-GB' },
   { key: 'customer_story:nordlicht-logistik', locale: 'de-DE' },
   { key: 'page:careers', locale: 'tr-TR' },
-];
+  // A fact sheet with tables and many source links.
+  { key: 'resource:facts-comparison', locale: 'tr-TR' },
+].filter((c) => isPublished(c.key, c.locale)); // sample-only pages are not published (src/lib/samples.mjs)
 
 test.describe('first-view network budget', () => {
   for (const width of [320, 390, 1366]) {
@@ -102,7 +106,8 @@ test.describe('first-view network budget', () => {
           expect(new URL(row.url).pathname, 'photos come from the build output').toMatch(/\/_astro\/[^/]+\.(avif|webp|jpe?g)$/);
         }
         // Inner pages with a page-head photo load it in the first view; the home page shows the logo there.
-        if (c.key !== 'page:home' && c.key !== 'page:contact' && c.key !== 'resource:connect-oidc') {
+        // Fact sheets have no photo: they are text and tables only.
+        if (c.key !== 'page:home' && c.key !== 'page:contact' && c.key !== 'resource:connect-oidc' && !c.key.startsWith('resource:facts-')) {
           expect(result.images.length, 'the page-head photo loads in the first view').toBeGreaterThan(0);
         }
       });

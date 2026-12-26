@@ -1,6 +1,6 @@
 import { readFileSync } from 'node:fs';
 import { expect, test } from '@playwright/test';
-import { open, pathOf } from './helpers';
+import { SAMPLE_ONLY, isPublished, open, pathOf } from './helpers';
 
 // Batch 2: one branded check box and radio from control tokens, and a token audit of the round 4
 // building blocks (radius, spacing and sizes come from tokens.css only).
@@ -107,6 +107,7 @@ test.describe('branded check box', () => {
 
 test.describe('open roles', () => {
   test('level column, level filter without script, and old addresses lead to the new ones', async ({ page }) => {
+    test.skip(!isPublished('page:careers', 'en-GB'), SAMPLE_ONLY);
     await open(page, pathOf('page:careers', 'en-GB'));
     const rows = page.locator('.roles tbody tr');
     const total = await rows.count();

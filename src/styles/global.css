@@ -726,6 +726,15 @@ strong {
   margin-block-start: var(--sp-2);
 }
 
+/* A list of links in a text (the fact sheets' cross-links): rows of whole links, aligned with the text. */
+.body ul.link-list {
+  padding-inline-start: 0;
+}
+
+.body .link-list li + li {
+  margin-block-start: 0;
+}
+
 .body pre {
   overflow-x: auto;
   padding: var(--sp-4);

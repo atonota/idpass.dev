@@ -85,6 +85,26 @@ Sitedeki bazı içerikler örnektir. Örneğin müşteri hikâyeleri, fiyatlar v
 
 Örnek içeriğin yanında `demo: true` işareti vardır. Bu işaret ekranda görünmez. İşaret yalnız dosyada durur.
 
+### Örnek içerik yayımlanmaz
+
+Örnek içerik sitede görünmez. Bu kural 26 Aralık 2026 Cumartesi günü geldi. Kuralı `src/lib/samples.mjs` dosyası uygular.
+
+Üç işaret vardır:
+
+1. `record.json` dosyasında `"sample_only": true` yazabilir. Bu kaydın bütün sayfası örnektir. Sayfa hiçbir dilde yayımlanmaz. Sayfa menüde, site haritasında ve `llms.txt` dosyasında da görünmez. Bu sayfaya giden bağlantılar düz metin olur.
+2. Bir liste öğesinde ya da bölümde `"demo": true` yazabilir. Site bu öğeyi ya da bölümü göstermez.
+3. Kaydın kendisinde ya da dil dosyasında `demo: true` yazabilir. Bu işaret yalnız bir hatırlatmadır. İşaret sayfayı gizlemez.
+
+Bugün şu sayfalar tümüyle örnektir ve yayımlanmaz: müşteri hikâyeleri, iş ilanları, kariyer, hizmet paketleri, yatırımcı ilişkileri, yönetim, iş ortakları, tedarikçiler, sorumluluk, bildirim kanalı, künye, veri işleme sözleşmesi, üç örnek haber ve web semineri. Kontrol listesi rehberi de yayımlanmaz.
+
+Bir sayfayı yeniden açmak için şu adımları izleyin:
+
+1. Sayfadaki örnek bilgiyi gerçek bilgiyle değiştirin.
+2. `record.json` dosyasından `"sample_only": true` satırını silin.
+3. `npm run build` komutunu çalıştırın.
+
+Örnek içeriği yerelde görmek isterseniz `SHOW_SAMPLE_CONTENT=1 npm run build` komutunu çalıştırın. Yayın akışı bu değeri hiç kullanmaz.
+
 Örnek içeriği şu sırayla değiştirin:
 
 1. `npm run demo:report` komutunu çalıştırın.
@@ -278,6 +298,42 @@ Yayın akışı derlemeden sonra paketin denetimini çalıştırır. Komut `npx 
 - çerez bandı ana içerikten önce gelir.
 
 Denetim düşerse site yayımlanmaz.
+
+## Bilgi notları ve yanıt motorları
+
+Yapay zekâ arama araçları ve arama motorları kısa ve kaynaklı sayfaları sever. Bu yüzden sitede sekiz bilgi notu vardır. Notlar `src/content/resources` klasöründe `facts-` adıyla başlar. Kayıt türleri `"kind": "facts"` olur.
+
+Notlar şunlardır: ürün nedir, işlevler, teknik bilgiler, ürünün parçaları, güvenlik, Auth0 ve Okta karşılaştırması, sorular ve cevaplar, sürüm notları.
+
+Her not şu kurallara uyar:
+
+1. Her bilginin yanında kaynak yazar. Kaynak, ürün deposundaki bir dosya ya da bir karar kaydıdır.
+2. Kaynak bağlantıları ürün deposunun belli bir sürümünü açar. Bu sürüm `src/site.config.mjs` dosyasında `PRODUCT_FACTS_COMMIT` alanındadır.
+3. Notun başında denetim tarihi yazar. Bugünkü tarih 26 Aralık 2026 Cumartesi olur.
+4. Her not öteki yedi nota bağlantı verir.
+5. Kodda olmayan bir bilgi nota yazılmaz.
+
+Ürün değişince notları yeniden denetleyin. Sonra `PRODUCT_FACTS_COMMIT` değerini ve denetim tarihini değiştirin.
+
+### Sayfa tarihleri
+
+Her sayfanın bir son değişiklik tarihi vardır. Tarih üç yerde aynıdır: site haritası, yapısal veri ve sayfanın başı.
+
+Tarihi `src/lib/dates.mjs` dosyası bulur. Dil dosyasında `updated: "2026-12-26"` yazarsa bu tarih kullanılır. Bu satır yoksa tarih Git geçmişinden gelir. Tarih, kayıt dosyasının ve dil dosyasının son değiştiği gündür. Derleme saati hiçbir zaman kullanılmaz.
+
+Yayın akışı bu yüzden Git geçmişinin tamamını indirir. Geçmiş eksikse derleme durur.
+
+### Yanıt motoru denetimi
+
+Yayın akışı derlemeden sonra `node scripts/check-answer-engine.mjs dist` komutunu çalıştırır. Komut şu durumlarda yayını durdurur:
+
+- bir yapısal veri bloğu okunamaz ya da zorunlu alanı eksiktir,
+- yapısal veri sayfada görünmeyen bir şey söyler,
+- bir sayfa JavaScript olmadan başlığını, metnini, tablolarını ya da soru cevaplarını göstermez,
+- bir sayfanın tarihi gerçek içerik tarihinden farklıdır,
+- örnek içerik bir sayfaya, site haritasına ya da `llms.txt` dosyasına girer.
+
+Aynı denetimi yerelde `npm run check:answer-engine` komutu yapar.
 
 ## Renkler
 

@@ -2,7 +2,7 @@ import AxeBuilder from '@axe-core/playwright';
 import { expect, test, type Page } from '@playwright/test';
 import { CONSENT_STORAGE_KEY, EXTERNAL_LINKS, SITE_BASE } from '../src/site.config.mjs';
 import { LOCALES } from '../src/i18n/locales.mjs';
-import { RECORDS, ROUTES, msg, open, pageOverflow, pathOf, routeOf, tabKey, widestElements } from './helpers';
+import { RECORDS, ROUTES, SAMPLE_ONLY, SHOW_SAMPLE_CONTENT, isPublished, msg, open, pageOverflow, pathOf, routeOf, tabKey, widestElements } from './helpers';
 
 // Round 4: topic combobox, consent banner, content sections, listing characters, the human sitemap,
 // the legal changes and the AtonotA investor story.
@@ -56,6 +56,7 @@ test.describe('topic combobox (APG select-only)', () => {
   });
 
   test('an empty choice is an error that points to the combobox', async ({ page }) => {
+    test.skip(!isPublished('page:speak_up', 'en-GB'), SAMPLE_ONLY);
     await open(page, pathOf('page:speak_up', 'en-GB'));
     const form = page.locator('form[data-form="speak_up"]');
     await form.locator('button[type="submit"]').click();
@@ -89,10 +90,13 @@ test.describe('without JavaScript', () => {
     await expect(form.locator('input[name="intent"][value="demo"]')).toBeChecked();
     await expect(page.locator('[data-consent-banner]')).toBeHidden();
 
-    await open(page, pathOf('page:home', 'en-GB'));
-    const panels = page.locator('[data-tabs] [data-panel]');
-    expect(await panels.count()).toBeGreaterThan(1);
-    for (const p of await panels.all()) await expect(p).toBeVisible();
+    // The only tabs section is sample content on the home page (src/lib/samples.mjs).
+    if (SHOW_SAMPLE_CONTENT) {
+      await open(page, pathOf('page:home', 'en-GB'));
+      const panels = page.locator('[data-tabs] [data-panel]');
+      expect(await panels.count()).toBeGreaterThan(1);
+      for (const p of await panels.all()) await expect(p).toBeVisible();
+    }
 
     await open(page, pathOf('page:resources', 'de-DE'));
     await page.locator('.filters a[href="#type-guide"]').click();
@@ -223,6 +227,7 @@ test.describe('consent banner', () => {
 
 test.describe('content sections', () => {
   test('comparison table, FAQ accordion and tabs work by keyboard', async ({ page, browserName }) => {
+    test.skip(!SHOW_SAMPLE_CONTENT, SAMPLE_ONLY);
     await open(page, pathOf('page:products', 'en-GB'));
     const table = page.locator('[data-section="compare"] table');
     await expect(table).toBeVisible();
@@ -254,6 +259,7 @@ test.describe('content sections', () => {
   });
 
   test('every section type appears on the site and FAQ sections reach the structured data', async ({ page }) => {
+    test.skip(!SHOW_SAMPLE_CONTENT, SAMPLE_ONLY);
     const seen = new Set<string>();
     for (const key of ['page:home', 'page:products', 'page:services', 'page:customers', 'page:trust', 'page:investors', 'page:careers', 'page:company']) {
       await open(page, pathOf(key, 'de-DE'));
@@ -268,7 +274,8 @@ test.describe('content sections', () => {
 });
 
 test.describe('listing pages', () => {
-  const LISTINGS = ['page:products', 'page:services', 'page:solutions', 'page:customers', 'page:resources'];
+  // Sample-only listings (services, customer stories) are not published (src/lib/samples.mjs).
+  const LISTINGS = ['page:products', 'page:services', 'page:solutions', 'page:customers', 'page:resources'].filter((k) => isPublished(k, 'de-DE'));
 
   test('card grids show 3 columns wide, 2 on tablets, 1 on phones', async ({ page }) => {
     for (const [width, cols] of [
@@ -289,18 +296,25 @@ test.describe('listing pages', () => {
     await open(page, pathOf('page:products', 'de-DE'));
     await expect(page.locator('.listing .card--feature[data-record="product:idp-pass"]')).toBeVisible();
     await open(page, pathOf('page:solutions', 'de-DE'));
-    expect(await page.locator('.listing .card--tile .card-figure').count()).toBe(4);
-    await open(page, pathOf('page:customers', 'de-DE'));
-    expect(await page.locator('.listing .card--story .figure-value').count()).toBe(3);
+    // The outcome figures of the solution tiles are sample content: the public tiles show none.
+    expect(await page.locator('.listing .card--tile .card-figure').count()).toBe(SHOW_SAMPLE_CONTENT ? 4 : 0);
+    expect(await page.locator('.listing .card--tile').count()).toBeGreaterThanOrEqual(4);
+    if (isPublished('page:customers', 'de-DE')) {
+      await open(page, pathOf('page:customers', 'de-DE'));
+      expect(await page.locator('.listing .card--story .figure-value').count()).toBe(3);
+    }
     await open(page, pathOf('page:resources', 'de-DE'));
     await expect(page.locator('.listing .card--feature[data-record="resource:connect-oidc"]')).toBeVisible();
     await expect(page.locator('.filters a.chip-link')).not.toHaveCount(0);
     await open(page, pathOf('page:news', 'de-DE'));
     await expect(page.locator('.listing .card--feature')).toHaveCount(1);
-    expect(await page.locator('.timeline-list > li time').count()).toBeGreaterThanOrEqual(3);
-    await open(page, pathOf('page:careers', 'de-DE'));
-    expect(await page.locator('.roles tbody tr').count()).toBeGreaterThanOrEqual(4);
-    await expect(page.locator('.roles thead th')).toHaveCount(4);
+    // Three of the four news items are sample content: the public timeline under the lead item is empty.
+    expect(await page.locator('.timeline-list > li time').count()).toBeGreaterThanOrEqual(SHOW_SAMPLE_CONTENT ? 3 : 0);
+    if (isPublished('page:careers', 'de-DE')) {
+      await open(page, pathOf('page:careers', 'de-DE'));
+      expect(await page.locator('.roles tbody tr').count()).toBeGreaterThanOrEqual(4);
+      await expect(page.locator('.roles thead th')).toHaveCount(4);
+    }
   });
 });
 
@@ -360,7 +374,8 @@ test.describe('legal pages', () => {
 test.describe('AtonotA investor story', () => {
   test('investor relations, company and news name AtonotA and link its site', async ({ page }) => {
     for (const { code } of LOCALES) {
-      for (const key of ['page:investors', 'page:company', 'resource:news-funding-round']) {
+      // Investor relations and the funding news are sample content today (src/lib/samples.mjs).
+      for (const key of ['page:investors', 'page:company', 'resource:news-funding-round'].filter((k) => isPublished(k, code))) {
         await open(page, pathOf(key, code));
         await expect(page.locator('main')).toContainText('AtonotA');
         await expect(page.locator(`main a[href^="${EXTERNAL_LINKS.atonota}"]`).first()).toBeVisible();

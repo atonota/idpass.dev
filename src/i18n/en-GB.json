@@ -1,4 +1,7 @@
 {
+  "entity": {
+    "description": "{product} is a shared sign-in service for applications."
+  },
   "meta": {
     "description": "{product} is a sign-in product for identity and access management. This site describes the product, its solutions and its development status.",
     "languageName": "English (UK)",
@@ -84,6 +87,7 @@
   },
   "kind": {
     "guide": "Guide",
+    "facts": "Fact sheet",
     "report": "Report",
     "article": "Article",
     "event": "Event",

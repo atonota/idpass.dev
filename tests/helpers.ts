@@ -3,9 +3,13 @@ import { expect, type Page } from '@playwright/test';
 import { readRecords } from '../scripts/lib/records.mjs';
 import { LOCALES } from '../src/i18n/locales.mjs';
 import { buildRoutes } from '../src/lib/routes.mjs';
+import { publicRecords } from '../src/lib/samples.mjs';
+import { SHOW_SAMPLE_CONTENT } from '../src/site.config.mjs';
 
 /** Records and routes read straight from disk: an independent view of what must be published. */
-export const RECORDS = readRecords();
+export const RAW_RECORDS = readRecords();
+/** The public view: sample-only records are drafts, demo items and sections are gone (src/lib/samples.mjs). */
+export const RECORDS = publicRecords(RAW_RECORDS, { showSamples: SHOW_SAMPLE_CONTENT });
 export const ROUTES: Array<{ key: string; recordId: string; type: string; locale: string; prefix: string; path: string; parentKey: string | null }> =
   buildRoutes(RECORDS);
 export const ALL_PATHS = ROUTES.map((r) => r.path);
@@ -16,6 +20,12 @@ export const pathOf = (key: string, locale: string) => {
   if (!r) throw new Error(`No route for ${key} in ${locale}`);
   return r.path;
 };
+/** True when the record is published in that language (sample-only records never are). */
+export const isPublished = (key: string, locale: string) => Boolean(routeOf(key, locale));
+/** Reason for skipping a check whose page or component exists only in sample content. */
+export const SAMPLE_ONLY =
+  'This page or component appears only in sample content, which the public build never publishes (src/lib/samples.mjs). Build with SHOW_SAMPLE_CONTENT=1 to test it.';
+export { SHOW_SAMPLE_CONTENT };
 export const MESSAGES: Record<string, any> = Object.fromEntries(
   LOCALES.map((l) => [l.code, JSON.parse(readFileSync(new URL(`../src/i18n/${l.code}.json`, import.meta.url), 'utf8'))]),
 );

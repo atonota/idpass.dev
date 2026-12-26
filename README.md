@@ -38,7 +38,7 @@ Sınırlar şunlardır:
 
 - JavaScript en çok 10 KB olabilir. Bu değer sıkıştırılmış boyuttur.
 - CSS en çok 30 KB olabilir. Bu değer sıkıştırılmış boyuttur.
-- Yazı tipleri en çok 90 KB olabilir.
+- Yazı tipleri en çok 100 KB olabilir. Sınır 26 Aralık 2026 Cumartesi günü 90 KB'tan 100 KB'a çıktı. Nedeni şirketin gerçek adıdır. Alt bilgideki “A.Ş.” yazısı her dilde ek bir yazı tipi dosyası ister. Bu dosya 14,5 KB tutar.
 - HTML en çok 40 KB olabilir. Bu değer sıkıştırılmış boyuttur.
 - Telefonda fotoğraflar en çok 200 KB olabilir. Bu sınır 320 ve 390 piksel genişlik için geçerlidir.
 - 1366 piksel genişlikte fotoğraflar en çok 400 KB olabilir.
@@ -59,7 +59,7 @@ Sınırlar şunlardır:
 
 İçerik `src/content` klasöründedir. İçeriği nasıl düzenleyeceğiniz `ICERIK.md` dosyasında yazar.
 
-Sitede örnek içerik vardır. Örnek içeriğin listesi `DEMO-ICERIK-LISTESI.md` dosyasındadır. Liste bir yayın engeli değildir.
+Sitede örnek içerik vardır. Örnek içeriğin listesi `DEMO-ICERIK-LISTESI.md` dosyasındadır. Örnek içerik yayımlanmaz. Kuralın ayrıntısı `ICERIK.md` dosyasındadır.
 
 Arama motorları siteyi şimdilik dizine eklemez. Bunu `src/site.config.mjs` dosyasındaki `SEARCH_INDEXING` ayarı yönetir. Ayrıntılar `ICERIK.md` dosyasındadır.
 

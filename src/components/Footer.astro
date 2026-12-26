@@ -71,6 +71,8 @@ const year = new Date().getUTCFullYear();
     }
     <div class="notes">
       <span class="pill"><LogoMark lazy /></span>
+      {/* One sentence about the product, the same in every language and on every page (entity description). */}
+      <p data-entity>{t(locale, 'entity.description', { product: PRODUCT_NAME })}</p>
       {companyLines.length > 0 && <p>{companyLines.join(', ')}</p>}
       {COMPANY.legal_company_name && <p>{t(locale, 'footer.copyright', { year, company: COMPANY.legal_company_name })}</p>}
       {SHOW_STATUS && <p>{t(locale, 'footer.notLive', { product: PRODUCT_NAME })}</p>}

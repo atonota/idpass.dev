@@ -1,4 +1,7 @@
 {
+  "entity": {
+    "description": "{product}, uygulamalar için ortak bir giriş hizmetidir."
+  },
   "meta": {
     "description": "{product}, kimlik ve erişim yönetimi için bir giriş ürünüdür. Bu site ürünü, çözümleri ve geliştirme durumunu anlatır.",
     "languageName": "Türkçe",
@@ -84,6 +87,7 @@
   },
   "kind": {
     "guide": "Rehber",
+    "facts": "Bilgi notu",
     "report": "Rapor",
     "article": "Makale",
     "event": "Etkinlik",
