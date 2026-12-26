@@ -127,10 +127,14 @@ GDPR'ın 15. ile 21. maddeleri de size benzer haklar tanır. Bir veri koruma kur
 
 ## İletişim
 
-Veri sorumlusu Musterfirma GmbH şirketidir. Şirket Musterstraße 1, 12345 Musterstadt, Almanya adresindedir. Çerezlerle ve veri korumayla ilgili sorularınızı datenschutz@example.com adresine yazabilirsiniz. Ziyaret sırasında işlenen diğer verileri [gizlilik bildirimi](page:privacy) anlatır.
+Veri sorumlusu **{{COMPANY_NAME}}** şirketidir. Şirketin adresi şudur:
+
+{{COMPANY_ADDRESS}}
+
+Çerezlerle ve veri korumayla ilgili sorularınızı bu adrese mektupla gönderebilirsiniz. Ziyaret sırasında işlenen diğer verileri [gizlilik bildirimi](page:privacy) anlatır.
 
 ## Değişiklikler
 
 Yeni bir hizmet eklersek bu politikayı önceden güncelleriz. Bir sağlayıcıyı ya da bir süreyi değiştirirsek de önceden güncelleriz. Önemli bir şey değişirse onayınızı yeniden isteriz.
 
-Politika en son {{date:2026-12-26}} tarihinde güncellendi.
+Politika en son {{date:2026-12-27}} tarihinde güncellendi.

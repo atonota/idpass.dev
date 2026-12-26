@@ -117,10 +117,10 @@ Nach Art. 15 bis 21 DSGVO haben Sie das Recht auf Auskunft, Berichtigung, Lösch
 
 ## Kontakt
 
-Verantwortlich ist die Musterfirma GmbH, Musterstraße 1, 12345 Musterstadt, Deutschland. Fragen zu Cookies und zum Datenschutz beantworten wir unter datenschutz@example.com. Welche Daten beim Besuch sonst anfallen, erklärt der [Datenschutzhinweis](page:privacy).
+Verantwortlich ist die **{{COMPANY_NAME}}**, {{COMPANY_ADDRESS}}. Bei Fragen zu Cookies und zum Datenschutz schreiben Sie uns bitte per Post an diese Adresse. Welche Daten beim Besuch sonst anfallen, erklärt der [Datenschutzhinweis](page:privacy).
 
 ## Änderungen
 
 Bevor wir einen Dienst hinzufügen oder einen Anbieter oder eine Laufzeit ändern, passen wir diese Richtlinie an. Ändert sich etwas Wesentliches, fragen wir Sie erneut nach Ihrer Einwilligung.
 
-Stand: {{date:2026-12-26}}
+Stand: {{date:2026-12-27}}

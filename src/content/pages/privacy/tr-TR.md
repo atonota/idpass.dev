@@ -13,7 +13,11 @@ Bildirim 6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK) için hazırl
 
 ## Veri sorumlusu
 
-Veri sorumlusu, verilerinizi işleyen ve bundan sorumlu olan şirkettir. Bu sitenin veri sorumlusu Musterfirma GmbH şirketidir. Şirket Musterstraße 1, 12345 Musterstadt, Almanya adresindedir. Bize datenschutz@example.com adresinden ulaşabilirsiniz.
+Veri sorumlusu, verilerinizi işleyen ve bundan sorumlu olan şirkettir. Bu sitenin veri sorumlusu **{{COMPANY_NAME}}** şirketidir. Şirketin adresi şudur:
+
+{{COMPANY_ADDRESS}}
+
+Bize bu adrese mektup göndererek ulaşabilirsiniz.
 
 ## Kısaca
 
@@ -76,6 +80,6 @@ KVKK'nın 11. maddesi ve GDPR size bazı haklar verir. Bu haklar şunlardır:
 - Verilerinizin başka bir yere aktarılmasını isteyebilirsiniz.
 - Bir veri koruma kurumuna şikâyette bulunabilirsiniz. Türkiye'de bu kurum Kişisel Verileri Koruma Kurulu'dur.
 
-Bu haklar için bize datenschutz@example.com adresinden yazın.
+Bu hakları kullanmak için bize mektup gönderin. Adresimiz “Veri sorumlusu” bölümündedir.
 
-Bildirim en son {{date:2026-12-26}} tarihinde güncellendi.
+Bildirim en son {{date:2026-12-27}} tarihinde güncellendi.

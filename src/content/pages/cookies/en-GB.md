@@ -117,10 +117,10 @@ Under Articles 15 to 21 of the UK GDPR and the GDPR, you have the right of acces
 
 ## Contact
 
-The controller is Musterfirma GmbH, Musterstraße 1, 12345 Musterstadt, Germany. We answer questions about cookies and data protection at datenschutz@example.com. The [privacy notice](page:privacy) explains which other data is processed when you visit.
+The controller is **{{COMPANY_NAME}}**, {{COMPANY_ADDRESS}}. Please send questions about cookies and data protection by post to this address. The [privacy notice](page:privacy) explains which other data is processed when you visit.
 
 ## Changes
 
 Should we add a service, change a provider or alter a lifetime, we will update this policy beforehand. If anything material changes, we will ask for your consent again.
 
-Last updated: {{date:2026-12-26}}
+Last updated: {{date:2026-12-27}}

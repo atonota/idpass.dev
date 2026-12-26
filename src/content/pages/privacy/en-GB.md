@@ -11,7 +11,7 @@ This notice covers this website only, not the product {{PRODUCT_NAME}}. It expla
 
 ## Controller
 
-The controller for this website is Musterfirma GmbH, Musterstraße 1, 12345 Musterstadt, Germany. You can reach us at datenschutz@example.com.
+The controller for this website is **{{COMPANY_NAME}}**, {{COMPANY_ADDRESS}}. You can reach us by post at this address.
 
 ## The key points
 
@@ -61,6 +61,6 @@ Some links lead to other websites, for example to GitHub or to the project docum
 
 ## Your rights
 
-You have the right of access, rectification, erasure and restriction of processing. You may object to processing and ask for your data to be transferred. You can also complain to a data protection supervisory authority. To use these rights, write to us at datenschutz@example.com.
+You have the right of access, rectification, erasure and restriction of processing. You may object to processing and ask for your data to be transferred. You can also complain to a data protection supervisory authority. To use these rights, write to us by post at the address in the “Controller” section.
 
-Last updated: {{date:2026-12-26}}
+Last updated: {{date:2026-12-27}}
