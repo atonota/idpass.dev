@@ -8,7 +8,7 @@ demo: true
 
 ## Warum eine Checkliste
 
-Ein Privatkunde will vor allem schnell hinein. Ein Geschäftskunde kommt mit einem Fragenkatalog. Er will seine eigene Firmenanmeldung mitbringen, Rollen selbst verteilen und bei der nächsten Prüfung Belege auf den Tisch legen. In Gesprächen mit 42 SaaS-Teams sind uns immer wieder dieselben Lücken begegnet. Oft fielen sie erst auf, als der erste große Vertrag schon unterschrieben war. Diese Liste sammelt sie, damit Sie sie vorher schließen.
+Ein Privatkunde will vor allem schnell hinein. Ein Geschäftskunde kommt mit einem Fragenkatalog. Er will seine eigene Firmenanmeldung mitbringen, Rollen selbst verteilen und bei der nächsten Prüfung Belege auf den Tisch legen. <!-- demo -->In Gesprächen mit 42 SaaS-Teams sind uns immer wieder dieselben Lücken begegnet. Oft fielen sie erst auf, als der erste große Vertrag schon unterschrieben war.<!-- /demo --> Diese Liste sammelt sie, damit Sie sie vorher schließen.
 
 ## Konten und Plattformen
 

@@ -9,7 +9,7 @@ demo: true
 
 ## 1. Scope
 
-These terms apply to the use of this website. The operator is Musterfirma GmbH, Musterstraße 1, 12345 Musterstadt, Germany. Separate contracts govern the use of {{PRODUCT_NAME}}.
+These terms apply to the use of this website. <!-- demo -->The operator is Musterfirma GmbH, Musterstraße 1, 12345 Musterstadt, Germany.<!-- /demo --> Separate contracts govern the use of {{PRODUCT_NAME}}.
 
 ## 2. Information only, no offer
 

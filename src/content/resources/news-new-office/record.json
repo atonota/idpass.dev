@@ -9,5 +9,6 @@
   "product_ids": ["idp-pass"],
   "date": "2026-09-08",
   "demo": true,
+  "demo_whole": true,
   "demo_note": "The office, its address, size and staff numbers are demo content. Real: project documents are written in Turkish first."
 }

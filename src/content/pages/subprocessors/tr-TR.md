@@ -7,7 +7,7 @@ status: "published"
 demo: true
 ---
 
-Bazı işler için uzman şirketlerle çalışırız. Bu şirketlere alt veri işleyen denir. Alt veri işleyenler kişisel verileri yalnız bizim adımıza işler. Verileri yalnız bizim talimatımızla işlerler. Her şirketle GDPR'ın 28. maddesine uygun bir sözleşme yaparız.
+Bazı işler için uzman şirketlerle çalışırız. Bu şirketlere alt veri işleyen denir. Alt veri işleyenler kişisel verileri yalnız bizim adımıza işler. Verileri yalnız bizim talimatımızla işlerler. <!-- demo -->Her şirketle GDPR'ın 28. maddesine uygun bir sözleşme yaparız.<!-- /demo -->
 
 ## Güncel liste
 
@@ -18,9 +18,13 @@ Bazı işler için uzman şirketlerle çalışırız. Bu şirketlere alt veri i�
 | Cloudflare | Alan adının DNS kayıtları | |
 | GitHub Pages | Bu sitenin yayını | |
 
+<!-- demo -->
+
 ## Listedeki değişiklikler
 
 Yeni bir alt veri işleyeni 30 gün önceden duyururuz. Müşteriler bu süre içinde itiraz edebilir. Kurallar [veri işleme sözleşmesinde](page:data_processing) yazılıdır.
+
+<!-- /demo -->
 
 Bu siteyi {{HOSTING_NAME}} yayınlar. Bunun ne anlama geldiğini [gizlilik bildirimi](page:privacy) anlatır.
 

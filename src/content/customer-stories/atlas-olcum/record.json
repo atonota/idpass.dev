@@ -5,6 +5,7 @@
   "image": "story-atlas",
   "order": 3,
   "demo": true,
+  "demo_whole": true,
   "demo_note": "Fictional customer story. The company, the people, the pilot, the dates and every figure are invented. The product rules and statuses it mentions are real.",
   "date": "2026-11-19",
   "product_ids": ["idp-pass", "strong-auth", "verify"],

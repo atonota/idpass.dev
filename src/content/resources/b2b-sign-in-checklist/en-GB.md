@@ -8,7 +8,7 @@ demo: true
 
 ## Why a checklist
 
-A consumer mostly wants to get in quickly. A business customer arrives with a questionnaire. They want to bring their own company sign-in, hand out roles themselves and put evidence on the table at the next audit. In conversations with 42 SaaS teams we met the same gaps again and again. Often they came to light only after the first large contract had been signed. This list gathers them so that you can close them beforehand.
+A consumer mostly wants to get in quickly. A business customer arrives with a questionnaire. They want to bring their own company sign-in, hand out roles themselves and put evidence on the table at the next audit. <!-- demo -->In conversations with 42 SaaS teams we met the same gaps again and again. Often they came to light only after the first large contract had been signed.<!-- /demo --> This list gathers them so that you can close them beforehand.
 
 ## Accounts and platforms
 

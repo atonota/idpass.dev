@@ -31,7 +31,7 @@ Bir zayıf nokta mı fark ettiniz? Lütfen onu herkese açık bir konu olarak de
 
 Platformun verileri Almanya'daki veri merkezlerinde (AB) durur.
 
-Müşterilerimiz adına veriyi nasıl işlediğimizi [veri işleme sözleşmesi](page:data_processing) özetler. Bu işe katkıda bulunan hizmet sağlayıcıları [alt veri işleyenler](page:subprocessors) listesinde tek tek bulabilirsiniz.
+<!-- demo -->Müşterilerimiz adına veriyi nasıl işlediğimizi [veri işleme sözleşmesi](page:data_processing) özetler.<!-- /demo --> Bu işe katkıda bulunan hizmet sağlayıcıları [alt veri işleyenler](page:subprocessors) listesinde tek tek bulabilirsiniz.
 
 ## İşletim ve destek
 
