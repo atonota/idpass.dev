@@ -35,8 +35,10 @@ export function contentCommitDates() {
     throw new Error('Page dates come from the git history, but this clone is shallow. Fetch the full history (actions/checkout with fetch-depth: 0).');
   }
   // Newest first: the first date seen for a path is its last change. %cs is the committer date.
+  // --cc also lists a file that a merge commit itself changed (it differs from every parent), as
+  // `git log -- <file>` does; without it an edit made while merging would not count.
   let date = null;
-  for (const line of git(['log', '--format=%x00%cs', '--name-only', '--', 'src/content']).split('\n')) {
+  for (const line of git(['log', '--cc', '--format=%x00%cs', '--name-only', '--', 'src/content']).split('\n')) {
     if (line.startsWith('\u0000')) date = line.slice(1);
     else if (line && date && !cache.has(line)) cache.set(line, date);
   }
