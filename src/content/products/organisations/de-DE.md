@@ -36,11 +36,15 @@ Die Grundidee erklärt der Beitrag [Anmeldung ist keine Berechtigung](resource:s
 
 Ihre Kunden können für ihre Organisation die eigene Firmenanmeldung vorschreiben. Deren Beschäftigte melden sich dann nicht mehr mit einem privaten Konto an. Der Firmenanbieter muss bestätigen, dass eine E-Mail-Adresse geprüft ist. Fehlt diese Regel, braucht er einen freigegebenen Ausnahmeeintrag. Dabei gilt das Vier-Augen-Prinzip: Eine Person beantragt den Eintrag, eine zweite gibt ihn frei. Mehr dazu in der Lösung [Verpflichtende Firmenanmeldung](solution:company-enforced-sign-in).
 
+<!-- demo -->
+
 ## Preise
 
 Organisations ergänzt einen Plan von {{PRODUCT_NAME}}. Alle Preise verstehen sich pro Monat in Euro zuzüglich Umsatzsteuer.
 
 <div data-embed="pricing"></div>
+
+<!-- /demo -->
 
 ## Häufige Fragen
 

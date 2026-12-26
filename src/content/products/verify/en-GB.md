@@ -34,11 +34,15 @@ If the camera will not start, the person switches to their phone or chooses anot
 
 Raw document and face data never reach the decision record. It holds only the result and its evidence. Platform data is kept in data centres in Germany (EU). Data held by the verification provider is kept apart. Its region will be known once a provider is chosen.
 
+<!-- demo -->
+
 ## Pricing
 
 Verify is an add-on to a {{PRODUCT_NAME}} plan. All prices are per month in euros, excluding VAT.
 
 <div data-embed="pricing"></div>
+
+<!-- /demo -->
 
 ## Frequently asked questions
 

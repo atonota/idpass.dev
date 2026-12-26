@@ -41,7 +41,7 @@ const restGroups = groups.map((g) => ({ ...g, items: g.items.filter((r) => r !==
 
 <div class:list={['listing', `listing--${page}`]} data-listing={page}>
   {count && <p class="listing-count muted">{plural(locale, count, items.length)}</p>}
-  {items.length === 0 && <p>{t(locale, 'listing.empty')}</p>}
+  {items.length === 0 && page !== 'careers' && <p>{t(locale, 'listing.empty')}</p>}
 
   {
     page === 'resources' && groupBy && (
@@ -114,7 +114,8 @@ const restGroups = groups.map((g) => ({ ...g, items: g.items.filter((r) => r !==
             </div>
           </fieldset>
         )}
-        <div class="table-wrap roles" tabindex="0" data-scroll-box role="region" aria-label={`${t(locale, 'jobs.title')}, ${t(locale, 'body.table')}`}>
+        {/* Without published job adverts the block says so in one sentence instead of an empty table. */}
+        {items.length === 0 ? <p>{t(locale, 'listing.empty')}</p> : <div class="table-wrap roles" tabindex="0" data-scroll-box role="region" aria-label={`${t(locale, 'jobs.title')}, ${t(locale, 'body.table')}`}>
           <table>
             <thead>
               <tr>
@@ -142,7 +143,7 @@ const restGroups = groups.map((g) => ({ ...g, items: g.items.filter((r) => r !==
               ))}
             </tbody>
           </table>
-        </div>
+        </div>}
       </section>
     ) : (
       <div class="listing-groups" id="all">

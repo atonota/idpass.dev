@@ -41,12 +41,16 @@ Ekibimiz Almanca, İngilizce ve Türkçe yanıt verir.
 
 </details>
 
+<!-- demo -->
+
 <details>
 <summary>Destek fiyata dâhil mi?</summary>
 
 Evet. Destek her planın parçasıdır.
 
 </details>
+
+<!-- /demo -->
 
 <details>
 <summary>Mesai dışında bir arıza olursa ne yaparım?</summary>

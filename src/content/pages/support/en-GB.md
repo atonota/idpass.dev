@@ -41,12 +41,16 @@ Our team answers in German, English and Turkish.
 
 </details>
 
+<!-- demo -->
+
 <details>
 <summary>Is support included in the price?</summary>
 
 Yes. Support is part of every plan.
 
 </details>
+
+<!-- /demo -->
 
 <details>
 <summary>What do I do if something breaks outside office hours?</summary>

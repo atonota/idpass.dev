@@ -30,11 +30,15 @@ Mit Wiederherstellungscodes kommen Sie zurück in Ihr Konto.
 
 Ein gespeichertes Gerät ist kein Identitätsnachweis. Entfernen Sie ein solches Gerät, enden alle Sitzungen, die darauf laufen. Bei der Abmeldung wählen Sie den Umfang: diese Sitzung, eine andere Sitzung oder alle Geräte.
 
+<!-- demo -->
+
 ## Preise
 
 Strong Auth ergänzt einen Plan von {{PRODUCT_NAME}}. Zweiter Schritt und Passkeys sind bereits im Plan Business enthalten. Das Modul legt Hardwareschlüssel, Wiederherstellung und Geräteverwaltung obendrauf. Alle Preise verstehen sich pro Monat in Euro zuzüglich Umsatzsteuer.
 
 <div data-embed="pricing"></div>
+
+<!-- /demo -->
 
 ## Häufige Fragen
 

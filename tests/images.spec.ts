@@ -186,7 +186,8 @@ test('the home pages keep the moving logo as the first view and show photos furt
     const html = readFileSync(join(DIST, `${home.path}.html`), 'utf8');
     expect(html, l.code).toContain('class="hero-logo"');
     expect(html, l.code).not.toContain('fetchpriority="high"');
-    expect((html.match(/<picture\b/g) ?? []).length, `${l.code} photos on the home page`).toBeGreaterThanOrEqual(5);
+    // The photo story of one working day is sample content and is not built (26 Dec 2026).
+    expect((html.match(/<picture\b/g) ?? []).length, `${l.code} photos on the home page`).toBeGreaterThanOrEqual(3);
   }
 });
 

@@ -10,7 +10,6 @@
     {
       "id": "status",
       "type": "statusboard",
-      "demo": true,
       "title": { "de-DE": "Sicherheitsstand auf einen Blick", "en-GB": "Security status at a glance", "tr-TR": "Bir bakışta güvenlik durumu" },
       "lead": { "de-DE": "Die Übersicht zeigt jede Schutzmaßnahme auf einen Blick.", "en-GB": "The board shows each safeguard at a glance.", "tr-TR": "Bu tablo her korumayı bir bakışta gösterir." },
       "items": [
@@ -54,7 +53,6 @@
     {
       "id": "faq",
       "type": "faq",
-      "demo": true,
       "title": { "de-DE": "Fragen zur Sicherheit", "en-GB": "Questions about security", "tr-TR": "Güvenlikle ilgili sorular" },
       "items": [
         {

@@ -30,4 +30,4 @@ The article [Signing in is not permission](resource:signing-in-not-permission) e
 
 ## Your next step
 
-A new customer with rules of their own is a matter of configuration, not a new project. To get started, we recommend [Integration onboarding](service:onboarding). If you already run your own sign-in today, [Migration](service:migration) plans the move of your accounts. The technical details are in the guide [Connect an application over OIDC](resource:connect-oidc).
+A new customer with rules of their own is a matter of configuration, not a new project. <!-- demo -->To get started, we recommend [Integration onboarding](service:onboarding).<!-- /demo --> <!-- demo -->If you already run your own sign-in today, [Migration](service:migration) plans the move of your accounts.<!-- /demo --> The technical details are in the guide [Connect an application over OIDC](resource:connect-oidc).
