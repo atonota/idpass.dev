@@ -11,7 +11,7 @@ Bu politika, sitenin çerezleri ve benzer teknikleri nasıl ele aldığını anl
 
 ## Bugünkü durum
 
-Bu site ziyaretleri üç hizmetle ölçer: Google Analytics 4, Yandex Metrica ve Microsoft Clarity. Site bu hizmetleri Google Tag Manager ile yükler. Tag Manager yalnız bildirimde ölçüme ya da pazarlamaya izin verince yüklenir. Üç ölçüm hizmeti yalnız ölçüme izin verirseniz çalışır. İzin vermezseniz site hiçbir çerez bırakmaz. Site bu sağlayıcılardan hiçbir şey de yüklemez. Onayınızı sayfanın altındaki “Çerez ayarları” bağlantısıyla istediğiniz an geri alabilirsiniz.
+Bu site ziyaretleri üç hizmetle ölçer: Google Analytics 4, Yandex Metrica ve Microsoft Clarity. Site bu hizmetleri Google Tag Manager ile yükler. Tag Manager yalnız bildirimde ölçüme ya da pazarlamaya izin verince yüklenir. Üç ölçüm hizmeti yalnız ölçüme izin verirseniz çalışır. İkisine de izin vermezseniz site hiçbir çerez bırakmaz. Site bu sağlayıcılardan hiçbir şey de yüklemez. Onayınızı sayfanın altındaki “Çerez ayarları” bağlantısıyla istediğiniz an geri alabilirsiniz.
 
 ## Çerez ve benzer teknikler nedir?
 
@@ -131,7 +131,7 @@ Veri sorumlusu **{{COMPANY_NAME}}** şirketidir. Şirketin adresi şudur:
 
 {{COMPANY_ADDRESS}}
 
-Çerezlerle ve veri korumayla ilgili sorularınızı bu adrese mektupla gönderebilirsiniz. Ziyaret sırasında işlenen diğer verileri [gizlilik bildirimi](page:privacy) anlatır.
+Çerezlerle ve veri korumayla ilgili sorularınızı bu adrese mektupla gönderebilirsiniz. Zarfa alıcı olarak {{COMPANY_NAME}} yazın. Ziyaret sırasında işlenen diğer verileri [gizlilik bildirimi](page:privacy) anlatır.
 
 ## Değişiklikler
 

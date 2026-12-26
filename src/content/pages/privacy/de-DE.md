@@ -14,7 +14,7 @@ Verantwortlich für diese Website ist die **{{COMPANY_NAME}}** Die Anschrift lau
 
 {{COMPANY_ADDRESS}}
 
-Sie erreichen uns per Post unter dieser Adresse.
+Sie erreichen uns per Post unter dieser Adresse. Nennen Sie als Empfänger bitte {{COMPANY_NAME}}
 
 ## Das Wichtigste in Kürze
 

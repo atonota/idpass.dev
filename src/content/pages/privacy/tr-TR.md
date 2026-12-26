@@ -16,7 +16,7 @@ Veri sorumlusu, verilerinizi işleyen ve bundan sorumlu olan şirkettir. Bu site
 
 {{COMPANY_ADDRESS}}
 
-Bize bu adrese mektup göndererek ulaşabilirsiniz.
+Bize bu adrese mektup göndererek ulaşabilirsiniz. Zarfa alıcı olarak {{COMPANY_NAME}} yazın.
 
 ## Kısaca
 
@@ -46,7 +46,7 @@ Sayfanın altındaki “Çerez ayarları” bağlantısı bildirimi istediğiniz
 
 ## Ziyaret ölçümü
 
-Ölçüme ya da pazarlamaya izin verirseniz site Google Tag Manager'ı yükler. Ölçüme de izin verirseniz Tag Manager üç hizmeti yükler. Bu hizmetler sitenin nasıl kullanıldığını gösterir. Hizmetlerin sağlayıcıları şunlardır:
+Ölçüme ya da pazarlamaya izin verirseniz site Google Tag Manager'ı yükler. Ölçüme izin verirseniz Tag Manager üç hizmeti yükler. Bu hizmetler sitenin nasıl kullanıldığını gösterir. Hizmetlerin sağlayıcıları şunlardır:
 
 - Google Tag Manager ve Google Analytics 4 hizmetlerini Google Ireland Limited şirketi sağlar. Şirket İrlanda'nın Dublin kentindedir.
 - Yandex Metrica hizmetinin sağlayıcısı duruma göre değişir. GDPR ya da Birleşik Krallık hukuku geçerliyse sağlayıcı Air Smart Advertising Solutions FZ-LLC şirketidir. Öteki durumlarda sağlayıcı Rusya'daki YANDEX LLC şirketidir.
@@ -77,7 +77,7 @@ KVKK'nın 11. maddesi ve GDPR size bazı haklar verir. Bu haklar şunlardır:
 - İşlemenin sınırlanmasını isteyebilirsiniz.
 - İşlemeye itiraz edebilirsiniz.
 - Verilerinizin başka bir yere aktarılmasını isteyebilirsiniz.
-- Bir veri koruma kurumuna şikâyette bulunabilirsiniz. Türkiye'de bu kurum Kişisel Verileri Koruma Kurulu'dur.
+- Bir veri koruma kurumuna şikâyette bulunabilirsiniz. Türkiye'de bu kurum Kişisel Verileri Koruma Kuruludur.
 
 Bu hakları kullanmak için bize mektup gönderin. Adresimiz “Veri sorumlusu” bölümündedir.
 

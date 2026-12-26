@@ -14,7 +14,7 @@ The controller for this website is **{{COMPANY_NAME}}** The company's address is
 
 {{COMPANY_ADDRESS}}
 
-You can reach us by post at this address.
+You can reach us by post at this address. Please address your letter to {{COMPANY_NAME}}
 
 ## The key points
 
