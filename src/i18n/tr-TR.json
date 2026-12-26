@@ -299,6 +299,7 @@
     "defaultImageAlt": "{product}: lacivert zemin üzerinde logonun renkleri"
   },
   "consent": {
+    "skip": "Çerez ayarlarına geç",
     "label": "Çerez onayı",
     "title": "Seçim sizin, veri sizin",
     "text": "Onay verirseniz ziyaretleri Google Analytics, Yandex Metrica ve Microsoft Clarity ile ölçeriz. Onayınızdan önce bu hizmetler yüklenmez. Reddetmek kabul etmek kadar kolaydır. Seçiminizi istediğiniz zaman değiştirebilirsiniz.",

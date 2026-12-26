@@ -30,4 +30,4 @@ Bu ayrımın neden bu kadar önemli olduğunu [Giriş yetki değildir](resource:
 
 ## Sonraki adımınız
 
-Kendi kurallarıyla gelen yeni bir müşteri için yeni bir proje gerekmez. Ayar yapmanız yeterlidir. Başlangıç için [Bağlantı kurulumu](service:onboarding) hizmetini öneririz. Bugün kendi giriş sisteminiz varsa [Eski giriş sisteminden geçiş](service:migration) hizmeti hesaplarınızın taşınmasını planlar. Teknik ayrıntıları [Uygulamayı OIDC ile bağlayın](resource:connect-oidc) rehberinde bulursunuz.
+Kendi kurallarıyla gelen yeni bir müşteri için yeni bir proje gerekmez. Ayar yapmanız yeterlidir. <!-- demo -->Başlangıç için [Bağlantı kurulumu](service:onboarding) hizmetini öneririz.<!-- /demo --> <!-- demo -->Bugün kendi giriş sisteminiz varsa [Eski giriş sisteminden geçiş](service:migration) hizmeti hesaplarınızın taşınmasını planlar.<!-- /demo --> Teknik ayrıntıları [Uygulamayı OIDC ile bağlayın](resource:connect-oidc) rehberinde bulursunuz.

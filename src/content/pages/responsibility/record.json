@@ -6,7 +6,7 @@
   "order": 4,
   "parent": "company",
   "demo": true,
-  "demo_note": "Real: MIT licence, the identity layer and the application framework stay unchanged, the WCAG 2.2 AA target, no trackers on the website. Demo: the other figures and the environment and people measures.",
+  "demo_note": "Real: MIT licence, the identity layer and the application framework stay unchanged, the WCAG 2.2 AA target, no analytics tool before consent on the website. Demo: the other figures and the environment and people measures.",
   "stats": [
     { "value": 1, "format": "percent", "demo": true,
       "label": { "de-DE": "Ökostrom in unseren Büros", "en-GB": "Renewable electricity in our offices", "tr-TR": "Ofislerimizde yenilenebilir elektrik" } },
@@ -15,6 +15,6 @@
     { "value": 5, "format": "number", "demo": true,
       "label": { "de-DE": "Tage pro Jahr für Open-Source-Beiträge", "en-GB": "Days a year for open-source contributions", "tr-TR": "Açık kaynak katkılarına yılda ayrılan gün" } },
     { "value": 0, "format": "number",
-      "label": { "de-DE": "Tracker auf dieser Website", "en-GB": "Trackers on this website", "tr-TR": "Bu sitede izleme aracı" } }
+      "label": { "de-DE": "Analysewerkzeuge ohne Ihre Einwilligung", "en-GB": "Analytics tools without your consent", "tr-TR": "Onayınız olmadan yüklenen ölçüm aracı" } }
   ]
 }

@@ -30,11 +30,15 @@ Recovery codes bring you back into your account.
 
 A saved device is not proof of identity. When you forget a device, all sessions on that device end. When you sign out, you choose the scope: this session, another session or all devices.
 
+<!-- demo -->
+
 ## Pricing
 
 Strong Auth is an add-on to a {{PRODUCT_NAME}} plan. The second step and passkeys are already part of the Business plan. The module adds hardware keys, recovery and device management on top. All prices are per month in euros, excluding VAT.
 
 <div data-embed="pricing"></div>
+
+<!-- /demo -->
 
 ## Frequently asked questions
 

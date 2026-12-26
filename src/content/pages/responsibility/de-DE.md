@@ -15,10 +15,17 @@ Eine Anmeldung ist die Türklinke, die Menschen jeden Tag drücken, oft mehrmals
 
 ## Umwelt
 
+- Diese Website lädt Analysewerkzeuge erst nach Ihrer Einwilligung. Schriften von fremden Servern lädt sie nicht. Das spart auf jedem Gerät Daten und Energie.
+
+<!-- demo -->
+
 - Alle unsere Büros beziehen Strom aus erneuerbaren Quellen.
 - Für Reisen unter sechs Stunden nehmen wir die Bahn statt des Flugzeugs.
-- Diese Website lädt keine Tracker und keine Schriften von fremden Servern. Das spart auf jedem Gerät Daten und Energie.
 - Gebrauchte Laptops lassen wir aufbereiten und geben sie an gemeinnützige Organisationen weiter.
+
+<!-- /demo -->
+
+<!-- demo -->
 
 ## Menschen
 
@@ -27,11 +34,13 @@ Eine Anmeldung ist die Türklinke, die Menschen jeden Tag drücken, oft mehrmals
 - Wir fördern Frauen in technischen Rollen, zum Beispiel mit Mentoring und Praktika.
 - Wer einen Verstoß bemerkt, kann ihn sicher über unser [Hinweisgebersystem](page:speak_up) melden.
 
+<!-- /demo -->
+
 ## Open Source
 
 Der eigene Code von {{PRODUCT_NAME}} steht unter der MIT-Lizenz. Jede Person kann ihn lesen, prüfen und weiterverwenden. Das Produkt hat ein eigenes öffentliches [Repository](ext:productRepo).
 
-Wir bauen auf Open-Source-Komponenten auf, die unter ihren eigenen Lizenzen stehen. Wir kopieren ihren Code nicht und verändern ihn nicht. Finden wir dort einen Fehler, melden wir ihn dort, wo er für alle behoben werden kann. Wer von offener Software lebt, sollte ihr auch etwas zurückgeben: Jede Person im Team hat fünf Arbeitstage im Jahr für eigene Beiträge zu Open-Source-Projekten.
+Wir bauen auf Open-Source-Komponenten auf, die unter ihren eigenen Lizenzen stehen. Wir kopieren ihren Code nicht und verändern ihn nicht. Finden wir dort einen Fehler, melden wir ihn dort, wo er für alle behoben werden kann. <!-- demo -->Wer von offener Software lebt, sollte ihr auch etwas zurückgeben: Jede Person im Team hat fünf Arbeitstage im Jahr für eigene Beiträge zu Open-Source-Projekten.<!-- /demo -->
 
 ## Barrierefreiheit
 

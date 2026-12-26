@@ -30,4 +30,4 @@ Warum die Trennung so viel ausmacht, erklärt der Beitrag [Anmeldung ist keine B
 
 ## Ihr nächster Schritt
 
-Ein neuer Kunde mit eigenen Regeln ist eine Frage der Einrichtung, kein neues Projekt. Für den Einstieg empfehlen wir das [Integrations-Onboarding](service:onboarding). Betreiben Sie heute schon eine eigene Anmeldung, plant die [Migration](service:migration) den Umzug Ihrer Konten. Die technischen Einzelheiten stehen im Leitfaden [Anwendung per OIDC anbinden](resource:connect-oidc).
+Ein neuer Kunde mit eigenen Regeln ist eine Frage der Einrichtung, kein neues Projekt. <!-- demo -->Für den Einstieg empfehlen wir das [Integrations-Onboarding](service:onboarding).<!-- /demo --> <!-- demo -->Betreiben Sie heute schon eine eigene Anmeldung, plant die [Migration](service:migration) den Umzug Ihrer Konten.<!-- /demo --> Die technischen Einzelheiten stehen im Leitfaden [Anwendung per OIDC anbinden](resource:connect-oidc).

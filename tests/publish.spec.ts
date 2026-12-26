@@ -1,7 +1,8 @@
 import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 import { expect, test } from '@playwright/test';
-import { SEARCH_BOTS, TRAINING_BOTS, robotsContent, robotsTxt } from '../src/lib/robots.mjs';
+import { AI_CRAWLERS, AI_TRAINING_CRAWLERS as TRAINING_BOTS, SEARCH_CRAWLERS as SEARCH_BOTS, robotsTxt } from 'bulunabilirlik/crawlers';
+import { CONTEXT_PARAMS, robotsContent } from '../src/lib/robots.mjs';
 
 // Owner's decision, 26 Dec 2026: every AI crawler may read, quote and learn from the site. These model
 // training and dataset crawlers are named in the decision, so the test keeps its own copy of the list.
@@ -113,7 +114,7 @@ test.describe('search indexing switch', () => {
     expect(robotsContent({ indexable: true, searchIndexing: true })).toBe('max-image-preview:large');
     expect(robotsContent({ indexable: false, searchIndexing: true })).toBe('noindex');
     // robots.txt allows search crawlers in either state and names the sitemap.
-    const txt = robotsTxt({ siteRoot: 'https://idpass.dev/' });
+    const txt = robotsTxt({ siteRoot: 'https://idpass.dev/', cleanParams: CONTEXT_PARAMS });
     expect(txt).toContain('User-agent: *\nAllow: /');
     expect(txt).toContain('Sitemap: https://idpass.dev/sitemap.xml');
   });
@@ -122,7 +123,8 @@ test.describe('search indexing switch', () => {
     // Owner's decision, 24 Dec 2026: the site is open to search engines.
     expect(SEARCH_INDEXING, 'the owner allowed indexing').toBe(true);
     const pages = builtPages();
-    expect(pages.length).toBeGreaterThan(150);
+    // Sample content is not built (26 Dec 2026), so the site has about a hundred pages today.
+    expect(pages.length).toBeGreaterThan(100);
     for (const file of pages) {
       const html = readFileSync(file, 'utf8');
       const where = file.slice(DIST.length + 1);
@@ -134,15 +136,17 @@ test.describe('search indexing switch', () => {
       expect(html, `${where}: no notice bar`).not.toContain('data-demo-notice');
     }
     const robots = readFileSync(join(DIST, 'robots.txt'), 'utf8');
-    expect(robots).toBe(robotsTxt({ siteRoot: 'https://idpass.dev/' }));
+    // robots.txt comes from the bulunabilirlik package (settings: bulunabilirlik.config.mjs).
+    expect(robots).toBe(robotsTxt({ siteRoot: 'https://idpass.dev/', cleanParams: CONTEXT_PARAMS }));
     // Groups (RFC 9309): search crawlers, AI training and dataset crawlers and * may read everything.
     const groups = robots.split(/\n\s*\n/).map((block) => block.split('\n').filter((l) => l && !l.startsWith('#')));
     const groupOf = (bot: string) => groups.find((g) => g.includes(`User-agent: ${bot}`));
-    expect(TRAINING_BOTS).toEqual(expect.arrayContaining(AI_TRAINING_BOTS));
+    // The package names every crawler of the decision (Amazonbot is in its AI search list).
+    expect(AI_CRAWLERS).toEqual(expect.arrayContaining(AI_TRAINING_BOTS));
     for (const bot of [...SEARCH_BOTS, ...AI_TRAINING_BOTS, ...TRAINING_BOTS, '*']) expect(groupOf(bot), bot).toContain('Allow: /');
     expect(robots, 'no crawler is blocked').not.toMatch(/^Disallow:/m);
-    expect(groupOf('*')).toContain('Clean-param: intent&product_id&service_id&solution_id&job_id /');
-    for (const line of robots.split('\n')) expect(line, 'strict robots.txt syntax').toMatch(/^(#.*|User-agent: \S+|Allow: \/|Clean-param: \S+ \/|Sitemap: https:\/\/\S+|)$/);
+    expect(robots).toMatch(/^Clean-param: intent&product_id&service_id&solution_id&job_id \/$/m);
+    for (const line of robots.split('\n')) expect(line, 'strict robots.txt syntax').toMatch(/^(#.*|User-[aA]gent: \S+|Allow: \/|Content-Signal: [a-z-]+=(yes|no)(, [a-z-]+=(yes|no))*|Content-Usage: [a-z-]+=[yn](, [a-z-]+=[yn])*|Clean-param: \S+ \/|Sitemap: https:\/\/\S+|)$/);
   });
 
   test('every route answers at the root address', async ({ request }) => {

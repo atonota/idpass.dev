@@ -8,7 +8,7 @@ demo: true
 
 ## Neden bir kontrol listesi?
 
-Bireysel bir kullanıcı çoğu zaman tek bir şey ister: hızla içeri girmek. Şirket müşterisi ise kapıya bir soru listesiyle gelir. Kendi şirket girişini getirmek, rolleri kendisi dağıtmak ve bir sonraki denetimde kanıtları masaya koymak ister. 42 SaaS ekibiyle konuştuk ve dönüp dolaşıp aynı boşluklara rastladık. Çoğu, ilk büyük sözleşmenin mürekkebi kuruduktan sonra gün yüzüne çıktı. Bu liste o boşlukları bir araya getirir. Siz de onları sözleşmeden önce kapatın.
+Bireysel bir kullanıcı çoğu zaman tek bir şey ister: hızla içeri girmek. Şirket müşterisi ise kapıya bir soru listesiyle gelir. Kendi şirket girişini getirmek, rolleri kendisi dağıtmak ve bir sonraki denetimde kanıtları masaya koymak ister. <!-- demo -->42 SaaS ekibiyle konuştuk ve dönüp dolaşıp aynı boşluklara rastladık. Çoğu, ilk büyük sözleşmenin mürekkebi kuruduktan sonra gün yüzüne çıktı.<!-- /demo --> Bu liste o boşlukları bir araya getirir. Siz de onları sözleşmeden önce kapatın.
 
 ## Hesaplar ve platformlar
 

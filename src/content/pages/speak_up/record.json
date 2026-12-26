@@ -6,5 +6,6 @@
   "order": 7,
   "parent": "company",
   "demo": true,
+  "demo_whole": true,
   "demo_note": "The reporting office, its process and the team behind it are demo content and need legal review. The deadlines of seven days and three months follow the EU Whistleblowing Directive."
 }

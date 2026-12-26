@@ -9,7 +9,7 @@ demo: true
 
 ## 1. Geltungsbereich
 
-Diese Bedingungen gelten für die Nutzung dieser Website. Betreiberin ist die Musterfirma GmbH, Musterstraße 1, 12345 Musterstadt, Deutschland. Für die Nutzung von {{PRODUCT_NAME}} gelten eigene Verträge.
+Diese Bedingungen gelten für die Nutzung dieser Website. <!-- demo -->Betreiberin ist die Musterfirma GmbH, Musterstraße 1, 12345 Musterstadt, Deutschland.<!-- /demo --> Für die Nutzung von {{PRODUCT_NAME}} gelten eigene Verträge.
 
 ## 2. Nur Information, kein Angebot
 

@@ -17,6 +17,7 @@ import { DEFAULT_LOCALE } from '../i18n/locales.mjs';
 import { t } from '../i18n/index.mjs';
 import { PRODUCT_NAME, SEARCH_INDEXING } from '../site.config.mjs';
 import { robotsContent } from '../lib/robots.mjs';
+import { alternateLinks, headLinks } from 'bulunabilirlik/head';
 import { loadSite, type Locale } from '../lib/content';
 import { absoluteOf, hrefOf } from '../lib/routes.mjs';
 import { metaDescription, pageMeta } from '../lib/seo';
@@ -40,6 +41,7 @@ const site = await loadSite();
 const own = routeKey ? site.index.get(routeKey, locale) : null;
 const alternates = indexable && routeKey ? site.index.alternates(routeKey) : [];
 const xDefault = alternates.find((r: any) => r.locale === DEFAULT_LOCALE);
+const languageLinks = { alternates: alternates.map((r: any) => ({ hreflang: r.locale, href: absoluteOf(r.path) })), xDefault: xDefault ? absoluteOf(xDefault.path) : undefined };
 const pageTitle = fullTitle ? title : `${title} | ${PRODUCT_NAME}`;
 const robots = robotsContent({ indexable: indexable && !!own, searchIndexing: SEARCH_INDEXING });
 const record = routeKey ? site.byKey.get(routeKey) : undefined;
@@ -58,11 +60,10 @@ const icon = hrefOf('brand/favicon-48.png');
     <title>{pageTitle}</title>
     <meta name="description" content={description} />
     <meta name="color-scheme" content="light dark" />
-    {indexable && own && <link rel="canonical" href={absoluteOf(own.path)} />}
     {robots && <meta name="robots" content={robots} />}
     {robots && <meta name="googlebot" content={robots} />}
-    {alternates.map((r: any) => <link rel="alternate" hreflang={r.locale} href={absoluteOf(r.path)} />)}
-    {xDefault && <link rel="alternate" hreflang="x-default" href={absoluteOf(xDefault.path)} />}
+    {/* Canonical and language links come from the shared bulunabilirlik package. */}
+    <Fragment set:html={indexable && own ? headLinks({ url: absoluteOf(own.path), ...languageLinks }) : alternateLinks(languageLinks)} />
     <meta name="theme-color" content={THEME_COLOR} />
     <meta property="og:type" content={meta.og.type} />
     <meta property="og:site_name" content={meta.og.siteName} />
@@ -105,13 +106,16 @@ const icon = hrefOf('brand/favicon-48.png');
   </head>
   <body>
     <a class="skip-link" href="#main">{t(locale, 'skip')}</a>
-    <Consent site={site} locale={locale} />
+    {/* The consent banner sits at the end of <body>, after the main content, so crawlers and screen
+        readers meet the page first. While the banner is shown, this second skip link leads to it. */}
+    <a class="consent-skip" href="#consent-title" data-consent-skip hidden>{t(locale, 'consent.skip')}</a>
     <Header site={site} locale={locale} routeKey={routeKey} />
     <main id="main" tabindex="-1">
       <slot />
     </main>
     <Footer site={site} locale={locale} />
     <div class="scrim" data-scrim aria-hidden="true"></div>
+    <Consent site={site} locale={locale} />
     <script>
       import '../scripts/site.ts';
     </script>

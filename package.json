@@ -24,7 +24,8 @@
   "dependencies": {
     "@fontsource-variable/outfit": "^5.3.0",
     "@fontsource/jetbrains-mono": "^5.3.0",
-    "astro": "^7.4.7"
+    "astro": "^7.4.7",
+    "bulunabilirlik": "github:atonota/bulunabilirlik#v0.2.0"
   },
   "devDependencies": {
     "@axe-core/playwright": "^4.13.0",

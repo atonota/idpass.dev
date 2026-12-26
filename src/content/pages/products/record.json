@@ -10,7 +10,6 @@
     {
       "id": "matrix",
       "type": "compare",
-      "demo": true,
       "title": {
         "de-DE": "Funktionen im Vergleich",
         "en-GB": "Feature matrix",
@@ -162,6 +161,7 @@
           ]
         },
         {
+          "demo": true,
           "label": {
             "de-DE": "Einstiegspreis pro Monat",
             "en-GB": "Entry price per month",

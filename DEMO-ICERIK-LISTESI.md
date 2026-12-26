@@ -148,7 +148,7 @@ Fotoğrafların kaynakları `GORSEL-KAYNAKLARI.md` dosyasındadır. Fotoğrafı 
 
 ### pages/careers
 
-- [ ] Kayıt verisi: `src/content/pages/careers/record.json`. İçinde 7 demo liste öğesi var. Not: Benefits, salary figures and the hiring steps are demo content. The way of working (tests first, open code, three languages) is real.
+- [ ] Kayıt verisi: `src/content/pages/careers/record.json`. İçinde 6 demo liste öğesi var. Not: Benefits, salary figures and the hiring steps are demo content. The way of working (tests first, open code, three languages) is real.
 - [ ] Almanca metin (yayında): `src/content/pages/careers/de-DE.md`
 - [ ] İngilizce metin (yayında): `src/content/pages/careers/en-GB.md`
 - [ ] Türkçe metin (yayında): `src/content/pages/careers/tr-TR.md`
@@ -194,7 +194,7 @@ Fotoğrafların kaynakları `GORSEL-KAYNAKLARI.md` dosyasındadır. Fotoğrafı 
 
 ### pages/home
 
-- [ ] Kayıt verisi: `src/content/pages/home/record.json`. İçinde 19 demo liste öğesi var. Not: Value propositions, statuses and the four sign-in steps are real product facts. The key figures, customer wordmarks and the quote are demo content.
+- [ ] Kayıt verisi: `src/content/pages/home/record.json`. İçinde 17 demo liste öğesi var. Not: Value propositions, statuses and the four sign-in steps are real product facts. The key figures, customer wordmarks and the quote are demo content.
 - [ ] Almanca metin (yayında): `src/content/pages/home/de-DE.md`
 - [ ] İngilizce metin (yayında): `src/content/pages/home/en-GB.md`
 - [ ] Türkçe metin (yayında): `src/content/pages/home/tr-TR.md`
@@ -244,7 +244,7 @@ Fotoğrafların kaynakları `GORSEL-KAYNAKLARI.md` dosyasındadır. Fotoğrafı 
 
 ### pages/responsibility
 
-- [ ] Kayıt verisi: `src/content/pages/responsibility/record.json`. İçinde 6 demo liste öğesi var. Not: Real: MIT licence, the identity layer and the application framework stay unchanged, the WCAG 2.2 AA target, no trackers on the website. Demo: the other figures and the environment and people measures.
+- [ ] Kayıt verisi: `src/content/pages/responsibility/record.json`. İçinde 6 demo liste öğesi var. Not: Real: MIT licence, the identity layer and the application framework stay unchanged, the WCAG 2.2 AA target, no analytics tool before consent on the website. Demo: the other figures and the environment and people measures.
 - [ ] Almanca metin (yayında): `src/content/pages/responsibility/de-DE.md`
 - [ ] İngilizce metin (yayında): `src/content/pages/responsibility/en-GB.md`
 - [ ] Türkçe metin (yayında): `src/content/pages/responsibility/tr-TR.md`
@@ -307,7 +307,7 @@ Fotoğrafların kaynakları `GORSEL-KAYNAKLARI.md` dosyasındadır. Fotoğrafı 
 
 ### pages/trust
 
-- [ ] Kayıt verisi: `src/content/pages/trust/record.json`. İçinde 6 demo liste öğesi var. Not: Real: the security principles (guideline product page, section Güvenlik kuralları), session cookie, PKCE and exact return address, hosting in data centres in Germany (EU), raw document and face data kept out of the decision record, the separate verification provider, the four environments and all licences. Real since 25 Dec 2026: the availability commitment of 99.5% and the recovery targets (IP-S01). Real since 26 Dec 2026: the 99.99% availability target, shown as a target and not as a commitment (IP-S01). Demo: the certificates, the penetration test and the offer of audit reports.
+- [ ] Kayıt verisi: `src/content/pages/trust/record.json`. İçinde 4 demo liste öğesi var. Not: Real: the security principles (guideline product page, section Güvenlik kuralları), session cookie, PKCE and exact return address, hosting in data centres in Germany (EU), raw document and face data kept out of the decision record, the separate verification provider, the four environments and all licences. Real since 25 Dec 2026: the availability commitment of 99.5% and the recovery targets (IP-S01). Real since 26 Dec 2026: the 99.99% availability target, shown as a target and not as a commitment (IP-S01). Demo: the certificates, the penetration test and the offer of audit reports.
 - [ ] Almanca metin (yayında): `src/content/pages/trust/de-DE.md`
 - [ ] İngilizce metin (yayında): `src/content/pages/trust/en-GB.md`
 - [ ] Türkçe metin (yayında): `src/content/pages/trust/tr-TR.md`

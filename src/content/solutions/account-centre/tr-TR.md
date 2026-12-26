@@ -25,4 +25,4 @@ Bir kullanıcı telefonunu kaybediyor. Bir başkası e-posta adresini değiştir
 
 ## Sonraki adımınız
 
-Güvenlik bildirimi e-postaları hesap merkezinin bir parçasıdır. Kullanıcı kayıp telefonunun oturumunu da kendisi kapatabilir. Hesap merkezini uygulamanıza eklemek için [Bağlantı kurulumu](service:onboarding) hizmetiyle başlayın.
+Güvenlik bildirimi e-postaları hesap merkezinin bir parçasıdır. Kullanıcı kayıp telefonunun oturumunu da kendisi kapatabilir. <!-- demo -->Hesap merkezini uygulamanıza eklemek için [Bağlantı kurulumu](service:onboarding) hizmetiyle başlayın.<!-- /demo -->

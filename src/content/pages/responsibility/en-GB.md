@@ -15,10 +15,17 @@ A sign-in is the door handle people press every day, often several times and oft
 
 ## Environment
 
+- This website loads analytics tools only after your consent. It loads no fonts from other servers. That saves data and energy on every device.
+
+<!-- demo -->
+
 - All our offices use electricity from renewable sources.
 - For journeys under six hours we take the train instead of a plane.
-- This website loads no trackers and no fonts from other servers. That saves data and energy on every device.
 - Our used laptops are refurbished and passed on to charities.
+
+<!-- /demo -->
+
+<!-- demo -->
 
 ## People
 
@@ -27,11 +34,13 @@ A sign-in is the door handle people press every day, often several times and oft
 - We support women in technical roles, for example with mentoring and internships.
 - Anyone who notices a breach of our rules can report it safely through [Speak up](page:speak_up).
 
+<!-- /demo -->
+
 ## Open source
 
 The product's own code is MIT licensed. Anyone can read it, check it and reuse it. The product has its own public [repository](ext:productRepo).
 
-We build on open-source components, each under its own licence. We neither copy nor change their code. When we find a bug in these projects, we report it there, where it can be fixed for everyone. Anyone who lives off open software should give something back: everyone in the team has five working days a year for their own contributions to open-source projects.
+We build on open-source components, each under its own licence. We neither copy nor change their code. When we find a bug in these projects, we report it there, where it can be fixed for everyone. <!-- demo -->Anyone who lives off open software should give something back: everyone in the team has five working days a year for their own contributions to open-source projects.<!-- /demo -->
 
 ## Accessibility
 

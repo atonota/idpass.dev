@@ -25,4 +25,4 @@ Yeni bir uygulama başlıyor. Ekip ilk haftayı giriş ekranına, parola sıfır
 
 ## Sonraki adımınız
 
-Adım adım bağlantı için [Uygulamayı OIDC ile bağlayın](resource:connect-oidc) rehberini okuyun. İlk bağlantıyı birlikte kurmak isterseniz [Bağlantı kurulumu](service:onboarding) hizmetiyle başlayın.
+Adım adım bağlantı için [Uygulamayı OIDC ile bağlayın](resource:connect-oidc) rehberini okuyun. <!-- demo -->İlk bağlantıyı birlikte kurmak isterseniz [Bağlantı kurulumu](service:onboarding) hizmetiyle başlayın.<!-- /demo -->

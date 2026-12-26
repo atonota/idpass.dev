@@ -299,6 +299,7 @@
     "defaultImageAlt": "{product}: die Farben des Logos auf dunkelblauem Grund"
   },
   "consent": {
+    "skip": "Zu den Cookie-Einstellungen",
     "label": "Cookie-Einwilligung",
     "title": "Ihre Wahl, Ihre Daten",
     "text": "Mit Ihrer Einwilligung messen wir Besuche mit Google Analytics, Yandex Metrica und Microsoft Clarity. Vorher lädt nichts davon. Ablehnen ist genauso einfach wie Zustimmen, und Sie können Ihre Wahl jederzeit ändern.",

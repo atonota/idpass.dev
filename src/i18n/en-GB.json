@@ -299,6 +299,7 @@
     "defaultImageAlt": "{product}: the colours of the logo on a navy ground"
   },
   "consent": {
+    "skip": "Skip to cookie settings",
     "label": "Cookie consent",
     "title": "Your choice, your data",
     "text": "With your consent, we measure visits with Google Analytics, Yandex Metrica and Microsoft Clarity. Nothing loads before you agree. Rejecting is as easy as accepting, and you can change your mind at any time.",

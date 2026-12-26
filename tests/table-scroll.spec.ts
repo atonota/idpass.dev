@@ -1,6 +1,6 @@
 import { readFileSync } from 'node:fs';
 import { expect, test } from '@playwright/test';
-import { msg, open, pathOf } from './helpers';
+import { ROUTES, SAMPLE_ONLY, msg, open, pathOf } from './helpers';
 
 // Owner's decision, 25 December 2026: on a narrow screen no table scrolls sideways.
 // People who tested the site on phones read the cut-off comparison table as a broken page.
@@ -60,6 +60,7 @@ test('no table box scrolls sideways on a phone', async ({ page }) => {
 });
 
 test('the careers filter also filters the list', async ({ page }) => {
+  test.skip(!ROUTES.some((r) => r.type === 'job'), SAMPLE_ONLY);
   await page.setViewportSize({ width: 375, height: 812 });
   await open(page, 'tr/sirket/kariyer');
   const list = page.locator('.roles-block .table-list');
