@@ -200,10 +200,14 @@ test.describe('consent banner', () => {
     expect(await page.context().cookies()).toEqual([]);
   });
 
-  test('keyboard reaches the answers right after the skip link; 200 % text keeps reflow', async ({ page, browserName }) => {
+  test('keyboard reaches the answers through the second skip link; 200 % text keeps reflow', async ({ page, browserName }) => {
     await page.setViewportSize({ width: 320, height: 568 });
     await open(page, pathOf('page:home', 'tr-TR'));
+    // The banner sits after the main content; the second skip link leads to it (consent-order.spec.ts).
     await page.keyboard.press(tabKey(browserName));
+    await page.keyboard.press(tabKey(browserName));
+    await expect(page.locator('[data-consent-skip]')).toBeFocused();
+    await page.keyboard.press('Enter');
     await page.keyboard.press(tabKey(browserName));
     const first = await page.evaluate(() => document.activeElement?.closest('[data-consent-banner]') !== null);
     expect(first).toBe(true);

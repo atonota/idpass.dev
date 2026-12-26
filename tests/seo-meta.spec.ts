@@ -169,15 +169,35 @@ test('llms.txt lists every published page; llms-full.txt carries their text; the
   for (const src of images) expect(existsSync(join(DIST, new URL(src).pathname)), src).toBe(true);
 });
 
+test('llms.txt, llms-full.txt and the sitemap list exactly the same pages, from the same route filter', async () => {
+  // The package builds all three from the built pages. strictPages stops the build when a built page
+  // is not a route of buildRoutes(records) (no showDemo), so a hidden sample page is never listed.
+  const { default: findability } = await import('../bulunabilirlik.config.mjs');
+  expect(findability.strictPages).toBe(true);
+  const sitemap = readFileSync(join(DIST, 'sitemap.txt'), 'utf8').trim().split('\n').sort();
+  const llms = readFileSync(join(DIST, 'llms.txt'), 'utf8').split('## Optional')[0];
+  const listed = [...llms.matchAll(/^- \[[^\]]*\]\((https:[^)]+)\)/gm)].map((m) => m[1]).sort();
+  const full = [...readFileSync(join(DIST, 'llms-full.txt'), 'utf8').matchAll(/^URL: (\S+)$/gm)].map((m) => m[1]).sort();
+  expect(listed).toEqual(sitemap);
+  expect(full).toEqual(sitemap);
+  expect(sitemap).toEqual(INDEXABLE.map((r) => `${SITE_URL}/${r.path}`).sort());
+  // llms.txt makes no claim about sample content: sample records do not reach the public site.
+  expect(findability.llms.details.join(' ')).not.toMatch(/sample content/i);
+});
+
 test('IndexNow: the key file is published, and the test only does a dry run', async () => {
   const { INDEXNOW_KEY, SEARCH_INDEXING } = await import('../src/site.config.mjs');
   expect(INDEXNOW_KEY).toMatch(/^[a-f0-9]{32}$/);
   expect(readFileSync(join(DIST, `${INDEXNOW_KEY}.txt`), 'utf8')).toBe(INDEXNOW_KEY);
-  const { execFileSync } = await import('node:child_process');
-  const out = execFileSync('node', ['scripts/indexnow.mjs', '--dry-run'], { cwd: join(DIST, '..') }).toString();
-  expect(out).toContain(SEARCH_INDEXING ? 'dry run' : 'Nothing was sent');
+  expect(existsSync(join(DIST, '..', 'public', `${INDEXNOW_KEY}.txt`)), 'the package writes the key file; public/ keeps no copy').toBe(false);
+  const { default: findability } = await import('../bulunabilirlik.config.mjs');
+  expect(findability.indexnow.key).toBe(INDEXNOW_KEY);
+  expect(findability.indexing).toBe(SEARCH_INDEXING);
+  // The package's IndexNow step runs after the Pages deploy; the findability check runs before the upload.
   const workflow = readFileSync(join(DIST, '..', '.github/workflows/deploy.yml'), 'utf8');
-  expect(workflow.indexOf('node scripts/indexnow.mjs')).toBeGreaterThan(workflow.indexOf('actions/deploy-pages@'));
+  expect(workflow.indexOf('npx bulunabilirlik indexnow')).toBeGreaterThan(workflow.indexOf('actions/deploy-pages@'));
+  expect(workflow.indexOf('npx bulunabilirlik check --dist dist')).toBeLessThan(workflow.indexOf('actions/upload-pages-artifact@'));
+  expect(workflow.indexOf('npx bulunabilirlik check --dist dist')).toBeGreaterThan(workflow.indexOf('npm run build'));
 });
 
 test('links that open a new tab protect the opener; internal links stay plain', () => {
@@ -228,17 +248,17 @@ test('machine files: sitemap.txt, ai.txt, no TDM reservation and humans.txt', as
   expect(ai).toMatch(/Photos from other sources keep the licence of their source/);
   // W3C TDM Reservation Protocol: 0 means no reservation, and there is no policy link.
   const tdm = JSON.parse(readFileSync(join(DIST, '.well-known/tdmrep.json'), 'utf8'));
-  expect(tdm).toEqual([{ location: '/', 'tdm-reservation': 0 }]);
+  // The bulunabilirlik package writes one rule for every path: no reservation.
+  expect(tdm).toEqual([{ location: '/*', 'tdm-reservation': 0 }]);
   const humans = readFileSync(join(DIST, 'humans.txt'), 'utf8');
   const llms = readFileSync(join(DIST, 'llms.txt'), 'utf8');
   for (const file of [ai, humans, llms]) expect(file).not.toMatch(/may not be used to train|not licensed for (AI )?training|tdm-reservation/i);
   for (const part of ['/* TEAM */', '/* THANKS */', '/* SITE */', 'GORSEL-KAYNAKLARI.md', 'WCAG 2.2']) expect(humans).toContain(part);
   expect(existsSync(join(DIST, 'ads.txt'))).toBe(false);
   expect(existsSync(join(DIST, 'app-ads.txt'))).toBe(false);
-  const { checkAgainstRegistry } = await import('../src/integrations/sitemap.ts');
-  const entry = (loc: string) => ({ loc, lastmod: '2026-12-01', alternates: [], image: null });
-  expect(() => checkAgainstRegistry(['https://idpass.dev/de', 'https://idpass.dev/en-gb'], [entry('https://idpass.dev/de')])).toThrow(/missing from the build/);
-  expect(() => checkAgainstRegistry(['https://idpass.dev/de'], [entry('https://idpass.dev/de'), entry('https://idpass.dev/x')])).toThrow(/does not publish/);
+  // The package stops the build when a published registry page is missing (expectedPages).
+  const { default: findability } = await import('../bulunabilirlik.config.mjs');
+  expect([...findability.expectedPages()].sort()).toEqual(INDEXABLE.map((r) => `${SITE_URL}/${r.path}`).sort());
 });
 
 test('no page reserves text and data mining or says noai, every page links humans.txt, and carries no verification or analytics code', () => {

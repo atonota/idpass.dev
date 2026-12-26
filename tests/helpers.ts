@@ -157,7 +157,7 @@ export async function standaloneControls(page: Page) {
         // A link inside running text is exempt; a link that is the whole paragraph stands alone.
         return !block || (block.textContent ?? '').trim() === (el.textContent ?? '').trim();
       })
-      .filter((el) => !el.classList.contains('skip-link'))
+      .filter((el) => !el.matches('.skip-link, .consent-skip'))
       .filter((el) => {
         const style = getComputedStyle(el);
         return el.getClientRects().length > 0 && style.visibility !== 'hidden' && style.display !== 'none' && !el.closest('[hidden]');

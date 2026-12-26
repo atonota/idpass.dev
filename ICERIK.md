@@ -249,7 +249,7 @@ Siteyi arama motorlarına açmak için şu adımları izleyin:
 
 Bundan sonra sayfalardaki `noindex, nofollow` işareti kalkar. Teşekkür sayfası ve bulunamadı sayfası yine dizine eklenmez.
 
-Ayar `true` olunca yayın akışı bir şey daha yapar. Akış, sayfa adreslerini IndexNow hizmetine gönderir. IndexNow, Bing ve Yandex gibi arama motorlarına yeni sayfaları haber verir. Ayar `false` iken akış hiçbir şey göndermez.
+Ayar `true` olunca yayın akışı bir şey daha yapar. Akış, yayından sonra sayfa adreslerini IndexNow hizmetine gönderir. Bu işi `npx bulunabilirlik indexnow` komutu yapar. IndexNow, Bing ve Yandex gibi arama motorlarına yeni sayfaları haber verir. Ayar `false` iken akış hiçbir şey göndermez.
 
 ## Yapay zekâ ve makine dosyaları
 
@@ -269,9 +269,29 @@ Bu karar beş dosyada yazılıdır:
 - Sayfalarda `tdm-reservation` etiketi yoktur. Sayfalarda `noai` ve `noimageai` işareti de yoktur.
 - `llms.txt` yapay zekâ araçlarına sitenin sayfalarını tanıtır. `llms-full.txt` sayfaların metnini taşır.
 
-Bu dosyaları elle düzenlemeyin. Site bu dosyaları her derlemede yeniden üretir. Bot listesi `src/lib/robots.mjs` dosyasındadır.
+Bu dosyaları elle düzenlemeyin. Ortak `bulunabilirlik` paketi bu dosyaları her derlemede yeniden üretir. Paket [atonota/bulunabilirlik](https://github.com/atonota/bulunabilirlik) deposundadır. Üç site aynı paketi kullanır.
 
-Site haritası da her derlemede üretilir. Derleme biten siteyi tarar. Yalnız gerçekten var olan sayfaları `sitemap.xml` ve `sitemap.txt` dosyalarına yazar. Yayındaki bir sayfa derlemede yoksa derleme hata verir.
+- Paketin ayarları `bulunabilirlik.config.mjs` dosyasındadır.
+- Bot listesi paketin `src/crawlers.mjs` dosyasındadır.
+- Paket her sayfanın düz Markdown kopyasını da yazar. Kopya, sayfanın adresine `.md` eklenerek açılır. Örneğin `/de/produkte.md` adresi `/de/produkte` sayfasının kopyasıdır.
+- Paket IndexNow anahtar dosyasını da yazar.
+
+Site haritası da her derlemede üretilir. Paket biten siteyi tarar. Yalnız gerçekten var olan sayfaları `sitemap.xml` ve `sitemap.txt` dosyalarına yazar. Yayındaki bir sayfa derlemede yoksa derleme hata verir.
+
+Çerez bandı sayfanın sonundadır. Bant ana içerikten sonra gelir. Böylece arama motoru önce ürün metnini okur. Bant görünürken sayfanın başında ikinci bir atlama bağlantısı çıkar. Klavye kullanan kişi bu bağlantıyla banda geçer.
+
+Yayın akışı derlemeden sonra paketin denetimini çalıştırır. Komut `npx bulunabilirlik check --dist dist` olur. Denetim şu durumlarda derlemeyi durdurur:
+
+- bir arama ya da yapay zekâ botu engellidir,
+- bir yerde model eğitimi yasağı yazılıdır,
+- bir sayfa JavaScript olmadan gerçek içerik göstermez,
+- yapısal veri geçersizdir,
+- dil bağlantıları karşılıklı değildir,
+- asıl adres ya da site haritası kaydı eksiktir,
+- `llms.txt` dosyası eskidir,
+- çerez bandı ana içerikten önce gelir.
+
+Denetim düşerse site yayımlanmaz.
 
 ## Renkler
 
