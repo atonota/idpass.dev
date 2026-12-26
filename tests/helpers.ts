@@ -224,3 +224,26 @@ export async function focusIndicatorProblem(page: Page) {
     return '';
   });
 }
+
+/**
+ * Keeps a test away from the real measurement services. Every request to another host is answered
+ * here: the Tag Manager loader gets a small stand-in script that counts its runs, anything else is
+ * aborted. Returns the list of those requests, so a test can check what the page asked for.
+ */
+export async function holdMeasurement(page: Page) {
+  const outside: string[] = [];
+  page.on('request', (r) => {
+    if (new URL(r.url()).hostname !== '127.0.0.1') outside.push(r.url());
+  });
+  await page.context().route(
+    (url) => url.hostname !== '127.0.0.1',
+    (route) => {
+      const url = new URL(route.request().url());
+      if (url.hostname === 'www.googletagmanager.com' && url.pathname === '/gtm.js') {
+        return route.fulfill({ status: 200, contentType: 'text/javascript', body: 'window.__gtmRuns = (window.__gtmRuns || 0) + 1;' });
+      }
+      return route.abort();
+    },
+  );
+  return outside;
+}

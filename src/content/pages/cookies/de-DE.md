@@ -1,7 +1,7 @@
 ---
 title: "Cookie-Richtlinie"
 nav: "Cookie-Richtlinie"
-summary: "Welche Cookies diese Website nur mit Ihrer Einwilligung setzen dürfte, wozu sie dienen, wie lange sie bleiben und wie Sie Ihre Einwilligung jederzeit widerrufen. Heute setzt die Website kein einziges."
+summary: "Welche Cookies diese Website nur mit Ihrer Einwilligung setzt, wozu sie dienen, wie lange sie bleiben und wie Sie Ihre Einwilligung jederzeit widerrufen."
 path: "/rechtliches/cookies"
 status: "published"
 demo: true
@@ -11,7 +11,7 @@ Diese Richtlinie erklärt nach der Datenschutz-Grundverordnung (DSGVO), dem Tele
 
 ## Der heutige Stand in einem Satz
 
-Diese Website setzt heute kein einziges Cookie und lädt keinen Analyse- oder Werbedienst, ganz gleich, was Sie im Banner wählen. Die Dienste weiter unten beschreiben wir, damit Sie schon jetzt wissen, worüber Sie entscheiden, falls wir einen davon nach Ihrer Einwilligung einmal einschalten. Ohne Ihr ausdrückliches Ja geschieht das nie.
+Diese Website misst Besuche mit Google Analytics 4, Yandex Metrica und Microsoft Clarity und lädt alle drei über den Google Tag Manager. Der Tag Manager lädt erst, wenn Sie im Banner Analyse oder Marketing erlauben. Die drei Messdienste laufen nur, wenn Sie Analyse erlauben. Bis dahin setzt die Website kein Cookie und lädt nichts von diesen Anbietern. Ihre Einwilligung widerrufen Sie jederzeit über den Link „Cookie-Einstellungen“ im Seitenfuß.
 
 ## Was Cookies und ähnliche Techniken sind
 
@@ -23,7 +23,7 @@ Manche Cookies stammen von der Website selbst, andere von Anbietern, deren Diens
 
 - **Unbedingt erforderlich:** Ohne diese Einträge funktioniert eine von Ihnen gewünschte Funktion nicht, etwa das Merken Ihres Designs oder Ihrer Cookie-Entscheidung. Sie sind immer aktiv und brauchen keine Einwilligung (§ 25 Abs. 2 Nr. 2 TDDDG).
 - **Analyse:** Diese Dienste zählen Besuche, messen, welche Seiten gelesen werden, und helfen uns, die Website verständlicher zu machen. Sie laufen nur mit Ihrer Einwilligung.
-- **Marketing:** Diese Dienste messen den Erfolg von Anzeigen und zeigen Ihnen auf anderen Websites Werbung, die zu Ihrem Besuch hier passt. Auch sie laufen nur mit Ihrer Einwilligung.
+- **Marketing:** Diese Wahl erlaubt Google, Ihren Besuch für die Messung von Werbung zu nutzen. Andere Werbedienste setzt die Website nicht ein. Auch Marketing läuft nur mit Ihrer Einwilligung.
 
 ## Unbedingt erforderliche Einträge
 
@@ -34,21 +34,13 @@ Diese beiden Einträge liegen ausschließlich im lokalen Speicher Ihres Browsers
 | `idpass-consent` | Speichert Ihre Entscheidung im Cookie-Banner mit Datum | 12 Monate | diese Website |
 | `idpass-theme` | Merkt sich das helle oder dunkle Design | bis Sie ihn löschen | diese Website |
 
+## So werden die Dienste geladen
+
+Der Google Tag Manager ist ein Dienst von Google, der die Messdienste auf dieser Website lädt. Anbieter ist die Google Ireland Limited, Dublin, Irland. Der Tag Manager lädt erst, wenn Sie Analyse oder Marketing erlauben. Vorher sendet Ihr Browser keine Anfrage an Google, Yandex oder Microsoft.
+
+Mit dem Tag Manager sendet die Website auch die Einwilligungssignale von Google (Consent Mode). Sie teilen den Diensten mit, welche Ihrer Entscheidungen gelten. Erlauben Sie nur Analyse, bleiben die Werbesignale ausgeschaltet. Erlauben Sie nur Marketing, laufen die drei Messdienste nicht.
+
 ## Analysedienste
-
-### Yandex Metrica
-
-Yandex Metrica zählt Besuche, zeigt Wege durch die Website und kann Mausbewegungen anonymisiert als Sitzungsaufzeichnung (Webvisor) darstellen. Anbieter ist die Yandex LLC, Moskau, Russland. Für Nutzende in der Europäischen Union tritt die Yandex Oy, Helsinki, Finnland, als Anbieterin auf.
-
-| Cookie | Zweck | Laufzeit | Anbieter |
-| --- | --- | --- | --- |
-| `_ym_uid` | Erkennt wiederkehrende Browser | 1 Jahr | Yandex |
-| `_ym_d` | Datum des ersten Besuchs | 1 Jahr | Yandex |
-| `_ym_isad` | Prüft, ob ein Werbeblocker aktiv ist | 20 Stunden | Yandex |
-| `_ym_visorc` | Ermöglicht die Sitzungsaufzeichnung | 30 Minuten | Yandex |
-| `yandexuid` | Erkennt den Browser über Websites hinweg | 1 Jahr | Yandex |
-
-Russland ist ein Drittland ohne Angemessenheitsbeschluss der Europäischen Kommission. Daten könnten dort Behörden zugänglich sein, ohne dass Sie wirksame Rechtsbehelfe hätten. Wir würden Yandex Metrica deshalb nur mit Ihrer ausdrücklichen Einwilligung nach Art. 49 Abs. 1 lit. a DSGVO einsetzen, die genau dieses Risiko einschließt.
 
 ### Google Analytics 4
 
@@ -59,56 +51,41 @@ Google Analytics 4 misst, wie Besucherinnen und Besucher die Website nutzen, und
 | `_ga` | Unterscheidet Browser voneinander | 2 Jahre | Google |
 | `_ga_<container-id>` | Hält den Stand der Sitzung fest | 2 Jahre | Google |
 
-Daten können an die Google LLC in den Vereinigten Staaten gehen. Google LLC ist nach dem EU-US Data Privacy Framework zertifiziert. Ergänzend gelten Standardvertragsklauseln der Europäischen Kommission. Die Aufbewahrung der Ereignisdaten würden wir auf 14 Monate begrenzen.
+Daten können an die Google LLC in den Vereinigten Staaten übermittelt werden. Die Google LLC ist nach dem EU-US Data Privacy Framework zertifiziert. Ergänzend gelten Standardvertragsklauseln.
 
-## Marketingdienste
+### Yandex Metrica
 
-### Meta Business Pixel (Facebook und Instagram)
-
-Das Pixel von Meta misst, ob eine Anzeige auf Facebook oder Instagram zu einem Besuch oder einer Anfrage geführt hat, und bildet Zielgruppen für spätere Anzeigen. Anbieter ist die Meta Platforms Ireland Limited, Dublin, Irland. Für die Erhebung über das Pixel sind wir und Meta gemeinsam verantwortlich (Art. 26 DSGVO).
+Yandex Metrica zählt Besuche, zeigt Wege durch die Website und kann Sitzungen aufzeichnen (Session Replay). Nach den Nutzungsbedingungen von Yandex ist Vertragspartnerin für Verarbeitungen, für die die DSGVO oder britisches Datenschutzrecht gilt, die Air Smart Advertising Solutions FZ-LLC. In allen anderen Fällen ist es die YANDEX LLC, Russland.
 
 | Cookie | Zweck | Laufzeit | Anbieter |
 | --- | --- | --- | --- |
-| `_fbp` | Erkennt den Browser für Anzeigen | 90 Tage | Meta |
-| `_fbc` | Speichert die Kennung eines Anzeigenklicks | 90 Tage | Meta |
-| `fr` | Liefert und misst Anzeigen | 90 Tage | Meta |
+| `_ym_uid` | Erkennt wiederkehrende Browser | 1 Jahr | Yandex |
+| `_ym_d` | Datum des ersten Besuchs | 1 Jahr | Yandex |
+| `_ym_isad` | Prüft, ob ein Werbeblocker aktiv ist | 20 Stunden | Yandex |
+| `_ym_visorc` | Ermöglicht die Sitzungsaufzeichnung | 30 Minuten | Yandex |
+| `_ym_metrika_enabled` | Prüft, ob die übrigen Cookies richtig gesetzt sind | 60 Minuten | Yandex |
+| `yandexuid` | Erkennt den Browser, gesetzt auf den eigenen Domains von Yandex | 1 Jahr | Yandex |
 
-Daten können an die Meta Platforms, Inc. in den Vereinigten Staaten gehen. Meta Platforms, Inc. ist nach dem EU-US Data Privacy Framework zertifiziert. Ergänzend gelten Standardvertragsklauseln.
+Yandex Metrica legt außerdem Einträge im lokalen Speicher Ihres Browsers an, zum Beispiel `_ym_uid`. Die Website entfernt sie, wenn Sie Analyse widerrufen. Yandex kann zusätzlich kurzlebige technische Einträge setzen. Yandex nennt sie alle in der Hilfe zu Yandex Metrica.
 
-### Criteo
+Daten können außerhalb der Europäischen Union und der Türkei verarbeitet werden, auch in Ländern ohne Angemessenheitsbeschluss. Behörden könnten dort auf Daten zugreifen, ohne dass Sie wirksame Rechtsbehelfe hätten. Eine solche Übermittlung stützt sich auf Ihre ausdrückliche Einwilligung nach Art. 49 Abs. 1 lit. a DSGVO, die genau dieses Risiko einschließt.
 
-Criteo zeigt Ihnen auf anderen Websites Anzeigen zu Seiten, die Sie hier angesehen haben (Retargeting), und misst deren Wirkung. Anbieter ist die Criteo SA, Paris, Frankreich.
+### Microsoft Clarity
 
-| Cookie | Zweck | Laufzeit | Anbieter |
-| --- | --- | --- | --- |
-| `cto_bundle` | Erkennt den Browser für passende Anzeigen | 13 Monate | Criteo |
-| `uid` | Erkennt den Browser bei Criteo selbst | laut Anbieterangaben bis zu 13 Monate | Criteo |
-
-Criteo verarbeitet Daten vorwiegend in der Europäischen Union. Gehen Daten an Gesellschaften der Criteo-Gruppe außerhalb des Europäischen Wirtschaftsraums, gelten Standardvertragsklauseln.
-
-### AdRoll
-
-AdRoll zeigt Anzeigen auf anderen Websites und in sozialen Netzwerken und ordnet Anfragen den Anzeigen zu, die sie ausgelöst haben. Anbieter ist die NextRoll, Inc., San Francisco, Vereinigte Staaten.
+Microsoft Clarity zeigt, wie Besucherinnen und Besucher die Seiten nutzen, etwa mit Heatmaps und Sitzungsaufzeichnungen. Clarity maskiert den Inhalt von Eingabefeldern. Für Kunden in der Europäischen Union ist Vertragspartnerin die Microsoft Ireland Operations Limited, Dublin, Irland. Clarity speichert die Daten in der Azure-Cloud von Microsoft.
 
 | Cookie | Zweck | Laufzeit | Anbieter |
 | --- | --- | --- | --- |
-| `__adroll_fpc` | Erkennt den Browser auf dieser Website | 1 Jahr | NextRoll |
-| `__ar_v4` | Ordnet Besuche und Anfragen Anzeigen zu | 1 Jahr | NextRoll |
-| `__adroll` | Erkennt den Browser über Websites hinweg | laut Anbieterangaben bis zu 13 Monate | NextRoll |
+| `_clck` | Speichert die Clarity-Kennung für diese Website | 1 Jahr | Microsoft |
+| `_clsk` | Fasst Seitenaufrufe zu einer Sitzungsaufzeichnung zusammen | 1 Tag | Microsoft |
 
-Daten gehen in die Vereinigten Staaten. NextRoll, Inc. ist nach dem EU-US Data Privacy Framework zertifiziert. Ergänzend gelten Standardvertragsklauseln.
+Clarity kann außerdem Cookies auf den eigenen Domains von Microsoft setzen: `CLID`, `MUID`, `ANONCHK`, `MR` und `SM`. Microsoft nennt sie in der Dokumentation zu Clarity.
 
-### Taboola
+Die Microsoft Ireland Operations Limited kann Daten an die Microsoft Corporation in den Vereinigten Staaten übermitteln. Für diese Übermittlung gelten Standardvertragsklauseln.
 
-Taboola empfiehlt Inhalte auf Nachrichtenseiten und misst, ob eine solche Empfehlung zu einem Besuch oder einer Anfrage bei uns geführt hat. Anbieter ist die Taboola Inc., New York, Vereinigte Staaten.
+## Marketing
 
-| Cookie | Zweck | Laufzeit | Anbieter |
-| --- | --- | --- | --- |
-| `t_gid` | Erkennt den Browser für Empfehlungen | 1 Jahr | Taboola |
-| `t_pt_gid` | Ordnet Besuche einer Empfehlung zu | 1 Jahr | Taboola |
-| `taboola_session_id` | Hält die laufende Sitzung zusammen | bis zum Schließen des Browsers | Taboola |
-
-Daten gehen in die Vereinigten Staaten und nach Israel. Für Israel besteht ein Angemessenheitsbeschluss der Europäischen Kommission. Für die Vereinigten Staaten ist Taboola Inc. nach dem EU-US Data Privacy Framework zertifiziert. Ergänzend gelten Standardvertragsklauseln.
+Diese Website setzt keinen Werbedienst ein. Erlauben Sie Marketing, teilt die Website Google über die Einwilligungssignale mit, dass Google Ihren Besuch für die Messung von Werbung nutzen darf. Lehnen Sie Marketing ab, bleiben diese Signale ausgeschaltet.
 
 ## Rechtsgrundlage
 
@@ -124,7 +101,7 @@ Beim ersten Besuch erscheint am unteren Rand ein Banner. Sie haben dort drei gle
 2. „Alle ablehnen“ erlaubt nur die unbedingt erforderlichen Einträge.
 3. „Einstellungen“ öffnet die Kategorien. Dort schalten Sie Analyse und Marketing einzeln ein oder aus und speichern Ihre Wahl.
 
-Ablehnen ist so leicht wie Zustimmen, und eine Ablehnung hat keinen Nachteil für Sie. Sie können Ihre Einwilligung jederzeit mit Wirkung für die Zukunft widerrufen (Art. 7 Abs. 3 DSGVO). Öffnen Sie dazu im Seitenfuß den Link „Cookie-Einstellungen“ und ändern Sie Ihre Wahl. Der Widerruf ist genauso einfach wie die Einwilligung. Die Rechtmäßigkeit der Verarbeitung bis zum Widerruf bleibt unberührt.
+Ablehnen ist so leicht wie Zustimmen, und eine Ablehnung hat keinen Nachteil für Sie. Sie können Ihre Einwilligung jederzeit mit Wirkung für die Zukunft widerrufen (Art. 7 Abs. 3 DSGVO). Öffnen Sie dazu im Seitenfuß den Link „Cookie-Einstellungen“ und ändern Sie Ihre Wahl. Die Website gibt Ihre neue Wahl sofort weiter. Widerrufen Sie Analyse, löscht sie auch die Mess-Cookies auf dieser Website. Ein Dienst, der auf der geöffneten Seite schon läuft, endet spätestens mit der nächsten Seite. Der Widerruf ist genauso einfach wie die Einwilligung. Die Rechtmäßigkeit der Verarbeitung bis zum Widerruf bleibt unberührt.
 
 ## Ihre Entscheidung wird gespeichert
 
@@ -132,7 +109,7 @@ Ihre Wahl liegt mit Datum unter dem Schlüssel `idpass-consent` im lokalen Speic
 
 ## Speicherdauer
 
-Wie lange ein Cookie bleibt, steht in den Tabellen. Die Daten, die ein Anbieter aus seinen Cookies gewinnt, bewahrt er nach seinen eigenen Regeln auf. Wir würden bei jedem Dienst die kürzeste Aufbewahrung wählen, die er anbietet. Widerrufen Sie Ihre Einwilligung, setzt die Website die betroffenen Dienste nicht mehr ein. Bereits gesetzte Cookies können Sie zusätzlich in Ihrem Browser löschen.
+Wie lange ein Cookie bleibt, steht in den Tabellen. Die Daten, die ein Anbieter aus seinen Cookies gewinnt, bewahrt er nach seinen eigenen Regeln auf. Widerrufen Sie Ihre Einwilligung, lädt die Website die betroffenen Dienste ab der nächsten Seite nicht mehr. Cookies auf den eigenen Domains der Anbieter können Sie in Ihrem Browser löschen.
 
 ## Ihre Rechte
 
@@ -144,6 +121,6 @@ Verantwortlich ist die Musterfirma GmbH, Musterstraße 1, 12345 Musterstadt, Deu
 
 ## Änderungen
 
-Bevor wir einen Dienst einschalten oder einen Anbieter oder eine Laufzeit ändern, passen wir diese Richtlinie an. Ändert sich etwas Wesentliches, fragen wir Sie erneut nach Ihrer Einwilligung.
+Bevor wir einen Dienst hinzufügen oder einen Anbieter oder eine Laufzeit ändern, passen wir diese Richtlinie an. Ändert sich etwas Wesentliches, fragen wir Sie erneut nach Ihrer Einwilligung.
 
-Stand: {{date:2026-12-01}}
+Stand: {{date:2026-12-26}}

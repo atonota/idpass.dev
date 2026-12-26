@@ -206,7 +206,13 @@ Site ilk ziyarette ekranın altında bir çerez bildirimi gösterir. Bildirimde 
 
 Ziyaretçinin seçimi yalnız kendi tarayıcısında kalır. Seçim `idpass-consent` adıyla saklanır. Seçim 12 ay geçerlidir. Alt bilgideki “Çerez ayarları” bağlantısı bildirimi yeniden açar.
 
-Site bugün hiçbir analiz ya da reklam hizmeti yüklemez. Seçim yalnız ileride kullanılmak için saklanır. Bir hizmet eklenecekse önce çerez politikasını güncelleyin. Hizmet, sayfadaki `window.consent` bilgisini okumalıdır. Hizmet yalnız onay varsa çalışmalıdır.
+Proje sahibi 26 Aralık 2026 Cumartesi günü ölçüm kararı verdi. Site ziyaretleri üç hizmetle ölçer: Google Analytics 4, Yandex Metrica ve Microsoft Clarity. Site bu üç hizmeti Google Tag Manager ile yükler. Tag Manager kapsayıcısının kimliği `src/site.config.mjs` dosyasında `GTM_CONTAINER_ID` alanındadır.
+
+Ziyaretçi ölçüme ya da pazarlamaya izin vermezse hiçbir şey yüklenmez. Site o zaman hiçbir çerez de bırakmaz. Ziyaretçi izin verince `src/scripts/measurement.ts` dosyası çalışır. Bu dosya önce Google'ın onay sinyallerini gönderir. Sonra Tag Manager'ı bir kez yükler.
+
+Ziyaretçi onayını geri alınca dosya yeni sinyali gönderir. Ölçüm onayı geri alınırsa dosya ölçüm çerezlerini de siler. Sayfa yeniden yüklenmez.
+
+Yeni bir hizmet eklenecekse önce çerez politikasını güncelleyin. Hizmeti Tag Manager içine ekleyin. Hizmet, Google'ın onay sinyallerine uymalıdır.
 
 Çerez politikası bir taslaktır. Politikadaki çerez adlarını ve sürelerini her hizmetin güncel belgesiyle karşılaştırın. Metni yayından önce bir hukukçuya inceletin.
 

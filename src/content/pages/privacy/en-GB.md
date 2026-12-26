@@ -1,7 +1,7 @@
 ---
 title: "Privacy notice"
 nav: "Privacy notice"
-summary: "This website sets no cookies, does not measure visits and loads nothing from third parties. This notice explains which data is still processed."
+summary: "Which personal data this website processes when you visit. Measurement services run only with your consent."
 path: "/legal/privacy"
 status: "published"
 demo: true
@@ -15,11 +15,11 @@ The controller for this website is Musterfirma GmbH, Musterstraße 1, 12345 Must
 
 ## The key points
 
-- The website sets no cookies.
-- It uses no analytics or tracking tools.
-- It loads nothing from third parties. The fonts, too, come from the same server as the website.
+- The website sets cookies only with your consent.
+- With your consent, it measures visits with Google Analytics 4, Yandex Metrica and Microsoft Clarity.
+- Without your consent, it loads nothing from third parties. The fonts, too, come from the same server as the website.
 - Your choice between the light and the dark theme stays in your browser, as does your decision in the cookie banner.
-- The [cookie policy](page:cookies) explains how we handle cookies and which services could run only with your consent.
+- The [cookie policy](page:cookies) names every cookie with its purpose and lifetime.
 
 ## Hosting by {{HOSTING_NAME}}
 
@@ -31,11 +31,25 @@ You can choose a light theme, a dark theme or your system's theme. If you choose
 
 ## Cookies and your consent
 
-On your first visit, a banner glides in at the bottom of the screen. There you decide whether services for audience measurement and marketing may run in future: with “Accept all”, with “Reject all”, or category by category under “Settings”. Rejecting is every bit as easy as accepting.
+On your first visit, a banner glides in at the bottom of the screen. There you decide whether services for audience measurement and marketing may run: with “Accept all”, with “Reject all”, or category by category under “Settings”. Rejecting is every bit as easy as accepting.
 
-The website stores your decision, with its date, only in your browser's local storage, under the key `idpass-consent`. No cookie is created, and the entry never leaves your device. Today the website loads no analytics or advertising service whatsoever, whatever you decide.
+The website stores your decision, with its date, only in your browser's local storage, under the key `idpass-consent`. No cookie is created for this, and the entry never leaves your device.
 
-The “Cookie settings” link in the footer brings the banner back at any time, so you can change or withdraw your choice. The [cookie policy](page:cookies) explains, provider by provider, which services might be considered, which cookies they would set and how long those cookies would last.
+The “Cookie settings” link in the footer brings the banner back at any time, so you can change or withdraw your choice. The [cookie policy](page:cookies) lists, provider by provider, which cookies the services set and how long they last.
+
+## Audience measurement
+
+If you allow analytics or marketing, the website loads Google Tag Manager. If you allow analytics, Tag Manager also loads three services that show how the website is used:
+
+- **Google Tag Manager and Google Analytics 4:** Google Ireland Limited, Dublin, Ireland.
+- **Yandex Metrica:** Air Smart Advertising Solutions FZ-LLC where the GDPR or UK data protection law applies, otherwise YANDEX LLC, Russia.
+- **Microsoft Clarity:** Microsoft Ireland Operations Limited, Dublin, Ireland, for customers in the European Union.
+
+These services process data about your device and how you use the pages. Examples are the pages you view, your clicks and your browser. We use the results to learn which pages help and where the website is unclear.
+
+The legal basis is your consent, under Article 6(1)(a) of the UK GDPR and the GDPR. Access to your device rests on regulation 6 of PECR and § 25(1) of the German TDDDG. For visitors from Türkiye, the basis is your explicit consent under Article 5(1) of the KVKK.
+
+Data may be transferred to countries outside the European Union, the UK and Türkiye, for example to the United States. Some of these countries have no adequacy decision. The [cookie policy](page:cookies) explains for each service which safeguards apply. You may withdraw your consent at any time. Processing carried out before you withdraw remains lawful.
 
 ## Forms
 
@@ -49,4 +63,4 @@ Some links lead to other websites, for example to GitHub or to the project docum
 
 You have the right of access, rectification, erasure and restriction of processing. You may object to processing and ask for your data to be transferred. You can also complain to a data protection supervisory authority. To use these rights, write to us at datenschutz@example.com.
 
-Last updated: {{date:2026-11-30}}
+Last updated: {{date:2026-12-26}}

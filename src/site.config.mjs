@@ -134,10 +134,15 @@ export const CONTENT_AS_OF = '2026-12-24';
 export const THEME_STORAGE_KEY = 'idpass-theme';
 
 /**
- * Storage key for the cookie consent choice (kept only in the visitor's browser for 12 months). The
- * site loads no analytics or advertising service in any state; the choice is kept for future use.
+ * Storage key for the cookie consent choice (kept only in the visitor's browser for 12 months).
+ * Owner's decision, 26 Dec 2026: the site is measured with Google Analytics 4, Yandex Metrica and
+ * Microsoft Clarity, all loaded through Google Tag Manager. Nothing loads and no cookie is set until
+ * the visitor allows analytics or marketing (src/scripts/measurement.ts).
  */
 export const CONSENT_STORAGE_KEY = 'idpass-consent';
+
+/** Google Tag Manager container of this site. Loaded only after consent (src/scripts/measurement.ts). */
+export const GTM_CONTAINER_ID = 'GTM-TRGSH3FM';
 
 /** Hosting provider named in the legal drafts. */
 export const HOSTING = {

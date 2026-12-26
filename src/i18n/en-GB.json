@@ -301,7 +301,7 @@
   "consent": {
     "label": "Cookie consent",
     "title": "Your choice, your data",
-    "text": "We would like to use anonymous usage statistics and marketing services in future, but only with your consent. Today this site loads none of them. Rejecting is as easy as accepting, and you can change your mind at any time.",
+    "text": "With your consent, we measure visits with Google Analytics, Yandex Metrica and Microsoft Clarity. Nothing loads before you agree. Rejecting is as easy as accepting, and you can change your mind at any time.",
     "accept": "Accept all",
     "reject": "Reject all",
     "settings": "Settings",
@@ -310,9 +310,9 @@
     "necessaryText": "Keeps your theme and cookie choice on your device. Always on.",
     "always": "Always on",
     "analytics": "Analytics",
-    "analyticsText": "For example Google Analytics or Yandex Metrica, to learn which pages are useful.",
+    "analyticsText": "Google Analytics, Yandex Metrica and Microsoft Clarity show us which pages help. They load through Google Tag Manager.",
     "marketing": "Marketing",
-    "marketingText": "For example Meta Pixel, Criteo, AdRoll or Taboola, to make advertising more relevant.",
+    "marketingText": "Lets Google use your visit to measure advertising. We use no other advertising service.",
     "policy": "Read the cookie policy",
     "saved": "Your choice has been saved."
   },
