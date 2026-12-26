@@ -3,12 +3,14 @@ import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { defineConfig } from 'astro/config';
 import { SITE_BASE, SITE_URL } from './src/site.config.mjs';
-import { sitemapIntegration } from './src/integrations/sitemap.ts';
+import bulunabilirlik from 'bulunabilirlik';
+import findability from './bulunabilirlik.config.mjs';
 import denyGuard from './src/integrations/deny-guard.mjs';
 
 // Addresses never end in a slash (owner's information architecture): every page is built as a file
-// (de/produkte.html) and GitHub Pages serves it at /de/produkte. sitemap.xml and sitemap.txt are written
-// after the build from the real dist by src/integrations/sitemap.ts.
+// (de/produkte.html) and GitHub Pages serves it at /de/produkte. After the build the bulunabilirlik
+// package writes sitemap.xml, sitemap.txt, robots.txt, ai.txt, llms.txt, llms-full.txt and the Markdown
+// twins from the real dist (settings: bulunabilirlik.config.mjs).
 // A page X.html can share its name with a folder X/ (de.html and de/, products.html and products/).
 // Whether a static host serves X.html or redirects to X/ is not guaranteed, so X/index.html is written
 // as a byte-identical copy (same canonical address, without a trailing slash). The sitemap never lists
@@ -57,7 +59,9 @@ export default defineConfig({
   // Pages are plain documents: no client router and no prefetching of other pages.
   prefetch: false,
   devToolbar: { enabled: false },
-  integrations: [folderIndexCopies, sitemapIntegration(), denyGuard()],
+  // Order matters: the package reads the finished pages and their folder copies; the white label guard
+  // then scans every file, the generated ones included.
+  integrations: [folderIndexCopies, bulunabilirlik(findability), denyGuard()],
   // Code blocks keep the site's tokens; no inline colours from a highlighter.
   markdown: { syntaxHighlight: false },
   vite: {

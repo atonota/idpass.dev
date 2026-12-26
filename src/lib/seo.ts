@@ -2,10 +2,11 @@
 // and the page's dates. Every value comes from the same records and messages as the visible page:
 // no invented ratings or reviews (testimonials are sample content and get no Review markup).
 import { getImage } from 'astro:assets';
+import { breadcrumbList, graph as jsonLdGraph, jsonLdJson, offer, organization, softwareApplication, webPage, website } from 'bulunabilirlik/jsonld';
 import glossary from '../i18n/glossary.json';
 import { LOCALES } from '../i18n/locales.mjs';
 import { t } from '../i18n/index.mjs';
-import { COMPANY, CONTENT_AS_OF, PRODUCT_NAME, SHOW_STATUS, SITE_ROOT_URL, SITE_URL } from '../site.config.mjs';
+import { COMPANY, CONTENT_AS_OF, GITHUB_ORG, PRODUCT_NAME, SHOW_STATUS, SITE_ROOT_URL, SITE_URL } from '../site.config.mjs';
 import { fillText, keyOf, type Locale, type Route, type Site, type SiteRecord } from './content';
 import { crumbsFor } from './crumbs';
 import { gravityOf, photo } from './photos';
@@ -139,41 +140,39 @@ export async function pageMeta(site: Site, route: Route | null, record: SiteReco
   };
 
   // schema.org graph: organisation, website, this page and its breadcrumbs, plus the record's own type.
+  // Built with the shared JSON-LD helpers of the bulunabilirlik package: the organisation always names
+  // its GitHub organisation in sameAs, and an offer needs a real price.
   const pageId = `${url}#webpage`;
   const graph: any[] = [
-    {
-      '@type': 'Organization',
-      '@id': ORG_ID,
+    organization({
+      id: ORG_ID,
       name: publisherName(),
       url: SITE_ROOT_URL,
-      logo: { '@type': 'ImageObject', url: absoluteOf(BRAND_ICON.path), width: BRAND_ICON.width, height: BRAND_ICON.height },
-      ...(COMPANY.social_links.length ? { sameAs: COMPANY.social_links.map((l: any) => l.url) } : {}),
-    },
-    { '@type': 'WebSite', '@id': SITE_ID, url: SITE_ROOT_URL, name: PRODUCT_NAME, inLanguage: LOCALES.map((l) => l.code), publisher: { '@id': ORG_ID } },
+      logo: { url: absoluteOf(BRAND_ICON.path), width: BRAND_ICON.width, height: BRAND_ICON.height },
+      github: `https://github.com/${GITHUB_ORG}`,
+      sameAs: COMPANY.social_links.map((l: any) => l.url),
+    }),
+    website({ id: SITE_ID, url: SITE_ROOT_URL, name: PRODUCT_NAME, inLanguage: LOCALES.map((l) => l.code), publisher: ORG_ID }),
   ];
   const crumbs = route && route.key !== 'page:home' ? crumbsFor(site, route) : [];
-  const webpage: any = {
-    '@type': pageType(record, faq),
-    '@id': pageId,
-    url,
-    name: title,
-    description,
-    inLanguage: locale,
-    isPartOf: { '@id': SITE_ID },
-    publisher: { '@id': ORG_ID },
-    primaryImageOfPage: { '@type': 'ImageObject', url: image.url, width: image.width, height: image.height },
-    dateModified: dc.modified,
-  };
-  if (crumbs.length) webpage.breadcrumb = { '@id': `${url}#breadcrumb` };
-  if (webpage['@type'] === 'FAQPage') webpage.mainEntity = faq.map((f) => ({ '@type': 'Question', name: f.question, acceptedAnswer: { '@type': 'Answer', text: f.answer } }));
-  graph.push(webpage);
-  if (crumbs.length) {
-    graph.push({
-      '@type': 'BreadcrumbList',
-      '@id': `${url}#breadcrumb`,
-      itemListElement: crumbs.map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.label, item: c.href ? `${SITE_URL}${c.href}` : url })),
-    });
-  }
+  const type = pageType(record, faq);
+  graph.push(
+    webPage({
+      type,
+      id: pageId,
+      url,
+      name: title,
+      description,
+      inLanguage: locale,
+      isPartOf: SITE_ID,
+      publisher: { '@id': ORG_ID },
+      primaryImageOfPage: { '@type': 'ImageObject', url: image.url, width: image.width, height: image.height },
+      dateModified: dc.modified,
+      breadcrumb: crumbs.length ? `${url}#breadcrumb` : undefined,
+      mainEntity: type === 'FAQPage' ? faq.map((f) => ({ '@type': 'Question', name: f.question, acceptedAnswer: { '@type': 'Answer', text: f.answer } })) : undefined,
+    }),
+  );
+  if (crumbs.length) graph.push(breadcrumbList(crumbs.map((c) => ({ name: c.label, url: c.href ? `${SITE_URL}${c.href}` : url })), { id: `${url}#breadcrumb` }));
 
   if (record && route && record.type !== 'page') {
     const base = { name: tr!.title, description: tr!.summary, url, image: image.url, inLanguage: locale, mainEntityOfPage: { '@id': pageId } };
@@ -181,9 +180,9 @@ export async function pageMeta(site: Site, route: Route | null, record: SiteReco
     const pricing: any[] = 'cloudPricing' in record ? [] : ((record as any).pricing ?? []);
     const offers = pricing
       .filter((p) => p.price !== null && p.price !== undefined)
-      .map((p) => ({ '@type': 'Offer', name: p.name[locale], price: String(p.price), priceCurrency: 'EUR', url: `${absoluteOf(site.index.get('page:contact', locale)!.path)}?intent=sales&${record.type}_id=${record.id}` }));
+      .map((p) => offer({ name: p.name[locale], price: p.price, priceCurrency: 'EUR', url: `${absoluteOf(site.index.get('page:contact', locale)!.path)}?intent=sales&${record.type}_id=${record.id}` }));
     if (record.type === 'product') {
-      graph.push({ '@type': 'SoftwareApplication', '@id': `${url}#product`, ...base, applicationCategory: 'SecurityApplication', operatingSystem: 'Web', publisher: { '@id': ORG_ID }, ...(offers.length ? { offers } : {}) });
+      graph.push(softwareApplication({ id: `${url}#product`, ...base, applicationCategory: 'SecurityApplication', operatingSystem: 'Web', publisher: ORG_ID, offers }));
     } else if (record.type === 'service') {
       graph.push({ '@type': 'Service', '@id': `${url}#service`, ...base, serviceType: tr!.title, provider: { '@id': ORG_ID }, ...(offers.length ? { offers } : {}) });
     } else if (record.type === 'job' && !(record as any).demo && !tr!.demo) {
@@ -220,18 +219,8 @@ export async function pageMeta(site: Site, route: Route | null, record: SiteReco
   }
 
   // "<" never appears raw inside the script element.
-  const jsonld = JSON.stringify({ '@context': 'https://schema.org', '@graph': graph }).replace(/</g, '\\u003c');
+  const jsonld = jsonLdJson(jsonLdGraph(graph));
   return { og, dc, jsonld };
-}
-
-/** Plain main text of a published record in one locale (for llms-full.txt), one block per line. */
-export function recordText(site: Site, record: SiteRecord, locale: Locale) {
-  return site
-    .body(record, locale)
-    .split(/<\/(?:p|h[1-6]|li|summary|tr|details|figcaption)>/)
-    .map(plain)
-    .filter(Boolean)
-    .join('\n');
 }
 
 export { keyOf, hrefOf };

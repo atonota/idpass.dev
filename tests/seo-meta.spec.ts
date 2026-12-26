@@ -169,11 +169,15 @@ test('IndexNow: the key file is published, and the test only does a dry run', as
   const { INDEXNOW_KEY, SEARCH_INDEXING } = await import('../src/site.config.mjs');
   expect(INDEXNOW_KEY).toMatch(/^[a-f0-9]{32}$/);
   expect(readFileSync(join(DIST, `${INDEXNOW_KEY}.txt`), 'utf8')).toBe(INDEXNOW_KEY);
-  const { execFileSync } = await import('node:child_process');
-  const out = execFileSync('node', ['scripts/indexnow.mjs', '--dry-run'], { cwd: join(DIST, '..') }).toString();
-  expect(out).toContain(SEARCH_INDEXING ? 'dry run' : 'Nothing was sent');
+  expect(existsSync(join(DIST, '..', 'public', `${INDEXNOW_KEY}.txt`)), 'the package writes the key file; public/ keeps no copy').toBe(false);
+  const { default: findability } = await import('../bulunabilirlik.config.mjs');
+  expect(findability.indexnow.key).toBe(INDEXNOW_KEY);
+  expect(findability.indexing).toBe(SEARCH_INDEXING);
+  // The package's IndexNow step runs after the Pages deploy; the findability check runs before the upload.
   const workflow = readFileSync(join(DIST, '..', '.github/workflows/deploy.yml'), 'utf8');
-  expect(workflow.indexOf('node scripts/indexnow.mjs')).toBeGreaterThan(workflow.indexOf('actions/deploy-pages@'));
+  expect(workflow.indexOf('npx bulunabilirlik indexnow')).toBeGreaterThan(workflow.indexOf('actions/deploy-pages@'));
+  expect(workflow.indexOf('npx bulunabilirlik check --dist dist')).toBeLessThan(workflow.indexOf('actions/upload-pages-artifact@'));
+  expect(workflow.indexOf('npx bulunabilirlik check --dist dist')).toBeGreaterThan(workflow.indexOf('npm run build'));
 });
 
 test('links that open a new tab protect the opener; internal links stay plain', () => {
@@ -231,10 +235,9 @@ test('machine files: sitemap.txt, ai.txt, no TDM reservation and humans.txt', as
   for (const part of ['/* TEAM */', '/* THANKS */', '/* SITE */', 'GORSEL-KAYNAKLARI.md', 'WCAG 2.2']) expect(humans).toContain(part);
   expect(existsSync(join(DIST, 'ads.txt'))).toBe(false);
   expect(existsSync(join(DIST, 'app-ads.txt'))).toBe(false);
-  const { checkAgainstRegistry } = await import('../src/integrations/sitemap.ts');
-  const entry = (loc: string) => ({ loc, lastmod: '2026-12-01', alternates: [], image: null });
-  expect(() => checkAgainstRegistry(['https://idpass.dev/de', 'https://idpass.dev/en-gb'], [entry('https://idpass.dev/de')])).toThrow(/missing from the build/);
-  expect(() => checkAgainstRegistry(['https://idpass.dev/de'], [entry('https://idpass.dev/de'), entry('https://idpass.dev/x')])).toThrow(/does not publish/);
+  // The package stops the build when a published registry page is missing (expectedPages).
+  const { default: findability } = await import('../bulunabilirlik.config.mjs');
+  expect([...findability.expectedPages()].sort()).toEqual(INDEXABLE.map((r) => `${SITE_URL}/${r.path}`).sort());
 });
 
 test('no page reserves text and data mining or says noai, every page links humans.txt, and carries no verification or analytics code', () => {

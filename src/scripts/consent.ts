@@ -35,6 +35,7 @@ export function setupConsent() {
   const boxes = Array.from(banner.querySelectorAll<HTMLInputElement>('[data-consent-category]'));
   const status = document.querySelector<HTMLElement>('[data-consent-status]');
   const root = document.documentElement;
+  const skip = document.querySelector<HTMLElement>('[data-consent-skip]');
   let opener: HTMLElement | null = null;
 
   // Keeps the page's last lines and any focused control clear of the banner.
@@ -49,6 +50,7 @@ export function setupConsent() {
     const c = read();
     boxes.forEach((b) => (b.checked = !!c?.[b.dataset.consentCategory as 'analytics' | 'marketing']));
     banner.hidden = false;
+    if (skip) skip.hidden = false;
     observer?.observe(banner);
     // The next frame starts the slide-in from the bottom. The banner is visible from that moment, so
     // focus can move into it then.
@@ -65,6 +67,7 @@ export function setupConsent() {
     banner.classList.remove('is-open');
     const done = () => {
       banner.hidden = true;
+      if (skip) skip.hidden = true;
       observer?.unobserve(banner);
       reserve();
     };

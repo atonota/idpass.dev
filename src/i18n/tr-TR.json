@@ -299,6 +299,7 @@
     "defaultImageAlt": "{product}: lacivert zemin üzerinde logonun renkleri"
   },
   "consent": {
+    "skip": "Çerez ayarlarına geç",
     "label": "Çerez onayı",
     "title": "Seçim sizin, veri sizin",
     "text": "İleride anonim kullanım istatistikleri toplamak ve pazarlama hizmetlerinden yararlanmak istiyoruz. Bunu yalnız onayınızla yaparız. Bugün sitemiz bu hizmetlerin hiçbirini yüklemiyor. Reddetmek kabul etmek kadar kolaydır. Seçiminizi istediğiniz zaman değiştirebilirsiniz.",

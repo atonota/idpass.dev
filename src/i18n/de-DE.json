@@ -299,6 +299,7 @@
     "defaultImageAlt": "{product}: die Farben des Logos auf dunkelblauem Grund"
   },
   "consent": {
+    "skip": "Zu den Cookie-Einstellungen",
     "label": "Cookie-Einwilligung",
     "title": "Ihre Wahl, Ihre Daten",
     "text": "Wir möchten in Zukunft anonyme Nutzungsstatistiken und Marketingdienste einsetzen, aber nur mit Ihrer Einwilligung. Heute lädt diese Website keinen dieser Dienste. Ablehnen ist genauso einfach wie Zustimmen, und Sie können Ihre Wahl jederzeit ändern.",
