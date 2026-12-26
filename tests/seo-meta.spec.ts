@@ -165,6 +165,22 @@ test('llms.txt lists every published page; llms-full.txt carries their text; the
   for (const src of images) expect(existsSync(join(DIST, new URL(src).pathname)), src).toBe(true);
 });
 
+test('llms.txt, llms-full.txt and the sitemap list exactly the same pages, from the same route filter', async () => {
+  // The package builds all three from the built pages. strictPages stops the build when a built page
+  // is not a route of buildRoutes(records) (no showDemo), so a hidden sample page is never listed.
+  const { default: findability } = await import('../bulunabilirlik.config.mjs');
+  expect(findability.strictPages).toBe(true);
+  const sitemap = readFileSync(join(DIST, 'sitemap.txt'), 'utf8').trim().split('\n').sort();
+  const llms = readFileSync(join(DIST, 'llms.txt'), 'utf8').split('## Optional')[0];
+  const listed = [...llms.matchAll(/^- \[[^\]]*\]\((https:[^)]+)\)/gm)].map((m) => m[1]).sort();
+  const full = [...readFileSync(join(DIST, 'llms-full.txt'), 'utf8').matchAll(/^URL: (\S+)$/gm)].map((m) => m[1]).sort();
+  expect(listed).toEqual(sitemap);
+  expect(full).toEqual(sitemap);
+  expect(sitemap).toEqual(INDEXABLE.map((r) => `${SITE_URL}/${r.path}`).sort());
+  // llms.txt makes no claim about sample content: sample records do not reach the public site.
+  expect(findability.llms.details.join(' ')).not.toMatch(/sample content/i);
+});
+
 test('IndexNow: the key file is published, and the test only does a dry run', async () => {
   const { INDEXNOW_KEY, SEARCH_INDEXING } = await import('../src/site.config.mjs');
   expect(INDEXNOW_KEY).toMatch(/^[a-f0-9]{32}$/);

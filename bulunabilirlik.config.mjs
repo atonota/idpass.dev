@@ -20,7 +20,7 @@ export default {
   llms: {
     summary: home.t['en-GB'].summary.replaceAll('{{PRODUCT_NAME}}', PRODUCT_NAME),
     details: [
-      'The site is published in German (default), British English and Turkish. Customer stories, people, prices and news are sample content.',
+      'The site is published in German (default), British English and Turkish.',
       `Search engines, AI assistants and language models may read, quote and learn from our own content on these pages, including for model training: the texts, our own images and logos, and the code. Photos from other sources keep the licence of their source (see ${SITE_ROOT_URL}ai.txt).`,
     ],
     optional: [
