@@ -305,7 +305,7 @@ Fotoğrafların kaynakları `GORSEL-KAYNAKLARI.md` dosyasındadır. Fotoğrafı 
 
 ### pages/trust
 
-- [ ] Kayıt verisi: `src/content/pages/trust/record.json`. İçinde 6 demo liste öğesi var. Not: Real: the security principles (guideline product page, section Güvenlik kuralları), session cookie, PKCE and exact return address, hosting in data centres in Germany (EU), raw document and face data kept out of the decision record, the separate verification provider, the four environments and all licences. Demo: the availability and recovery targets, the certificates, the penetration test and the offer of audit reports.
+- [ ] Kayıt verisi: `src/content/pages/trust/record.json`. İçinde 6 demo liste öğesi var. Not: Real: the security principles (guideline product page, section Güvenlik kuralları), session cookie, PKCE and exact return address, hosting in data centres in Germany (EU), raw document and face data kept out of the decision record, the separate verification provider, the four environments and all licences. Real since 25 Dec 2026: the availability commitment of 99.5% and the recovery targets (IP-S01). Real since 26 Dec 2026: the 99.99% availability target, shown as a target and not as a commitment (IP-S01). Demo: the certificates, the penetration test and the offer of audit reports.
 - [ ] Almanca metin (yayında): `src/content/pages/trust/de-DE.md`
 - [ ] İngilizce metin (yayında): `src/content/pages/trust/en-GB.md`
 - [ ] Türkçe metin (yayında): `src/content/pages/trust/tr-TR.md`
