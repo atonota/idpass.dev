@@ -1,8 +1,8 @@
 import AxeBuilder from '@axe-core/playwright';
 import { expect, test, type Page } from '@playwright/test';
-import { CONSENT_STORAGE_KEY, EXTERNAL_LINKS, SITE_BASE } from '../src/site.config.mjs';
+import { CONSENT_STORAGE_KEY, EXTERNAL_LINKS, GTM_CONTAINER_ID, SITE_BASE } from '../src/site.config.mjs';
 import { LOCALES } from '../src/i18n/locales.mjs';
-import { RECORDS, ROUTES, msg, open, pageOverflow, pathOf, routeOf, tabKey, widestElements } from './helpers';
+import { RECORDS, ROUTES, SAMPLE_ONLY, holdMeasurement, msg, open, pageOverflow, pathOf, routeOf, tabKey, widestElements } from './helpers';
 
 // Round 4: topic combobox, consent banner, content sections, listing characters, the human sitemap,
 // the legal changes and the AtonotA investor story.
@@ -56,6 +56,7 @@ test.describe('topic combobox (APG select-only)', () => {
   });
 
   test('an empty choice is an error that points to the combobox', async ({ page }) => {
+    test.skip(!routeOf('page:speak_up', 'en-GB'), SAMPLE_ONLY);
     await open(page, pathOf('page:speak_up', 'en-GB'));
     const form = page.locator('form[data-form="speak_up"]');
     await form.locator('button[type="submit"]').click();
@@ -153,11 +154,8 @@ test.describe('consent banner', () => {
     }
   });
 
-  test('reject stores the choice, publishes it, never loads a tracker, and the footer link reopens', async ({ page, browserName }) => {
-    const outside: string[] = [];
-    page.on('request', (r) => {
-      if (new URL(r.url()).hostname !== '127.0.0.1') outside.push(r.url());
-    });
+  test('reject stores the choice, publishes it, loads Tag Manager only after consent, and the footer link reopens', async ({ page, browserName }) => {
+    const outside = await holdMeasurement(page);
     await open(page, pathOf('page:products', 'de-DE'));
     await page.evaluate(() => {
       (window as any).__events = [];
@@ -172,6 +170,7 @@ test.describe('consent banner', () => {
     expect(await page.evaluate(() => (window as any).consent)).toMatchObject({ decided: true, analytics: false, marketing: false });
     expect(await page.evaluate(() => (window as any).__events.length)).toBe(1);
     await expect(page.locator('[data-consent-status]')).toHaveText(msg('de-DE', 'consent.saved'));
+    expect(outside, 'nothing from another host after "Reject all"').toEqual([]);
     await page.reload();
     await expect(banner).toBeHidden();
     // The footer link reopens the banner and moves focus to its heading.
@@ -195,14 +194,20 @@ test.describe('consent banner', () => {
     await expect(banner.locator('[data-consent-category="analytics"]')).toBeChecked();
     await banner.getByRole('button', { name: msg('de-DE', 'consent.accept') }).click();
     expect(await page.evaluate(() => (window as any).consent)).toMatchObject({ analytics: true, marketing: true });
-    expect(outside, browserName).toEqual([]);
+    // Owner's decision, 26 Dec 2026: Tag Manager loads once, after analytics was allowed. The stand-in
+    // script of holdMeasurement sets no cookie.
+    await expect.poll(() => outside, browserName).toEqual([`https://www.googletagmanager.com/gtm.js?id=${GTM_CONTAINER_ID}`]);
     expect(await page.context().cookies()).toEqual([]);
   });
 
-  test('keyboard reaches the answers right after the skip link; 200 % text keeps reflow', async ({ page, browserName }) => {
+  test('keyboard reaches the answers through the second skip link; 200 % text keeps reflow', async ({ page, browserName }) => {
     await page.setViewportSize({ width: 320, height: 568 });
     await open(page, pathOf('page:home', 'tr-TR'));
+    // The banner sits after the main content; the second skip link leads to it (consent-order.spec.ts).
     await page.keyboard.press(tabKey(browserName));
+    await page.keyboard.press(tabKey(browserName));
+    await expect(page.locator('[data-consent-skip]')).toBeFocused();
+    await page.keyboard.press('Enter');
     await page.keyboard.press(tabKey(browserName));
     const first = await page.evaluate(() => document.activeElement?.closest('[data-consent-banner]') !== null);
     expect(first).toBe(true);
@@ -228,6 +233,8 @@ test.describe('content sections', () => {
     await expect(table).toBeVisible();
     expect(await table.locator('tbody th[scope="row"]').count()).toBeGreaterThanOrEqual(8);
     expect(await table.locator('thead th').count()).toBe(5);
+    // The product FAQ is sample content (26 Dec 2026); the trust centre FAQ is real.
+    await open(page, pathOf('page:trust', 'en-GB'));
     const summary = page.locator('[data-section="faq"] summary').first();
     await summary.focus();
     await page.keyboard.press('Enter');
@@ -255,11 +262,14 @@ test.describe('content sections', () => {
 
   test('every section type appears on the site and FAQ sections reach the structured data', async ({ page }) => {
     const seen = new Set<string>();
-    for (const key of ['page:home', 'page:products', 'page:services', 'page:customers', 'page:trust', 'page:investors', 'page:careers', 'page:company']) {
+    // Pages and sections that hold only sample content are not built (26 Dec 2026). The step, quote,
+    // figure and logo sections exist only there today, so they are not expected on the built site.
+    const keys = ['page:home', 'page:products', 'page:services', 'page:customers', 'page:trust', 'page:investors', 'page:careers', 'page:company'];
+    for (const key of keys.filter((k) => routeOf(k, 'de-DE'))) {
       await open(page, pathOf(key, 'de-DE'));
       for (const type of await page.locator('[data-section]').evaluateAll((els) => els.map((e) => e.getAttribute('data-section')))) seen.add(type!);
     }
-    for (const type of ['icons', 'steps', 'faq', 'bento', 'compare', 'statusboard', 'tabs', 'pullquote', 'stats', 'logos', 'cta']) expect(seen.has(type), type).toBe(true);
+    for (const type of ['icons', 'faq', 'bento', 'compare', 'statusboard', 'tabs']) expect(seen.has(type), type).toBe(true);
     await open(page, pathOf('page:trust', 'en-GB'));
     const graph = JSON.parse((await page.locator('script[type="application/ld+json"]').textContent())!)['@graph'];
     const node = graph.find((n: any) => n['@type'] === 'FAQPage');
@@ -268,7 +278,8 @@ test.describe('content sections', () => {
 });
 
 test.describe('listing pages', () => {
-  const LISTINGS = ['page:products', 'page:services', 'page:solutions', 'page:customers', 'page:resources'];
+  // Services and customer stories are sample content and are not built (26 Dec 2026).
+  const LISTINGS = ['page:products', 'page:services', 'page:solutions', 'page:customers', 'page:resources'].filter((k) => routeOf(k, 'de-DE'));
 
   test('card grids show 3 columns wide, 2 on tablets, 1 on phones', async ({ page }) => {
     for (const [width, cols] of [
@@ -288,19 +299,32 @@ test.describe('listing pages', () => {
   test('each page type has its own character', async ({ page }) => {
     await open(page, pathOf('page:products', 'de-DE'));
     await expect(page.locator('.listing .card--feature[data-record="product:idp-pass"]')).toBeVisible();
+    // The outcome figure of a solution tile and the customer stories are sample content (26 Dec 2026).
     await open(page, pathOf('page:solutions', 'de-DE'));
-    expect(await page.locator('.listing .card--tile .card-figure').count()).toBe(4);
-    await open(page, pathOf('page:customers', 'de-DE'));
-    expect(await page.locator('.listing .card--story .figure-value').count()).toBe(3);
+    expect(await page.locator('.listing .card--tile').count()).toBeGreaterThanOrEqual(4);
+    await expect(page.locator('.listing .card--tile .card-figure')).toHaveCount(0);
+    if (routeOf('page:customers', 'de-DE')) {
+      await open(page, pathOf('page:customers', 'de-DE'));
+      expect(await page.locator('.listing .card--story').count()).toBeGreaterThan(0);
+    }
     await open(page, pathOf('page:resources', 'de-DE'));
     await expect(page.locator('.listing .card--feature[data-record="resource:connect-oidc"]')).toBeVisible();
     await expect(page.locator('.filters a.chip-link')).not.toHaveCount(0);
     await open(page, pathOf('page:news', 'de-DE'));
     await expect(page.locator('.listing .card--feature')).toHaveCount(1);
-    expect(await page.locator('.timeline-list > li time').count()).toBeGreaterThanOrEqual(3);
+    // Invented news is not built (26 Dec 2026): the timeline lists every published item after the first.
+    const news = ROUTES.filter((r) => r.type === 'resource' && r.locale === 'de-DE' && RECORDS.some((x: any) => x.id === r.recordId && x.kind === 'news')).length;
+    await expect(page.locator('.timeline-list > li time')).toHaveCount(Math.max(news - 1, 0));
     await open(page, pathOf('page:careers', 'de-DE'));
-    expect(await page.locator('.roles tbody tr').count()).toBeGreaterThanOrEqual(4);
-    await expect(page.locator('.roles thead th')).toHaveCount(4);
+    const jobs = ROUTES.filter((r) => r.type === 'job' && r.locale === 'de-DE').length;
+    if (jobs) {
+      await expect(page.locator('.roles tbody tr')).toHaveCount(jobs);
+      await expect(page.locator('.roles thead th')).toHaveCount(4);
+    } else {
+      // Every job advert is sample content today: one true sentence, no empty table.
+      await expect(page.locator('.roles-block table')).toHaveCount(0);
+      await expect(page.locator('.roles-block p')).toHaveText(msg('de-DE', 'listing.empty'));
+    }
   });
 });
 
@@ -341,7 +365,7 @@ test.describe('legal pages', () => {
     }
   });
 
-  test('the cookie policy covers the six services, GDPR and KVKK', async ({ page }) => {
+  test('the cookie policy lists the services in use, GDPR and KVKK, and no unused service', async ({ page }) => {
     const record: any = RECORDS.find((r: any) => r.id === 'cookies');
     expect(record.legal_draft).toBe(false);
     expect(record.demo).toBe(true);
@@ -349,10 +373,18 @@ test.describe('legal pages', () => {
       const route = routeOf('page:cookies', code);
       if (!route) continue;
       await open(page, route.path);
-      const text = await page.locator('main').innerText();
-      for (const vendor of ['Yandex Metrica', 'Google Analytics', 'Meta', 'Criteo', 'AdRoll', 'Taboola', 'KVKK']) expect(text, `${code} ${vendor}`).toContain(vendor);
+      const main = page.locator('main');
+      const text = await main.innerText();
+      for (const part of ['Google Tag Manager', 'Google Analytics 4', 'Yandex Metrica', 'Microsoft Clarity', 'KVKK']) expect(text, `${code} ${part}`).toContain(part);
       expect(text).toMatch(/DSGVO|GDPR/);
-      expect(await page.locator('main table').count()).toBeGreaterThanOrEqual(6);
+      // One table for the necessary entries and one for each measurement service.
+      expect(await main.locator('table').count()).toBe(4);
+      const cells = await main.locator('table td:first-child code').allInnerTexts();
+      for (const name of ['idpass-consent', 'idpass-theme', '_ga', '_ga_<container-id>', '_ym_uid', '_ym_d', '_ym_isad', '_ym_visorc', '_clck', '_clsk']) expect(cells, `${code} ${name}`).toContain(name);
+      // The owner wants only real data: services the site does not use are not described.
+      for (const unused of [/Criteo/, /AdRoll/, /Taboola/, /Meta (Business )?Pixel|Meta-Pixel|Meta pikseli/, /_fbp|cto_bundle|__adroll|t_gid/]) expect(text, `${code} ${unused}`).not.toMatch(unused);
+      // The footer link that withdraws consent is named in the policy.
+      expect(text, code).toContain(msg(code, 'footer.cookieSettings'));
     }
   });
 });
@@ -360,7 +392,8 @@ test.describe('legal pages', () => {
 test.describe('AtonotA investor story', () => {
   test('investor relations, company and news name AtonotA and link its site', async ({ page }) => {
     for (const { code } of LOCALES) {
-      for (const key of ['page:investors', 'page:company', 'resource:news-funding-round']) {
+      // The investor page and the funding news are sample content and are not built (26 Dec 2026).
+      for (const key of ['page:investors', 'page:company', 'resource:news-funding-round'].filter((k) => routeOf(k, code))) {
         await open(page, pathOf(key, code));
         await expect(page.locator('main')).toContainText('AtonotA');
         await expect(page.locator(`main a[href^="${EXTERNAL_LINKS.atonota}"]`).first()).toBeVisible();

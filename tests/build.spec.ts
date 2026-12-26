@@ -48,8 +48,9 @@ function pagesWithFolders() {
 
 test('every page that shares its name with a folder has an identical folder index copy', () => {
   const pages = pagesWithFolders();
-  // de, en-gb, tr and the listing pages with detail pages under them.
-  expect(pages.length).toBeGreaterThanOrEqual(3 * 8);
+  // de, en-gb, tr and the listing pages with detail pages under them. Services and customer stories
+  // are sample content and are not built (26 Dec 2026), so their listing pages have no folder.
+  expect(pages.length).toBeGreaterThanOrEqual(3 * 6);
   for (const page of pages) {
     const copy = join(DIST, page.slice(0, -'.html'.length), 'index.html');
     expect(existsSync(copy), `${page} has ${copy.slice(DIST.length + 1)}`).toBe(true);

@@ -9,7 +9,7 @@ demo: true
 
 ## 1. Kapsam
 
-Bu koşullar bu sitenin kullanımı için geçerlidir. Siteyi Musterfirma GmbH işletir. Şirket Musterstraße 1, 12345 Musterstadt, Almanya adresindedir. {{PRODUCT_NAME}} ürününü kullanmak için ayrı sözleşmeler yapılır.
+Bu koşullar bu sitenin kullanımı için geçerlidir. <!-- demo -->Siteyi Musterfirma GmbH işletir. Şirket Musterstraße 1, 12345 Musterstadt, Almanya adresindedir.<!-- /demo --> {{PRODUCT_NAME}} ürününü kullanmak için ayrı sözleşmeler yapılır.
 
 ## 2. Yalnız bilgi, teklif yok
 

@@ -150,7 +150,10 @@ test('JSON-LD parses on every page and carries the required properties of each t
     // No invented ratings or reviews.
     expect(JSON.stringify(graph), where).not.toMatch(/AggregateRating|"Review"/);
   }
-  for (const type of ['AboutPage', 'ContactPage', 'FAQPage', 'CollectionPage', 'SoftwareApplication', 'Service', 'Article', 'TechArticle', 'NewsArticle']) expect(seen.has(type), type).toBe(true);
+  // Service pages are sample content and are not built (26 Dec 2026); Service joins with a real one.
+  const types = ['AboutPage', 'ContactPage', 'FAQPage', 'CollectionPage', 'SoftwareApplication', 'Article', 'TechArticle', 'NewsArticle'];
+  if (ROUTES.some((r) => r.type === 'service')) types.push('Service');
+  for (const type of types) expect(seen.has(type), type).toBe(true);
 });
 
 test('llms.txt lists every published page; llms-full.txt carries their text; the sitemap has dates', () => {
@@ -165,7 +168,8 @@ test('llms.txt lists every published page; llms-full.txt carries their text; the
   for (const u of urls) expect(u, u.slice(0, 80)).toMatch(/<lastmod>\d{4}-\d{2}-\d{2}<\/lastmod>/);
   // Pages with a photo name it as a sitemap image, and the file exists.
   const images = [...sitemap.matchAll(/<image:loc>([^<]+)<\/image:loc>/g)].map((m) => m[1]);
-  expect(images.length).toBeGreaterThan(100);
+  // Sample pages are not built (26 Dec 2026), so fewer pages name a photo.
+  expect(images.length).toBeGreaterThan(60);
   for (const src of images) expect(existsSync(join(DIST, new URL(src).pathname)), src).toBe(true);
 });
 

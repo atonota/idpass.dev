@@ -93,6 +93,20 @@ Sitedeki bazı içerikler örnektir. Örneğin müşteri hikâyeleri, fiyatlar v
 4. Metin gerçek olunca o dosyadaki `demo: true` satırını silin.
 5. Listede satır kalmayana kadar işi sürdürün.
 
+### Örnek içerik yayında görünmez
+
+Proje sahibi 26 Aralık 2026 Cumartesi günü bir karar verdi. Sitede yalnız gerçek bilgi yayımlanır. Arama motorları ve yapay zekâ botları siteyi okur. Örnek içerik yayında kalırsa gerçek bilgi gibi öğrenilir.
+
+Bu yüzden derlenen sitede örnek içerik yer almaz. Örnek içeriği yalnız geliştirme sunucusu gösterir. Geliştirme sunucusunu `npm run dev` komutu açar.
+
+Örnek içeriği üç işaret ayırır:
+
+1. `"demo_whole": true` satırı kaydın bütünüyle uydurma olduğunu söyler. Bu satır `record.json` dosyasında durur. Site bu kayıt için sayfa üretmez. Kayıt site haritasına, `llms.txt` dosyasına, menüye ve listelere de girmez. Başka sayfalardaki bağlantısı düz metne döner.
+2. Bir liste öğesindeki `"demo": true` satırı yalnız o öğeyi dışarıda bırakır. Örneğin bir kişi, bir alıntı ya da bir fiyat planı böyle işaretlidir.
+3. Markdown metninde `<!-- demo -->` ile `<!-- /demo -->` arasındaki bölüm dışarıda kalır. Gerçek bir sayfadaki örnek cümleyi bu işaretle gizleyin.
+
+Kaynak kayıtları silmeyin. Kayıtlar gerçek içerik için örnek olarak kalır. Gerçek bilgiyi yazınca ilgili işareti silin. `tests/demo-publish.spec.ts` testi derlenen sitede örnek içerik arar.
+
 ### Yatırımcı hikâyesi
 
 AtonotA, corecore ve idp pass ürünlerine yatırım yapan şirkettir. Yatırımcı ilişkileri sayfası bu yatırımı anlatır. Şirket sayfası ve yatırım haberi de AtonotA adını taşır.
@@ -206,7 +220,15 @@ Site ilk ziyarette ekranın altında bir çerez bildirimi gösterir. Bildirimde 
 
 Ziyaretçinin seçimi yalnız kendi tarayıcısında kalır. Seçim `idpass-consent` adıyla saklanır. Seçim 12 ay geçerlidir. Alt bilgideki “Çerez ayarları” bağlantısı bildirimi yeniden açar.
 
-Site bugün hiçbir analiz ya da reklam hizmeti yüklemez. Seçim yalnız ileride kullanılmak için saklanır. Bir hizmet eklenecekse önce çerez politikasını güncelleyin. Hizmet, sayfadaki `window.consent` bilgisini okumalıdır. Hizmet yalnız onay varsa çalışmalıdır.
+Proje sahibi 26 Aralık 2026 Cumartesi günü ölçüm kararı verdi. Site ziyaretleri üç hizmetle ölçer: Google Analytics 4, Yandex Metrica ve Microsoft Clarity. Site bu üç hizmeti Google Tag Manager ile yükler. Tag Manager kapsayıcısının kimliği `src/site.config.mjs` dosyasında `GTM_CONTAINER_ID` alanındadır.
+
+Ziyaretçi ölçüme ya da pazarlamaya izin vermezse hiçbir şey yüklenmez. Site o zaman hiçbir çerez de bırakmaz. Ziyaretçi izin verince `src/scripts/measurement.ts` dosyası çalışır. Bu dosya önce Google'ın onay sinyallerini gönderir. Sonra Tag Manager'ı bir kez yükler.
+
+Ziyaretçi onayını geri alınca dosya yeni sinyali gönderir. Ölçüm onayı geri alınırsa dosya ölçüm çerezlerini de siler. Sayfa yeniden yüklenmez.
+
+Kapsayıcıdaki üç etiket `analytics_storage` iznini ister. Bu yüzden yalnız pazarlama onayı üç hizmeti başlatmaz. Ziyaretçi ölçüm onayını geri alırsa Clarity de kapanır.
+
+Yeni bir hizmet eklenecekse önce çerez politikasını güncelleyin. Hizmeti Tag Manager içine ekleyin. Hizmet, Google'ın onay sinyallerine uymalıdır.
 
 Çerez politikası bir taslaktır. Politikadaki çerez adlarını ve sürelerini her hizmetin güncel belgesiyle karşılaştırın. Metni yayından önce bir hukukçuya inceletin.
 

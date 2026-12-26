@@ -1,7 +1,7 @@
 ---
 title: "Datenschutzhinweis"
 nav: "Datenschutzhinweis"
-summary: "Diese Website setzt keine Cookies, misst keine Besuche und lädt nichts von Dritten. Hier steht, welche Daten trotzdem anfallen."
+summary: "Welche personenbezogenen Daten bei Ihrem Besuch anfallen. Messdienste laufen nur mit Ihrer Einwilligung."
 path: "/rechtliches/datenschutz"
 status: "published"
 demo: true
@@ -15,11 +15,11 @@ Verantwortlich für diese Website ist die Musterfirma GmbH, Musterstraße 1, 123
 
 ## Das Wichtigste in Kürze
 
-- Die Website setzt keine Cookies.
-- Sie nutzt keine Werkzeuge zur Analyse oder zum Tracking.
-- Sie lädt keine Inhalte von Dritten. Auch die Schriften kommen vom selben Server wie die Website.
+- Die Website setzt Cookies nur mit Ihrer Einwilligung.
+- Mit Ihrer Einwilligung misst sie Besuche mit Google Analytics 4, Yandex Metrica und Microsoft Clarity.
+- Ohne Ihre Einwilligung lädt sie keine Inhalte von Dritten. Auch die Schriften kommen vom selben Server wie die Website.
 - Ihre Wahl zwischen hellem und dunklem Design bleibt in Ihrem Browser, ebenso Ihre Entscheidung im Cookie-Banner.
-- Wie wir mit Cookies umgehen und welche Dienste nur mit Ihrer Einwilligung laufen dürften, beschreibt die [Cookie-Richtlinie](page:cookies).
+- Jedes Cookie mit Zweck und Laufzeit nennt die [Cookie-Richtlinie](page:cookies).
 
 ## Bereitstellung durch {{HOSTING_NAME}}
 
@@ -31,11 +31,25 @@ Sie können zwischen hellem Design, dunklem Design und dem Design Ihres Systems 
 
 ## Cookies und Ihre Einwilligung
 
-Beim ersten Besuch gleitet am unteren Rand ein Banner ins Bild. Dort entscheiden Sie, ob künftig Dienste zur Reichweitenmessung und zu Marketingzwecken laufen dürfen: mit „Alle akzeptieren“, mit „Alle ablehnen“ oder Kategorie für Kategorie unter „Einstellungen“. Ablehnen ist dabei genauso leicht wie Zustimmen.
+Beim ersten Besuch gleitet am unteren Rand ein Banner ins Bild. Dort entscheiden Sie, ob Dienste zur Reichweitenmessung und zu Marketingzwecken laufen dürfen: mit „Alle akzeptieren“, mit „Alle ablehnen“ oder Kategorie für Kategorie unter „Einstellungen“. Ablehnen ist dabei genauso leicht wie Zustimmen.
 
-Ihre Entscheidung speichert die Website mit Datum ausschließlich im lokalen Speicher Ihres Browsers, unter dem Schlüssel `idpass-consent`. Ein Cookie entsteht dabei nicht, und der Eintrag verlässt Ihr Gerät nie. Heute lädt die Website keinen einzigen Analyse- oder Werbedienst, ganz gleich, wie Sie sich entscheiden.
+Ihre Entscheidung speichert die Website mit Datum ausschließlich im lokalen Speicher Ihres Browsers, unter dem Schlüssel `idpass-consent`. Ein Cookie entsteht dabei nicht, und der Eintrag verlässt Ihr Gerät nie.
 
-Über den Link „Cookie-Einstellungen“ im Seitenfuß holen Sie das Banner jederzeit zurück und ändern oder widerrufen Ihre Wahl. Welche Dienste infrage kämen, welche Cookies sie setzen würden und wie lange diese bestehen, erklärt die [Cookie-Richtlinie](page:cookies) Anbieter für Anbieter.
+Über den Link „Cookie-Einstellungen“ im Seitenfuß holen Sie das Banner jederzeit zurück und ändern oder widerrufen Ihre Wahl. Welche Cookies die Dienste setzen und wie lange diese bestehen, erklärt die [Cookie-Richtlinie](page:cookies) Anbieter für Anbieter.
+
+## Reichweitenmessung
+
+Erlauben Sie Analyse oder Marketing, lädt die Website den Google Tag Manager. Erlauben Sie Analyse, lädt der Tag Manager außerdem drei Dienste, die zeigen, wie die Website genutzt wird:
+
+- **Google Tag Manager und Google Analytics 4:** Google Ireland Limited, Dublin, Irland.
+- **Yandex Metrica:** Air Smart Advertising Solutions FZ-LLC, wenn die DSGVO oder britisches Datenschutzrecht gilt, sonst YANDEX LLC, Russland.
+- **Microsoft Clarity:** Microsoft Ireland Operations Limited, Dublin, Irland, für Kunden in der Europäischen Union.
+
+Diese Dienste verarbeiten Daten über Ihr Gerät und darüber, wie Sie die Seiten nutzen. Beispiele sind die aufgerufenen Seiten, Ihre Klicks und Ihr Browser. Mit den Ergebnissen erfahren wir, welche Seiten helfen und wo die Website unklar ist.
+
+Rechtsgrundlage ist Ihre Einwilligung nach Art. 6 Abs. 1 lit. a DSGVO. Der Zugriff auf Ihr Gerät stützt sich auf § 25 Abs. 1 TDDDG. Für Besucherinnen und Besucher aus der Türkei ist die Grundlage Ihre ausdrückliche Einwilligung nach Art. 5 Abs. 1 KVKK.
+
+Daten können in Länder außerhalb der Europäischen Union und der Türkei übermittelt werden, zum Beispiel in die Vereinigten Staaten. Für manche dieser Länder gibt es keinen Angemessenheitsbeschluss. Welche Garantien bei jedem Dienst gelten, erklärt die [Cookie-Richtlinie](page:cookies). Sie können Ihre Einwilligung jederzeit widerrufen. Die Rechtmäßigkeit der Verarbeitung bis zum Widerruf bleibt unberührt.
 
 ## Formulare
 
@@ -49,4 +63,4 @@ Einige Links führen zu anderen Websites, zum Beispiel zu GitHub oder zur Projek
 
 Sie haben das Recht auf Auskunft, Berichtigung, Löschung und Einschränkung der Verarbeitung. Sie können der Verarbeitung widersprechen und Ihre Daten übertragen lassen. Außerdem können Sie sich bei einer Datenschutz-Aufsichtsbehörde beschweren. Schreiben Sie uns dazu an datenschutz@example.com.
 
-Stand: {{date:2026-11-30}}
+Stand: {{date:2026-12-26}}

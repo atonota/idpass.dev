@@ -302,7 +302,9 @@ strong {
   border: 0;
 }
 
-.skip-link {
+/* The consent skip link has its own class, so `.skip-link` stays the one main skip link. */
+.skip-link,
+.consent-skip {
   position: absolute;
   inset-inline-start: var(--gutter);
   inset-block-start: var(--sp-2);
@@ -319,7 +321,8 @@ strong {
   transform: translateY(-200%);
 }
 
-.skip-link:focus {
+.skip-link:focus,
+.consent-skip:focus {
   transform: none;
 }
 

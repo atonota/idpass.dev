@@ -19,6 +19,9 @@ const records = defineCollection({
       parent: z.string().optional(),
       kind: z.string().optional(),
       status: z.enum(['ready', 'progress', 'planned']).optional(),
+      // Sample content (src/lib/demo.mjs): demo_whole leaves the whole record out of every build.
+      demo: z.boolean().optional(),
+      demo_whole: z.boolean().optional(),
       product_ids: z.array(z.string()).optional(),
       service_ids: z.array(z.string()).optional(),
       solution_ids: z.array(z.string()).optional(),

@@ -36,11 +36,15 @@ Bu ayrımın ardındaki düşünceyi [Giriş yetki değildir](resource:signing-i
 
 Müşterileriniz kendi kuruluşları için şirket girişini zorunlu kılabilir. O zaman çalışanları kişisel hesaplarıyla giremez. Şirketin kimlik sağlayıcısı, e-posta adresinin doğrulandığını bildirmek zorundadır. Sağlayıcı bunu bildirmiyorsa onaylanmış bir istisna kaydı gerekir. Burada dört göz ilkesi geçerlidir. Kaydı bir kişi ister, başka bir kişi onaylar. Ayrıntıları [Zorunlu şirket girişi](solution:company-enforced-sign-in) çözümünde okuyun.
 
+<!-- demo -->
+
 ## Fiyatlar
 
 Organisations modülü bir {{PRODUCT_NAME}} planının üzerine eklenir. Bütün fiyatlar aylık, avro cinsinden ve KDV hariçtir.
 
 <div data-embed="pricing"></div>
+
+<!-- /demo -->
 
 ## Sık sorulan sorular
 

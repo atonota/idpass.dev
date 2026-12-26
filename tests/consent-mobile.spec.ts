@@ -1,5 +1,5 @@
 import { expect, test, type Page } from '@playwright/test';
-import { open, pathOf } from './helpers';
+import { holdMeasurement, open, pathOf } from './helpers';
 
 // Consent banner on phones (owner's screenshots, iPhone Safari, 1 December 2026): the banner must fit
 // the part of the screen the browser really shows, its answers always fully visible and usable, its
@@ -63,6 +63,8 @@ for (const size of SIZES) {
 }
 
 test('iPhone profile: the banner answers are visible and can be tapped @touch', async ({ page }) => {
+  // "Accept all" loads Tag Manager; the test answers that request itself.
+  await holdMeasurement(page);
   await open(page, pathOf('page:home', 'en-GB'));
   const height = await page.evaluate(() => window.innerHeight);
   await expectAnswersInView(page, height, 'iPhone');

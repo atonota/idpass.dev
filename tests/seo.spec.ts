@@ -3,7 +3,7 @@ import { FOOTER, HEADER, NAV_PAGE_IDS } from '../src/data/navigation.mjs';
 import { DEFAULT_LOCALE, LOCALES } from '../src/i18n/locales.mjs';
 import { COMPANY, SEARCH_INDEXING, SECURITY_REPORT_URL, SITE_BASE, SITE_ROOT_URL, SITE_URL } from '../src/site.config.mjs';
 import { robotsContent } from '../src/lib/robots.mjs';
-import { INDEXABLE, RECORDS, ROUTES, msg, open, pathOf, routeOf } from './helpers';
+import { DEMO_ROUTES, INDEXABLE, RECORDS, ROUTES, msg, open, pathOf, routeOf } from './helpers';
 
 // Search engine and navigation rules. The markup is the same in every engine; Chromium runs them.
 test.beforeEach(({}, info) => {
@@ -56,7 +56,8 @@ test('drafts never appear: no address, no menu link, no alternate', async ({ pag
   // Every record id with a draft translation must have no published route in that locale.
   for (const d of DRAFT_PATHS) expect(routeOf(d.id, d.locale), `${d.id} ${d.locale}`).toBeUndefined();
   const total = RECORDS.length * LOCALES.length;
-  expect(ROUTES.length + DRAFT_PATHS.length).toBe(total);
+  // Sample records (demo_whole) get no route in a build (26 Dec 2026).
+  expect(ROUTES.length + DRAFT_PATHS.length + DEMO_ROUTES.length).toBe(total);
   // The draft English imprint must answer 404.
   expect((await request.get('en-gb/imprint')).status()).toBe(404);
   await open(page, 'en-gb');

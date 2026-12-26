@@ -41,12 +41,16 @@ Unser Team antwortet auf Deutsch, Englisch und Türkisch.
 
 </details>
 
+<!-- demo -->
+
 <details>
 <summary>Ist der Support im Preis enthalten?</summary>
 
 Ja. Der Support gehört zu jedem Plan.
 
 </details>
+
+<!-- /demo -->
 
 <details>
 <summary>Was tue ich bei einer Störung außerhalb der Geschäftszeiten?</summary>

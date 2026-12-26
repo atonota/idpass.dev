@@ -5,6 +5,7 @@
   "image": "service-managed-operations",
   "order": 4,
   "demo": true,
+  "demo_whole": true,
   "demo_note": "The service package, its response times, duration and price are demo content. Hosting the platform in data centres in Germany (EU) is a real product fact.",
   "product_ids": ["idp-pass", "organisations", "strong-auth", "verify"]
 }

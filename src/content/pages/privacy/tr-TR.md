@@ -1,7 +1,7 @@
 ---
 title: "Gizlilik bildirimi"
 nav: "Gizlilik bildirimi"
-summary: "Bu site çerez kullanmaz ve ziyaretleri ölçmez. Bu bildirim yine de işlenen verileri anlatır."
+summary: "Bu bildirim, siteyi ziyaret edince işlenen verileri anlatır. Ölçüm hizmetleri yalnız onayınızla çalışır."
 path: "/yasal/gizlilik"
 status: "published"
 demo: true
@@ -17,11 +17,11 @@ Veri sorumlusu, verilerinizi işleyen ve bundan sorumlu olan şirkettir. Bu site
 
 ## Kısaca
 
-- Bu site çerez kullanmaz.
-- Site ziyaretleri ölçen bir araç kullanmaz.
-- Site başka şirketlerden içerik yüklemez. Yazı tipleri de sitenin kendi sunucusundan gelir.
+- Bu site yalnız onayınızla çerez kullanır.
+- Onay verirseniz site ziyaretleri üç hizmetle ölçer: Google Analytics 4, Yandex Metrica ve Microsoft Clarity.
+- Onay vermezseniz site başka şirketlerden içerik yüklemez. Yazı tipleri de sitenin kendi sunucusundan gelir.
 - Açık ya da koyu tema seçiminiz yalnız tarayıcınızda kalır. Çerez bildirimindeki kararınız da orada saklanır.
-- Çerezleri nasıl ele aldığımızı ve hangi hizmetlerin ancak onayınızla çalışabileceğini [çerez politikası](page:cookies) anlatır.
+- [Çerez politikası](page:cookies) her çerezin amacını ve süresini anlatır.
 
 ## {{HOSTING_NAME}} ile yayın
 
@@ -35,11 +35,25 @@ Siteyi açık ya da koyu temayla görebilirsiniz. Sistem temasını da seçebili
 
 ## Çerezler ve onayınız
 
-Siteyi ilk kez açtığınızda ekranın alt kenarından bir çerez bildirimi süzülerek belirir. Ziyaret ölçümü ve pazarlama hizmetlerinin ileride çalışıp çalışmayacağına orada siz karar verirsiniz. Bunun için “Tümünü kabul et” ya da “Tümünü reddet” düğmesine basabilirsiniz. Dilerseniz “Ayarlar” altında her türü ayrı ayrı seçebilirsiniz. Reddetmek, kabul etmek kadar kolaydır.
+Siteyi ilk kez açtığınızda ekranın alt kenarından bir çerez bildirimi süzülerek belirir. Ziyaret ölçümü ve pazarlama hizmetlerinin çalışıp çalışmayacağına orada siz karar verirsiniz. Bunun için “Tümünü kabul et” ya da “Tümünü reddet” düğmesine basabilirsiniz. Dilerseniz “Ayarlar” altında her türü ayrı ayrı seçebilirsiniz. Reddetmek, kabul etmek kadar kolaydır.
 
-Site kararınızı tarihiyle birlikte yalnız tarayıcınızın yerel deposunda, `idpass-consent` adıyla saklar. Bu sırada hiçbir çerez oluşmaz ve kayıt cihazınızdan hiç çıkmaz. Kararınız ne olursa olsun, site bugün hiçbir ölçüm ya da reklam hizmeti yüklemez.
+Site kararınızı tarihiyle birlikte yalnız tarayıcınızın yerel deposunda, `idpass-consent` adıyla saklar. Bu kayıt için çerez oluşmaz. Kayıt cihazınızdan hiç çıkmaz.
 
-Sayfanın altındaki “Çerez ayarları” bağlantısı bildirimi istediğiniz an yeniden açar. Böylece seçiminizi değiştirebilir ya da onayınızı geri alabilirsiniz. Hangi hizmetlerin söz konusu olabileceğini, bu hizmetlerin hangi çerezleri ne kadar süreyle bırakacağını [çerez politikası](page:cookies) tek tek anlatır.
+Sayfanın altındaki “Çerez ayarları” bağlantısı bildirimi istediğiniz an yeniden açar. Böylece seçiminizi değiştirebilir ya da onayınızı geri alabilirsiniz. Hizmetlerin hangi çerezleri bıraktığını [çerez politikası](page:cookies) tek tek anlatır. Politika, çerezlerin ne kadar kaldığını da yazar.
+
+## Ziyaret ölçümü
+
+Ölçüme ya da pazarlamaya izin verirseniz site Google Tag Manager'ı yükler. Ölçüme de izin verirseniz Tag Manager üç hizmeti yükler. Bu hizmetler sitenin nasıl kullanıldığını gösterir. Hizmetlerin sağlayıcıları şunlardır:
+
+- Google Tag Manager ve Google Analytics 4 hizmetlerini Google Ireland Limited şirketi sağlar. Şirket İrlanda'nın Dublin kentindedir.
+- Yandex Metrica hizmetinin sağlayıcısı duruma göre değişir. GDPR ya da Birleşik Krallık hukuku geçerliyse sağlayıcı Air Smart Advertising Solutions FZ-LLC şirketidir. Öteki durumlarda sağlayıcı Rusya'daki YANDEX LLC şirketidir.
+- Microsoft Clarity hizmetini Avrupa Birliği'ndeki müşteriler için Microsoft Ireland Operations Limited şirketi sağlar. Şirket İrlanda'nın Dublin kentindedir.
+
+Bu hizmetler cihazınızla ilgili verileri işler. Sayfaları nasıl kullandığınızla ilgili verileri de işler. Örneğin açtığınız sayfaları, tıklamalarınızı ve tarayıcınızı işler. Sonuçlardan hangi sayfaların işe yaradığını öğreniriz. Sitenin anlaşılmayan yerlerini de görürüz.
+
+Bu işlemin hukuki dayanağı açık rızanızdır. Açık rıza, bir konuda bilerek ve isteyerek verdiğiniz onaydır. Türkiye'den gelen ziyaretçiler için dayanak KVKK'nın 5. maddesinin 1. fıkrasıdır. Avrupa Birliği'nden gelen ziyaretçiler için dayanak GDPR'ın 6. maddesinin 1. fıkrasının (a) bendidir.
+
+Veriler Türkiye ve Avrupa Birliği dışındaki ülkelere gidebilir. Örneğin Amerika Birleşik Devletleri'ne gidebilir. Bu ülkelerin bazıları için yeterlilik kararı yoktur. Her hizmette hangi güvencelerin geçerli olduğunu [çerez politikası](page:cookies) anlatır. Onayınızı istediğiniz an geri alabilirsiniz. Geri almadan önce yapılan işlemler hukuka uygun kalır.
 
 ## Formlar
 
@@ -64,4 +78,4 @@ KVKK'nın 11. maddesi ve GDPR size bazı haklar verir. Bu haklar şunlardır:
 
 Bu haklar için bize datenschutz@example.com adresinden yazın.
 
-Bildirim en son {{date:2026-11-30}} tarihinde güncellendi.
+Bildirim en son {{date:2026-12-26}} tarihinde güncellendi.

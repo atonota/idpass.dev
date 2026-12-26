@@ -1,7 +1,7 @@
 ---
 title: "Çerez politikası"
 nav: "Çerez politikası"
-summary: "Bu sitenin yalnız onayınızla bırakabileceği çerezler, bu çerezlerin amacı, ne kadar kaldıkları ve seçiminizi her an nasıl geri alacağınız. Site bugün tek bir çerez bile bırakmaz."
+summary: "Bu site yalnız onayınızla çerez bırakır. Bu sayfa çerezlerin amacını ve süresini anlatır. Seçiminizi nasıl geri alacağınızı da anlatır."
 path: "/yasal/cerezler"
 status: "published"
 demo: true
@@ -11,7 +11,7 @@ Bu politika, sitenin çerezleri ve benzer teknikleri nasıl ele aldığını anl
 
 ## Bugünkü durum
 
-Bu site bugün tek bir çerez bile bırakmaz ve hiçbir ölçüm ya da reklam hizmeti yüklemez. Bildirimde hangi seçeneği işaretlediğiniz bunu değiştirmez. İleride bu hizmetlerden birini onayınızla açabiliriz. Neye karar vereceğinizi şimdiden bilmeniz için hizmetleri aşağıda anlatıyoruz. Açık bir “evet” demediğiniz sürece hiçbiri çalışmaz.
+Bu site ziyaretleri üç hizmetle ölçer: Google Analytics 4, Yandex Metrica ve Microsoft Clarity. Site bu hizmetleri Google Tag Manager ile yükler. Tag Manager yalnız bildirimde ölçüme ya da pazarlamaya izin verince yüklenir. Üç ölçüm hizmeti yalnız ölçüme izin verirseniz çalışır. İzin vermezseniz site hiçbir çerez bırakmaz. Site bu sağlayıcılardan hiçbir şey de yüklemez. Onayınızı sayfanın altındaki “Çerez ayarları” bağlantısıyla istediğiniz an geri alabilirsiniz.
 
 ## Çerez ve benzer teknikler nedir?
 
@@ -23,7 +23,7 @@ Bazı çerezler sitenin kendisine aittir. Bazıları ise sitenin içine yerleşt
 
 - **Zorunlu kayıtlar:** Bu kayıtlar olmadan istediğiniz bir işlev çalışmaz. Örneğin tema seçiminiz ya da çerez kararınız hatırlanamaz. Bu kayıtlar her zaman açıktır ve onay gerektirmez.
 - **Ölçüm:** Bu hizmetler ziyaretleri sayar, hangi sayfaların okunduğunu gösterir ve siteyi daha anlaşılır kılmamıza yardım eder. Yalnız onayınızla çalışır.
-- **Pazarlama:** Bu hizmetler reklamların ne kadar işe yaradığını ölçer ve buradaki ziyaretinizle ilgili reklamları size başka sitelerde gösterir. Bunlar da yalnız onayınızla çalışır.
+- **Pazarlama:** Bu seçim, Google'ın ziyaretinizi reklam ölçümü için kullanmasına izin verir. Site başka bir reklam hizmeti kullanmaz. Pazarlama da yalnız onayınızla çalışır.
 
 ## Zorunlu kayıtlar
 
@@ -34,81 +34,58 @@ Bu iki kayıt yalnız tarayıcınızın yerel deposunda durur. Hiçbir sunucuya 
 | `idpass-consent` | Çerez kararınızı tarihiyle saklar | 12 ay | bu site |
 | `idpass-theme` | Açık ya da koyu temayı hatırlar | siz silene kadar | bu site |
 
+## Hizmetler nasıl yüklenir?
+
+Google Tag Manager, Google'ın bir hizmetidir. Bu hizmet sitedeki ölçüm hizmetlerini yükler. Sağlayıcı, İrlanda'nın Dublin kentindeki Google Ireland Limited şirketidir. Tag Manager yalnız ölçüme ya da pazarlamaya izin verince yüklenir. Bundan önce tarayıcınız Google'a, Yandex'e ve Microsoft'a hiçbir istek göndermez.
+
+Site, Tag Manager ile birlikte Google'ın onay sinyallerini de gönderir. Bu özelliğin adı Consent Mode'dur. Sinyaller, hizmetlere hangi seçiminizin geçerli olduğunu bildirir. Yalnız ölçüme izin verirseniz reklam sinyalleri kapalı kalır. Yalnız pazarlamaya izin verirseniz üç ölçüm hizmeti çalışmaz. Tag Manager her hizmet için ölçüm onayını arar.
+
 ## Ölçüm hizmetleri
-
-### Yandex Metrica
-
-Yandex Metrica ziyaretleri sayar, site içindeki yolculukları izler ve fare hareketlerini anonim oturum kaydı olarak gösterebilir. Bu özelliğin adı Webvisor'dur. Sağlayıcı, Rusya'nın Moskova kentindeki Yandex LLC şirketidir. Avrupa Birliği'ndeki kullanıcılar için Finlandiya'nın Helsinki kentindeki Yandex Oy şirketi taraf olur.
-
-| Çerez | Amaç | Süre | Sağlayıcı |
-| --- | --- | --- | --- |
-| `_ym_uid` | Geri dönen tarayıcıyı tanır | 1 yıl | Yandex |
-| `_ym_d` | İlk ziyaretin tarihini saklar | 1 yıl | Yandex |
-| `_ym_isad` | Reklam engelleyiciyi denetler | 20 saat | Yandex |
-| `_ym_visorc` | Oturum kaydını sağlar | 30 dakika | Yandex |
-| `yandexuid` | Tarayıcıyı siteler arasında tanır | 1 yıl | Yandex |
-
-Rusya, Avrupa Komisyonu'nun yeterlilik kararı bulunmayan bir üçüncü ülkedir. Oradaki kurumlar, sizin etkili bir hukuki yola başvurma imkânınız olmadan verilere erişebilir. Bu yüzden Yandex Metrica'yı yalnız bu riski de kapsayan açık onayınızla kullanırız. GDPR için dayanak 49. maddenin 1. fıkrasının (a) bendidir.
 
 ### Google Analytics 4
 
-Google Analytics 4, ziyaretçilerin siteyi nasıl kullandığını ölçer ve sonuçları raporlarda toplar. Google'ın açıklamasına göre Google Analytics 4 IP adreslerini saklamaz. Sağlayıcı, İrlanda'nın Dublin kentindeki Google Ireland Limited şirketidir.
+Google Analytics 4, ziyaretçilerin siteyi nasıl kullandığını ölçer. Sonuçları raporlarda toplar. Google'ın açıklamasına göre Google Analytics 4 IP adreslerini saklamaz. Sağlayıcı, İrlanda'nın Dublin kentindeki Google Ireland Limited şirketidir.
 
 | Çerez | Amaç | Süre | Sağlayıcı |
 | --- | --- | --- | --- |
 | `_ga` | Tarayıcıları birbirinden ayırır | 2 yıl | Google |
 | `_ga_<container-id>` | Oturumun durumunu saklar | 2 yıl | Google |
 
-Veriler Amerika Birleşik Devletleri'ndeki Google LLC şirketine gidebilir. Google LLC, AB-ABD Veri Gizliliği Çerçevesi kapsamında sertifikalıdır. Buna ek olarak standart sözleşme hükümleri uygulanır. Olay verilerinin saklama süresini 14 ayla sınırlarız.
+Veriler Amerika Birleşik Devletleri'ndeki Google LLC şirketine gidebilir. Google LLC, AB-ABD Veri Gizliliği Çerçevesi kapsamında sertifikalıdır. Buna ek olarak standart sözleşme hükümleri uygulanır. Olay verilerini 14 ay saklarız. Google Signals özelliği kapalıdır. Google reklam hesaplarıyla bağlantı da kapalıdır.
 
-## Pazarlama hizmetleri
+### Yandex Metrica
 
-### Meta Business Pixel (Facebook ve Instagram)
-
-Meta pikseli, Facebook ya da Instagram'daki bir reklamın bir ziyarete veya talebe dönüşüp dönüşmediğini ölçer. Sonraki reklamlar için hedef kitleler de oluşturur. Sağlayıcı, İrlanda'nın Dublin kentindeki Meta Platforms Ireland Limited şirketidir. Piksel aracılığıyla yapılan veri toplamada biz ve Meta birlikte sorumluyuz.
+Yandex Metrica ziyaretleri sayar. Site içindeki yolculukları gösterir. Metrica oturum kaydı da yapabilir. Bu özelliğin adı Webvisor'dur. Webvisor bu sitede kapalıdır. Yandex'in kullanım koşullarında sözleşmenin tarafı iki duruma göre değişir. GDPR ya da Birleşik Krallık hukuku geçerliyse taraf Air Smart Advertising Solutions FZ-LLC şirketidir. Öteki durumlarda taraf Rusya'daki YANDEX LLC şirketidir.
 
 | Çerez | Amaç | Süre | Sağlayıcı |
 | --- | --- | --- | --- |
-| `_fbp` | Reklamlar için tarayıcıyı tanır | 90 gün | Meta |
-| `_fbc` | Reklam tıklamasının kimliğini saklar | 90 gün | Meta |
-| `fr` | Reklamları sunar ve ölçer | 90 gün | Meta |
+| `_ym_uid` | Geri dönen tarayıcıyı tanır | 1 yıl | Yandex |
+| `_ym_d` | İlk ziyaretin tarihini saklar | 1 yıl | Yandex |
+| `_ym_isad` | Reklam engelleyiciyi denetler | 20 saat | Yandex |
+| `_ym_visorc` | Oturum kaydına hizmet eder, bu sitede oturum kaydı kapalıdır | 30 dakika | Yandex |
+| `_ym_metrika_enabled` | Öteki çerezlerin doğru kurulduğunu denetler | 60 dakika | Yandex |
+| `yandexuid` | Tarayıcıyı tanır ve Yandex'in kendi alan adlarında durur | 1 yıl | Yandex |
 
-Veriler Amerika Birleşik Devletleri'ndeki Meta Platforms, Inc. şirketine gidebilir. Bu şirket AB-ABD Veri Gizliliği Çerçevesi kapsamında sertifikalıdır. Buna ek olarak standart sözleşme hükümleri uygulanır.
+Yandex Metrica tarayıcınızın yerel deposunda da kayıt tutar. Örneğin `_ym_uid` kaydını tutar. Ölçüm onayını geri alırsanız site bu kayıtları siler. Yandex kısa süreli başka teknik kayıtlar da bırakabilir. Yandex bu kayıtların hepsini Yandex Metrica yardım sayfalarında yazar.
 
-### Criteo
+Veriler Türkiye ve Avrupa Birliği dışında işlenebilir. Bu ülkelerin bazıları için yeterlilik kararı yoktur. Oradaki kurumlar verilere erişebilir. Bu durumda etkili bir hukuki yola başvuramayabilirsiniz. Bu yüzden aktarım, bu riski de kapsayan açık onayınıza dayanır. GDPR için dayanak 49. maddenin 1. fıkrasının (a) bendidir.
 
-Criteo, burada baktığınız sayfalarla ilgili reklamları başka sitelerde size gösterir ve bu reklamların etkisini ölçer. Bu yönteme yeniden hedefleme denir. Sağlayıcı, Fransa'nın Paris kentindeki Criteo SA şirketidir.
+### Microsoft Clarity
 
-| Çerez | Amaç | Süre | Sağlayıcı |
-| --- | --- | --- | --- |
-| `cto_bundle` | Uygun reklamlar için tarayıcıyı tanır | 13 ay | Criteo |
-| `uid` | Tarayıcıyı Criteo'nun kendi alanında tanır | sağlayıcıya göre en çok 13 ay | Criteo |
-
-Criteo verileri çoğunlukla Avrupa Birliği içinde işler. Veriler Avrupa Ekonomik Alanı dışındaki Criteo şirketlerine giderse standart sözleşme hükümleri uygulanır.
-
-### AdRoll
-
-AdRoll başka sitelerde ve sosyal ağlarda reklam gösterir. Gelen talepleri, onları doğuran reklamlarla eşleştirir. Sağlayıcı, Amerika Birleşik Devletleri'nin San Francisco kentindeki NextRoll, Inc. şirketidir.
+Microsoft Clarity, ziyaretçilerin sayfaları nasıl kullandığını gösterir. Örneğin ısı haritaları ve oturum kayıtları sunar. Clarity, form alanlarına yazılanları gizler. Avrupa Birliği'ndeki müşteriler için sözleşmenin tarafı Microsoft Ireland Operations Limited şirketidir. Şirket İrlanda'nın Dublin kentindedir. Clarity verileri Microsoft'un Azure bulutunda saklar.
 
 | Çerez | Amaç | Süre | Sağlayıcı |
 | --- | --- | --- | --- |
-| `__adroll_fpc` | Tarayıcıyı bu sitede tanır | 1 yıl | NextRoll |
-| `__ar_v4` | Ziyaret ve talepleri reklamlarla eşleştirir | 1 yıl | NextRoll |
-| `__adroll` | Tarayıcıyı siteler arasında tanır | sağlayıcıya göre en çok 13 ay | NextRoll |
+| `_clck` | Bu sitedeki Clarity kimliğini saklar | 1 yıl | Microsoft |
+| `_clsk` | Sayfa görüntülemelerini tek bir oturum kaydında birleştirir | 1 gün | Microsoft |
 
-Veriler Amerika Birleşik Devletleri'ne gider. NextRoll, Inc. AB-ABD Veri Gizliliği Çerçevesi kapsamında sertifikalıdır. Buna ek olarak standart sözleşme hükümleri uygulanır.
+Clarity, Microsoft'un kendi alan adlarında da çerez bırakabilir. Bu çerezler şunlardır: `CLID`, `MUID`, `ANONCHK`, `MR` ve `SM`. Microsoft bu çerezleri Clarity belgelerinde yazar.
 
-### Taboola
+Microsoft Ireland Operations Limited verileri Amerika Birleşik Devletleri'ne gönderebilir. Verilerin alıcısı Microsoft Corporation şirketidir. Bu aktarımda standart sözleşme hükümleri uygulanır.
 
-Taboola haber sitelerinde içerik önerir. Böyle bir önerinin sitemize bir ziyaret ya da talep getirip getirmediğini ölçer. Sağlayıcı, Amerika Birleşik Devletleri'nin New York kentindeki Taboola Inc. şirketidir.
+## Pazarlama
 
-| Çerez | Amaç | Süre | Sağlayıcı |
-| --- | --- | --- | --- |
-| `t_gid` | Öneriler için tarayıcıyı tanır | 1 yıl | Taboola |
-| `t_pt_gid` | Ziyaretleri bir öneriyle eşleştirir | 1 yıl | Taboola |
-| `taboola_session_id` | Süren oturumu bir arada tutar | tarayıcı kapanana kadar | Taboola |
-
-Veriler Amerika Birleşik Devletleri'ne ve İsrail'e gider. Avrupa Komisyonu İsrail için yeterlilik kararı vermiştir. Amerika Birleşik Devletleri için Taboola Inc. AB-ABD Veri Gizliliği Çerçevesi kapsamında sertifikalıdır. Buna ek olarak standart sözleşme hükümleri uygulanır.
+Bu site hiçbir reklam hizmeti kullanmaz. Pazarlamaya izin verirseniz site bunu onay sinyalleriyle Google'a bildirir. Google bu durumda ziyaretinizi reklam ölçümü için kullanabilir. Pazarlamayı reddederseniz bu sinyaller kapalı kalır.
 
 ## Hukuki dayanak
 
@@ -124,7 +101,7 @@ Siteyi ilk kez açtığınızda ekranın altında bir bildirim belirir. Bildirim
 2. “Tümünü reddet” yalnız zorunlu kayıtlara izin verir.
 3. “Ayarlar” çerez türlerini gösterir. Orada ölçümü ve pazarlamayı ayrı ayrı açıp kapatırsınız, sonra seçiminizi kaydedersiniz.
 
-Reddetmek kabul etmek kadar kolaydır. Reddederseniz hiçbir şey kaybetmezsiniz. Onayınızı istediğiniz an, ileriye dönük olarak geri alabilirsiniz. Bunun için sayfanın altındaki “Çerez ayarları” bağlantısını açın ve seçiminizi değiştirin. Geri almak, onay vermek kadar kolaydır. Geri almadan önce yapılan işlemler hukuka uygun kalır.
+Reddetmek kabul etmek kadar kolaydır. Reddederseniz hiçbir şey kaybetmezsiniz. Onayınızı istediğiniz an, ileriye dönük olarak geri alabilirsiniz. Bunun için sayfanın altındaki “Çerez ayarları” bağlantısını açın ve seçiminizi değiştirin. Site yeni seçiminizi hemen hizmetlere bildirir. Ölçüm onayını geri alırsanız site bu sitedeki ölçüm çerezlerini de siler. Açık sayfada çalışan bir hizmet en geç sonraki sayfada durur. Geri almak, onay vermek kadar kolaydır. Geri almadan önce yapılan işlemler hukuka uygun kalır.
 
 ## Kararınızın saklanması
 
@@ -132,7 +109,7 @@ Seçiminiz tarihiyle birlikte tarayıcınızın yerel deposunda `idpass-consent`
 
 ## Saklama süresi
 
-Her çerezin ne kadar kaldığı tablolarda yazılıdır. Sağlayıcı, çerezlerinden elde ettiği verileri kendi kurallarına göre saklar. Her hizmette, sağlayıcının sunduğu en kısa saklama süresini seçeriz. Onayınızı geri alırsanız site ilgili hizmetleri artık kullanmaz. Önceden bırakılmış çerezleri tarayıcınızdan ayrıca silebilirsiniz.
+Her çerezin ne kadar kaldığı tablolarda yazılıdır. Sağlayıcı, çerezlerinden elde ettiği verileri kendi kurallarına göre saklar. Onayınızı geri alırsanız site ilgili hizmetleri sonraki sayfadan başlayarak yüklemez. Sağlayıcıların kendi alan adlarındaki çerezleri tarayıcınızdan silebilirsiniz.
 
 ## Haklarınız
 
@@ -154,6 +131,6 @@ Veri sorumlusu Musterfirma GmbH şirketidir. Şirket Musterstraße 1, 12345 Must
 
 ## Değişiklikler
 
-Bir hizmeti açarsak, bir sağlayıcıyı ya da bir süreyi değiştirirsek bu politikayı önceden güncelleriz. Önemli bir şey değişirse onayınızı yeniden isteriz.
+Yeni bir hizmet eklersek bu politikayı önceden güncelleriz. Bir sağlayıcıyı ya da bir süreyi değiştirirsek de önceden güncelleriz. Önemli bir şey değişirse onayınızı yeniden isteriz.
 
-Politika en son {{date:2026-12-01}} tarihinde güncellendi.
+Politika en son {{date:2026-12-26}} tarihinde güncellendi.

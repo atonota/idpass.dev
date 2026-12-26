@@ -1,7 +1,7 @@
 ---
 title: "Cookie policy"
 nav: "Cookie policy"
-summary: "Which cookies this website could set only with your consent, what they are for, how long they last and how to withdraw your choice at any time. At present, the website sets none at all."
+summary: "Which cookies this website sets only with your consent, what they are for, how long they last and how to withdraw your choice at any time."
 path: "/legal/cookies"
 status: "published"
 demo: true
@@ -11,7 +11,7 @@ This policy explains how this website handles cookies and similar technologies u
 
 ## Where things stand today
 
-This website sets no cookies at all today and loads no analytics or advertising service, whatever you choose in the banner. We describe the services below so that you know, here and now, what you would be deciding on should we ever switch one of them on. We would do so only with your express consent.
+This website measures visits with Google Analytics 4, Yandex Metrica and Microsoft Clarity. It loads all three through Google Tag Manager. Tag Manager loads only after you allow analytics or marketing in the banner. The three measurement services run only if you allow analytics. Until then, the website sets no cookie and loads nothing from these providers. You can withdraw your consent at any time with the “Cookie settings” link in the footer.
 
 ## What cookies and similar technologies are
 
@@ -23,7 +23,7 @@ Some cookies come from the website itself, others from providers whose services 
 
 - **Strictly necessary:** without these entries, a feature you have asked for would not work, such as remembering your theme or your cookie decision. They are always on and need no consent under regulation 6(4) of PECR and § 25(2) of the German TDDDG.
 - **Analytics:** these services count visits, show which pages are read and help us make the website clearer. They run only with your consent.
-- **Marketing:** these services measure how well advertisements work and show you adverts on other websites that relate to your visit here. They, too, run only with your consent.
+- **Marketing:** this choice lets Google use your visit to measure advertising. The website uses no other advertising service. Marketing, too, runs only with your consent.
 
 ## Strictly necessary entries
 
@@ -34,21 +34,13 @@ Both entries live solely in your browser's local storage. They are never sent to
 | `idpass-consent` | Stores your cookie decision with its date | 12 months | this website |
 | `idpass-theme` | Remembers the light or dark theme | until you delete it | this website |
 
+## How the services load
+
+Google Tag Manager is a Google service that loads the measurement services on this website. The provider is Google Ireland Limited, Dublin, Ireland. Tag Manager loads only after you allow analytics or marketing. Before that, your browser sends no request to Google, Yandex or Microsoft.
+
+With Tag Manager, the website also sends Google's consent signals (Consent Mode). They tell the services which of your choices apply. If you allow only analytics, advertising signals stay switched off. If you allow only marketing, the three measurement services do not run: each of them requires analytics consent in Tag Manager.
+
 ## Analytics services
-
-### Yandex Metrica
-
-Yandex Metrica counts visits, traces journeys through the website and can replay mouse movements as anonymised session recordings (Webvisor). The provider is Yandex LLC, Moscow, Russia. For users in the European Union, Yandex Oy, Helsinki, Finland, acts as the contracting entity.
-
-| Cookie | Purpose | Lifetime | Provider |
-| --- | --- | --- | --- |
-| `_ym_uid` | Recognises returning browsers | 1 year | Yandex |
-| `_ym_d` | Date of the first visit | 1 year | Yandex |
-| `_ym_isad` | Checks whether an ad blocker is active | 20 hours | Yandex |
-| `_ym_visorc` | Enables session recording | 30 minutes | Yandex |
-| `yandexuid` | Recognises the browser across websites | 1 year | Yandex |
-
-Russia is a third country with no adequacy decision from either the UK government or the European Commission. Authorities there might gain access to data without you having effective legal remedies. We would therefore use Yandex Metrica only with your explicit consent under Article 49(1)(a) of the UK GDPR and the GDPR, a consent that covers exactly this risk.
 
 ### Google Analytics 4
 
@@ -59,56 +51,41 @@ Google Analytics 4 measures how visitors use the website and condenses the resul
 | `_ga` | Tells browsers apart | 2 years | Google |
 | `_ga_<container-id>` | Keeps track of the session | 2 years | Google |
 
-Data may be transferred to Google LLC in the United States. Google LLC is certified under the EU-US Data Privacy Framework and its UK Extension. Standard contractual clauses apply in addition. We would limit the retention of event data to 14 months.
+Data may be transferred to Google LLC in the United States. Google LLC is certified under the EU-US Data Privacy Framework and its UK Extension. Standard contractual clauses apply in addition. We keep event data for 14 months. Google Signals and links to Google advertising accounts are switched off.
 
-## Marketing services
+### Yandex Metrica
 
-### Meta Business Pixel (Facebook and Instagram)
-
-Meta's pixel measures whether an advert on Facebook or Instagram led to a visit or an enquiry, and builds audiences for later adverts. The provider is Meta Platforms Ireland Limited, Dublin, Ireland. We and Meta are joint controllers for the collection through the pixel (Article 26 of the UK GDPR and the GDPR).
+Yandex Metrica counts visits and shows journeys through the website. Its session recording (Webvisor) is switched off on this website. Under Yandex's terms of use, the contracting party for processing subject to the GDPR or UK data protection law is Air Smart Advertising Solutions FZ-LLC. In all other cases, it is YANDEX LLC, Russia.
 
 | Cookie | Purpose | Lifetime | Provider |
 | --- | --- | --- | --- |
-| `_fbp` | Recognises the browser for adverts | 90 days | Meta |
-| `_fbc` | Stores the identifier of an advert click | 90 days | Meta |
-| `fr` | Delivers and measures adverts | 90 days | Meta |
+| `_ym_uid` | Recognises returning browsers | 1 year | Yandex |
+| `_ym_d` | Date of the first visit | 1 year | Yandex |
+| `_ym_isad` | Checks whether an ad blocker is active | 20 hours | Yandex |
+| `_ym_visorc` | Serves session recording, which is switched off here | 30 minutes | Yandex |
+| `_ym_metrika_enabled` | Checks that the other cookies were set correctly | 60 minutes | Yandex |
+| `yandexuid` | Recognises the browser, set on Yandex's own domains | 1 year | Yandex |
 
-Data may be transferred to Meta Platforms, Inc. in the United States. Meta Platforms, Inc. is certified under the EU-US Data Privacy Framework and its UK Extension. Standard contractual clauses apply in addition.
+Yandex Metrica also keeps entries in your browser's local storage, for example `_ym_uid`. The website removes them when you withdraw analytics. Yandex may also set short technical entries. Yandex lists them all in the Yandex Metrica help pages.
 
-### Criteo
+Data may be processed outside the European Union, the UK and Türkiye, in countries without an adequacy decision. Authorities there might gain access to data without you having effective legal remedies. Such a transfer rests on your explicit consent under Article 49(1)(a) of the UK GDPR and the GDPR, a consent that covers exactly this risk.
 
-Criteo shows you adverts on other websites for pages you have looked at here (retargeting) and measures their effect. The provider is Criteo SA, Paris, France.
+### Microsoft Clarity
 
-| Cookie | Purpose | Lifetime | Provider |
-| --- | --- | --- | --- |
-| `cto_bundle` | Recognises the browser for relevant adverts | 13 months | Criteo |
-| `uid` | Recognises the browser at Criteo itself | up to 13 months, as the provider states | Criteo |
-
-Criteo processes data mainly within the European Union. Where data goes to Criteo group companies outside the European Economic Area or the United Kingdom, standard contractual clauses apply.
-
-### AdRoll
-
-AdRoll shows adverts on other websites and on social networks, and links enquiries to the adverts that prompted them. The provider is NextRoll, Inc., San Francisco, United States.
+Microsoft Clarity shows how visitors use the pages, for example through heatmaps and session recordings. Clarity masks the content of input fields. For customers in the European Union, the contracting party is Microsoft Ireland Operations Limited, Dublin, Ireland. Clarity stores data in Microsoft's Azure cloud.
 
 | Cookie | Purpose | Lifetime | Provider |
 | --- | --- | --- | --- |
-| `__adroll_fpc` | Recognises the browser on this website | 1 year | NextRoll |
-| `__ar_v4` | Links visits and enquiries to adverts | 1 year | NextRoll |
-| `__adroll` | Recognises the browser across websites | up to 13 months, as the provider states | NextRoll |
+| `_clck` | Keeps the Clarity user ID for this website | 1 year | Microsoft |
+| `_clsk` | Joins page views into one session recording | 1 day | Microsoft |
 
-Data is transferred to the United States. NextRoll, Inc. is certified under the EU-US Data Privacy Framework and its UK Extension. Standard contractual clauses apply in addition.
+Clarity may also set cookies on Microsoft's own domains: `CLID`, `MUID`, `ANONCHK`, `MR` and `SM`. Microsoft lists them in the Clarity documentation.
 
-### Taboola
+Microsoft Ireland Operations Limited may pass data to Microsoft Corporation in the United States. Standard contractual clauses apply to that transfer.
 
-Taboola recommends content on news websites and measures whether such a recommendation led to a visit or an enquiry with us. The provider is Taboola Inc., New York, United States.
+## Marketing
 
-| Cookie | Purpose | Lifetime | Provider |
-| --- | --- | --- | --- |
-| `t_gid` | Recognises the browser for recommendations | 1 year | Taboola |
-| `t_pt_gid` | Links visits to a recommendation | 1 year | Taboola |
-| `taboola_session_id` | Holds the current session together | until you close the browser | Taboola |
-
-Data is transferred to the United States and to Israel. Israel benefits from adequacy decisions of both the European Commission and the UK. For the United States, Taboola Inc. is certified under the EU-US Data Privacy Framework and its UK Extension. Standard contractual clauses apply in addition.
+This website uses no advertising service. If you allow marketing, the website tells Google through the consent signals that it may use your visit to measure advertising. If you reject marketing, these signals stay switched off.
 
 ## Legal basis
 
@@ -124,7 +101,7 @@ On your first visit, a banner appears at the bottom of the screen. It offers you
 2. “Reject all” allows only the strictly necessary entries.
 3. “Settings” opens the categories. There you switch analytics and marketing on or off one by one, then save your choice.
 
-Rejecting is as easy as accepting, and saying no puts you at no disadvantage. You may withdraw your consent at any time with effect for the future (Article 7(3) of the UK GDPR and the GDPR). Simply open the “Cookie settings” link in the footer and change your choice. Withdrawing is just as easy as consenting. Processing carried out before you withdraw remains lawful.
+Rejecting is as easy as accepting, and saying no puts you at no disadvantage. You may withdraw your consent at any time with effect for the future (Article 7(3) of the UK GDPR and the GDPR). Simply open the “Cookie settings” link in the footer and change your choice. The website then passes your new choice on at once. If you withdraw analytics, it also deletes the measurement cookies on this website. A service already running on the open page stops by the next page at the latest. Withdrawing is just as easy as consenting. Processing carried out before you withdraw remains lawful.
 
 ## How your decision is stored
 
@@ -132,7 +109,7 @@ Your choice is kept, with its date, under the key `idpass-consent` in your brows
 
 ## How long data is kept
 
-The tables show how long each cookie lasts. The data a provider derives from its cookies is kept under that provider's own rules. For every service, we would choose the shortest retention period it offers. If you withdraw your consent, the website stops using the services concerned. You can also delete cookies already set in your browser.
+The tables show how long each cookie lasts. The data a provider derives from its cookies is kept under that provider's own rules. If you withdraw your consent, the services concerned no longer load from the next page on. You can delete cookies on the providers' own domains in your browser.
 
 ## Your rights
 
@@ -144,6 +121,6 @@ The controller is Musterfirma GmbH, Musterstraße 1, 12345 Musterstadt, Germany.
 
 ## Changes
 
-Should we switch a service on, change a provider or alter a lifetime, we will update this policy beforehand. If anything material changes, we will ask for your consent again.
+Should we add a service, change a provider or alter a lifetime, we will update this policy beforehand. If anything material changes, we will ask for your consent again.
 
-Last updated: {{date:2026-12-01}}
+Last updated: {{date:2026-12-26}}

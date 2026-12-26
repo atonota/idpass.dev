@@ -1,6 +1,6 @@
 // Cookie consent. The choice lives in local storage for 12 months; until then the banner stays away.
-// No tracker is loaded in any state. The current choice is exposed as window.consent and announced
-// with a "consent:change" event on window, so a future, consented service can listen for it.
+// The current choice is exposed as window.consent and announced with a "consent:change" event on
+// window. measurement.ts listens for it and loads Google Tag Manager only after consent.
 import { CONSENT_STORAGE_KEY } from '../site.config.mjs';
 
 type Choice = { v: 1; date: string; analytics: boolean; marketing: boolean };

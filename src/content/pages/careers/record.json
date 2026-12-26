@@ -13,7 +13,6 @@
       "id": "values",
       "type": "icons",
       "place": "before",
-      "demo": true,
       "title": { "de-DE": "Woran wir glauben", "en-GB": "What we believe in", "tr-TR": "Neye inanıyoruz" },
       "items": [
         {

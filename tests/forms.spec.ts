@@ -1,7 +1,7 @@
 import { expect, test } from '@playwright/test';
 import { CONTACT_CHANNELS, SEARCH_INDEXING, SITE_BASE } from '../src/site.config.mjs';
 import { robotsContent } from '../src/lib/robots.mjs';
-import { RECORDS, msg, open, pathOf } from './helpers';
+import { RECORDS, ROUTES, SAMPLE_ONLY, msg, open, pathOf, routeOf } from './helpers';
 
 /** Picks an option of a topic combobox by its visible label. */
 async function choose(form: import('@playwright/test').Locator, label: string) {
@@ -66,7 +66,10 @@ test.describe('contact form', () => {
 
   test('in demo mode personal fields carry no name, so nothing reaches an address', async ({ page }) => {
     test.skip(!demo, 'Only while the form endpoint is empty.');
-    for (const path of [pathOf('page:contact', 'de-DE'), pathOf('page:support', 'de-DE'), pathOf('page:speak_up', 'de-DE'), pathOf('job:identity-engineer', 'de-DE')]) {
+    // Sample pages (speak up, job adverts) are not built (26 Dec 2026); a published job advert joins.
+    const job = ROUTES.find((r) => r.type === 'job' && r.locale === 'de-DE');
+    const keys = ['page:contact', 'page:support', 'page:speak_up', ...(job ? [job.key] : [])].filter((k) => routeOf(k, 'de-DE'));
+    for (const path of keys.map((k) => pathOf(k, 'de-DE'))) {
       await open(page, path);
       const form = page.locator('form[data-form]');
       await expect(form).toHaveAttribute('data-demo', 'true');
@@ -81,9 +84,10 @@ test.describe('other forms', () => {
   for (const [key, kind] of [
     ['page:support', 'support'],
     ['page:speak_up', 'speak_up'],
-    ['job:frontend-engineer', 'apply'],
+    [ROUTES.find((r) => r.type === 'job' && r.locale === 'en-GB')?.key ?? 'job:none', 'apply'],
   ] as const) {
     test(`${kind} form validates and, in demo mode, ends on the thank-you page`, async ({ page }) => {
+      test.skip(!routeOf(key, 'en-GB'), SAMPLE_ONLY);
       await open(page, pathOf(key, 'en-GB'));
       const form = page.locator(`form[data-form="${kind}"]`);
       await form.locator('button[type="submit"]').click();

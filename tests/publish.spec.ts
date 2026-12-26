@@ -123,7 +123,8 @@ test.describe('search indexing switch', () => {
     // Owner's decision, 24 Dec 2026: the site is open to search engines.
     expect(SEARCH_INDEXING, 'the owner allowed indexing').toBe(true);
     const pages = builtPages();
-    expect(pages.length).toBeGreaterThan(150);
+    // Sample content is not built (26 Dec 2026), so the site has about a hundred pages today.
+    expect(pages.length).toBeGreaterThan(100);
     for (const file of pages) {
       const html = readFileSync(file, 'utf8');
       const where = file.slice(DIST.length + 1);

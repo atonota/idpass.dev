@@ -5,6 +5,10 @@ import { LOCALES } from '../i18n/locales.mjs';
 import { formatDate, t } from '../i18n/index.mjs';
 import { EXTERNAL_LINKS, PLACEHOLDERS } from '../site.config.mjs';
 import { buildRoutes, hrefOf, routeIndex } from './routes.mjs';
+import { isDemoWhole, withoutDemoItems, withoutDemoPassages } from './demo.mjs';
+
+/** Sample content is shown only by the dev server; every build leaves it out (src/lib/demo.mjs). */
+const SHOW_DEMO = import.meta.env.DEV;
 
 export type Locale = 'de-DE' | 'en-GB' | 'tr-TR';
 export type Translation = CollectionEntry<'texts'>['data'];
@@ -27,6 +31,17 @@ export function fillText(text: string): string {
   });
 }
 
+/** Embeds that show one list of the record: the embed name and the record field. */
+const EMBED_LISTS: Record<string, string> = {
+  logos: 'logos',
+  offices: 'offices',
+  pricing: 'pricing',
+  stats: 'stats',
+  team: 'team',
+  testimonials: 'testimonials',
+  timeline: 'timeline',
+};
+
 let cached: Promise<ReturnType<typeof makeSite>> | undefined;
 
 async function makeSite() {
@@ -45,10 +60,11 @@ async function makeSite() {
       entries[code as Locale] = text;
     }
     // file: the record folder, for the page date from git (src/lib/dates.mjs).
-    return { ...(entry.data as any), t, entries, file: `src/content/${entry.id}` };
+    const record = { ...(entry.data as any), t, entries, file: `src/content/${entry.id}` };
+    return SHOW_DEMO ? record : withoutDemoItems(record);
   });
   records.sort((a, b) => (a.order ?? 99) - (b.order ?? 99));
-  const routes = buildRoutes(records) as Route[];
+  const routes = buildRoutes(records, { showDemo: SHOW_DEMO }) as Route[];
   const index = routeIndex(routes);
   const byKey = new Map(records.map((r) => [keyOf(r), r]));
 
@@ -69,6 +85,15 @@ async function makeSite() {
   /** Turns the rendered Markdown body into the page's HTML: placeholders, dates, links, code boxes. */
   const body = (record: SiteRecord, locale: Locale) => {
     let html = record.entries[locale].rendered?.html ?? '';
+    if (!SHOW_DEMO) html = withoutDemoPassages(html, `${record.type} ${record.id} ${locale}`);
+    // An embed whose list holds only sample items has nothing left to show.
+    html = html.replace(/<div data-embed="([a-z-]+)(?::([a-z0-9_-]+))?"\s*><\/div>/g, (all, name: string, id?: string) => {
+      if (SHOW_DEMO) return all;
+      if (name === 'section') return ((record as any).sections ?? []).some((s: any) => s.id === id) ? all : '';
+      const list = EMBED_LISTS[name];
+      if (!list || (name === 'pricing' && 'cloudPricing' in record)) return all;
+      return ((record as any)[list] ?? []).length ? all : '';
+    });
     html = html.replace(/\{\{date:(\d{4}-\d{2}-\d{2})\}\}/g, (_a, iso: string) => `<time datetime="${iso}">${escapeHtml(formatDate(locale, iso))}</time>`);
     html = html.replace(/\{\{([A-Z_]+)\}\}/g, (_a, name: string) => escapeHtml(fillText(`{{${name}}}`)));
     html = html.replace(/href="([a-z_]+):([^"]*)"/g, (all, scheme: string, rest: string) => {
@@ -89,8 +114,12 @@ async function makeSite() {
         if (!url) throw new Error(`Unknown outside link ext:${target}`);
         return `href="${url}${below.length ? `/${below.join('/')}` : ''}${tail}"`;
       }
+      // A link to a record that is invented as a whole keeps its words and loses the link.
+      const linked = byKey.get(`${scheme}:${target}`);
+      if (!SHOW_DEMO && linked && isDemoWhole(linked)) return 'data-demo-link';
       return `href="${mustHref(`${scheme}:${target}`, locale)}${tail}"`;
     });
+    html = html.replace(/<a\b[^>]*\bdata-demo-link\b[^>]*>([\s\S]*?)<\/a>/g, '$1');
     // A code block that is wider than its box scrolls inside it and needs a keyboard stop.
     // Region names must be unique on a page, so several boxes are numbered.
     const codeCount = (html.match(/<pre(\s|>)/g) ?? []).length;

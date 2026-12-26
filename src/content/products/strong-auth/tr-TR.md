@@ -30,11 +30,15 @@ Kurtarma kodlarıyla hesabınıza geri dönersiniz.
 
 Kayıtlı bir cihaz kimlik kanıtı değildir. Bir cihazı unuttuğunuzda o cihazdaki bütün oturumlar kapanır. Çıkış yaparken kapsamı siz seçersiniz. Bu oturumdan, başka bir oturumdan ya da bütün cihazlardan çıkabilirsiniz.
 
+<!-- demo -->
+
 ## Fiyatlar
 
 Strong Auth modülü bir {{PRODUCT_NAME}} planının üzerine eklenir. İkinci adım ve geçiş anahtarı İşletme planında zaten bulunur. Modül bunlara donanım anahtarı, hesap kurtarma ve cihaz yönetimi ekler. Bütün fiyatlar aylık, avro cinsinden ve KDV hariçtir.
 
 <div data-embed="pricing"></div>
+
+<!-- /demo -->
 
 ## Sık sorulan sorular
 

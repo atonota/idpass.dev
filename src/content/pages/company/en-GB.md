@@ -24,6 +24,8 @@ Four rules shape our days, and none of them exists only on paper.
 - **Documents in Turkish first:** requirements, decisions and the roadmap are written in Turkish first. They are available on request.
 - **Open-source foundations stay unchanged:** we do not copy the code of the identity layer or the application framework, and we do not tamper with it. We extend both only in the ways these projects provide themselves, so new versions can be adopted without unpicking changes of our own.
 
+<!-- demo -->
+
 ## Our team
 
 A small leadership team is responsible for product, engineering and operations. In all, 24 people from nine countries work on {{PRODUCT_NAME}}. In conversation we move between German, English and Turkish; in the code, everyone speaks the same language.
@@ -35,6 +37,8 @@ A small leadership team is responsible for product, engineering and operations. 
 We work from three offices: in Germany, the United Kingdom and Türkiye. Many colleagues also work from home, because where someone sits says little about how well they work. Platform data is kept in data centres in Germany (EU).
 
 <div data-embed="offices"></div>
+
+<!-- /demo -->
 
 ## Key figures
 
@@ -50,9 +54,15 @@ Work on {{PRODUCT_NAME}} began on {{date:2026-11-23}}. Since that day we have re
 
 ## Our investor
 
+<!-- demo -->
+
 Since the summer of 2026 we have been backed by AtonotA, a holding company that invests in open, European-built infrastructure and also holds corecore. AtonotA gives us capital and staying power. We still decide the roadmap, the features and the prices, and {{PRODUCT_NAME}} remains an independent, brand-neutral product for any application.
 
-Why AtonotA invested, what the money pays for and how governance is arranged are set out under [Investor relations](page:investors). You can find out more about the holding company at [atonota.com](ext:atonota).
+Why AtonotA invested, what the money pays for and how governance is arranged are set out under [Investor relations](page:investors).
+
+<!-- /demo -->
+
+AtonotA is the holding company of {{PRODUCT_NAME}} and corecore. You can find out more about the holding company at [atonota.com](ext:atonota).
 
 ## {{PRODUCT_NAME}} and corecore
 
