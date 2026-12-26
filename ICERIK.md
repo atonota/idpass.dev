@@ -212,6 +212,8 @@ Ziyaretçi ölçüme ya da pazarlamaya izin vermezse hiçbir şey yüklenmez. Si
 
 Ziyaretçi onayını geri alınca dosya yeni sinyali gönderir. Ölçüm onayı geri alınırsa dosya ölçüm çerezlerini de siler. Sayfa yeniden yüklenmez.
 
+Kapsayıcıdaki üç etiket `analytics_storage` iznini ister. Bu yüzden yalnız pazarlama onayı üç hizmeti başlatmaz. Ziyaretçi ölçüm onayını geri alırsa Clarity de kapanır.
+
 Yeni bir hizmet eklenecekse önce çerez politikasını güncelleyin. Hizmeti Tag Manager içine ekleyin. Hizmet, Google'ın onay sinyallerine uymalıdır.
 
 Çerez politikası bir taslaktır. Politikadaki çerez adlarını ve sürelerini her hizmetin güncel belgesiyle karşılaştırın. Metni yayından önce bir hukukçuya inceletin.

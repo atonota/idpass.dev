@@ -38,7 +38,7 @@ Both entries live solely in your browser's local storage. They are never sent to
 
 Google Tag Manager is a Google service that loads the measurement services on this website. The provider is Google Ireland Limited, Dublin, Ireland. Tag Manager loads only after you allow analytics or marketing. Before that, your browser sends no request to Google, Yandex or Microsoft.
 
-With Tag Manager, the website also sends Google's consent signals (Consent Mode). They tell the services which of your choices apply. If you allow only analytics, advertising signals stay switched off. If you allow only marketing, the three measurement services do not run.
+With Tag Manager, the website also sends Google's consent signals (Consent Mode). They tell the services which of your choices apply. If you allow only analytics, advertising signals stay switched off. If you allow only marketing, the three measurement services do not run: each of them requires analytics consent in Tag Manager.
 
 ## Analytics services
 
@@ -51,18 +51,18 @@ Google Analytics 4 measures how visitors use the website and condenses the resul
 | `_ga` | Tells browsers apart | 2 years | Google |
 | `_ga_<container-id>` | Keeps track of the session | 2 years | Google |
 
-Data may be transferred to Google LLC in the United States. Google LLC is certified under the EU-US Data Privacy Framework and its UK Extension. Standard contractual clauses apply in addition.
+Data may be transferred to Google LLC in the United States. Google LLC is certified under the EU-US Data Privacy Framework and its UK Extension. Standard contractual clauses apply in addition. We keep event data for 14 months. Google Signals and links to Google advertising accounts are switched off.
 
 ### Yandex Metrica
 
-Yandex Metrica counts visits, shows journeys through the website and can record sessions (Session Replay). Under Yandex's terms of use, the contracting party for processing subject to the GDPR or UK data protection law is Air Smart Advertising Solutions FZ-LLC. In all other cases, it is YANDEX LLC, Russia.
+Yandex Metrica counts visits and shows journeys through the website. Its session recording (Webvisor) is switched off on this website. Under Yandex's terms of use, the contracting party for processing subject to the GDPR or UK data protection law is Air Smart Advertising Solutions FZ-LLC. In all other cases, it is YANDEX LLC, Russia.
 
 | Cookie | Purpose | Lifetime | Provider |
 | --- | --- | --- | --- |
 | `_ym_uid` | Recognises returning browsers | 1 year | Yandex |
 | `_ym_d` | Date of the first visit | 1 year | Yandex |
 | `_ym_isad` | Checks whether an ad blocker is active | 20 hours | Yandex |
-| `_ym_visorc` | Enables session recording | 30 minutes | Yandex |
+| `_ym_visorc` | Serves session recording, which is switched off here | 30 minutes | Yandex |
 | `_ym_metrika_enabled` | Checks that the other cookies were set correctly | 60 minutes | Yandex |
 | `yandexuid` | Recognises the browser, set on Yandex's own domains | 1 year | Yandex |
 

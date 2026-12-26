@@ -38,7 +38,7 @@ Diese beiden Einträge liegen ausschließlich im lokalen Speicher Ihres Browsers
 
 Der Google Tag Manager ist ein Dienst von Google, der die Messdienste auf dieser Website lädt. Anbieter ist die Google Ireland Limited, Dublin, Irland. Der Tag Manager lädt erst, wenn Sie Analyse oder Marketing erlauben. Vorher sendet Ihr Browser keine Anfrage an Google, Yandex oder Microsoft.
 
-Mit dem Tag Manager sendet die Website auch die Einwilligungssignale von Google (Consent Mode). Sie teilen den Diensten mit, welche Ihrer Entscheidungen gelten. Erlauben Sie nur Analyse, bleiben die Werbesignale ausgeschaltet. Erlauben Sie nur Marketing, laufen die drei Messdienste nicht.
+Mit dem Tag Manager sendet die Website auch die Einwilligungssignale von Google (Consent Mode). Sie teilen den Diensten mit, welche Ihrer Entscheidungen gelten. Erlauben Sie nur Analyse, bleiben die Werbesignale ausgeschaltet. Erlauben Sie nur Marketing, laufen die drei Messdienste nicht. Jeder von ihnen verlangt im Tag Manager die Einwilligung in Analyse.
 
 ## Analysedienste
 
@@ -51,18 +51,18 @@ Google Analytics 4 misst, wie Besucherinnen und Besucher die Website nutzen, und
 | `_ga` | Unterscheidet Browser voneinander | 2 Jahre | Google |
 | `_ga_<container-id>` | Hält den Stand der Sitzung fest | 2 Jahre | Google |
 
-Daten können an die Google LLC in den Vereinigten Staaten übermittelt werden. Die Google LLC ist nach dem EU-US Data Privacy Framework zertifiziert. Ergänzend gelten Standardvertragsklauseln.
+Daten können an die Google LLC in den Vereinigten Staaten übermittelt werden. Die Google LLC ist nach dem EU-US Data Privacy Framework zertifiziert. Ergänzend gelten Standardvertragsklauseln. Ereignisdaten bewahren wir 14 Monate auf. Google Signals und Verknüpfungen mit Google-Werbekonten sind ausgeschaltet.
 
 ### Yandex Metrica
 
-Yandex Metrica zählt Besuche, zeigt Wege durch die Website und kann Sitzungen aufzeichnen (Session Replay). Nach den Nutzungsbedingungen von Yandex ist Vertragspartnerin für Verarbeitungen, für die die DSGVO oder britisches Datenschutzrecht gilt, die Air Smart Advertising Solutions FZ-LLC. In allen anderen Fällen ist es die YANDEX LLC, Russland.
+Yandex Metrica zählt Besuche und zeigt Wege durch die Website. Die Sitzungsaufzeichnung (Webvisor) ist auf dieser Website ausgeschaltet. Nach den Nutzungsbedingungen von Yandex ist Vertragspartnerin für Verarbeitungen, für die die DSGVO oder britisches Datenschutzrecht gilt, die Air Smart Advertising Solutions FZ-LLC. In allen anderen Fällen ist es die YANDEX LLC, Russland.
 
 | Cookie | Zweck | Laufzeit | Anbieter |
 | --- | --- | --- | --- |
 | `_ym_uid` | Erkennt wiederkehrende Browser | 1 Jahr | Yandex |
 | `_ym_d` | Datum des ersten Besuchs | 1 Jahr | Yandex |
 | `_ym_isad` | Prüft, ob ein Werbeblocker aktiv ist | 20 Stunden | Yandex |
-| `_ym_visorc` | Ermöglicht die Sitzungsaufzeichnung | 30 Minuten | Yandex |
+| `_ym_visorc` | Dient der Sitzungsaufzeichnung, die hier ausgeschaltet ist | 30 Minuten | Yandex |
 | `_ym_metrika_enabled` | Prüft, ob die übrigen Cookies richtig gesetzt sind | 60 Minuten | Yandex |
 | `yandexuid` | Erkennt den Browser, gesetzt auf den eigenen Domains von Yandex | 1 Jahr | Yandex |
 

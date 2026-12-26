@@ -38,7 +38,7 @@ Bu iki kayıt yalnız tarayıcınızın yerel deposunda durur. Hiçbir sunucuya 
 
 Google Tag Manager, Google'ın bir hizmetidir. Bu hizmet sitedeki ölçüm hizmetlerini yükler. Sağlayıcı, İrlanda'nın Dublin kentindeki Google Ireland Limited şirketidir. Tag Manager yalnız ölçüme ya da pazarlamaya izin verince yüklenir. Bundan önce tarayıcınız Google'a, Yandex'e ve Microsoft'a hiçbir istek göndermez.
 
-Site, Tag Manager ile birlikte Google'ın onay sinyallerini de gönderir. Bu özelliğin adı Consent Mode'dur. Sinyaller, hizmetlere hangi seçiminizin geçerli olduğunu bildirir. Yalnız ölçüme izin verirseniz reklam sinyalleri kapalı kalır. Yalnız pazarlamaya izin verirseniz üç ölçüm hizmeti çalışmaz.
+Site, Tag Manager ile birlikte Google'ın onay sinyallerini de gönderir. Bu özelliğin adı Consent Mode'dur. Sinyaller, hizmetlere hangi seçiminizin geçerli olduğunu bildirir. Yalnız ölçüme izin verirseniz reklam sinyalleri kapalı kalır. Yalnız pazarlamaya izin verirseniz üç ölçüm hizmeti çalışmaz. Tag Manager her hizmet için ölçüm onayını arar.
 
 ## Ölçüm hizmetleri
 
@@ -51,18 +51,18 @@ Google Analytics 4, ziyaretçilerin siteyi nasıl kullandığını ölçer. Sonu
 | `_ga` | Tarayıcıları birbirinden ayırır | 2 yıl | Google |
 | `_ga_<container-id>` | Oturumun durumunu saklar | 2 yıl | Google |
 
-Veriler Amerika Birleşik Devletleri'ndeki Google LLC şirketine gidebilir. Google LLC, AB-ABD Veri Gizliliği Çerçevesi kapsamında sertifikalıdır. Buna ek olarak standart sözleşme hükümleri uygulanır.
+Veriler Amerika Birleşik Devletleri'ndeki Google LLC şirketine gidebilir. Google LLC, AB-ABD Veri Gizliliği Çerçevesi kapsamında sertifikalıdır. Buna ek olarak standart sözleşme hükümleri uygulanır. Olay verilerini 14 ay saklarız. Google Signals özelliği kapalıdır. Google reklam hesaplarıyla bağlantı da kapalıdır.
 
 ### Yandex Metrica
 
-Yandex Metrica ziyaretleri sayar. Site içindeki yolculukları gösterir. Oturumları da kaydedebilir. Bu özelliğin adı Session Replay'dir. Yandex'in kullanım koşullarında sözleşmenin tarafı iki duruma göre değişir. GDPR ya da Birleşik Krallık hukuku geçerliyse taraf Air Smart Advertising Solutions FZ-LLC şirketidir. Öteki durumlarda taraf Rusya'daki YANDEX LLC şirketidir.
+Yandex Metrica ziyaretleri sayar. Site içindeki yolculukları gösterir. Metrica oturum kaydı da yapabilir. Bu özelliğin adı Webvisor'dur. Webvisor bu sitede kapalıdır. Yandex'in kullanım koşullarında sözleşmenin tarafı iki duruma göre değişir. GDPR ya da Birleşik Krallık hukuku geçerliyse taraf Air Smart Advertising Solutions FZ-LLC şirketidir. Öteki durumlarda taraf Rusya'daki YANDEX LLC şirketidir.
 
 | Çerez | Amaç | Süre | Sağlayıcı |
 | --- | --- | --- | --- |
 | `_ym_uid` | Geri dönen tarayıcıyı tanır | 1 yıl | Yandex |
 | `_ym_d` | İlk ziyaretin tarihini saklar | 1 yıl | Yandex |
 | `_ym_isad` | Reklam engelleyiciyi denetler | 20 saat | Yandex |
-| `_ym_visorc` | Oturum kaydını sağlar | 30 dakika | Yandex |
+| `_ym_visorc` | Oturum kaydına hizmet eder, bu sitede oturum kaydı kapalıdır | 30 dakika | Yandex |
 | `_ym_metrika_enabled` | Öteki çerezlerin doğru kurulduğunu denetler | 60 dakika | Yandex |
 | `yandexuid` | Tarayıcıyı tanır ve Yandex'in kendi alan adlarında durur | 1 yıl | Yandex |
 
