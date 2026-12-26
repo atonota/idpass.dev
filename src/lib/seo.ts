@@ -2,11 +2,12 @@
 // and the page's dates. Every value comes from the same records and messages as the visible page:
 // no invented ratings or reviews (testimonials are sample content and get no Review markup).
 import { getImage } from 'astro:assets';
-import { breadcrumbList, graph as jsonLdGraph, jsonLdJson, offer, organization, softwareApplication, webPage, website } from 'bulunabilirlik/jsonld';
+import { breadcrumbList, graph as jsonLdGraph, howTo, jsonLdJson, offer, organization, softwareApplication, techArticle, webPage, website } from 'bulunabilirlik/jsonld';
 import glossary from '../i18n/glossary.json';
 import { LOCALES } from '../i18n/locales.mjs';
 import { t } from '../i18n/index.mjs';
-import { COMPANY, CONTENT_AS_OF, GITHUB_ORG_URL, PRODUCT_NAME, SHOW_STATUS, SITE_ROOT_URL, SITE_URL } from '../site.config.mjs';
+import { COMPANY, CONTENT_AS_OF, GITHUB_ORG_URL, PRODUCT_NAME, REPOS, SHOW_STATUS, SITE_ROOT_URL, SITE_URL } from '../site.config.mjs';
+import { modifiedDate } from './dates.mjs';
 import { fillText, keyOf, type Locale, type Route, type Site, type SiteRecord } from './content';
 import { crumbsFor } from './crumbs';
 import { gravityOf, photo } from './photos';
@@ -44,9 +45,11 @@ const ORG_ID = `${SITE_ROOT_URL}#organization`;
 const SITE_ID = `${SITE_ROOT_URL}#website`;
 const publisherName = () => COMPANY.legal_company_name || PRODUCT_NAME;
 const absoluteAsset = (src: string) => `${SITE_URL}${src}`;
+// Block tags become spaces; inline tags (code, strong, a) vanish, so "<code>x</code>." stays "x." as shown.
 const plain = (html: string) =>
   html
-    .replace(/<[^>]+>/g, ' ')
+    .replace(/<\/?(p|li|ul|ol|div|br|h[1-6]|table|tr|td|th|pre|blockquote)\b[^>]*>/g, ' ')
+    .replace(/<[^>]+>/g, '')
     .replace(/&nbsp;/g, ' ')
     .replace(/&amp;/g, '&')
     .replace(/&lt;/g, '<')
@@ -60,6 +63,18 @@ const plain = (html: string) =>
 export function pageDate(record: SiteRecord | undefined, locale: Locale): string {
   return (record?.t[locale]?.date as string | undefined) ?? (record as any)?.date ?? CONTENT_AS_OF;
 }
+
+/**
+ * The page's last change (DCTERMS.modified, JSON-LD dateModified and the sitemap lastmod): the
+ * translation's "updated" date, else the newest commit of its content files (src/lib/dates.mjs).
+ */
+export function modifiedOf(record: SiteRecord | undefined, locale: Locale): string {
+  if (!record?.file) return CONTENT_AS_OF;
+  return modifiedDate({ dir: record.file, locale, updated: (record.t[locale] as any)?.updated, fallback: CONTENT_AS_OF });
+}
+
+/** Resource kinds that are technical documents: they get TechArticle data. */
+export const TECH_KINDS = new Set(['guide', 'report', 'facts']);
 
 /** Questions and answers of the page's FAQ: <details><summary> blocks in the body and FAQ sections. */
 export function faqOf(site: Site, record: SiteRecord, locale: Locale) {
@@ -136,7 +151,7 @@ export async function pageMeta(site: Site, route: Route | null, record: SiteReco
     identifier: url,
     language: locale,
     rights: t(locale, 'seo.rights'),
-    modified: (tr?.date as string | undefined) ?? (record as any)?.date ?? CONTENT_AS_OF,
+    modified: modifiedOf(record, locale),
   };
 
   // schema.org graph: organisation, website, this page and its breadcrumbs, plus the record's own type.
@@ -150,7 +165,9 @@ export async function pageMeta(site: Site, route: Route | null, record: SiteReco
       url: SITE_ROOT_URL,
       logo: { url: absoluteOf(BRAND_ICON.path), width: BRAND_ICON.width, height: BRAND_ICON.height },
       github: GITHUB_ORG_URL,
-      sameAs: COMPANY.social_links.map((l: any) => l.url),
+      // The product's public repositories: the product code and this site's code.
+      sameAs: [...COMPANY.social_links.map((l: any) => l.url), REPOS.product.url, REPOS.site.url],
+      ...(COMPANY.legal_company_name ? { legalName: COMPANY.legal_company_name } : {}),
     }),
     website({ id: SITE_ID, url: SITE_ROOT_URL, name: PRODUCT_NAME, inLanguage: LOCALES.map((l) => l.code), publisher: ORG_ID }),
   ];
@@ -176,11 +193,34 @@ export async function pageMeta(site: Site, route: Route | null, record: SiteReco
 
   if (record && route && record.type !== 'page') {
     const base = { name: tr!.title, description: tr!.summary, url, image: image.url, inLanguage: locale, mainEntityOfPage: { '@id': pageId } };
-    // A cloud estimate cannot be purchased and must not appear as an offer.
-    const pricing: any[] = 'cloudPricing' in record ? [] : ((record as any).pricing ?? []);
-    const offers = pricing
-      .filter((p) => p.price !== null && p.price !== undefined)
-      .map((p) => offer({ name: p.name[locale], price: p.price, priceCurrency: 'EUR', url: `${absoluteOf(site.index.get('page:contact', locale)!.path)}?intent=sales&${record.type}_id=${record.id}` }));
+    const contactUrl = `${absoluteOf(site.index.get('page:contact', locale)!.path)}?intent=sales&${record.type}_id=${record.id}`;
+    // Plan prices: only real ones. A plan marked demo in its record is sample content and never an offer.
+    const pricing: any[] = (record as any).pricing ?? [];
+    const planOffers = pricing
+      .filter((p) => p.price !== null && p.price !== undefined && p.demo !== true)
+      .map((p) => offer({ name: p.name[locale], price: p.price, priceCurrency: 'EUR', url: contactUrl }));
+    // The approved cloud price list (product decision IP-U01, 25 Dec 2026), named with the same
+    // sentences the pricing block shows. Live payment is not open yet, so no availability is claimed.
+    const cloud = (record as any).cloudPricing;
+    const count = new Intl.NumberFormat(locale);
+    const usd = (value: number) => t(locale, 'cloud.currency', { value: count.format(value) });
+    const monthly = (price: number) => ({ '@type': 'UnitPriceSpecification', price: String(price), priceCurrency: cloud.currency, unitCode: 'MON' });
+    const cloudOffers = cloud
+      ? [
+          offer({ name: t(locale, 'cloud.free', { count: count.format(cloud.freeUsers) }), price: 0, priceCurrency: cloud.currency, url: contactUrl, availability: null as any }),
+          offer({
+            name: t(locale, 'cloud.over', { price: usd(cloud.perThousand), unit: count.format(1000) }),
+            price: cloud.perThousand,
+            priceCurrency: cloud.currency,
+            url: contactUrl,
+            availability: null as any,
+            priceSpecification: { '@type': 'UnitPriceSpecification', price: String(cloud.perThousand), priceCurrency: cloud.currency, referenceQuantity: { '@type': 'QuantitativeValue', value: 1000 } },
+          }),
+          offer({ name: t(locale, 'cloud.hint', { price: usd(cloud.connection) }), price: cloud.connection, priceCurrency: cloud.currency, url: contactUrl, availability: null as any, priceSpecification: monthly(cloud.connection) }),
+          offer({ name: t(locale, 'cloud.noScript', { price: usd(cloud.branding) }), price: cloud.branding, priceCurrency: cloud.currency, url: contactUrl, availability: null as any, priceSpecification: monthly(cloud.branding) }),
+        ]
+      : [];
+    const offers = [...planOffers, ...cloudOffers];
     if (record.type === 'product') {
       graph.push(softwareApplication({ id: `${url}#product`, ...base, applicationCategory: 'SecurityApplication', operatingSystem: 'Web', publisher: ORG_ID, offers }));
     } else if (record.type === 'service') {
@@ -200,6 +240,39 @@ export async function pageMeta(site: Site, route: Route | null, record: SiteReco
         url,
         inLanguage: locale,
       });
+    } else if (record.type === 'resource' && TECH_KINDS.has(record.kind)) {
+      // Guides, reports and fact sheets are technical documents about the product.
+      const product = site.index.get('product:idp-pass', locale);
+      graph.push(
+        techArticle({
+          id: `${url}#article`,
+          headline: tr!.title.slice(0, 110),
+          description: tr!.summary,
+          url,
+          inLanguage: locale,
+          image: [image.url],
+          ...(tr?.date || (record as any).date ? { datePublished: date } : {}),
+          dateModified: dc.modified,
+          author: ORG_ID,
+          publisher: ORG_ID,
+          mainEntityOfPage: { '@id': pageId },
+          ...(product ? { about: { '@id': `${absoluteOf(product.path)}#product` } } : {}),
+        }),
+      );
+      // A guide with a real step list (record field "flow") also describes those steps as a HowTo.
+      const flow: any[] = (record as any).flow ?? [];
+      if (flow.length) {
+        graph.push(
+          howTo({
+            id: `${url}#howto`,
+            name: tr!.title,
+            description: tr!.summary,
+            url,
+            inLanguage: locale,
+            steps: flow.map((s: any) => ({ name: fillText(s.label[locale]), text: fillText(s.text[locale]) })),
+          }),
+        );
+      }
     } else if (isArticle) {
       graph.push({
         '@type': record.kind === 'news' ? 'NewsArticle' : 'Article',
@@ -207,7 +280,8 @@ export async function pageMeta(site: Site, route: Route | null, record: SiteReco
         headline: tr!.title.slice(0, 110),
         description: tr!.summary,
         image: [image.url],
-        datePublished: date,
+        // A publication date only when the record has one: the page shows exactly that date.
+        ...(tr?.date || (record as any).date ? { datePublished: date } : {}),
         dateModified: dc.modified,
         author: { '@id': ORG_ID },
         publisher: { '@id': ORG_ID },

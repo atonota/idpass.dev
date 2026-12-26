@@ -12,6 +12,7 @@ import SitemapGroups from '../components/SitemapGroups.astro';
 import { t } from '../i18n/index.mjs';
 import { CONTACT_CHANNELS, PRODUCT_NAME, REPOS } from '../site.config.mjs';
 import { keyOf, type Locale, type Route, type Site, type SiteRecord } from '../lib/content';
+import { modifiedOf } from '../lib/seo';
 import { crumbsFor } from '../lib/crumbs';
 import { sectionsOf } from '../lib/sections';
 import { bandsFor } from '../lib/bands';
@@ -64,7 +65,7 @@ const bands = bandsFor(site, record, locale, route.path, {
 });
 ---
 
-<PageHead locale={locale} title={tr.title} lead={tr.summary} crumbs={crumbsFor(site, route)} draft={isLegal} photo={(record as any).image} />
+<PageHead locale={locale} title={tr.title} lead={tr.summary} crumbs={crumbsFor(site, route)} draft={isLegal} photo={(record as any).image} updated={modifiedOf(record, locale)} />
 
 <div class="section">
   <div class="wrap stack-page">

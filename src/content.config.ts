@@ -41,6 +41,8 @@ const texts = defineCollection({
     status: z.enum(['draft', 'published']),
     demo: z.boolean().optional(),
     date: z.string().regex(/^\d{4}-\d{2}-\d{2}$/).optional(),
+    /** Last change set by hand (YYYY-MM-DD); without it the page date comes from git (src/lib/dates.mjs). */
+    updated: z.string().regex(/^\d{4}-\d{2}-\d{2}$/).optional(),
     location: z.string().optional(),
     employment: z.string().optional(),
   }),

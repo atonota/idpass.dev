@@ -1,0 +1,13 @@
+{
+  "id": "facts-faq",
+  "type": "resource",
+  "owner": "product",
+  "order": 26,
+  "kind": "facts",
+  "status": "ready",
+  "product_ids": [
+    "idp-pass"
+  ],
+  "facts_checked": "2026-12-26",
+  "facts_source_commit": "f1813a69e1db87e31a5157e602192a47852ebf55"
+}

@@ -1,7 +1,7 @@
 import { expect, test } from '@playwright/test';
 import { FOOTER, HEADER, NAV_PAGE_IDS } from '../src/data/navigation.mjs';
 import { DEFAULT_LOCALE, LOCALES } from '../src/i18n/locales.mjs';
-import { SEARCH_INDEXING, SECURITY_REPORT_URL, SITE_BASE, SITE_ROOT_URL, SITE_URL } from '../src/site.config.mjs';
+import { COMPANY, SEARCH_INDEXING, SECURITY_REPORT_URL, SITE_BASE, SITE_ROOT_URL, SITE_URL } from '../src/site.config.mjs';
 import { robotsContent } from '../src/lib/robots.mjs';
 import { DEMO_ROUTES, INDEXABLE, RECORDS, ROUTES, msg, open, pathOf, routeOf } from './helpers';
 
@@ -70,7 +70,9 @@ test('every header and footer reference resolves to a published page of the same
   for (const l of LOCALES) {
     await open(page, pathOf('page:home', l.code));
     const hrefs = await page.locator('header a[href], footer a[href]').evaluateAll((els) => els.map((a) => a.getAttribute('href') ?? ''));
-    for (const href of hrefs) {
+    // The configured social profiles (the GitHub organisation) are the only outside addresses.
+    const social = new Set(COMPANY.social_links.map((s: any) => s.url));
+    for (const href of hrefs.filter((h) => !social.has(h))) {
       const clean = href.split(/[?#]/)[0];
       expect(clean.startsWith(`${SITE_BASE}/`), href).toBe(true);
       const path = clean.slice(SITE_BASE.length + 1);

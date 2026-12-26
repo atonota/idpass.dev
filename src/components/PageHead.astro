@@ -2,7 +2,7 @@
 // Navy page head: breadcrumbs, the page's only h1, the lead and optional meta (status, dates). A record
 // with a photo shows it beside the text on wide screens and under it on phones; that photo is the
 // page's first-view image, so it loads with high priority.
-import { t } from '../i18n/index.mjs';
+import { formatDate, t } from '../i18n/index.mjs';
 import type { Locale } from '../lib/content';
 import Photo from './Photo.astro';
 import Terms from './Terms.astro';
@@ -15,9 +15,12 @@ interface Props {
   draft?: boolean;
   /** Photo id from src/data/photos.json. */
   photo?: string;
+  /** Last change of the page (YYYY-MM-DD): the same date as the structured data and the sitemap. */
+  updated?: string;
 }
 
-const { locale, title, lead, crumbs = [], draft = false, photo } = Astro.props;
+const { locale, title, lead, crumbs = [], draft = false, photo, updated } = Astro.props;
+const hasMeta = Astro.slots.has('default') || Boolean(updated);
 ---
 
 <section class:list={['page-head on-ground', { 'has-photo': photo }]}>
@@ -38,7 +41,19 @@ const { locale, title, lead, crumbs = [], draft = false, photo } = Astro.props;
         {draft && <p class="draft-note" data-draft>{t(locale, 'legal.draft')}</p>}
         <h1><Terms text={title} /></h1>
         {lead && <p class="lead">{lead}</p>}
-        {Astro.slots.has('default') && <div class="head-meta"><slot /></div>}
+        {
+          hasMeta && (
+            <div class="head-meta">
+              <slot />
+              {updated && (
+                <span data-updated>
+                  {t(locale, 'meta.updated', { date: '' })}
+                  <time datetime={updated}>{formatDate(locale, updated)}</time>
+                </span>
+              )}
+            </div>
+          )
+        }
       </div>
       {photo && <Photo id={photo} locale={locale as Locale} variant="head" priority class="head-photo" />}
     </div>

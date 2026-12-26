@@ -6,13 +6,11 @@ Sitede örnek içerik vardır. Örnek içerik gerçek değildir. Yayından önce
 
 Bu liste bir yayın engeli değildir. Liste, gerçek bilgiyle değiştirmeniz gereken içeriği gösterir.
 
-Listede 263 madde var.
+Listede 261 madde var.
 
 ## Ayarlar
 
 - [ ] Form adresi boştur. Formlar bu yüzden hiçbir şey göndermez. Adresi `src/site.config.mjs` dosyasında `CONTACT_CHANNELS.form_endpoint` alanına yazın.
-- [ ] Şirket bilgisi boştur: `COMPANY.legal_company_name`. Bu bilgiyi `src/site.config.mjs` dosyasında `COMPANY` alanına yazın.
-- [ ] Şirket bilgisi boştur: `COMPANY.registered_address`. Bu bilgiyi `src/site.config.mjs` dosyasında `COMPANY` alanına yazın.
 
 ## Görseller
 

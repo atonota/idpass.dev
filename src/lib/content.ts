@@ -59,7 +59,8 @@ async function makeSite() {
       t[code as Locale] = { ...text.data, title: fillText(text.data.title), summary: fillText(text.data.summary) };
       entries[code as Locale] = text;
     }
-    const record = { ...(entry.data as any), t, entries };
+    // file: the record folder, for the page date from git (src/lib/dates.mjs).
+    const record = { ...(entry.data as any), t, entries, file: `src/content/${entry.id}` };
     return SHOW_DEMO ? record : withoutDemoItems(record);
   });
   records.sort((a, b) => (a.order ?? 99) - (b.order ?? 99));
@@ -107,9 +108,11 @@ async function makeSite() {
       const target = cut === -1 ? rest : rest.slice(0, cut);
       const tail = cut === -1 ? '' : rest.slice(cut);
       if (scheme === 'ext') {
-        const url = EXTERNAL_LINKS[target as keyof typeof EXTERNAL_LINKS];
+        // ext:key or ext:key/path: a known outside address, optionally with a path below it.
+        const [name, ...below] = target.split('/');
+        const url = EXTERNAL_LINKS[name as keyof typeof EXTERNAL_LINKS];
         if (!url) throw new Error(`Unknown outside link ext:${target}`);
-        return `href="${url}${tail}"`;
+        return `href="${url}${below.length ? `/${below.join('/')}` : ''}${tail}"`;
       }
       // A link to a record that is invented as a whole keeps its words and loses the link.
       const linked = byKey.get(`${scheme}:${target}`);

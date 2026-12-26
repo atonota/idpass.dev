@@ -2,7 +2,7 @@ import { readdirSync, readFileSync, statSync } from 'node:fs';
 import { extname, join } from 'node:path';
 import { expect, test } from '@playwright/test';
 import { LOCALES } from '../src/i18n/locales.mjs';
-import { PRODUCT_NAME, SECURITY_REPORT_URL, SECURITY_REPORTING_OPEN, SHOW_STATUS } from '../src/site.config.mjs';
+import { COMPANY, PRODUCT_NAME, SECURITY_REPORT_URL, SECURITY_REPORTING_OPEN, SHOW_STATUS, VENDOR_DOCS } from '../src/site.config.mjs';
 import { RECORDS, ROUTES, msg, open, pathOf } from './helpers';
 
 // Content rules read the built pages. The text does not depend on the engine: Chromium runs them.
@@ -60,7 +60,8 @@ test('status badges use the three labels of the page language, and "ready" only 
 });
 
 test('outside links point only to known hosts; e-mail links only to example domains', async ({ page }) => {
-  const allowed = new Set(['github.com', 'docs.github.com', 'karacaismail.github.io', 'corecore.dev', 'corecore.app', 'atonota.com']);
+  // The comparison fact page cites the official documentation of the services it names.
+  const allowed = new Set(['github.com', 'docs.github.com', 'karacaismail.github.io', 'corecore.dev', 'corecore.app', 'atonota.com', ...Object.values(VENDOR_DOCS).map((u) => new URL(u).host)]);
   for (const route of ROUTES) {
     await open(page, route.path);
     const hrefs = await page.locator('a[href]').evaluateAll((els) => els.map((a) => (a as HTMLAnchorElement).href));
@@ -125,6 +126,8 @@ const NAMES = (() => {
     }
   };
   RECORDS.forEach(walk);
+  // The company's legal name and registered address are names, the same in every language.
+  for (const value of [COMPANY.legal_company_name, ...COMPANY.registered_address.split(/,\s*/)]) if (value) out.add(value);
   for (const n of [...out]) for (const part of n.split(/\s+(?:GmbH|Ltd\.|AG|A\.Ş\.|Oy)$/)) if (part) out.add(part);
   return [...out].sort((a, b) => b.length - a.length);
 })();

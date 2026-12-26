@@ -9,7 +9,8 @@ import PageHead from '../components/PageHead.astro';
 import PhotoBand from '../components/PhotoBand.astro';
 import Status from '../components/Status.astro';
 import { formatDate, t } from '../i18n/index.mjs';
-import { CONTENT_AS_OF, PRODUCT_NAME } from '../site.config.mjs';
+import { PRODUCT_NAME } from '../site.config.mjs';
+import { modifiedOf } from '../lib/seo';
 import { keyOf, type Locale, type Route, type Site, type SiteRecord } from '../lib/content';
 import { crumbsFor } from '../lib/crumbs';
 import { related } from '../lib/nav';
@@ -57,7 +58,7 @@ const summary = isProduct
 const ctaQuery = ['product', 'service', 'solution'].includes(record.type) ? `intent=sales&${record.type}_id=${record.id}` : 'intent=general';
 ---
 
-<PageHead locale={locale} title={tr.title} lead={tr.summary} crumbs={crumbsFor(site, route)} photo={(record as any).image}>
+<PageHead locale={locale} title={tr.title} lead={tr.summary} crumbs={crumbsFor(site, route)} photo={(record as any).image} updated={modifiedOf(record, locale)}>
   {record.kind && <span class="kind on-ground-kind">{t(locale, `kind.${record.kind}`)}</span>}
   {record.status && record.kind !== 'news' && <Status status={record.status} locale={locale} />}
   {
@@ -65,14 +66,6 @@ const ctaQuery = ['product', 'service', 'solution'].includes(record.type) ? `int
       <span>
         {record.kind === 'event' ? t(locale, 'meta.eventDate', { date: '' }) : t(locale, 'meta.published', { date: '' })}
         <time datetime={date}>{formatDate(locale, date)}</time>
-      </span>
-    )
-  }
-  {
-    !date && isArticle && (
-      <span>
-        {t(locale, 'meta.updated', { date: '' })}
-        <time datetime={CONTENT_AS_OF}>{formatDate(locale, CONTENT_AS_OF)}</time>
       </span>
     )
   }

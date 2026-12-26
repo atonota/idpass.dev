@@ -128,8 +128,9 @@ test('JSON-LD parses on every page and carries the required properties of each t
     if (record.type === 'product') {
       const app = expectNode('SoftwareApplication', ['name', 'description', 'applicationCategory', 'operatingSystem', 'url']);
       if (r.key === 'product:idp-pass') {
-        expect(app, where).not.toHaveProperty('offers');
-        expect(byType('Offer'), where).toHaveLength(0);
+        // The approved cloud price list (IP-U01): four offers in US dollars, named as the page shows them.
+        expect(app.offers, where).toHaveLength(4);
+        for (const o of app.offers) expect(o.priceCurrency, where).toBe('USD');
       } else {
         for (const o of app.offers ?? []) expect(o.priceCurrency).toBe('EUR');
       }
@@ -141,13 +142,16 @@ test('JSON-LD parses on every page and carries the required properties of each t
     }
     // A sample job advert must not reach job search.
     if (record.type === 'job' && (record.demo || record.t[r.locale].demo)) expect(byType('JobPosting'), `${where} sample job`).toEqual([]);
-    if (record.type === 'resource') expectNode(record.kind === 'news' ? 'NewsArticle' : 'Article', ['headline', 'image', 'datePublished', 'author', 'publisher']);
-    if (record.type === 'customer_story') expectNode('Article', ['headline', 'image', 'datePublished', 'author', 'publisher']);
+    // Guides, reports and fact sheets are TechArticles; a dated resource also names its publication date.
+    if (record.type === 'resource' && ['guide', 'report', 'facts'].includes(record.kind)) {
+      expectNode('TechArticle', ['headline', 'image', 'dateModified', 'author', 'publisher', ...(record.date || record.t[r.locale].date ? ['datePublished'] : [])]);
+    } else if (record.type === 'resource') expectNode(record.kind === 'news' ? 'NewsArticle' : 'Article', ['headline', 'image', 'dateModified', 'author', 'publisher', ...(record.date || record.t[r.locale].date ? ['datePublished'] : [])]);
+    if (record.type === 'customer_story') expectNode('Article', ['headline', 'image', 'dateModified', 'author', 'publisher', ...(record.date || record.t[r.locale].date ? ['datePublished'] : [])]);
     // No invented ratings or reviews.
     expect(JSON.stringify(graph), where).not.toMatch(/AggregateRating|"Review"/);
   }
   // Service pages are sample content and are not built (26 Dec 2026); Service joins with a real one.
-  const types = ['AboutPage', 'ContactPage', 'FAQPage', 'CollectionPage', 'SoftwareApplication', 'Article', 'NewsArticle'];
+  const types = ['AboutPage', 'ContactPage', 'FAQPage', 'CollectionPage', 'SoftwareApplication', 'Article', 'TechArticle', 'NewsArticle'];
   if (ROUTES.some((r) => r.type === 'service')) types.push('Service');
   for (const type of types) expect(seen.has(type), type).toBe(true);
 });

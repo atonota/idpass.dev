@@ -301,6 +301,41 @@ Yayın akışı derlemeden sonra paketin denetimini çalıştırır. Komut `npx 
 
 Denetim düşerse site yayımlanmaz.
 
+## Bilgi notları ve yanıt motorları
+
+Yapay zekâ arama araçları ve arama motorları kısa ve kaynaklı sayfaları sever. Bu yüzden sitede sekiz bilgi notu vardır. Notlar `src/content/resources` klasöründe `facts-` adıyla başlar. Kayıt türleri `"kind": "facts"` olur.
+
+Notlar şunlardır: ürün nedir, işlevler, teknik bilgiler, ürünün parçaları, güvenlik, Auth0 ve Okta karşılaştırması, sorular ve cevaplar, sürüm notları.
+
+Her not şu kurallara uyar:
+
+1. Her bilginin yanında kaynak yazar. Kaynak, ürün deposundaki bir dosya ya da bir karar kaydıdır.
+2. Kaynak bağlantıları ürün deposunun belli bir sürümünü açar. Bu sürüm `src/site.config.mjs` dosyasında `PRODUCT_FACTS_COMMIT` alanındadır.
+3. Notun başında denetim tarihi yazar. Bugünkü tarih 26 Aralık 2026 Cumartesi olur.
+4. Her not öteki yedi nota bağlantı verir.
+5. Kodda olmayan bir bilgi nota yazılmaz.
+
+Ürün değişince notları yeniden denetleyin. Sonra `PRODUCT_FACTS_COMMIT` değerini ve denetim tarihini değiştirin.
+
+### Sayfa tarihleri
+
+Her sayfanın bir son değişiklik tarihi vardır. Tarih üç yerde aynıdır: site haritası, yapısal veri ve sayfanın başı.
+
+Tarihi `src/lib/dates.mjs` dosyası bulur. Dil dosyasında `updated: "2026-12-26"` yazarsa bu tarih kullanılır. Bu satır yoksa tarih Git geçmişinden gelir. Tarih, kayıt dosyasının ve dil dosyasının son değiştiği gündür. Derleme saati hiçbir zaman kullanılmaz.
+
+Yayın akışı bu yüzden Git geçmişinin tamamını indirir. Geçmiş eksikse derleme durur.
+
+### Yanıt motoru denetimi
+
+Yayın akışı derlemeden sonra `node scripts/check-answer-engine.mjs dist` komutunu çalıştırır. Komut şu durumlarda yayını durdurur:
+
+- bir yapısal veri bloğu okunamaz ya da zorunlu alanı eksiktir,
+- yapısal veri sayfada görünmeyen bir şey söyler,
+- bir sayfa JavaScript olmadan başlığını, metnini, tablolarını ya da soru cevaplarını göstermez,
+- bir sayfanın tarihi gerçek içerik tarihinden farklıdır,
+
+Aynı denetimi yerelde `npm run check:answer-engine` komutu yapar.
+
 ## Renkler
 
 Sitede sekiz pastel renk vardır. Renkler kırmızı, turuncu, sarı, yeşil, camgöbeği, mavi, mor ve eflatundur.
