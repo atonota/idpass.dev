@@ -117,7 +117,11 @@ Under Articles 15 to 21 of the UK GDPR and the GDPR, you have the right of acces
 
 ## Contact
 
-The controller is **{{COMPANY_NAME}}**, {{COMPANY_ADDRESS}}. Please send questions about cookies and data protection by post to this address. The [privacy notice](page:privacy) explains which other data is processed when you visit.
+The controller is **{{COMPANY_NAME}}**. The company's address is:
+
+{{COMPANY_ADDRESS}}
+
+Please send questions about cookies and data protection by post to this address. The [privacy notice](page:privacy) explains which other data is processed when you visit.
 
 ## Changes
 

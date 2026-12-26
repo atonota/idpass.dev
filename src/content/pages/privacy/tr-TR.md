@@ -4,7 +4,6 @@ nav: "Gizlilik bildirimi"
 summary: "Bu bildirim, siteyi ziyaret edince işlenen verileri anlatır. Ölçüm hizmetleri yalnız onayınızla çalışır."
 path: "/yasal/gizlilik"
 status: "published"
-demo: true
 ---
 
 Bu bildirim yalnız bu site için geçerlidir. Bildirim {{PRODUCT_NAME}} ürünü için geçerli değildir. Bildirim, siteyi ziyaret edince hangi kişisel verilerin işlendiğini anlatır. Kişisel veri, sizi tanımaya yarayan her bilgidir.
@@ -61,7 +60,7 @@ Veriler Türkiye ve Avrupa Birliği dışındaki ülkelere gidebilir. Örneğin 
 
 ## Formlar
 
-Bu sürümde formlar hiçbir veri göndermez. Formu gönderince yalnız bir onay sayfası açılır. İleride formlar için bir alıcı ayarlanabilir. O zaman bilgileriniz yalnız bu sitenin işletmecisine gider. İşletmeci bu bilgileri yalnız talebinizi yanıtlamak için kullanır. O zaman bu bildirimi de güncelleriz.
+Bu sürümde formlar hiçbir veri göndermez. Formu gönderince yalnız bir onay sayfası açılır. İleride formlar için bir alıcı ayarlanabilir. O zaman bilgileriniz yalnız bize gelir. Bu bilgileri yalnız talebinizi yanıtlamak için kullanırız. O zaman bu bildirimi de güncelleriz.
 
 ## Başka sitelere bağlantılar
 

@@ -76,7 +76,7 @@ const year = new Date().getUTCFullYear();
       {companyLines.length > 0 && <p>{companyLines.join(', ')}</p>}
       {COMPANY.legal_company_name && <p>{t(locale, 'footer.copyright', { year, company: COMPANY.legal_company_name })}</p>}
       {SHOW_STATUS && <p>{t(locale, 'footer.notLive', { product: PRODUCT_NAME })}</p>}
-      <p>{t(locale, 'footer.noCookies')}</p>
+      <p>{t(locale, 'footer.cookies')}</p>
       <p>{t(locale, 'footer.checked', { date: formatDate(locale, CONTENT_AS_OF) })}</p>
     </div>
     <p class="sr-only" role="status" data-consent-status data-saved={t(locale, 'consent.saved')}></p>

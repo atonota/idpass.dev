@@ -6,7 +6,7 @@ Sitede örnek içerik vardır. Örnek içerik gerçek değildir. Yayından önce
 
 Bu liste bir yayın engeli değildir. Liste, gerçek bilgiyle değiştirmeniz gereken içeriği gösterir.
 
-Listede 261 madde var.
+Listede 257 madde var.
 
 ## Ayarlar
 
@@ -221,13 +221,6 @@ Fotoğrafların kaynakları `GORSEL-KAYNAKLARI.md` dosyasındadır. Fotoğrafı 
 - [ ] Almanca metin (yayında): `src/content/pages/partners/de-DE.md`
 - [ ] İngilizce metin (yayında): `src/content/pages/partners/en-GB.md`
 - [ ] Türkçe metin (yayında): `src/content/pages/partners/tr-TR.md`
-
-### pages/privacy
-
-- [ ] Kayıt verisi: `src/content/pages/privacy/record.json`. İçinde 3 demo liste öğesi var. Not: The controller comes from COMPANY in src/site.config.mjs (owner's data). There is no e-mail address yet, so the page gives the postal address. The rest describes this static site; the services that load after consent are on the cookie page.
-- [ ] Almanca metin (yayında): `src/content/pages/privacy/de-DE.md`
-- [ ] İngilizce metin (yayında): `src/content/pages/privacy/en-GB.md`
-- [ ] Türkçe metin (yayında): `src/content/pages/privacy/tr-TR.md`
 
 ### pages/products
 

@@ -117,7 +117,11 @@ Nach Art. 15 bis 21 DSGVO haben Sie das Recht auf Auskunft, Berichtigung, Lösch
 
 ## Kontakt
 
-Verantwortlich ist die **{{COMPANY_NAME}}**, {{COMPANY_ADDRESS}}. Bei Fragen zu Cookies und zum Datenschutz schreiben Sie uns bitte per Post an diese Adresse. Welche Daten beim Besuch sonst anfallen, erklärt der [Datenschutzhinweis](page:privacy).
+Verantwortlich ist die **{{COMPANY_NAME}}**. Die Anschrift lautet:
+
+{{COMPANY_ADDRESS}}
+
+Bei Fragen zu Cookies und zum Datenschutz schreiben Sie uns bitte per Post an diese Adresse. Welche Daten beim Besuch sonst anfallen, erklärt der [Datenschutzhinweis](page:privacy).
 
 ## Änderungen
 

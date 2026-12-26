@@ -91,7 +91,7 @@ Bu site hiçbir reklam hizmeti kullanmaz. Pazarlamaya izin verirseniz site bunu 
 
 Zorunlu kayıtlar, sitenin istediğiniz biçimde çalışması için gereklidir. Bu kayıtların dayanağı, işleyen bir siteye olan meşru menfaatimizdir.
 
-Bütün ölçüm ve pazarlama hizmetleri açık rızanızı gerektirir. Türkiye'den gelen ziyaretçiler için dayanak KVKK'nın 5. maddesinin 1. fıkrasıdır. Yurt dışına aktarım KVKK'nın 9. maddesine göre yapılır. Yeterlilik kararı yoksa aktarım, Kurula bildirilmiş standart sözleşmelere dayanır. Avrupa Birliği'nden gelen ziyaretçiler için dayanak GDPR'ın 6. maddesinin 1. fıkrasının (a) bendidir.
+Bütün ölçüm ve pazarlama hizmetleri açık rızanızı gerektirir. Türkiye'den gelen ziyaretçiler için dayanak KVKK'nın 5. maddesinin 1. fıkrasıdır. Yurt dışına aktarım KVKK'nın 9. maddesine göre yapılır. Avrupa Birliği'nden gelen ziyaretçiler için dayanak GDPR'ın 6. maddesinin 1. fıkrasının (a) bendidir.
 
 ## Onayımı nasıl veririm, nasıl geri alırım?
 

@@ -4,14 +4,17 @@ nav: "Datenschutzhinweis"
 summary: "Welche personenbezogenen Daten bei Ihrem Besuch anfallen. Messdienste laufen nur mit Ihrer Einwilligung."
 path: "/rechtliches/datenschutz"
 status: "published"
-demo: true
 ---
 
 Dieser Hinweis gilt nur für diese Website, nicht für das Produkt {{PRODUCT_NAME}}. Er erklärt nach der Datenschutz-Grundverordnung (DSGVO), welche personenbezogenen Daten bei Ihrem Besuch anfallen.
 
 ## Verantwortlicher
 
-Verantwortlich für diese Website ist die **{{COMPANY_NAME}}**, {{COMPANY_ADDRESS}}. Sie erreichen uns per Post unter dieser Adresse.
+Verantwortlich für diese Website ist die **{{COMPANY_NAME}}**. Die Anschrift lautet:
+
+{{COMPANY_ADDRESS}}
+
+Sie erreichen uns per Post unter dieser Adresse.
 
 ## Das Wichtigste in Kürze
 

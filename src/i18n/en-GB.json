@@ -42,7 +42,7 @@
     "legal": "Legal notices",
     "cookieSettings": "Cookie settings",
     "notLive": "{product} is not yet on paid sale.",
-    "noCookies": "This site sets no cookies and loads no analytics or advertising services.",
+    "cookies": "This site sets cookies and loads analytics services only with your consent.",
     "checked": "The texts were checked against the project documents on {date}.",
     "copyright": "© {year} {company}"
   },

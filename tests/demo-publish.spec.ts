@@ -178,3 +178,9 @@ test('no built file names the sample company, and the privacy and cookie pages n
     }
   }
 });
+
+// Measurement services load after consent (src/scripts/measurement.ts), so no page may deny them outright.
+test('no built file claims that the site never uses cookies or analytics', () => {
+  const denial = /Bu site çerez kullanmaz\.|Diese Website setzt keine Cookies und|This site sets no cookies and/;
+  expect(FILES.filter((f) => denial.test(f.text)).map((f) => f.file)).toEqual([]);
+});

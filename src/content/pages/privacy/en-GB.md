@@ -4,14 +4,17 @@ nav: "Privacy notice"
 summary: "Which personal data this website processes when you visit. Measurement services run only with your consent."
 path: "/legal/privacy"
 status: "published"
-demo: true
 ---
 
 This notice covers this website only, not the product {{PRODUCT_NAME}}. It explains, under the UK GDPR and the EU General Data Protection Regulation (GDPR), which personal data is processed when you visit.
 
 ## Controller
 
-The controller for this website is **{{COMPANY_NAME}}**, {{COMPANY_ADDRESS}}. You can reach us by post at this address.
+The controller for this website is **{{COMPANY_NAME}}**. The company's address is:
+
+{{COMPANY_ADDRESS}}
+
+You can reach us by post at this address.
 
 ## The key points
 
@@ -53,7 +56,7 @@ Data may be transferred to countries outside the European Union, the UK and Tür
 
 ## Forms
 
-In this version, the forms send no data. After you submit a form, you only see a confirmation page. Once a recipient for the forms is set up, your details go only to the operator of this website. The operator uses them only to answer your request. We will update this notice at that point.
+In this version, the forms send no data. After you submit a form, you only see a confirmation page. Once a recipient for the forms is set up, your details go only to us. We use them only to answer your request. We will update this notice at that point.
 
 ## Links to other websites
 
