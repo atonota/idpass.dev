@@ -9,7 +9,7 @@ demo: true
 
 ## 1. Kapsam
 
-Bu koşullar bu sitenin kullanımı için geçerlidir. Siteyi AtonotA Arge Teknolojileri A.Ş. işletir. Şirketin adresi şudur: Woop Point Hazır Ofis Hizmetleri A.Ş. Deposite Şubesi, İkitelli OSB Mah., Giyim Sanatkarları 1A Blok Sk., Giyim Sanatkarları Tic. Merkezi 1A Blok No:1 A-Blok 1B023, 34490 Başakşehir, İstanbul, Türkiye. {{PRODUCT_NAME}} ürününü kullanmak için ayrı sözleşmeler yapılır.
+Bu koşullar bu sitenin kullanımı için geçerlidir. Siteyi Musterfirma GmbH işletir. Şirket Musterstraße 1, 12345 Musterstadt, Almanya adresindedir. {{PRODUCT_NAME}} ürününü kullanmak için ayrı sözleşmeler yapılır.
 
 ## 2. Yalnız bilgi, teklif yok
 

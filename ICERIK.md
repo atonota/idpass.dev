@@ -85,26 +85,6 @@ Sitedeki bazı içerikler örnektir. Örneğin müşteri hikâyeleri, fiyatlar v
 
 Örnek içeriğin yanında `demo: true` işareti vardır. Bu işaret ekranda görünmez. İşaret yalnız dosyada durur.
 
-### Örnek içerik yayımlanmaz
-
-Örnek içerik sitede görünmez. Bu kural 26 Aralık 2026 Cumartesi günü geldi. Kuralı `src/lib/samples.mjs` dosyası uygular.
-
-Üç işaret vardır:
-
-1. `record.json` dosyasında `"sample_only": true` yazabilir. Bu kaydın bütün sayfası örnektir. Sayfa hiçbir dilde yayımlanmaz. Sayfa menüde, site haritasında ve `llms.txt` dosyasında da görünmez. Bu sayfaya giden bağlantılar düz metin olur.
-2. Bir liste öğesinde ya da bölümde `"demo": true` yazabilir. Site bu öğeyi ya da bölümü göstermez.
-3. Kaydın kendisinde ya da dil dosyasında `demo: true` yazabilir. Bu işaret yalnız bir hatırlatmadır. İşaret sayfayı gizlemez.
-
-Bugün şu sayfalar tümüyle örnektir ve yayımlanmaz: müşteri hikâyeleri, iş ilanları, kariyer, hizmet paketleri, yatırımcı ilişkileri, yönetim, iş ortakları, tedarikçiler, sorumluluk, bildirim kanalı, künye, veri işleme sözleşmesi, üç örnek haber ve web semineri. Kontrol listesi rehberi de yayımlanmaz.
-
-Bir sayfayı yeniden açmak için şu adımları izleyin:
-
-1. Sayfadaki örnek bilgiyi gerçek bilgiyle değiştirin.
-2. `record.json` dosyasından `"sample_only": true` satırını silin.
-3. `npm run build` komutunu çalıştırın.
-
-Örnek içeriği yerelde görmek isterseniz `SHOW_SAMPLE_CONTENT=1 npm run build` komutunu çalıştırın. Yayın akışı bu değeri hiç kullanmaz.
-
 Örnek içeriği şu sırayla değiştirin:
 
 1. `npm run demo:report` komutunu çalıştırın.
@@ -331,7 +311,6 @@ Yayın akışı derlemeden sonra `node scripts/check-answer-engine.mjs dist` kom
 - yapısal veri sayfada görünmeyen bir şey söyler,
 - bir sayfa JavaScript olmadan başlığını, metnini, tablolarını ya da soru cevaplarını göstermez,
 - bir sayfanın tarihi gerçek içerik tarihinden farklıdır,
-- örnek içerik bir sayfaya, site haritasına ya da `llms.txt` dosyasına girer.
 
 Aynı denetimi yerelde `npm run check:answer-engine` komutu yapar.
 

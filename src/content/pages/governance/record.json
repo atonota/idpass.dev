@@ -6,7 +6,6 @@
   "order": 5,
   "parent": "company",
   "demo": true,
-  "sample_only": true,
   "demo_note": "Management structure, board members, committees, policies and the risk process are demo content.",
   "team": [
     { "name": "Dr. Katharina Brandt", "portrait": "portrait-katharina-brandt", "demo": true,

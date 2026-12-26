@@ -176,10 +176,7 @@ test.describe('language selector', () => {
       ['page:impressum', 'de-DE', ['en-GB', 'tr-TR']],
       ['resource:guideline-documents', 'tr-TR', ['de-DE', 'en-GB']],
     ];
-    // The legal notice is sample content today and not published (src/lib/samples.mjs).
-    const live = cases.filter(([key, locale]) => routeOf(key, locale));
-    expect(live.length).toBeGreaterThanOrEqual(1);
-    for (const [key, locale, missing] of live) {
+    for (const [key, locale, missing] of cases) {
       await open(page, pathOf(key, locale));
       for (const code of missing) {
         expect(routeOf(key, code), `${key} must stay unpublished in ${code}`).toBeUndefined();

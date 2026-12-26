@@ -2,16 +2,13 @@ import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { expect, test } from '@playwright/test';
 import { LOCALES } from '../src/i18n/locales.mjs';
-import { buildRoutes } from '../src/lib/routes.mjs';
-import { isSampleOnly } from '../src/lib/samples.mjs';
 import { COMPANY, GITHUB_ORG, PRODUCT_NAME, REPOS, SITE_ROOT_URL, SITE_URL } from '../src/site.config.mjs';
 import { expectedDates } from '../scripts/check-answer-engine.mjs';
-import { dateProblems, jsonLdBlocks, jsonLdProblems, nodesOf, noScriptProblems, norm, samplePhrases, sampleProblems, textOf } from '../scripts/lib/answer-engine.mjs';
-import { MESSAGES, RAW_RECORDS, RECORDS, ROUTES, msg, routeOf } from './helpers';
+import { dateProblems, jsonLdBlocks, jsonLdProblems, nodesOf, noScriptProblems, norm, textOf } from '../scripts/lib/answer-engine.mjs';
+import { RECORDS, ROUTES, msg, routeOf } from './helpers';
 
 // Answer engines (AI search and assistants) and search engines quote what the HTML says. These checks
-// read the build: structured data that matches the page, real page dates, no sample content, the fact
-// pages and one name and one sentence for the product everywhere. One engine is enough.
+// read the build: structured data that matches the page, real page dates, the fact pages and one name and one sentence for the product everywhere. One engine is enough.
 test.beforeEach(({}, info) => {
   test.skip(info.project.name !== 'chromium', 'Static check of the build output.');
 });
@@ -40,19 +37,6 @@ test('sitemap lastmod, DCTERMS.modified and JSON-LD dateModified are the content
   // A build-time date would be the same for every page: the content dates differ.
   const lastmods = new Set([...readFileSync(join(DIST, 'sitemap.xml'), 'utf8').matchAll(/<lastmod>([^<]+)<\/lastmod>/g)].map((m) => m[1]));
   expect(lastmods.size).toBeGreaterThan(1);
-});
-
-test('no sample page, sample item or sample section reaches a page, the sitemap or llms.txt', () => {
-  const all = RAW_RECORDS.map((r: any) => r);
-  const keyOf = (r: any) => (r.type === 'page' ? `page:${r.id}` : `${r.type}:${r.id}`);
-  const hidden = buildRoutes(all)
-    .filter((r: any) => isSampleOnly(all.find((x: any) => keyOf(x) === r.key)))
-    .map((r: any) => `${SITE_URL}/${r.path}`);
-  expect(hidden.length, 'the fictional stories, adverts and placeholder pages').toBeGreaterThan(20);
-  for (const r of ROUTES) expect(isSampleOnly(all.find((x: any) => keyOf(x) === r.key)), r.path).toBe(false);
-  const phrases = samplePhrases(RAW_RECORDS, { publicRecords: RECORDS, messages: Object.values(MESSAGES) });
-  expect(phrases.length).toBeGreaterThan(50);
-  expect(sampleProblems(DIST, { hidden, phrases })).toEqual([]);
 });
 
 test('the organisation is the real company, with the GitHub organisation and the product repositories', () => {

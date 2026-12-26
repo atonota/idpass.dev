@@ -145,13 +145,12 @@ test('JSON-LD parses on every page and carries the required properties of each t
     // Guides, reports and fact sheets are TechArticles; a dated resource also names its publication date.
     if (record.type === 'resource' && ['guide', 'report', 'facts'].includes(record.kind)) {
       expectNode('TechArticle', ['headline', 'image', 'dateModified', 'author', 'publisher', ...(record.date || record.t[r.locale].date ? ['datePublished'] : [])]);
-    } else if (record.type === 'resource') expectNode(record.kind === 'news' ? 'NewsArticle' : 'Article', ['headline', 'image', 'datePublished', 'author', 'publisher']);
-    if (record.type === 'customer_story') expectNode('Article', ['headline', 'image', 'datePublished', 'author', 'publisher']);
+    } else if (record.type === 'resource') expectNode(record.kind === 'news' ? 'NewsArticle' : 'Article', ['headline', 'image', 'dateModified', 'author', 'publisher', ...(record.date || record.t[r.locale].date ? ['datePublished'] : [])]);
+    if (record.type === 'customer_story') expectNode('Article', ['headline', 'image', 'dateModified', 'author', 'publisher', ...(record.date || record.t[r.locale].date ? ['datePublished'] : [])]);
     // No invented ratings or reviews.
     expect(JSON.stringify(graph), where).not.toMatch(/AggregateRating|"Review"/);
   }
-  // Service and Article nodes belong to sample-only pages today (service packages, the checklist).
-  for (const type of ['AboutPage', 'ContactPage', 'FAQPage', 'CollectionPage', 'SoftwareApplication', 'TechArticle', 'NewsArticle']) expect(seen.has(type), type).toBe(true);
+  for (const type of ['AboutPage', 'ContactPage', 'FAQPage', 'CollectionPage', 'SoftwareApplication', 'Service', 'Article', 'TechArticle', 'NewsArticle']) expect(seen.has(type), type).toBe(true);
 });
 
 test('llms.txt lists every published page; llms-full.txt carries their text; the sitemap has dates', () => {
@@ -166,7 +165,7 @@ test('llms.txt lists every published page; llms-full.txt carries their text; the
   for (const u of urls) expect(u, u.slice(0, 80)).toMatch(/<lastmod>\d{4}-\d{2}-\d{2}<\/lastmod>/);
   // Pages with a photo name it as a sitemap image, and the file exists.
   const images = [...sitemap.matchAll(/<image:loc>([^<]+)<\/image:loc>/g)].map((m) => m[1]);
-  expect(images.length).toBeGreaterThan(50);
+  expect(images.length).toBeGreaterThan(100);
   for (const src of images) expect(existsSync(join(DIST, new URL(src).pathname)), src).toBe(true);
 });
 

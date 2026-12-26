@@ -1,6 +1,6 @@
 import { gzipSync } from 'node:zlib';
 import { expect, test, type Page } from '@playwright/test';
-import { isPublished, pathOf, ready } from './helpers';
+import { pathOf, ready } from './helpers';
 
 // First-view budgets in gzip bytes (zlib default level). The moving logo is counted on its own line.
 // Photos are counted in transferred bytes (gzip does not apply): at most 200 KB in the first view of a
@@ -74,7 +74,7 @@ const CASES = [
   { key: 'page:careers', locale: 'tr-TR' },
   // A fact sheet with tables and many source links.
   { key: 'resource:facts-comparison', locale: 'tr-TR' },
-].filter((c) => isPublished(c.key, c.locale)); // sample-only pages are not published (src/lib/samples.mjs)
+];
 
 test.describe('first-view network budget', () => {
   for (const width of [320, 390, 1366]) {

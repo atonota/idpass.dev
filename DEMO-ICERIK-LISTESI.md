@@ -291,7 +291,7 @@ Fotoğrafların kaynakları `GORSEL-KAYNAKLARI.md` dosyasındadır. Fotoğrafı 
 
 ### pages/terms
 
-- [ ] Kayıt verisi: `src/content/pages/terms/record.json`. İçinde 3 demo liste öğesi var. Not: Real since 26 Dec 2026: the operator AtonotA Arge Teknolojileri A.Ş. and its address (owner's data). Real: the site only informs, the site code is MIT licensed. Check the rest with a lawyer.
+- [ ] Kayıt verisi: `src/content/pages/terms/record.json`. İçinde 3 demo liste öğesi var. Not: The operator (Musterfirma GmbH and its address) is demo content. Real: the site only informs, the product is not live, the site code is MIT licensed.
 - [ ] Almanca metin (yayında): `src/content/pages/terms/de-DE.md`
 - [ ] İngilizce metin (yayında): `src/content/pages/terms/en-GB.md`
 - [ ] Türkçe metin (yayında): `src/content/pages/terms/tr-TR.md`

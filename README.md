@@ -59,7 +59,7 @@ Sınırlar şunlardır:
 
 İçerik `src/content` klasöründedir. İçeriği nasıl düzenleyeceğiniz `ICERIK.md` dosyasında yazar.
 
-Sitede örnek içerik vardır. Örnek içeriğin listesi `DEMO-ICERIK-LISTESI.md` dosyasındadır. Örnek içerik yayımlanmaz. Kuralın ayrıntısı `ICERIK.md` dosyasındadır.
+Sitede örnek içerik vardır. Örnek içeriğin listesi `DEMO-ICERIK-LISTESI.md` dosyasındadır. Liste bir yayın engeli değildir.
 
 Arama motorları siteyi şimdilik dizine eklemez. Bunu `src/site.config.mjs` dosyasındaki `SEARCH_INDEXING` ayarı yönetir. Ayrıntılar `ICERIK.md` dosyasındadır.
 

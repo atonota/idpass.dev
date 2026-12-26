@@ -9,6 +9,5 @@
   "product_ids": ["idp-pass"],
   "date": "2026-10-21",
   "demo": true,
-  "sample_only": true,
   "demo_note": "The conference, the talk and the audience figure are demo content. Real: the four principles match the product's requirements G-160, G-161 and G-167."
 }

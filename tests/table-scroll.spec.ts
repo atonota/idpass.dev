@@ -1,6 +1,6 @@
 import { readFileSync } from 'node:fs';
 import { expect, test } from '@playwright/test';
-import { SAMPLE_ONLY, isPublished, msg, open, pathOf } from './helpers';
+import { msg, open, pathOf } from './helpers';
 
 // Owner's decision, 25 December 2026: on a narrow screen no table scrolls sideways.
 // People who tested the site on phones read the cut-off comparison table as a broken page.
@@ -9,9 +9,8 @@ import { SAMPLE_ONLY, isPublished, msg, open, pathOf } from './helpers';
 
 test('a wide table on a phone becomes a list, and an item opens an 80% bottom sheet', async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 844 });
-  // The comparison fact sheet has the widest real table (four columns).
-  await open(page, pathOf('resource:facts-comparison', 'tr-TR'));
-  const box = page.locator('main .table-wrap').first();
+  await open(page, pathOf('page:products', 'tr-TR'));
+  const box = page.locator('.table-wrap.compare');
   const rows = await box.locator('tbody tr').count();
   const list = page.locator('.table-list').first();
   await list.scrollIntoViewIfNeeded();
@@ -46,9 +45,8 @@ test('a wide table on a phone becomes a list, and an item opens an 80% bottom sh
 
 test('no table box scrolls sideways on a phone', async ({ page }) => {
   await page.setViewportSize({ width: 375, height: 812 });
-  // Turkish pages with wide tables: products, trust centre, support, cookies and the fact sheets.
-  const keys = ['page:products', 'page:trust', 'page:careers', 'page:support', 'page:cookies', 'resource:facts-comparison', 'resource:facts-specifications', 'resource:facts-security'];
-  for (const key of keys.filter((k) => isPublished(k, 'tr-TR')).map((k) => pathOf(k, 'tr-TR'))) {
+  // Turkish pages with wide tables: products, trust centre, careers, support, cookies.
+  for (const key of ['tr/urunler', 'tr/guven-merkezi', 'tr/sirket/kariyer', 'tr/destek', 'tr/yasal/cerezler']) {
     await open(page, key);
     const wide = await page.evaluate(() =>
       Array.from(document.querySelectorAll<HTMLElement>('.table-wrap'))
@@ -62,7 +60,6 @@ test('no table box scrolls sideways on a phone', async ({ page }) => {
 });
 
 test('the careers filter also filters the list', async ({ page }) => {
-  test.skip(!isPublished('page:careers', 'tr-TR'), SAMPLE_ONLY);
   await page.setViewportSize({ width: 375, height: 812 });
   await open(page, 'tr/sirket/kariyer');
   const list = page.locator('.roles-block .table-list');
@@ -79,8 +76,8 @@ test('the careers filter also filters the list', async ({ page }) => {
 
 test('on a wide screen the table stays a table', async ({ page }) => {
   await page.setViewportSize({ width: 1366, height: 900 });
-  await open(page, pathOf('resource:facts-comparison', 'en-GB'));
-  const box = page.locator('main .table-wrap').first();
+  await open(page, pathOf('page:products', 'en-GB'));
+  const box = page.locator('.table-wrap.compare');
   await box.scrollIntoViewIfNeeded();
   await expect(box).toBeVisible();
   await expect(box).not.toHaveClass(/is-listed/);

@@ -194,10 +194,10 @@ export async function pageMeta(site: Site, route: Route | null, record: SiteReco
   if (record && route && record.type !== 'page') {
     const base = { name: tr!.title, description: tr!.summary, url, image: image.url, inLanguage: locale, mainEntityOfPage: { '@id': pageId } };
     const contactUrl = `${absoluteOf(site.index.get('page:contact', locale)!.path)}?intent=sales&${record.type}_id=${record.id}`;
-    // Plan prices: only real ones (demo plans never reach the public records, src/lib/samples.mjs).
+    // Plan prices: only real ones. A plan marked demo in its record is sample content and never an offer.
     const pricing: any[] = (record as any).pricing ?? [];
     const planOffers = pricing
-      .filter((p) => p.price !== null && p.price !== undefined)
+      .filter((p) => p.price !== null && p.price !== undefined && p.demo !== true)
       .map((p) => offer({ name: p.name[locale], price: p.price, priceCurrency: 'EUR', url: contactUrl }));
     // The approved cloud price list (product decision IP-U01, 25 Dec 2026), named with the same
     // sentences the pricing block shows. Live payment is not open yet, so no availability is claimed.
@@ -280,7 +280,8 @@ export async function pageMeta(site: Site, route: Route | null, record: SiteReco
         headline: tr!.title.slice(0, 110),
         description: tr!.summary,
         image: [image.url],
-        datePublished: date,
+        // A publication date only when the record has one: the page shows exactly that date.
+        ...(tr?.date || (record as any).date ? { datePublished: date } : {}),
         dateModified: dc.modified,
         author: { '@id': ORG_ID },
         publisher: { '@id': ORG_ID },

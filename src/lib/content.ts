@@ -3,9 +3,8 @@
 import { getCollection, type CollectionEntry } from 'astro:content';
 import { LOCALES } from '../i18n/locales.mjs';
 import { formatDate, t } from '../i18n/index.mjs';
-import { EXTERNAL_LINKS, PLACEHOLDERS, SHOW_SAMPLE_CONTENT } from '../site.config.mjs';
+import { EXTERNAL_LINKS, PLACEHOLDERS } from '../site.config.mjs';
 import { buildRoutes, hrefOf, routeIndex } from './routes.mjs';
-import { isSampleOnly, publicRecords } from './samples.mjs';
 
 export type Locale = 'de-DE' | 'en-GB' | 'tr-TR';
 export type Translation = CollectionEntry<'texts'>['data'];
@@ -34,7 +33,7 @@ async function makeSite() {
   const recordEntries = await getCollection('records');
   const texts = await getCollection('texts');
   const textById = new Map(texts.map((entry) => [entry.id, entry]));
-  const allRecords: SiteRecord[] = recordEntries.map((entry) => {
+  const records: SiteRecord[] = recordEntries.map((entry) => {
     const folderId = entry.id.split('/')[1];
     if (folderId !== entry.data.id) throw new Error(`Folder ${entry.id} holds a record with id ${entry.data.id}`);
     const t = {} as Record<Locale, Translation>;
@@ -45,12 +44,9 @@ async function makeSite() {
       t[code as Locale] = { ...text.data, title: fillText(text.data.title), summary: fillText(text.data.summary) };
       entries[code as Locale] = text;
     }
+    // file: the record folder, for the page date from git (src/lib/dates.mjs).
     return { ...(entry.data as any), t, entries, file: `src/content/${entry.id}` };
   });
-  // Sample content never publishes (src/lib/samples.mjs): sample-only records become drafts and demo
-  // items and sections are left out, unless SHOW_SAMPLE_CONTENT is set for a local preview.
-  const records = publicRecords(allRecords, { showSamples: SHOW_SAMPLE_CONTENT }) as SiteRecord[];
-  const hiddenSamples = new Set(SHOW_SAMPLE_CONTENT ? [] : allRecords.filter(isSampleOnly).map(keyOf));
   records.sort((a, b) => (a.order ?? 99) - (b.order ?? 99));
   const routes = buildRoutes(records) as Route[];
   const index = routeIndex(routes);
@@ -75,10 +71,6 @@ async function makeSite() {
     let html = record.entries[locale].rendered?.html ?? '';
     html = html.replace(/\{\{date:(\d{4}-\d{2}-\d{2})\}\}/g, (_a, iso: string) => `<time datetime="${iso}">${escapeHtml(formatDate(locale, iso))}</time>`);
     html = html.replace(/\{\{([A-Z_]+)\}\}/g, (_a, name: string) => escapeHtml(fillText(`{{${name}}}`)));
-    // A link to a hidden sample page keeps its words and loses the link.
-    html = html.replace(/<a href="([a-z_]+):([^"?#]*)[^"]*"[^>]*>([\s\S]*?)<\/a>/g, (all, scheme: string, target: string, inner: string) =>
-      hiddenSamples.has(`${scheme}:${target}`) ? inner : all,
-    );
     html = html.replace(/href="([a-z_]+):([^"]*)"/g, (all, scheme: string, rest: string) => {
       if (['http', 'https'].includes(scheme)) return all;
       // Demo contact links may only use the reserved example domains and fictional numbers.

@@ -1,6 +1,6 @@
 // Answer-engine checks of the built site: structured data that matches the visible page, the full
-// main content in the HTML (no JavaScript needed), page dates from a real source, and no sample
-// content in the public files. Each function returns a list of plain problem messages; an empty list
+// main content in the HTML (no JavaScript needed) and page dates from a real source. Sample content
+// is handled by its own mechanism (src/lib/demo.mjs, atonota/idpass.dev#15), not here. Each function returns a list of plain problem messages; an empty list
 // means the check passed. The CI gate (scripts/check-answer-engine.mjs) and the tests use them.
 import { execFileSync } from 'node:child_process';
 import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs';
@@ -233,69 +233,4 @@ export function dateProblems(dist, { siteRoot, expected }) {
     if (expected && want && want !== lastmod) problems.push(`${url}: lastmod ${lastmod}, but the content source says ${want}`);
   }
   return problems;
-}
-
-/**
- * Sample content in the public files. hidden: absolute URLs of sample-only pages. phrases: texts of
- * demo items and sections. None may appear in a page, the sitemap, llms.txt or llms-full.txt.
- */
-export function sampleProblems(dist, { hidden = [], phrases = [] }) {
-  const problems = [];
-  const machine = ['sitemap.xml', 'sitemap.txt', 'llms.txt'].map((f) => [f, readFileSync(join(dist, f), 'utf8')]);
-  for (const url of hidden) {
-    for (const [name, text] of machine) if (text.includes(`${url}<`) || text.includes(`${url}\n`) || text.includes(`(${url})`)) problems.push(`${name} lists the sample page ${url}`);
-  }
-  const pages = htmlFiles(dist).map((f) => [f, readFileSync(join(dist, f), 'utf8')]);
-  const hrefs = new Set(hidden.map((u) => new URL(u).pathname));
-  for (const [file, html] of pages) {
-    if (hrefs.has(`/${file.replace(/(\/index)?\.html$/, '')}`) && !/http-equiv="refresh"/.test(html)) problems.push(`${file}: a sample page was built`);
-    for (const m of html.matchAll(/href="([^"#?]+)/g)) if (hrefs.has(m[1])) problems.push(`${file}: links to the sample page ${m[1]}`);
-  }
-  const texts = [...pages.map(([f, h]) => [f, norm(textOf(h))]), ['llms-full.txt', norm(readFileSync(join(dist, 'llms-full.txt'), 'utf8'))]];
-  for (const phrase of phrases) {
-    const p = norm(phrase);
-    for (const [file, text] of texts) if (text.includes(p)) problems.push(`${file}: shows sample text "${phrase.slice(0, 60)}"`);
-  }
-  return problems;
-}
-
-/**
- * Leaf texts (at least 24 characters) found only in demo items and sections of the records. A text that
- * also appears in real content (a public record field, a published page body or a message file) is
- * not sample text, for example a shared section title. messages: the message files' texts.
- */
-export function samplePhrases(records, { publicRecords: real = [], messages = [] } = {}) {
-  const out = new Set();
-  const leaves = (v) => {
-    if (typeof v === 'string') {
-      if (v.length >= 24 && !/^https?:|^[a-z0-9-]+$/.test(v)) out.add(v.replace(/\{\{[A-Z_]+\}\}/g, '').trim());
-    } else if (Array.isArray(v)) v.forEach(leaves);
-    else if (v && typeof v === 'object') Object.values(v).forEach(leaves);
-  };
-  const walk = (v, depth) => {
-    if (Array.isArray(v)) v.forEach((x) => walk(x, depth + 1));
-    else if (v && typeof v === 'object') {
-      if (depth > 0 && v.demo === true) leaves(v);
-      else Object.entries(v).forEach(([k, x]) => k !== 't' && k !== 'bodies' && walk(x, depth + 1));
-    }
-  };
-  for (const r of records) walk(r, 0);
-  const realText = [];
-  const collect = (v, key) => {
-    if (typeof v === 'string') realText.push(v);
-    else if (Array.isArray(v)) v.forEach((x) => collect(x));
-    else if (v && typeof v === 'object') Object.entries(v).forEach(([k, x]) => k !== 'demo_note' && collect(x, k));
-  };
-  for (const r of real) {
-    const { t, bodies, files, dir, recordFile, ...shared } = r;
-    collect(shared);
-    for (const [code, tr] of Object.entries(t ?? {})) {
-      if (tr.status !== 'published') continue;
-      collect(tr);
-      collect(bodies?.[code] ?? '');
-    }
-  }
-  collect(messages);
-  const haystack = norm(realText.join(' \n '));
-  return [...out].filter((p) => p.length >= 24 && !haystack.includes(norm(p)));
 }

@@ -142,12 +142,6 @@ export const CONTACT_CHANNELS = {
  */
 export const SHOW_STATUS = false;
 
-/**
- * Sample (demo) content never publishes (src/lib/samples.mjs). SHOW_SAMPLE_CONTENT=1 at build time shows
- * the full template with its sample pages, items and sections for a local preview only.
- */
-export const SHOW_SAMPLE_CONTENT = env.SHOW_SAMPLE_CONTENT === '1';
-
 /** Date of the status records the badges rely on (guideline status sections). */
 export const STATUS_AS_OF = '2026-12-24';
 

@@ -42,7 +42,7 @@ jobs:
         run: npx bulunabilirlik check --dist dist
       # Answer-engine check: every JSON-LD block parses, has the required fields and says only what
       # the page shows; every page has its main content, tables and FAQ answers without JavaScript;
-      # page dates are the content dates; no sample content is public. Fails before the upload too.
+      # page dates are the content dates. Fails before the upload too.
       - name: Answer-engine check
         run: node scripts/check-answer-engine.mjs dist
       - if: github.ref == 'refs/heads/main' && github.event_name == 'push'

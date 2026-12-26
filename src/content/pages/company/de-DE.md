@@ -24,15 +24,35 @@ Vier Regeln bestimmen unseren Alltag, und keine davon steht nur auf dem Papier.
 - **Dokumente zuerst auf Türkisch:** Anforderungen, Entscheidungen und Fahrplan entstehen zuerst auf Türkisch. Wir geben sie auf Anfrage weiter.
 - **Offene Grundlagen bleiben unverändert:** Den Code der Open-Source-Komponenten, auf denen wir aufbauen, kopieren wir nicht, und wir greifen nicht in ihn ein. Wir erweitern sie nur über die Wege, die diese Projekte selbst vorsehen. So lassen sich neue Versionen übernehmen, ohne eigene Eingriffe mühsam nachzuziehen.
 
+## Unser Team
+
+Ein kleines Führungsteam verantwortet Produkt, Technik und Betrieb. Insgesamt arbeiten 24 Menschen aus neun Ländern an {{PRODUCT_NAME}}. Im Gespräch wechseln wir zwischen Deutsch, Englisch und Türkisch, im Code sprechen alle dieselbe Sprache.
+
+<div data-embed="team"></div>
+
+## Standorte und Regionen
+
+Unsere drei Standorte liegen in Deutschland, im Vereinigten Königreich und in der Türkei. Viele Kolleginnen und Kollegen arbeiten zusätzlich von zu Hause, denn der Ort sagt wenig darüber, wie gut jemand arbeitet. Die Daten der Plattform liegen in Rechenzentren in Deutschland (EU).
+
+<div data-embed="offices"></div>
+
+## Zahlen und Fakten
+
+Ein paar Zahlen, die zeigen, wer wir heute sind.
+
+<div data-embed="stats"></div>
+
 ## Meilensteine
 
 Die Arbeit an {{PRODUCT_NAME}} begann am {{date:2026-11-23}}. Seit diesem Tag halten wir jeden wichtigen Schritt schriftlich fest.
 
 <div data-embed="timeline"></div>
 
-## Das Unternehmen
+## Unser Investor
 
-Die AtonotA Arge Teknolojileri A.Ş. veröffentlicht diese Website. AtonotA ist die Holding von {{PRODUCT_NAME}} und corecore. Mehr erfahren Sie auf [atonota.com](ext:atonota).
+Seit dem Sommer 2026 ist AtonotA an uns beteiligt, eine Holding, die in offene, in Europa gebaute Infrastruktur investiert und auch corecore hält. AtonotA gibt uns Kapital und einen langen Atem. Über Fahrplan, Funktionen und Preise entscheiden weiterhin wir, und {{PRODUCT_NAME}} bleibt ein eigenständiges, markenneutrales Produkt für jede Anwendung.
+
+Warum AtonotA investiert hat, wofür das Geld arbeitet und wie die Governance geregelt ist, lesen Sie unter [Investor Relations](page:investors). Die Holding selbst stellt sich auf [atonota.com](ext:atonota) vor.
 
 ## {{PRODUCT_NAME}} und corecore
 

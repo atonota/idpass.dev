@@ -31,30 +31,24 @@ const KNOWN = ['capabilities', 'environments', 'flow', 'gallery', 'logos', 'offi
 // "section:ID" renders the entry with that id from the record's sections list.
 const sectionId = name.startsWith('section:') ? name.slice(8) : null;
 const section = sectionId ? ((record as any).sections ?? []).find((s: any) => s.id === sectionId) : null;
-// A demo section is left out of the public site (src/lib/samples.mjs): its embed renders nothing.
-const removed = Boolean(sectionId && ((record as any).removed_sections ?? []).includes(sectionId));
-if (sectionId && !section && !removed) throw new Error(`${record.type} ${record.id}: no section "${sectionId}"`);
+if (sectionId && !section) throw new Error(`${record.type} ${record.id}: no section "${sectionId}"`);
 if (!sectionId && !KNOWN.includes(name)) throw new Error(`${record.type} ${record.id}: unknown embed "${name}"`);
-// List embeds whose items were all sample content render nothing: no empty box, no lonely label.
-const LIST_FIELD: Record<string, string> = { gallery: 'gallery', logos: 'logos', offices: 'offices', stats: 'stats', team: 'team', testimonials: 'testimonials', timeline: 'timeline' };
-const listField = LIST_FIELD[name] ?? (name === 'pricing' && !(record.type === 'product' && record.id === 'idp-pass') ? 'pricing' : null);
-const empty = Boolean(listField && !((record as any)[listField] ?? []).length);
 ---
 
-{!empty && section && <Section section={section} record={record} locale={locale} site={site} />}
+{section && <Section section={section} record={record} locale={locale} site={site} />}
 {name === 'capabilities' && <Capabilities record={record} locale={locale} site={site} />}
 {name === 'environments' && <Environments locale={locale} />}
 {name === 'flow' && <Flow record={record} locale={locale} />}
-{!empty && name === 'gallery' && <Gallery ids={(record as any).gallery ?? []} locale={locale} label={t(locale, 'gallery.label')} />}
-{!empty && name === 'logos' && <Logos record={record} locale={locale} />}
-{!empty && name === 'offices' && <Offices record={record} locale={locale} />}
-{!empty && name === 'pricing' && (record.type === 'product' && record.id === 'idp-pass'
+{name === 'gallery' && <Gallery ids={(record as any).gallery ?? []} locale={locale} label={t(locale, 'gallery.label')} />}
+{name === 'logos' && <Logos record={record} locale={locale} />}
+{name === 'offices' && <Offices record={record} locale={locale} />}
+{name === 'pricing' && (record.type === 'product' && record.id === 'idp-pass'
   ? <CloudPricing locale={locale} site={site} />
   : <Pricing record={record} locale={locale} site={site} />)}
 {name === 'requirements' && <Requirements record={record} locale={locale} />}
 {name === 'roadmap' && <Roadmap record={record} locale={locale} />}
 {name === 'security-report' && <SecurityReport locale={locale} />}
-{!empty && name === 'stats' && <Stats record={record} locale={locale} />}
-{!empty && name === 'team' && <Team record={record} locale={locale} />}
-{!empty && name === 'testimonials' && <Testimonials record={record} locale={locale} />}
-{!empty && name === 'timeline' && <Timeline record={record} locale={locale} />}
+{name === 'stats' && <Stats record={record} locale={locale} />}
+{name === 'team' && <Team record={record} locale={locale} />}
+{name === 'testimonials' && <Testimonials record={record} locale={locale} />}
+{name === 'timeline' && <Timeline record={record} locale={locale} />}

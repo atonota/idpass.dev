@@ -4,7 +4,7 @@ import { join } from 'node:path';
 import { expect, test } from '@playwright/test';
 import { SOURCES, imageFiles, imageInfo, photoUses, readCredits, readPhotos } from '../scripts/lib/photos.mjs';
 import { LOCALES } from '../src/i18n/locales.mjs';
-import { RAW_RECORDS, RECORDS, ROUTES, SHOW_SAMPLE_CONTENT } from './helpers';
+import { RECORDS, ROUTES } from './helpers';
 
 // Photographs (owner's decision, 1 Dec 2026): real stock photos from free sources, self-hosted,
 // credited in GORSEL-KAYNAKLARI.md, listed in the demo list and delivered as AVIF, WebP and JPEG.
@@ -63,10 +63,8 @@ test('every manifest entry names an allowed source, its author, licence, date an
 });
 
 test('portraits shown next to a name come from Unsplash only (Pexels forbids implied endorsement) or from the owner', () => {
-  // Every person next to a portrait is sample content today: the public build shows no portrait at all.
-  const portraitUses = photoUses(SHOW_SAMPLE_CONTENT ? RECORDS : RAW_RECORDS).filter((u) => /\.portrait$/.test(u.field));
+  const portraitUses = photoUses(RECORDS).filter((u) => /\.portrait$/.test(u.field));
   expect(portraitUses.length, 'portraits next to names').toBeGreaterThanOrEqual(12);
-  if (!SHOW_SAMPLE_CONTENT) expect(photoUses(RECORDS).filter((u) => /\.portrait$/.test(u.field)), 'public portraits').toEqual([]);
   for (const u of portraitUses) {
     const p: any = byId.get(u.photo);
     expect(p?.kind, `${u.record} ${u.field}`).toBe('portrait');
@@ -84,8 +82,7 @@ test('every image file is a real JPEG of at most 2400 px on the long side', () =
 });
 
 test('records use only known photos, and every photo is used', () => {
-  // All records count, sample content included: a photo kept for a hidden sample page is still in use.
-  const uses = photoUses(RAW_RECORDS);
+  const uses = photoUses(RECORDS);
   for (const u of uses) expect(byId.has(u.photo), `${u.record} ${u.field}: ${u.photo}`).toBe(true);
   const used = new Set(uses.map((u) => u.photo));
   expect(PHOTOS.filter((p: any) => !used.has(p.id)).map((p: any) => p.id), 'unused photos').toEqual([]);
@@ -189,8 +186,7 @@ test('the home pages keep the moving logo as the first view and show photos furt
     const html = readFileSync(join(DIST, `${home.path}.html`), 'utf8');
     expect(html, l.code).toContain('class="hero-logo"');
     expect(html, l.code).not.toContain('fetchpriority="high"');
-    // Without the sample quote portraits the home page shows three photos.
-    expect((html.match(/<picture\b/g) ?? []).length, `${l.code} photos on the home page`).toBeGreaterThanOrEqual(SHOW_SAMPLE_CONTENT ? 5 : 3);
+    expect((html.match(/<picture\b/g) ?? []).length, `${l.code} photos on the home page`).toBeGreaterThanOrEqual(5);
   }
 });
 

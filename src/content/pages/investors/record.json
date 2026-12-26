@@ -6,7 +6,6 @@
   "order": 6,
   "parent": "company",
   "demo": true,
-  "sample_only": true,
   "demo_note": "Demo: AtonotA's profile, the amount and date of its investment, the quote of its partner, the governance details (advisory board, reporting rhythm, reserved matters), all figures, the financial calendar and the investor e-mail address. Real: AtonotA (atonota.com) holds corecore and idp pass; the product is not live (phase P7, after the corecore SDK); own code MIT, the open-source components under their own licences; the identity layer and the application framework stay unchanged; corecore uses idp pass as its default sign-in.",
   "stats": [
     {
