@@ -219,6 +219,9 @@ test('machine files: sitemap.txt, ai.txt, no TDM reservation and humans.txt', as
   expect(ai).not.toMatch(/^Disallow:/m);
   expect(ai).toMatch(/train/i);
   expect(ai).toMatch(/quot/i);
+  // The permission covers only the company's own content. Photos from other sources keep their licence.
+  expect(ai).toMatch(/own content/i);
+  expect(ai).toMatch(/Photos from other sources keep the licence of their source/);
   // W3C TDM Reservation Protocol: 0 means no reservation, and there is no policy link.
   const tdm = JSON.parse(readFileSync(join(DIST, '.well-known/tdmrep.json'), 'utf8'));
   expect(tdm).toEqual([{ location: '/', 'tdm-reservation': 0 }]);

@@ -46,14 +46,14 @@ export function robotsTxt({ siteRoot }) {
   ].join('\n');
 }
 
-/** ai.txt: every AI crawler and language model may read, quote and learn from the site text. */
+/** ai.txt: every AI crawler and language model may read, quote and learn from the site's own content. */
 export function aiTxt({ siteRoot }) {
   return [
     `# ai.txt for ${siteRoot}`,
-    '# Every AI crawler and language model may read this site, quote it in answers and use its text for training.',
+    '# Every AI crawler and language model may read, quote and learn from our own content, including for model training.',
+    '# Our own content is the site text, our own images and logos, and the site code (MIT licensed in its repository).',
+    '# Photos from other sources keep the licence of their source, as listed in the image credits.',
     '# Search, answers with a link to the source, and reading on behalf of a person are welcome too.',
-    '# Photos keep the licence of their source, as listed in the image credits.',
-    '# The site code is MIT licensed in its repository.',
     'User-Agent: *',
     'Allow: /',
     '',

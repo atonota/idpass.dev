@@ -1,4 +1,4 @@
-// ai.txt: AI models may read, quote and learn from the site text (owner's decision, 26 Dec 2026).
+// ai.txt: AI models may read, quote and learn from the site's own content (owner's decision, 26 Dec 2026).
 import { SITE_ROOT_URL } from '../site.config.mjs';
 import { aiTxt } from '../lib/robots.mjs';
 
