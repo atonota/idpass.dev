@@ -39,12 +39,15 @@ Every change is first tested in a separate staging environment. Then it moves to
 
 | Target | Value |
 |---|---|
-| Availability per month | At least 99.5% |
+| Availability per month, today's commitment | At least 99.5% |
+| Availability per month, future target | 99.99% |
 | Notice of planned maintenance | 7 days ahead |
 | Recovery after an outage | At most 4 hours |
 | Maximum data loss | At most 24 hours of data |
 
 These targets are based on load and recovery measurements in the staging environment.
+
+Today we commit to at least 99.5% availability. 99.99% is a target and not yet a commitment. We are moving sign-in to two separate data centres in Germany. If the new setup reaches 99.99% in each of three months, the target becomes a commitment.
 
 Our [support](page:support) team answers questions about operations.
 

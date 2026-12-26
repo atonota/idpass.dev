@@ -4,6 +4,7 @@ import { expect, test } from '@playwright/test';
 
 // The site must say what the owner's recorded decisions say (idpass repository, docs/kararlar/).
 // IP-S01: monthly availability at least 99.5%, data loss at most 24 hours, recovery at most 4 hours.
+// IP-S01, 26 Dec 2026: 99.99% is a target, not yet a commitment. It becomes one after three measured months.
 // IP-E11: no certificate promise, no external audit report, no support response-time promise.
 // Checked on 25 Dec 2026, when the IP-F06 go-live review found these pages out of line.
 const ROOT = new URL('..', import.meta.url).pathname;
@@ -19,11 +20,26 @@ test.describe('site claims match the recorded decisions', () => {
   test('the trust centre states the IP-S01 availability, recovery and data-loss targets', () => {
     for (const l of LOCALES) {
       const text = page('trust', l);
-      expect(text, l).not.toMatch(/99[,.]9\b|99[,.]95/);
+      expect(text, l).not.toMatch(/99[,.]9(?![0-9])|99[,.]95/);
       expect(text, l).toMatch(/99[,.]5/);
       expect(text, l).toMatch(/24/);
       expect(text, l).not.toMatch(/15 (dakika|minutes|Minuten)/);
       expect(text, l).not.toMatch(/alpha, beta, rc/);
+    }
+  });
+
+  test('the trust centre shows 99.99% only as a target that is not yet a commitment', () => {
+    const words = {
+      'tr-TR': { target: /hedef/i, notYet: /henüz söz değildir/ },
+      'en-GB': { target: /target/i, notYet: /not yet a commitment/ },
+      'de-DE': { target: /Ziel/, notYet: /noch keine Zusage/ },
+    } as const;
+    for (const l of LOCALES) {
+      const text = page('trust', l);
+      const rows = text.split('\n').filter((line) => /99[,.]99/.test(line) && line.startsWith('|'));
+      expect(rows, l).toHaveLength(1);
+      expect(rows[0], l).toMatch(words[l].target);
+      expect(text, l).toMatch(words[l].notYet);
     }
   });
 
