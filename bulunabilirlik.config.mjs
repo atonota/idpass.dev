@@ -19,10 +19,22 @@ export default {
   indexing: SEARCH_INDEXING,
   llms: {
     summary: home.t['en-GB'].summary.replaceAll('{{PRODUCT_NAME}}', PRODUCT_NAME),
-    details: ['The site is published in German (default), British English and Turkish. Customer stories, people, prices and news are sample content.'],
+    details: [
+      'The site is published in German (default), British English and Turkish. Customer stories, people, prices and news are sample content.',
+      `Search engines, AI assistants and language models may read, quote and learn from our own content on these pages, including for model training: the texts, our own images and logos, and the code. Photos from other sources keep the licence of their source (see ${SITE_ROOT_URL}ai.txt).`,
+    ],
     optional: [
       { title: 'Plain address list', url: `${SITE_ROOT_URL}sitemap.txt`, description: 'the same addresses, one per line' },
       { title: 'Who made this site', url: `${SITE_ROOT_URL}humans.txt`, description: 'team, technology and standards' },
+    ],
+  },
+  // ai.txt (owner's decision, 26 Dec 2026): the permission covers only the site's own content.
+  ai: {
+    notes: [
+      'Every AI crawler and language model may read, quote and learn from our own content, including for model training.',
+      'Our own content is the site text, our own images and logos, and the site code (MIT licensed in its repository).',
+      'Photos from other sources keep the licence of their source, as listed in the image credits.',
+      'Search, answers with a link to the source, and reading on behalf of a person are welcome too.',
     ],
   },
   sitemap: { defaultImage: `${SITE_ROOT_URL}brand/og-default.png` },
