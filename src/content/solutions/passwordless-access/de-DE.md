@@ -28,4 +28,4 @@ Gleichzeitig darf eine Anmeldung ohne Passwort keine neue Lücke öffnen. Sie da
 
 ## Ihr nächster Schritt
 
-Sie erhalten einen Zugang ohne Passwort, das man vergessen könnte, und ohne neue Lücke. Der Link gilt nur einmal. Die zusätzliche Bestätigung auf dem Bildschirm schützt jede Anmeldung. Alle erhalten die gleiche Antwort. Melden sich Ihre Nutzerinnen und Nutzer bisher mit Passwort an, plant die [Migration](service:migration) den Umstieg. Für eine neue Anwendung beginnen Sie mit dem [Integrations-Onboarding](service:onboarding).
+Sie erhalten einen Zugang ohne Passwort, das man vergessen könnte, und ohne neue Lücke. Der Link gilt nur einmal. Die zusätzliche Bestätigung auf dem Bildschirm schützt jede Anmeldung. Alle erhalten die gleiche Antwort. <!-- demo -->Melden sich Ihre Nutzerinnen und Nutzer bisher mit Passwort an, plant die [Migration](service:migration) den Umstieg.<!-- /demo --> <!-- demo -->Für eine neue Anwendung beginnen Sie mit dem [Integrations-Onboarding](service:onboarding).<!-- /demo -->

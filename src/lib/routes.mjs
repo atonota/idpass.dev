@@ -6,6 +6,7 @@
 
 import { LOCALES } from '../i18n/locales.mjs';
 import { SITE_BASE, SITE_URL } from '../site.config.mjs';
+import { isDemoWhole } from './demo.mjs';
 
 export const STATUSES = ['draft', 'published'];
 
@@ -31,9 +32,11 @@ export const absoluteOf = (path) => `${SITE_URL}${hrefOf(path)}`;
 
 /**
  * Builds every published route. Throws on broken data so a bad record stops the build.
+ * A record marked demo_whole (invented as a whole) gets no route unless showDemo is set: only the
+ * dev server shows it (src/lib/demo.mjs).
  * Returns routes: { key, recordId, type, locale, prefix, path, parentKey }.
  */
-export function buildRoutes(records) {
+export function buildRoutes(records, { showDemo = false } = {}) {
   const pages = new Map(records.filter((r) => r.type === 'page').map((r) => [r.id, r]));
   const routes = [];
   const seen = new Set();
@@ -49,14 +52,17 @@ export function buildRoutes(records) {
       if (!STATUSES.includes(tr.status)) throw new Error(`${record.type} ${record.id} ${code}: bad status ${tr.status}`);
       if (!tr.title || !tr.summary) throw new Error(`${record.type} ${record.id} ${code}: title and summary are required`);
       if (tr.status !== 'published') continue;
+      if (!showDemo && isDemoWhole(record)) continue;
       if (record.type === 'page') {
         if (typeof tr.path !== 'string' || !PATH.test(tr.path)) throw new Error(`page ${record.id} ${code}: bad path "${tr.path}"`);
+        if (!showDemo && record.parent && isDemoWhole(pages.get(record.parent))) throw new Error(`page ${record.id} is real content, but its parent page ${record.parent} is marked demo_whole`);
         add({ key: `page:${record.id}`, recordId: record.id, type: 'page', locale: code, prefix, path: `${prefix}${tr.path}`, parentKey: record.parent ? `page:${record.parent}` : record.id === 'home' ? null : 'page:home' });
       } else {
         const parentId = parentPageOf(record);
         const parent = pages.get(parentId);
         if (!parent) throw new Error(`${record.type} ${record.id}: unknown parent page ${parentId}`);
         if (parent.t[code]?.status !== 'published') throw new Error(`${record.type} ${record.id} is published in ${code} but its listing page ${parentId} is not`);
+        if (!showDemo && isDemoWhole(parent)) throw new Error(`${record.type} ${record.id} is real content, but its listing page ${parentId} is marked demo_whole`);
         if (!SLUG.test(tr.slug ?? '')) throw new Error(`${record.type} ${record.id} ${code}: bad slug "${tr.slug}"`);
         add({ key: `${record.type}:${record.id}`, recordId: record.id, type: record.type, locale: code, prefix, path: `${prefix}${parent.t[code].path}/${tr.slug}`, parentKey: `page:${parentId}` });
       }

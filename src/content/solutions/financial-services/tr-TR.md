@@ -25,4 +25,4 @@ Bankalar, ödeme kuruluşları ve finansman şirketleri para hareket ettiren iş
 
 ## Sonraki adımınız
 
-Her onay sabahki girişe değil, taze bir doğrulamaya dayanır. Üç parçayla başlamanızı öneririz. Bu parçalar ikinci adım, kurtarma kodları ve işlem kararıdır. [Ayar ve güvenlik incelemesi](service:security-review) canlıya geçmeden önce kurallarınızı gözden geçirir. Ardından [İşletim ve izleme](service:managed-operations) hizmeti günlük denetimleri üstlenir.
+Her onay sabahki girişe değil, taze bir doğrulamaya dayanır. Üç parçayla başlamanızı öneririz. Bu parçalar ikinci adım, kurtarma kodları ve işlem kararıdır. <!-- demo -->[Ayar ve güvenlik incelemesi](service:security-review) canlıya geçmeden önce kurallarınızı gözden geçirir.<!-- /demo --> <!-- demo -->Ardından [İşletim ve izleme](service:managed-operations) hizmeti günlük denetimleri üstlenir.<!-- /demo -->

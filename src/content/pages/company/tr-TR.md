@@ -24,6 +24,8 @@ Günlerimize dört kural yön verir. Hiçbiri kâğıt üzerinde kalmaz.
 - **Belgeler önce Türkçe doğar.** Gereksinimler, kararlar ve yol haritası ilk önce Türkçe yazılır. Bu belgeleri istek üzerine paylaşırız.
 - **Kimlik katmanı ve uygulama çatısı olduğu gibi kalır.** Kodlarını kopyalamayız, kodlarına el de sürmeyiz. İkisini yalnızca bu projelerin kendi açtığı yollardan genişletiriz. Böylece yeni sürümleri, kendi müdahalelerimizi tek tek söküp yeniden takmak zorunda kalmadan alabiliriz.
 
+<!-- demo -->
+
 ## Ekibimiz
 
 Ürünü, tekniği ve işletimi küçük bir yönetim ekibi üstlenir. Dokuz ülkeden toplam 24 kişi {{PRODUCT_NAME}} üzerinde çalışır. Sohbette Almanca, İngilizce ve Türkçe arasında gidip geliriz. Kodda ise herkes aynı dili konuşur.
@@ -35,6 +37,8 @@ Günlerimize dört kural yön verir. Hiçbiri kâğıt üzerinde kalmaz.
 Üç ofisten çalışırız: Almanya, Birleşik Krallık ve Türkiye. Birçok çalışma arkadaşımız bunun yanında evden de çalışır. Bir insanın nerede oturduğu, işini ne kadar iyi yaptığı hakkında pek az şey söyler. Platformun verileri Almanya'daki veri merkezlerinde (AB) tutulur.
 
 <div data-embed="offices"></div>
+
+<!-- /demo -->
 
 ## Sayılarla biz
 
@@ -50,9 +54,15 @@ Bugün kim olduğumuzu birkaç sayıyla anlatalım.
 
 ## Yatırımcımız
 
+<!-- demo -->
+
 2026 yazından beri AtonotA şirketimizin ortağıdır. AtonotA, Avrupa'da geliştirilen açık altyapı yazılımlarına yatırım yapan bir holdingdir ve corecore'un da ortağıdır. Bize sermaye ve uzun soluklu bir destek verir. Yol haritasına, özelliklere ve fiyatlara yine biz karar veririz. {{PRODUCT_NAME}} de her uygulamaya açık, hiçbir markaya bağlı olmayan bağımsız bir ürün olarak kalır.
 
-AtonotA'nın neden yatırım yaptığını, paranın neye harcandığını ve yönetişimin nasıl düzenlendiğini [Yatırımcı ilişkileri](page:investors) sayfasında okuyabilirsiniz. Holding kendini [atonota.com](ext:atonota) adresinde tanıtır.
+AtonotA'nın neden yatırım yaptığını, paranın neye harcandığını ve yönetişimin nasıl düzenlendiğini [Yatırımcı ilişkileri](page:investors) sayfasında okuyabilirsiniz.
+
+<!-- /demo -->
+
+AtonotA, {{PRODUCT_NAME}} ve corecore ürünlerinin holding şirketidir. Holding kendini [atonota.com](ext:atonota) adresinde tanıtır.
 
 ## {{PRODUCT_NAME}} ve corecore
 

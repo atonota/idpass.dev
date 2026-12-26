@@ -28,4 +28,4 @@ Parolalar unutulur, başka yerlerde yeniden kullanılır, çalınır. İnsanlar�
 
 ## Sonraki adımınız
 
-Bu giriş yolunda unutulacak bir parola yoktur. Kötüye kullanılacak yeni bir açık da yoktur. Bağlantı yalnız bir kez çalışır. Ekrandaki ayrı onay her girişi korur. Sistem herkese aynı yanıtı verir. Kullanıcılarınızın bugün parolası varsa [Eski giriş sisteminden geçiş](service:migration) hizmeti geçişi planlar. Yeni bir uygulama için [Bağlantı kurulumu](service:onboarding) hizmetiyle başlayın.
+Bu giriş yolunda unutulacak bir parola yoktur. Kötüye kullanılacak yeni bir açık da yoktur. Bağlantı yalnız bir kez çalışır. Ekrandaki ayrı onay her girişi korur. Sistem herkese aynı yanıtı verir. <!-- demo -->Kullanıcılarınızın bugün parolası varsa [Eski giriş sisteminden geçiş](service:migration) hizmeti geçişi planlar.<!-- /demo --> <!-- demo -->Yeni bir uygulama için [Bağlantı kurulumu](service:onboarding) hizmetiyle başlayın.<!-- /demo -->

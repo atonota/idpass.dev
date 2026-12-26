@@ -25,4 +25,4 @@ Banken, Zahlungsdienste und Finanzierer arbeiten mit Aktionen, die Geld bewegen.
 
 ## Ihr nächster Schritt
 
-Jede Freigabe beruht auf einer frischen Bestätigung, nicht auf der Anmeldung vom Morgen. Wir empfehlen, mit drei Bausteinen zu beginnen: zweiter Schritt, Wiederherstellungscodes und die Entscheidung über Aktionen. Die [Konfigurations- und Sicherheitsprüfung](service:security-review) prüft Ihre Regeln, bevor Sie live gehen. Danach übernimmt [Betrieb und Überwachung](service:managed-operations) die laufende Kontrolle.
+Jede Freigabe beruht auf einer frischen Bestätigung, nicht auf der Anmeldung vom Morgen. Wir empfehlen, mit drei Bausteinen zu beginnen: zweiter Schritt, Wiederherstellungscodes und die Entscheidung über Aktionen. <!-- demo -->Die [Konfigurations- und Sicherheitsprüfung](service:security-review) prüft Ihre Regeln, bevor Sie live gehen.<!-- /demo --> <!-- demo -->Danach übernimmt [Betrieb und Überwachung](service:managed-operations) die laufende Kontrolle.<!-- /demo -->

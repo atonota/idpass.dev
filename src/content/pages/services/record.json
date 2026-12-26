@@ -5,6 +5,7 @@
   "image": "head-services",
   "order": 3,
   "demo": true,
+  "demo_whole": true,
   "demo_note": "The four service packages, their steps, durations and prices are demo content.",
   "sections": [
     {

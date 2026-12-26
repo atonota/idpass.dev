@@ -34,11 +34,15 @@ Startet die Kamera nicht, wechselt die Person auf ihr Telefon oder wählt einen 
 
 Rohdaten von Dokument und Gesicht landen nie im Entscheidungseintrag. Dort stehen nur das Ergebnis und sein Nachweis. Die Daten der Plattform liegen in Rechenzentren in Deutschland (EU). Die Daten des Prüfanbieters bleiben davon getrennt. Deren Region steht fest, sobald ein Anbieter gewählt ist.
 
+<!-- demo -->
+
 ## Preise
 
 Verify ergänzt einen Plan von {{PRODUCT_NAME}}. Alle Preise verstehen sich pro Monat in Euro zuzüglich Umsatzsteuer.
 
 <div data-embed="pricing"></div>
+
+<!-- /demo -->
 
 ## Häufige Fragen
 

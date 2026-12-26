@@ -7,7 +7,7 @@ status: "published"
 demo: true
 ---
 
-Für einige Aufgaben setzen wir spezialisierte Dienstleister ein. Sie verarbeiten personenbezogene Daten nur in unserem Auftrag und nach unseren Weisungen. Mit jedem Dienstleister schließen wir einen Vertrag nach Art. 28 DSGVO.
+Für einige Aufgaben setzen wir spezialisierte Dienstleister ein. Sie verarbeiten personenbezogene Daten nur in unserem Auftrag und nach unseren Weisungen. <!-- demo -->Mit jedem Dienstleister schließen wir einen Vertrag nach Art. 28 DSGVO.<!-- /demo -->
 
 ## Aktuelle Liste
 
@@ -18,9 +18,13 @@ Für einige Aufgaben setzen wir spezialisierte Dienstleister ein. Sie verarbeite
 | Cloudflare | DNS-Einträge der Domain | |
 | GitHub Pages | Bereitstellung dieser Website | |
 
+<!-- demo -->
+
 ## Änderungen an dieser Liste
 
 Einen neuen Unterauftragsverarbeiter kündigen wir 30 Tage vorher an. Kunden können in dieser Frist widersprechen. Die Regeln dazu stehen im [Auftragsverarbeitungsvertrag](page:data_processing).
+
+<!-- /demo -->
 
 Diese Website selbst wird von {{HOSTING_NAME}} bereitgestellt. Was dabei geschieht, erklärt der [Datenschutzhinweis](page:privacy).
 

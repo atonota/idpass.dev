@@ -15,10 +15,17 @@ Giriş, insanların her gün, çoğu zaman birkaç kez ve genellikle aceleyle ba
 
 ## Çevre
 
+- Bu site hiçbir izleme aracı yüklemez, başka sunuculardan yazı tipi de çekmez. Böylece her cihaz veriden ve enerjiden tasarruf eder.
+
+<!-- demo -->
+
 - Bütün ofislerimiz yenilenebilir kaynaklardan gelen elektrikle çalışır.
 - Altı saatin altındaki yolculuklarda uçağı değil, treni seçeriz.
-- Bu site hiçbir izleme aracı yüklemez, başka sunuculardan yazı tipi de çekmez. Böylece her cihaz veriden ve enerjiden tasarruf eder.
 - Kullanılmış dizüstü bilgisayarlarımızı yeniletir ve yardım kuruluşlarına bağışlarız.
+
+<!-- /demo -->
+
+<!-- demo -->
 
 ## İnsanlar
 
@@ -27,11 +34,13 @@ Giriş, insanların her gün, çoğu zaman birkaç kez ve genellikle aceleyle ba
 - Teknik rollerdeki kadınları, örneğin rehberlik ve staj programlarıyla destekleriz.
 - Bir ihlal fark eden herkes, bunu [etik bildirim](page:speak_up) sayfasından güvenle bildirebilir.
 
+<!-- /demo -->
+
 ## Açık kaynak
 
 {{PRODUCT_NAME}} ürününün kendi kodu MIT lisansı altındadır. Herkes bu kodu okuyabilir, denetleyebilir ve yeniden kullanabilir. Ürünün herkese açık, kendine ait bir [deposu](ext:productRepo) vardır.
 
-Ürünümüzü, kendi lisanslarını taşıyan açık kaynak projeler üzerine kurarız. Projelerin tam listesini istek üzerine paylaşırız. Kodlarını ne kopyalarız ne de değiştiririz. Bu projelerde bir hata bulduğumuzda, onu herkes için düzeltilebileceği yere, yani projenin kendisine bildiririz. Açık yazılımdan ekmeğini kazanan, ona bir şeyler de geri vermelidir. Bu yüzden ekipteki herkesin açık kaynak projelere kendi katkıları için yılda beş iş günü vardır.
+Ürünümüzü, kendi lisanslarını taşıyan açık kaynak projeler üzerine kurarız. Projelerin tam listesini istek üzerine paylaşırız. Kodlarını ne kopyalarız ne de değiştiririz. Bu projelerde bir hata bulduğumuzda, onu herkes için düzeltilebileceği yere, yani projenin kendisine bildiririz. <!-- demo -->Açık yazılımdan ekmeğini kazanan, ona bir şeyler de geri vermelidir. Bu yüzden ekipteki herkesin açık kaynak projelere kendi katkıları için yılda beş iş günü vardır.<!-- /demo -->
 
 ## Erişilebilirlik
 

@@ -25,4 +25,4 @@ Banks, payment services and lenders work with actions that move money. A payout,
 
 ## Your next step
 
-Every approval rests on a fresh confirmation, not on the morning's sign-in. We recommend starting with three building blocks: the second step, recovery codes and the decision on actions. The [Configuration and security review](service:security-review) checks your rules before you go live. After that, [Managed operations and monitoring](service:managed-operations) takes over the ongoing checks.
+Every approval rests on a fresh confirmation, not on the morning's sign-in. We recommend starting with three building blocks: the second step, recovery codes and the decision on actions. <!-- demo -->The [Configuration and security review](service:security-review) checks your rules before you go live.<!-- /demo --> <!-- demo -->After that, [Managed operations and monitoring](service:managed-operations) takes over the ongoing checks.<!-- /demo -->

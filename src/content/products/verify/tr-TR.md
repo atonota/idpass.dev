@@ -34,11 +34,15 @@ Kamera açılmazsa kişi telefonuna geçebilecek ya da izin verilen başka bir y
 
 Belgenin ve yüzün ham verisi karar kaydına hiç girmez. Kayıt yalnızca sonucu ve kanıtını tutar. Platformun verileri Almanya'daki veri merkezlerinde (AB) saklanır. Doğrulama sağlayıcısının verileri bunlardan ayrı tutulur. Bu verilerin bölgesi, sağlayıcı seçildiğinde belli olacak.
 
+<!-- demo -->
+
 ## Fiyatlar
 
 Verify modülü bir {{PRODUCT_NAME}} planının üzerine eklenir. Bütün fiyatlar aylık, avro cinsinden ve KDV hariçtir.
 
 <div data-embed="pricing"></div>
+
+<!-- /demo -->
 
 ## Sık sorulan sorular
 

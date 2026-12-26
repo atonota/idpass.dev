@@ -5,6 +5,7 @@
   "order": 2,
   "date": "2026-11-26",
   "demo": true,
+  "demo_whole": true,
   "demo_note": "The job advert, location, salary and benefits are demo content. Real: the identity and access management (IAM) layer handles sign-in and sessions, its code stays unchanged, the sign-in platforms and the second step.",
   "level": "mid"
 }

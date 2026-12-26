@@ -31,7 +31,7 @@ If you have come across a vulnerability, please report it in confidence and not 
 
 Platform data is kept in data centres in Germany (EU).
 
-The [data processing agreement](page:data_processing) summarises how we process data on behalf of our customers. The list of [sub-processors](page:subprocessors) names every service provider involved.
+The list of [sub-processors](page:subprocessors) names every service provider involved. <!-- demo -->The [data processing agreement](page:data_processing) summarises how we process data on behalf of our customers.<!-- /demo -->
 
 ## Service continuity and support
 
