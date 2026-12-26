@@ -207,17 +207,27 @@ test('every product page opens with a short answer to "what is it?"', () => {
 });
 
 
-test('machine files: sitemap.txt, ai.txt, TDM reservation and humans.txt', async () => {
+test('machine files: sitemap.txt, ai.txt, no TDM reservation and humans.txt', async () => {
   const xmlLocs = [...readFileSync(join(DIST, 'sitemap.xml'), 'utf8').matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
   const txt = readFileSync(join(DIST, 'sitemap.txt'), 'utf8').trim().split('\n');
   expect(txt).toEqual(xmlLocs);
   expect([...txt].sort()).toEqual(INDEXABLE.map((r) => `${SITE_URL}/${r.path}`).sort());
   const ai = readFileSync(join(DIST, 'ai.txt'), 'utf8');
+  // Owner's decision, 26 Dec 2026: AI models may read, quote and learn from the site.
   expect(ai).toMatch(/^User-Agent: \*$/m);
-  expect(ai).toMatch(/^Disallow: \/$/m);
+  expect(ai).toMatch(/^Allow: \/$/m);
+  expect(ai).not.toMatch(/^Disallow:/m);
+  expect(ai).toMatch(/train/i);
+  expect(ai).toMatch(/quot/i);
+  // The permission covers only the company's own content. Photos from other sources keep their licence.
+  expect(ai).toMatch(/own content/i);
+  expect(ai).toMatch(/Photos from other sources keep the licence of their source/);
+  // W3C TDM Reservation Protocol: 0 means no reservation, and there is no policy link.
   const tdm = JSON.parse(readFileSync(join(DIST, '.well-known/tdmrep.json'), 'utf8'));
-  expect(tdm).toEqual([{ location: '/', 'tdm-reservation': 1, 'tdm-policy': `${SITE_ROOT_URL}ai.txt` }]);
+  expect(tdm).toEqual([{ location: '/', 'tdm-reservation': 0 }]);
   const humans = readFileSync(join(DIST, 'humans.txt'), 'utf8');
+  const llms = readFileSync(join(DIST, 'llms.txt'), 'utf8');
+  for (const file of [ai, humans, llms]) expect(file).not.toMatch(/may not be used to train|not licensed for (AI )?training|tdm-reservation/i);
   for (const part of ['/* TEAM */', '/* THANKS */', '/* SITE */', 'GORSEL-KAYNAKLARI.md', 'WCAG 2.2']) expect(humans).toContain(part);
   expect(existsSync(join(DIST, 'ads.txt'))).toBe(false);
   expect(existsSync(join(DIST, 'app-ads.txt'))).toBe(false);
@@ -227,10 +237,13 @@ test('machine files: sitemap.txt, ai.txt, TDM reservation and humans.txt', async
   expect(() => checkAgainstRegistry(['https://idpass.dev/de'], [entry('https://idpass.dev/de'), entry('https://idpass.dev/x')])).toThrow(/does not publish/);
 });
 
-test('every page reserves text and data mining, links humans.txt, and carries no verification or analytics code', () => {
+test('no page reserves text and data mining or says noai, every page links humans.txt, and carries no verification or analytics code', () => {
   const pages = [...ROUTES.map((r) => html(r.path)), readFileSync(join(DIST, '404.html'), 'utf8'), readFileSync(join(DIST, 'index.html'), 'utf8')];
   for (const page of pages) {
-    expect(page).toContain('<meta name="tdm-reservation" content="1">');
+    // Owner's decision, 26 Dec 2026: AI models may learn from every page.
+    expect(page).not.toContain('tdm-reservation');
+    expect(page).not.toMatch(/<meta name="(robots|googlebot)" content="[^"]*\bno(ai|imageai)\b/);
+    expect(page).not.toMatch(/not licensed for training|nicht für das Training|eğitiminde kullanılamaz/);
     expect(page).toContain('<link rel="author" href="/humans.txt">');
     // Heading anchors on the cookie policy (id="google-analytics-4") name a service, they load nothing.
     expect(page.replace(/ id="[^"]*"/g, '')).not.toMatch(/google-site-verification|msvalidate\.01|yandex-verification|googletagmanager|google-analytics|gtag\(|clarity\.ms|mc\.yandex/);

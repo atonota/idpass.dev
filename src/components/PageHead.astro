@@ -5,6 +5,7 @@
 import { t } from '../i18n/index.mjs';
 import type { Locale } from '../lib/content';
 import Photo from './Photo.astro';
+import Terms from './Terms.astro';
 
 interface Props {
   locale: string;
@@ -26,7 +27,7 @@ const { locale, title, lead, crumbs = [], draft = false, photo } = Astro.props;
         <nav class="breadcrumbs" aria-label={t(locale, 'breadcrumb.label')}>
           <ol>
             {crumbs.map((c) => (
-              <li>{c.href ? <a href={c.href}><span>{c.label}</span></a> : <span aria-current="page">{c.label}</span>}</li>
+              <li>{c.href ? <a href={c.href}><span>{c.label}</span></a> : <span aria-current="page"><Terms text={c.label} /></span>}</li>
             ))}
           </ol>
         </nav>
@@ -35,7 +36,7 @@ const { locale, title, lead, crumbs = [], draft = false, photo } = Astro.props;
     <div class="head-grid">
       <div class="head-text">
         {draft && <p class="draft-note" data-draft>{t(locale, 'legal.draft')}</p>}
-        <h1>{title}</h1>
+        <h1><Terms text={title} /></h1>
         {lead && <p class="lead">{lead}</p>}
         {Astro.slots.has('default') && <div class="head-meta"><slot /></div>}
       </div>

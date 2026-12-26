@@ -1,4 +1,4 @@
-// robots.txt: search crawlers allowed, training crawlers disallowed, sitemap listed (src/lib/robots.mjs).
+// robots.txt: search crawlers and AI training crawlers allowed, sitemap listed (src/lib/robots.mjs).
 import { SITE_ROOT_URL } from '../site.config.mjs';
 import { robotsTxt } from '../lib/robots.mjs';
 

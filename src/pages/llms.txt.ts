@@ -11,7 +11,7 @@ export async function GET() {
   const home = site.byKey.get('page:home')!;
   const lines = [`# ${PRODUCT_NAME}`, '', `> ${home.t['en-GB'].summary}`, '', ...(SHOW_STATUS ? [t('en-GB', 'notice.notLive', { product: PRODUCT_NAME }), ''] : [])];
   lines.push('The site is published in German (default), British English and Turkish. Customer stories, people, prices and news are sample content.', '');
-  lines.push(`Search and answers that link to these pages are welcome. The text and photos may not be used to train AI models (see ${SITE_ROOT_URL}ai.txt and ${SITE_ROOT_URL}.well-known/tdmrep.json).`, '');
+  lines.push(`Search engines, AI assistants and language models may read, quote and learn from our own content on these pages, including for model training: the texts, our own images and logos, and the code. Photos from other sources keep the licence of their source (see ${SITE_ROOT_URL}ai.txt).`, '');
   for (const l of LOCALES) {
     lines.push(`## ${l.name}`, '');
     for (const route of site.routes.filter((r: any) => r.locale === l.code && r.key !== 'page:thank_you')) {

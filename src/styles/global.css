@@ -184,6 +184,12 @@ pre {
   -webkit-hyphens: manual;
 }
 
+/* Camel case code and product names in the page head (src/components/Terms.astro) are never hyphenated. */
+.term {
+  hyphens: manual;
+  -webkit-hyphens: manual;
+}
+
 code {
   font-size: var(--fs-small);
   padding-inline: var(--sp-1);

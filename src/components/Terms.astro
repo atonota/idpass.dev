@@ -1,0 +1,13 @@
+---
+// Text with its camel case code and product names (TypeScript, GitHub) kept whole: they are never
+// hyphenated (src/lib/terms.mjs). The rest of the text keeps the page's hyphenation rules.
+import { splitTerms } from '../lib/terms.mjs';
+
+interface Props {
+  text: string;
+}
+
+const { text } = Astro.props;
+---
+
+{splitTerms(text).map((part) => (part.term ? <span class="term">{part.text}</span> : part.text))}

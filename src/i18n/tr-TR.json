@@ -295,7 +295,7 @@
     "label": "Çalışma günümüzden kareler"
   },
   "seo": {
-    "rights": "Kod MIT lisansıyla sunulur. Bu sitedeki metinlerin bütün hakları saklıdır ve yapay zekâ modellerinin eğitiminde kullanılamaz. Fotoğraflar, görsel kaynakları listesindeki kendi lisanslarıyla kullanılır.",
+    "rights": "Kod MIT lisansıyla sunulur. Arama motorları ve yapay zekâ modelleri bu sitedeki kendi içeriğimizi okuyabilir, alıntılayabilir ve bu içerikle eğitilebilir. Kendi içeriğimiz metinler, kendi görsellerimiz, logolarımız ve koddur. Başka kaynaklardan gelen fotoğraflar, görsel kaynakları listesindeki kendi lisanslarıyla kullanılır.",
     "defaultImageAlt": "{product}: lacivert zemin üzerinde logonun renkleri"
   },
   "consent": {

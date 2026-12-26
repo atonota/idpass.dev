@@ -17,7 +17,7 @@ export function GET() {
     'Languages: German, English (UK), Turkish',
     'Standards: HTML, CSS, WCAG 2.2 AA (target), schema.org, Dublin Core, Open Graph, llms.txt, W3C TDM Reservation Protocol, RFC 9116 security.txt',
     'Components: Astro, Outfit and JetBrains Mono (SIL OFL 1.1), Playwright, axe-core',
-    'Licence: code MIT; site text and photos are not licensed for AI training (see ai.txt)',
+    'Licence: code MIT; AI models may read, quote and learn from our own texts, images, logos and code (see ai.txt); photos from other sources keep their own licence',
     '',
   ].join('\n');
   return new Response(text, { headers: { 'Content-Type': 'text/plain; charset=utf-8' } });
