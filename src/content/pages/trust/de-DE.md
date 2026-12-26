@@ -39,12 +39,15 @@ Jede Änderung wird zuerst in einer getrennten Testumgebung geprüft. Danach geh
 
 | Zielwert | Wert |
 |---|---|
-| Verfügbarkeit pro Monat | mindestens 99,5 % |
+| Verfügbarkeit pro Monat, heutige Zusage | mindestens 99,5 % |
+| Verfügbarkeit pro Monat, künftiges Ziel | 99,99 % |
 | Ankündigung geplanter Wartung | 7 Tage vorher |
 | Wiederherstellung nach einem Ausfall | höchstens 4 Stunden |
 | Höchster Datenverlust | höchstens 24 Stunden an Daten |
 
 Diese Zielwerte beruhen auf Last- und Wiederherstellungsmessungen in der Testumgebung.
+
+Heute sagen wir eine Verfügbarkeit von mindestens 99,5 % zu. 99,99 % ist ein Ziel und noch keine Zusage. Wir verlegen die Anmeldung in zwei getrennte Rechenzentren in Deutschland. Erreicht der neue Aufbau drei Monate lang jeden Monat 99,99 %, wird das Ziel zur Zusage.
 
 Fragen zum Betrieb beantwortet unser [Support](page:support).
 
