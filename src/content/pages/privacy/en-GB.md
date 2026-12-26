@@ -10,7 +10,7 @@ This notice covers this website only, not the product {{PRODUCT_NAME}}. It expla
 
 ## Controller
 
-The controller for this website is **{{COMPANY_NAME}}**. The company's address is:
+The controller for this website is **{{COMPANY_NAME}}** The company's address is:
 
 {{COMPANY_ADDRESS}}
 

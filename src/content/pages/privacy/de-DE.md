@@ -10,7 +10,7 @@ Dieser Hinweis gilt nur für diese Website, nicht für das Produkt {{PRODUCT_NAM
 
 ## Verantwortlicher
 
-Verantwortlich für diese Website ist die **{{COMPANY_NAME}}**. Die Anschrift lautet:
+Verantwortlich für diese Website ist die **{{COMPANY_NAME}}** Die Anschrift lautet:
 
 {{COMPANY_ADDRESS}}
 

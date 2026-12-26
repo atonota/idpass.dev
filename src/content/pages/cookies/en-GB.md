@@ -117,7 +117,7 @@ Under Articles 15 to 21 of the UK GDPR and the GDPR, you have the right of acces
 
 ## Contact
 
-The controller is **{{COMPANY_NAME}}**. The company's address is:
+The controller is **{{COMPANY_NAME}}** The company's address is:
 
 {{COMPANY_ADDRESS}}
 
