@@ -42,7 +42,7 @@
     "legal": "Rechtliche Hinweise",
     "cookieSettings": "Cookie-Einstellungen",
     "notLive": "{product} ist noch nicht im kostenpflichtigen Verkauf.",
-    "noCookies": "Diese Website setzt keine Cookies und lädt keine Analyse- oder Werbedienste.",
+    "cookies": "Diese Website setzt Cookies und lädt Analysedienste nur mit Ihrer Einwilligung.",
     "checked": "Die Texte wurden am {date} mit der Projektdokumentation abgeglichen.",
     "copyright": "© {year} {company}"
   },

@@ -4,6 +4,6 @@
   "owner": "legal",
   "order": 11,
   "legal_draft": false,
-  "demo": true,
-  "demo_note": "Only the controller (Musterfirma GmbH, address, datenschutz@example.com) is demo content. Everything else describes this static site truthfully: no cookies, no analytics, no third-party requests, self-hosted fonts, theme choice in local storage, hosting by the configured host, forms that send nothing until an endpoint is set."
+  "demo": false,
+  "demo_note": "The controller comes from COMPANY in src/site.config.mjs (owner's data). There is no e-mail address yet, so the page gives the postal address. The rest describes this static site; the services that load after consent are on the cookie page."
 }
