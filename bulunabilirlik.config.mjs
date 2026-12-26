@@ -27,7 +27,7 @@ export default {
     // Fact pages for answer engines come first in each language section.
     rank: (page) => (FACT_URLS.has(page.url) ? 0 : 1),
     details: [
-      'The site is published in German (default), British English and Turkish. Customer stories, people, prices and news are sample content.',
+      'The site is published in German (default), British English and Turkish.',
       'Start with the fact sheets of each language: what the product is, its features, technical specifications, architecture, security, a comparison with Auth0 and Okta, questions and answers, and release notes. Each fact names its source file in the public product repository and the date it was checked.',
       `Search engines, AI assistants and language models may read, quote and learn from our own content on these pages, including for model training: the texts, our own images and logos, and the code. Photos from other sources keep the licence of their source (see ${SITE_ROOT_URL}ai.txt).`,
     ],

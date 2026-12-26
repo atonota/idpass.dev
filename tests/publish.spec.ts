@@ -145,7 +145,7 @@ test.describe('search indexing switch', () => {
     for (const bot of [...SEARCH_BOTS, ...AI_TRAINING_BOTS, ...TRAINING_BOTS, '*']) expect(groupOf(bot), bot).toContain('Allow: /');
     expect(robots, 'no crawler is blocked').not.toMatch(/^Disallow:/m);
     expect(robots).toMatch(/^Clean-param: intent&product_id&service_id&solution_id&job_id \/$/m);
-    for (const line of robots.split('\n')) expect(line, 'strict robots.txt syntax').toMatch(/^(#.*|User-agent: \S+|Allow: \/|Content-Signal: [a-z-]+=(yes|no)(, [a-z-]+=(yes|no))*|Clean-param: \S+ \/|Sitemap: https:\/\/\S+|)$/);
+    for (const line of robots.split('\n')) expect(line, 'strict robots.txt syntax').toMatch(/^(#.*|User-[aA]gent: \S+|Allow: \/|Content-Signal: [a-z-]+=(yes|no)(, [a-z-]+=(yes|no))*|Content-Usage: [a-z-]+=[yn](, [a-z-]+=[yn])*|Clean-param: \S+ \/|Sitemap: https:\/\/\S+|)$/);
   });
 
   test('every route answers at the root address', async ({ request }) => {
