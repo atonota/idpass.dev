@@ -33,4 +33,6 @@ export default {
   indexnow: { key: INDEXNOW_KEY },
   // Every published page of the registry (all but the thank you page) must be in the build.
   expectedPages: () => buildRoutes(records).filter((r) => r.key !== 'page:thank_you').map((r) => absoluteOf(r.path)),
+  // Both ways, like the old sitemap code: a listed page outside the registry also stops the build.
+  strictPages: true,
 };
