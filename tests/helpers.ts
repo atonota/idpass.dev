@@ -9,6 +9,13 @@ export const RECORDS = readRecords();
 export const ROUTES: Array<{ key: string; recordId: string; type: string; locale: string; prefix: string; path: string; parentKey: string | null }> =
   buildRoutes(RECORDS);
 export const ALL_PATHS = ROUTES.map((r) => r.path);
+/**
+ * Routes that only the dev server builds: records marked demo_whole (sample content, owner's decision
+ * of 26 Dec 2026, src/lib/demo.mjs). Tests of a template that today has only sample records skip
+ * with this reason until a real record is published.
+ */
+export const DEMO_ROUTES = buildRoutes(RECORDS, { showDemo: true }).filter((d: any) => !ROUTES.some((r) => r.key === d.key && r.locale === d.locale));
+export const SAMPLE_ONLY = 'Only sample content uses this page today; sample content is not built (26 Dec 2026).';
 export const INDEXABLE = ROUTES.filter((r) => r.key !== 'page:thank_you');
 export const routeOf = (key: string, locale: string) => ROUTES.find((r) => r.key === key && r.locale === locale);
 export const pathOf = (key: string, locale: string) => {
@@ -33,7 +40,6 @@ export const SAMPLE_KEYS = [
   'page:trust',
   'page:contact',
   'page:company',
-  'job:identity-engineer',
   'page:site_map',
 ];
 export const SAMPLE_PATHS = LOCALES.flatMap((l) => SAMPLE_KEYS.map((k) => routeOf(k, l.code)?.path).filter(Boolean) as string[]);
