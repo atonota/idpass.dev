@@ -2,7 +2,7 @@
 // Cookie consent banner: a labelled region (not a modal) that slides in from the bottom in the inverse
 // theme. "Accept all" and "Reject all" look and weigh the same; "Settings" opens the category
 // switches. The choice stays on the device (local storage) and the footer link reopens the banner.
-// The site loads no tracker in any state: the choice is only exposed for future use (see consent.ts).
+// Measurement services load only after consent (see consent.ts and measurement.ts).
 // Without script the banner stays hidden and the footer link opens the cookie policy instead.
 import { t } from '../i18n/index.mjs';
 import type { Locale, Site } from '../lib/content';

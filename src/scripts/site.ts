@@ -4,6 +4,7 @@
 import { THEME_STORAGE_KEY } from '../site.config.mjs';
 import { setupComboboxes } from './combobox';
 import { setupConsent } from './consent';
+import { setupMeasurement } from './measurement';
 import { setupLogoMarks } from './logo-mark';
 import { setupScrim } from './scrim';
 import { setupContents, setupReveal } from './reveal';
@@ -238,6 +239,7 @@ setupForms();
 setupComboboxes();
 setupTabs();
 setupConsent();
+setupMeasurement();
 setupLogoMarks();
 setupScrim();
 setupReveal();

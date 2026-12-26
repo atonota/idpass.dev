@@ -15,7 +15,7 @@ A sign-in is the door handle people press every day, often several times and oft
 
 ## Environment
 
-- This website loads no trackers and no fonts from other servers. That saves data and energy on every device.
+- This website loads analytics tools only after your consent. It loads no fonts from other servers. That saves data and energy on every device.
 
 <!-- demo -->
 

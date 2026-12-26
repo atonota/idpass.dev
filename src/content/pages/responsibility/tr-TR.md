@@ -15,7 +15,7 @@ Giriş, insanların her gün, çoğu zaman birkaç kez ve genellikle aceleyle ba
 
 ## Çevre
 
-- Bu site hiçbir izleme aracı yüklemez, başka sunuculardan yazı tipi de çekmez. Böylece her cihaz veriden ve enerjiden tasarruf eder.
+- Bu site ölçüm araçlarını yalnız sizin onayınızdan sonra yükler. Site başka sunuculardan yazı tipi yüklemez. Böylece her cihaz veriden ve enerjiden tasarruf eder.
 
 <!-- demo -->
 

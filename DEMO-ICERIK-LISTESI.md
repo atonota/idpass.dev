@@ -166,7 +166,7 @@ Fotoğrafların kaynakları `GORSEL-KAYNAKLARI.md` dosyasındadır. Fotoğrafı 
 
 ### pages/cookies
 
-- [ ] Kayıt verisi: `src/content/pages/cookies/record.json`. İçinde 3 demo liste öğesi var. Not: Draft cookie policy awaiting legal review. Real today: the site sets no cookie and loads none of the listed services; the consent choice and the theme live only in local storage (idpass-consent, idpass-theme). Demo: the vendor list (Yandex Metrica, Google Analytics 4, Meta Business Pixel, Criteo, AdRoll, Taboola), the cookie names and lifetimes as the vendors publish them (check each against the vendor's current documentation), the retention choices, the joint-controllership and transfer statements, and the controller placeholder (Musterfirma GmbH, datenschutz@example.com).
+- [ ] Kayıt verisi: `src/content/pages/cookies/record.json`. İçinde 3 demo liste öğesi var. Not: Draft cookie policy awaiting legal review. Real since the owner's decision of 26 Dec 2026: after analytics or marketing consent the site loads Google Tag Manager (container in src/site.config.mjs), which loads Google Analytics 4, Yandex Metrica and Microsoft Clarity; before consent nothing loads and no cookie is set. The consent choice and the theme live only in local storage (idpass-consent, idpass-theme). Cookie names and lifetimes follow the vendors' own lists as checked on 26 Dec 2026 (Google Analytics help, Yandex Metrica cookie usage, Microsoft Clarity cookie list); check them again when a vendor changes. Demo: the transfer statements and the controller placeholder (Musterfirma GmbH, datenschutz@example.com).
 - [ ] Almanca metin (yayında): `src/content/pages/cookies/de-DE.md`
 - [ ] İngilizce metin (yayında): `src/content/pages/cookies/en-GB.md`
 - [ ] Türkçe metin (yayında): `src/content/pages/cookies/tr-TR.md`
@@ -244,7 +244,7 @@ Fotoğrafların kaynakları `GORSEL-KAYNAKLARI.md` dosyasındadır. Fotoğrafı 
 
 ### pages/responsibility
 
-- [ ] Kayıt verisi: `src/content/pages/responsibility/record.json`. İçinde 6 demo liste öğesi var. Not: Real: MIT licence, the identity layer and the application framework stay unchanged, the WCAG 2.2 AA target, no trackers on the website. Demo: the other figures and the environment and people measures.
+- [ ] Kayıt verisi: `src/content/pages/responsibility/record.json`. İçinde 6 demo liste öğesi var. Not: Real: MIT licence, the identity layer and the application framework stay unchanged, the WCAG 2.2 AA target, no analytics tool before consent on the website. Demo: the other figures and the environment and people measures.
 - [ ] Almanca metin (yayında): `src/content/pages/responsibility/de-DE.md`
 - [ ] İngilizce metin (yayında): `src/content/pages/responsibility/en-GB.md`
 - [ ] Türkçe metin (yayında): `src/content/pages/responsibility/tr-TR.md`

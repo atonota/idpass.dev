@@ -1,8 +1,8 @@
 import AxeBuilder from '@axe-core/playwright';
 import { expect, test, type Page } from '@playwright/test';
-import { CONSENT_STORAGE_KEY, EXTERNAL_LINKS, SITE_BASE } from '../src/site.config.mjs';
+import { CONSENT_STORAGE_KEY, EXTERNAL_LINKS, GTM_CONTAINER_ID, SITE_BASE } from '../src/site.config.mjs';
 import { LOCALES } from '../src/i18n/locales.mjs';
-import { RECORDS, ROUTES, SAMPLE_ONLY, msg, open, pageOverflow, pathOf, routeOf, tabKey, widestElements } from './helpers';
+import { RECORDS, ROUTES, SAMPLE_ONLY, holdMeasurement, msg, open, pageOverflow, pathOf, routeOf, tabKey, widestElements } from './helpers';
 
 // Round 4: topic combobox, consent banner, content sections, listing characters, the human sitemap,
 // the legal changes and the AtonotA investor story.
@@ -154,11 +154,8 @@ test.describe('consent banner', () => {
     }
   });
 
-  test('reject stores the choice, publishes it, never loads a tracker, and the footer link reopens', async ({ page, browserName }) => {
-    const outside: string[] = [];
-    page.on('request', (r) => {
-      if (new URL(r.url()).hostname !== '127.0.0.1') outside.push(r.url());
-    });
+  test('reject stores the choice, publishes it, loads Tag Manager only after consent, and the footer link reopens', async ({ page, browserName }) => {
+    const outside = await holdMeasurement(page);
     await open(page, pathOf('page:products', 'de-DE'));
     await page.evaluate(() => {
       (window as any).__events = [];
@@ -173,6 +170,7 @@ test.describe('consent banner', () => {
     expect(await page.evaluate(() => (window as any).consent)).toMatchObject({ decided: true, analytics: false, marketing: false });
     expect(await page.evaluate(() => (window as any).__events.length)).toBe(1);
     await expect(page.locator('[data-consent-status]')).toHaveText(msg('de-DE', 'consent.saved'));
+    expect(outside, 'nothing from another host after "Reject all"').toEqual([]);
     await page.reload();
     await expect(banner).toBeHidden();
     // The footer link reopens the banner and moves focus to its heading.
@@ -196,7 +194,9 @@ test.describe('consent banner', () => {
     await expect(banner.locator('[data-consent-category="analytics"]')).toBeChecked();
     await banner.getByRole('button', { name: msg('de-DE', 'consent.accept') }).click();
     expect(await page.evaluate(() => (window as any).consent)).toMatchObject({ analytics: true, marketing: true });
-    expect(outside, browserName).toEqual([]);
+    // Owner's decision, 26 Dec 2026: Tag Manager loads once, after analytics was allowed. The stand-in
+    // script of holdMeasurement sets no cookie.
+    await expect.poll(() => outside, browserName).toEqual([`https://www.googletagmanager.com/gtm.js?id=${GTM_CONTAINER_ID}`]);
     expect(await page.context().cookies()).toEqual([]);
   });
 
@@ -365,7 +365,7 @@ test.describe('legal pages', () => {
     }
   });
 
-  test('the cookie policy covers the six services, GDPR and KVKK', async ({ page }) => {
+  test('the cookie policy lists the services in use, GDPR and KVKK, and no unused service', async ({ page }) => {
     const record: any = RECORDS.find((r: any) => r.id === 'cookies');
     expect(record.legal_draft).toBe(false);
     expect(record.demo).toBe(true);
@@ -373,10 +373,18 @@ test.describe('legal pages', () => {
       const route = routeOf('page:cookies', code);
       if (!route) continue;
       await open(page, route.path);
-      const text = await page.locator('main').innerText();
-      for (const vendor of ['Yandex Metrica', 'Google Analytics', 'Meta', 'Criteo', 'AdRoll', 'Taboola', 'KVKK']) expect(text, `${code} ${vendor}`).toContain(vendor);
+      const main = page.locator('main');
+      const text = await main.innerText();
+      for (const part of ['Google Tag Manager', 'Google Analytics 4', 'Yandex Metrica', 'Microsoft Clarity', 'KVKK']) expect(text, `${code} ${part}`).toContain(part);
       expect(text).toMatch(/DSGVO|GDPR/);
-      expect(await page.locator('main table').count()).toBeGreaterThanOrEqual(6);
+      // One table for the necessary entries and one for each measurement service.
+      expect(await main.locator('table').count()).toBe(4);
+      const cells = await main.locator('table td:first-child code').allInnerTexts();
+      for (const name of ['idpass-consent', 'idpass-theme', '_ga', '_ga_<container-id>', '_ym_uid', '_ym_d', '_ym_isad', '_ym_visorc', '_clck', '_clsk']) expect(cells, `${code} ${name}`).toContain(name);
+      // The owner wants only real data: services the site does not use are not described.
+      for (const unused of [/Criteo/, /AdRoll/, /Taboola/, /Meta (Business )?Pixel|Meta-Pixel|Meta pikseli/, /_fbp|cto_bundle|__adroll|t_gid/]) expect(text, `${code} ${unused}`).not.toMatch(unused);
+      // The footer link that withdraws consent is named in the policy.
+      expect(text, code).toContain(msg(code, 'footer.cookieSettings'));
     }
   });
 });

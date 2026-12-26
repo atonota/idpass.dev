@@ -15,7 +15,7 @@ Eine Anmeldung ist die Türklinke, die Menschen jeden Tag drücken, oft mehrmals
 
 ## Umwelt
 
-- Diese Website lädt keine Tracker und keine Schriften von fremden Servern. Das spart auf jedem Gerät Daten und Energie.
+- Diese Website lädt Analysewerkzeuge erst nach Ihrer Einwilligung. Schriften von fremden Servern lädt sie nicht. Das spart auf jedem Gerät Daten und Energie.
 
 <!-- demo -->
 
