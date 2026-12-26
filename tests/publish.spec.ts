@@ -2,6 +2,10 @@ import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 import { expect, test } from '@playwright/test';
 import { SEARCH_BOTS, TRAINING_BOTS, robotsContent, robotsTxt } from '../src/lib/robots.mjs';
+
+// Owner's decision, 26 Dec 2026: every AI crawler may read, quote and learn from the site. These model
+// training and dataset crawlers are named in the decision, so the test keeps its own copy of the list.
+const AI_TRAINING_BOTS = ['GPTBot', 'ClaudeBot', 'anthropic-ai', 'Google-Extended', 'Applebot-Extended', 'CCBot', 'meta-externalagent', 'Bytespider', 'cohere-training-data-crawler', 'Amazonbot', 'img2dataset'];
 import { API_HOST, LOGIN_HOST, SEARCH_INDEXING, SITE_BASE, SITE_ROOT_URL, SITE_URL } from '../src/site.config.mjs';
 import { ROUTES } from './helpers';
 
@@ -131,13 +135,14 @@ test.describe('search indexing switch', () => {
     }
     const robots = readFileSync(join(DIST, 'robots.txt'), 'utf8');
     expect(robots).toBe(robotsTxt({ siteRoot: 'https://idpass.dev/' }));
-    // Groups (RFC 9309): search crawlers and * may read everything; training crawlers may not.
+    // Groups (RFC 9309): search crawlers, AI training and dataset crawlers and * may read everything.
     const groups = robots.split(/\n\s*\n/).map((block) => block.split('\n').filter((l) => l && !l.startsWith('#')));
     const groupOf = (bot: string) => groups.find((g) => g.includes(`User-agent: ${bot}`));
-    for (const bot of [...SEARCH_BOTS, '*']) expect(groupOf(bot), bot).toContain('Allow: /');
-    for (const bot of TRAINING_BOTS) expect(groupOf(bot), bot).toContain('Disallow: /');
+    expect(TRAINING_BOTS).toEqual(expect.arrayContaining(AI_TRAINING_BOTS));
+    for (const bot of [...SEARCH_BOTS, ...AI_TRAINING_BOTS, ...TRAINING_BOTS, '*']) expect(groupOf(bot), bot).toContain('Allow: /');
+    expect(robots, 'no crawler is blocked').not.toMatch(/^Disallow:/m);
     expect(groupOf('*')).toContain('Clean-param: intent&product_id&service_id&solution_id&job_id /');
-    for (const line of robots.split('\n')) expect(line, 'strict robots.txt syntax').toMatch(/^(#.*|User-agent: \S+|Allow: \/|Disallow: \/|Clean-param: \S+ \/|Sitemap: https:\/\/\S+|)$/);
+    for (const line of robots.split('\n')) expect(line, 'strict robots.txt syntax').toMatch(/^(#.*|User-agent: \S+|Allow: \/|Clean-param: \S+ \/|Sitemap: https:\/\/\S+|)$/);
   });
 
   test('every route answers at the root address', async ({ request }) => {

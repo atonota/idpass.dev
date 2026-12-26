@@ -239,14 +239,18 @@ Ayar `true` olunca yayın akışı bir şey daha yapar. Akış, sayfa adreslerin
 
 ## Yapay zekâ ve makine dosyaları
 
-Sahip 1 Aralık 2026 Salı günü şu kararı verdi: Site metinleri yapay zekâ modellerinin eğitiminde kullanılamaz. Arama botları siteyi okuyabilir.
+Sahip 26 Aralık 2026 Cumartesi günü yeni bir karar verdi. Bu karar 1 Aralık 2026 Salı günkü eski kararın yerine geçer.
+
+Yeni karar şudur: Bütün yapay zekâ botları ve dil modelleri siteyi okuyabilir. Bu botlar site metinlerini alıntılayabilir. Bu botlar site metinleriyle model eğitebilir. Arama botları da siteyi okuyabilir.
+
+Eğitim botlarını engelleyen kuralı geri eklemeyin. Örneğin `robots.txt` dosyasına bir eğitim botu için `Disallow` satırı yazmayın. Testler bu engeli yakalar ve hata verir. Bu kuralı yalnız sahibin yeni kararı değiştirir.
 
 Bu karar beş dosyada yazılıdır:
 
-- `robots.txt` arama botlarına izin verir. Eğitim botlarına izin vermez.
-- `ai.txt` eğitim kullanımını yasaklar.
-- `/.well-known/tdmrep.json` metin ve veri madenciliği haklarını saklı tutar.
-- Her sayfadaki `tdm-reservation` etiketi aynı şeyi söyler.
+- `robots.txt` arama botlarına izin verir. Eğitim ve veri seti botlarına da izin verir.
+- `ai.txt` okumaya, alıntılamaya ve eğitime izin verir.
+- `/.well-known/tdmrep.json` metin ve veri madenciliği için hak saklamaz. Dosyadaki değer `0` olur.
+- Sayfalarda `tdm-reservation` etiketi yoktur. Sayfalarda `noai` ve `noimageai` işareti de yoktur.
 - `llms.txt` yapay zekâ araçlarına sitenin sayfalarını tanıtır. `llms-full.txt` sayfaların metnini taşır.
 
 Bu dosyaları elle düzenlemeyin. Site bu dosyaları her derlemede yeniden üretir. Bot listesi `src/lib/robots.mjs` dosyasındadır.

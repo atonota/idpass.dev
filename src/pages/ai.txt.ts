@@ -1,4 +1,4 @@
-// ai.txt: the site's text and photos may not be used for training AI models (owner's decision).
+// ai.txt: AI models may read, quote and learn from the site text (owner's decision, 26 Dec 2026).
 import { SITE_ROOT_URL } from '../site.config.mjs';
 import { aiTxt } from '../lib/robots.mjs';
 
