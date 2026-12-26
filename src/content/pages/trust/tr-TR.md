@@ -39,12 +39,15 @@ Her değişiklik önce ayrı bir deneme ortamında denenir. Sonra canlı ortama 
 
 | Hedef | Değer |
 |---|---|
-| Aylık çalışma oranı | En az %99,5 |
+| Aylık çalışma oranı, bugünkü söz | En az %99,5 |
+| Aylık çalışma oranı, gelecek hedef | %99,99 |
 | Planlı bakım duyurusu | 7 gün önce |
 | Kesintiden sonra yeniden açılma süresi | En çok 4 saat |
 | En fazla veri kaybı | En çok 24 saatlik veri |
 
 Bu hedefler deneme ortamındaki yük ve kurtarma ölçümüne dayanır.
+
+Bugünkü sözümüz en az %99,5 çalışma oranıdır. %99,99 bir hedeftir, henüz söz değildir. Giriş hizmetini Almanya'daki iki ayrı veri merkezine taşıyoruz. Yeni kurulum 3 ay boyunca her ay %99,99'u tutarsa hedef söz olur.
 
 İşletimle ilgili sorularınızı [destek ekibimiz](page:support) yanıtlar.
 
