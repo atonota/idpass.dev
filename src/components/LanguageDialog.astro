@@ -1,0 +1,53 @@
+---
+// Language window (owner's decision, December 2026): one dialog per published language inside a
+// <template>, so the delivered HTML shows no window and visitors without script never meet it. A crawler
+// that runs scripts may open it: the page content, canonical and hreflang stay the same, and the
+// data-nosnippet box keeps the window's words out of search snippets. The bulunabilirlik package guesses
+// a language, shows that one dialog and changes the page only after the visitor confirms
+// (startLanguageChoice in site.ts). The cookie banner waits until this question is out of the way.
+import { DEFAULT_LOCALE } from '../i18n/locales.mjs';
+import { t } from '../i18n/index.mjs';
+import type { Locale, Site } from '../lib/content';
+import { languageOptions } from '../lib/nav';
+import { hrefOf } from '../lib/routes.mjs';
+import { SITE_BASE } from '../site.config.mjs';
+
+interface Props {
+  site: Site;
+  locale: Locale;
+  routeKey: string | null;
+}
+
+const { site, locale, routeKey } = Astro.props;
+// A page without a version in a language offers that language's home page instead.
+const languages = languageOptions(site, routeKey, locale).map((l) => ({ code: l.code, href: l.href ?? hrefOf(site.index.get('page:home', l.code)!.path) }));
+---
+
+<template data-language-choice data-page-locale={locale} data-default-locale={DEFAULT_LOCALE} data-base={`${SITE_BASE}/`}>
+  {
+    languages.map(({ code }) => (
+      <dialog class="language-dialog" lang={code} aria-labelledby={`language-title-${code}`} aria-describedby={`language-text-${code}`}>
+        <div class="language-body" data-nosnippet>
+          <h2 id={`language-title-${code}`}>{t(code, 'language.title')}</h2>
+          <p id={`language-text-${code}`}>{t(code, 'language.text')}</p>
+          <form method="dialog">
+            <fieldset>
+              <legend class="sr-only">{t(code, 'language.title')}</legend>
+              {languages.map((l) => (
+                <label class="choice">
+                  <input type="radio" name="language" value={l.code} data-href={l.href} />
+                  <span class="choice-text" lang={l.code}>{t(l.code, 'language.name')}</span>
+                </label>
+              ))}
+            </fieldset>
+            <div class="language-actions">
+              <button type="submit" class="btn btn-primary">{t(code, 'language.confirm')}</button>
+              <button type="button" class="btn btn-secondary" data-language-close>{t(code, 'language.close')}</button>
+            </div>
+          </form>
+          <p class="small">{t(code, 'language.note')}</p>
+        </div>
+      </dialog>
+    ))
+  }
+</template>

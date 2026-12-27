@@ -1,4 +1,5 @@
 import { expect, test, type Page } from '@playwright/test';
+import { NO_CONSENT } from '../playwright.config';
 import { open, pathOf } from './helpers';
 import { FORM_ON, FORM_ONLY } from './form-state';
 
@@ -86,7 +87,7 @@ test('with reduced motion the scrim appears without a fade', async ({ page }) =>
 });
 
 test.describe('consent settings', () => {
-  test.use({ storageState: { cookies: [], origins: [] } });
+  test.use({ storageState: NO_CONSENT });
   test('opening the settings in the banner shows the scrim', async ({ page }) => {
     await page.setViewportSize({ width: 1366, height: 900 });
     await open(page, pathOf('page:home', 'en-GB'));
@@ -100,7 +101,7 @@ test.describe('consent settings', () => {
 });
 
 test.describe('consent banner closing with its settings open', () => {
-  test.use({ storageState: { cookies: [], origins: [] } });
+  test.use({ storageState: NO_CONSENT });
   test('the scrim leaves with the banner, so the page is usable again', async ({ page }) => {
     await page.setViewportSize({ width: 1366, height: 900 });
     await open(page, pathOf('page:products', 'de-DE'));

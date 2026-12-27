@@ -23,7 +23,7 @@ You can also write to us by post at the company address above. Please address yo
 - The website sets cookies only with your consent.
 - With your consent, it measures visits with Google Analytics 4, Yandex Metrica and Microsoft Clarity.
 - Without your consent, it loads nothing from third parties. The fonts, too, come from the same server as the website.
-- Your choice between the light and the dark theme stays in your browser, as does your decision in the cookie banner.
+- Your choice between the light and the dark theme stays in your browser, as do your decision in the cookie banner and your language choice.
 - The [cookie policy](page:cookies) names every cookie with its purpose and lifetime.
 
 ## Hosting by {{HOSTING_NAME}}
@@ -33,6 +33,8 @@ You can also write to us by post at the company address above. Please address yo
 ## Storage in your browser
 
 You can choose a light theme, a dark theme or your system's theme. If you choose light or dark, the website stores that choice in your browser's local storage. If you choose your system's theme, it removes the entry. The entry never leaves your device. You can delete it at any time in your browser settings. The [cookie policy](page:cookies) tells you more.
+
+Your browser also stores your language choice, or that you closed the language window (entry `site-language`). This entry stays on your device until you delete it.
 
 ## Cookies and your consent
 

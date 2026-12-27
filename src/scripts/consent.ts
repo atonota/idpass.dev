@@ -1,6 +1,7 @@
 // Cookie consent. The choice lives in local storage for 12 months; until then the banner stays away.
 // The current choice is exposed as window.consent and announced with a "consent:change" event on
 // window. measurement.ts listens for it and loads Google Tag Manager only after consent.
+import { SETTLED_EVENT, WAIT_ATTRIBUTE } from 'bulunabilirlik/language';
 import { CONSENT_STORAGE_KEY } from '../site.config.mjs';
 
 type Choice = { v: 1; date: string; analytics: boolean; marketing: boolean };
@@ -158,5 +159,13 @@ export function setupConsent() {
     });
   });
 
-  if (!read()) open(false);
+  // The language window comes first (LanguageDialog.astro): the banner's own opening waits for it.
+  // A decision made in another tab meanwhile counts on this page too.
+  const ask = () => {
+    const choice = read();
+    if (!choice) open(false);
+    else if (!(window as any).consent.decided) publish(choice);
+  };
+  if (root.hasAttribute(WAIT_ATTRIBUTE)) document.addEventListener(SETTLED_EVENT, ask, { once: true });
+  else ask();
 }

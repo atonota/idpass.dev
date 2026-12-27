@@ -1164,6 +1164,129 @@
   }
 }
 
+/* ---------- Language window (first visit, centred, scrolls inside itself) ---------- */
+
+/* The dialog is in the page only while it is needed, so its box and position also hold for the closing
+   state: it fades out in place and is then hidden. Display is not switched, because WebKit drops a
+   modal dialog at once when its display changes. */
+.language-dialog {
+  position: fixed;
+  inset: 0;
+  z-index: 61;
+  display: block;
+  inline-size: calc(100% - 2 * var(--dialog-margin));
+  max-inline-size: var(--dialog-max);
+  max-block-size: calc(100dvh - 2 * var(--sp-3));
+  margin: auto;
+  padding: var(--dialog-pad);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  border: 0;
+  border-radius: var(--r-lg);
+  background: var(--c-surface);
+  color: var(--c-ink);
+  box-shadow: var(--sh-2);
+  opacity: 0;
+  translate: 0 var(--sp-4);
+  visibility: hidden;
+}
+
+.language-dialog {
+  transition-property: opacity, translate, visibility, overlay;
+  transition-duration: var(--dur);
+  transition-timing-function: var(--ease);
+  transition-behavior: allow-discrete;
+}
+
+/* The shared scrim (scrim.css) dims the page: WebKit drops the dialog's own backdrop at once on closing. */
+.language-dialog::backdrop {
+  background: none;
+}
+
+.language-dialog[open] {
+  opacity: 1;
+  translate: none;
+  visibility: visible;
+}
+
+@starting-style {
+  .language-dialog[open] {
+    opacity: 0;
+    translate: 0 var(--sp-4);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .language-dialog {
+    translate: none;
+  }
+
+  @starting-style {
+    .language-dialog[open] {
+      translate: none;
+    }
+  }
+}
+
+.language-body {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--sp-4);
+}
+
+.language-dialog h2 {
+  font-size: var(--fs-h3);
+}
+
+.language-dialog form,
+.language-dialog fieldset {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--sp-4);
+  min-inline-size: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.language-dialog fieldset {
+  gap: var(--sp-2);
+}
+
+.language-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-3);
+}
+
+.language-actions .btn {
+  flex: 1 1 7rem;
+  padding-inline: var(--sp-3);
+}
+
+/* A phone held sideways: the languages share a row, so the whole question fits the low screen. */
+@media (max-height: 30rem) and (min-width: 30rem) {
+  .language-dialog {
+    max-inline-size: var(--measure-wide);
+    padding-block: var(--sp-3);
+  }
+
+  .language-body,
+  .language-dialog form {
+    gap: var(--sp-3);
+  }
+
+  .language-dialog fieldset {
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 9rem), 1fr));
+  }
+}
+
+@media (forced-colors: active) {
+  .language-dialog {
+    border: 1px solid CanvasText;
+  }
+}
+
 /* ---------- Consent banner (inverse theme, from the bottom, 30 to 45 % of the view) ---------- */
 
 .consent {

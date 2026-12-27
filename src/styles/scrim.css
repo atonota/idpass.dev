@@ -19,7 +19,8 @@
     visibility var(--dur) var(--ease);
 }
 
-.scrim.is-on {
+.scrim.is-on,
+html:has(.language-dialog[open]) .scrim {
   opacity: 1;
   visibility: visible;
   pointer-events: auto;
@@ -31,4 +32,9 @@
 /* The layer of an open overlay (header, dropdown, banner) stays above the scrim. */
 .combo.scrim-raised {
   z-index: 30;
+}
+
+/* The language window: the scrim then also covers the header and the skip links. */
+html:has(.language-dialog) .scrim {
+  z-index: 60;
 }

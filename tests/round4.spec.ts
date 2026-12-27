@@ -1,5 +1,6 @@
 import AxeBuilder from '@axe-core/playwright';
 import { expect, test, type Page } from '@playwright/test';
+import { NO_CONSENT } from '../playwright.config';
 import { CONSENT_STORAGE_KEY, EXTERNAL_LINKS, GTM_CONTAINER_ID, SITE_BASE } from '../src/site.config.mjs';
 import { LOCALES } from '../src/i18n/locales.mjs';
 import { RECORDS, ROUTES, SAMPLE_ONLY, holdMeasurement, msg, open, pageOverflow, pathOf, routeOf, tabKey, widestElements } from './helpers';
@@ -8,7 +9,6 @@ import { FORM_ON, FORM_ONLY, anyPathOf } from './form-state';
 // Round 4: topic combobox, consent banner, content sections, listing characters, the human sitemap,
 // the legal changes and the AtonotA investor story.
 
-const NO_CONSENT = { cookies: [], origins: [] };
 const TAGS = ['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa', 'best-practice'];
 const axe = async (page: Page) =>
   (await new AxeBuilder({ page }).withTags(TAGS).analyze()).violations.map((v) => `${v.id}: ${v.nodes.map((n) => n.target.join(' ')).slice(0, 3).join(' | ')}`);
@@ -399,12 +399,12 @@ test.describe('legal pages', () => {
 
 test.describe('AtonotA investor story', () => {
   test('investor relations, company and news name AtonotA and link its site', async ({ page }) => {
-    for (const { code } of LOCALES) {
+    for (const { code, prefix } of LOCALES) {
       // The investor page and the funding news are sample content and are not built (26 Dec 2026).
       for (const key of ['page:investors', 'page:company', 'resource:news-funding-round'].filter((k) => routeOf(k, code))) {
         await open(page, pathOf(key, code));
         await expect(page.locator('main')).toContainText('AtonotA');
-        await expect(page.locator(`main a[href^="${EXTERNAL_LINKS.atonota}"]`).first()).toBeVisible();
+        await expect(page.locator(`main a[href="${EXTERNAL_LINKS.atonota}/${prefix}"]`).first()).toBeVisible();
       }
     }
   });
