@@ -1191,19 +1191,16 @@
   visibility: hidden;
 }
 
-.language-dialog,
-.language-dialog::backdrop {
+.language-dialog {
   transition-property: opacity, translate, visibility, overlay;
   transition-duration: var(--dur);
   transition-timing-function: var(--ease);
   transition-behavior: allow-discrete;
 }
 
+/* The shared scrim (scrim.css) dims the page: WebKit drops the dialog's own backdrop at once on closing. */
 .language-dialog::backdrop {
-  background: var(--scrim-color);
-  -webkit-backdrop-filter: blur(var(--scrim-blur));
-  backdrop-filter: blur(var(--scrim-blur));
-  opacity: 0;
+  background: none;
 }
 
 .language-dialog[open] {
@@ -1212,18 +1209,10 @@
   visibility: visible;
 }
 
-.language-dialog[open]::backdrop {
-  opacity: 1;
-}
-
 @starting-style {
   .language-dialog[open] {
     opacity: 0;
     translate: 0 var(--sp-4);
-  }
-
-  .language-dialog[open]::backdrop {
-    opacity: 0;
   }
 }
 

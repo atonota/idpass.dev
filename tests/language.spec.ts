@@ -156,11 +156,11 @@ test.describe('inner pages', () => {
     expect(await stored(page)).toBe('en-GB');
   });
 
-  test('the query of the address goes along, so the contact form keeps its subject and product', async ({ page }) => {
-    await open(page, `${pathOf('page:contact', 'de-DE')}?intent=sales&product_id=idp-pass`);
+  test('the query and the section mark of the address go along, so the contact form keeps its subject and product', async ({ page }) => {
+    await open(page, `${pathOf('page:contact', 'de-DE')}?intent=sales&product_id=idp-pass#main`);
     await expectWindow(page, 'tr-TR');
     await confirm(page).click();
-    await page.waitForURL(at(href('page:contact', 'tr-TR')));
+    await page.waitForURL((url) => url.pathname === href('page:contact', 'tr-TR') && url.hash === '#main');
     expect(new URL(page.url()).search).toBe('?intent=sales&product_id=idp-pass');
     await expect(page.locator('input[name="product_id"]')).toHaveValue('idp-pass');
   });
@@ -536,7 +536,21 @@ test.describe('motion', () => {
     await open(page, pathOf('page:products', 'de-DE'));
     await expectWindow(page, 'tr-TR');
     await settled(page);
-    await closeButton(page).click();
+    await settled(page);
+    // The scrim behind the window fades as well, in every engine (WebKit drops a dialog's own backdrop at once).
+    const scrim = await page.evaluate(() => {
+      const el = document.querySelector('.scrim')!;
+      const shown = getComputedStyle(el).opacity;
+      document.querySelector<HTMLElement>('.language-dialog [data-language-close]')!.click();
+      return {
+        shown,
+        below: getComputedStyle(el).opacity,
+        moves: el.getAnimations().map((a) => [(a as CSSTransition).transitionProperty, Number(a.effect!.getTiming().duration), a.effect!.getTiming().easing]),
+      };
+    });
+    expect(scrim.shown).toBe('1');
+    expect(scrim.below).toBe('1');
+    expect(scrim.moves).toContainEqual(['opacity', 240, 'cubic-bezier(0.65, 0, 0.35, 1)']);
     await expect(dialog(page)).toHaveCount(0);
     const all = await moves(page);
     for (const state of [true, false]) {
