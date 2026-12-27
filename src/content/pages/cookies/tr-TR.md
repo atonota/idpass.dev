@@ -21,18 +21,19 @@ Bazı çerezler sitenin kendisine aittir. Bazıları ise sitenin içine yerleşt
 
 ## Üç tür kayıt
 
-- **Zorunlu kayıtlar:** Bu kayıtlar olmadan istediğiniz bir işlev çalışmaz. Örneğin tema seçiminiz ya da çerez kararınız hatırlanamaz. Bu kayıtlar her zaman açıktır ve onay gerektirmez.
+- **Zorunlu kayıtlar:** Bu kayıtlar olmadan istediğiniz bir işlev çalışmaz. Örneğin tema seçiminiz, dil seçiminiz ya da çerez kararınız hatırlanamaz. Bu kayıtlar her zaman açıktır ve onay gerektirmez.
 - **Ölçüm:** Bu hizmetler ziyaretleri sayar, hangi sayfaların okunduğunu gösterir ve siteyi daha anlaşılır kılmamıza yardım eder. Yalnız onayınızla çalışır.
 - **Pazarlama:** Bu seçim, Google'ın ziyaretinizi reklam ölçümü için kullanmasına izin verir. Site başka bir reklam hizmeti kullanmaz. Pazarlama da yalnız onayınızla çalışır.
 
 ## Zorunlu kayıtlar
 
-Bu iki kayıt yalnız tarayıcınızın yerel deposunda durur. Hiçbir sunucuya gönderilmez ve teknik anlamda çerez sayılmaz.
+Bu üç kayıt yalnız tarayıcınızın yerel deposunda durur. Hiçbir sunucuya gönderilmez ve teknik anlamda çerez sayılmaz. Tarayıcınız dil seçiminizi de saklar. Pencereyi kapattıysanız bunu saklar. Kaydın adı `site-language` olur. Siz silene kadar bu kayıt cihazınızda kalır.
 
 | Ad | Amaç | Süre | Sağlayıcı |
 | --- | --- | --- | --- |
 | `idpass-consent` | Çerez kararınızı tarihiyle saklar | 12 ay | bu site |
 | `idpass-theme` | Açık ya da koyu temayı hatırlar | siz silene kadar | bu site |
+| `site-language` | Dil seçiminizi ya da dil penceresini kapattığınızı hatırlar | siz silene kadar | bu site |
 
 ## Hizmetler nasıl yüklenir?
 

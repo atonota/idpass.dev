@@ -21,7 +21,7 @@ Sie erreichen uns per Post unter dieser Adresse. Nennen Sie als Empfänger bitte
 - Die Website setzt Cookies nur mit Ihrer Einwilligung.
 - Mit Ihrer Einwilligung misst sie Besuche mit Google Analytics 4, Yandex Metrica und Microsoft Clarity.
 - Ohne Ihre Einwilligung lädt sie keine Inhalte von Dritten. Auch die Schriften kommen vom selben Server wie die Website.
-- Ihre Wahl zwischen hellem und dunklem Design bleibt in Ihrem Browser, ebenso Ihre Entscheidung im Cookie-Banner.
+- Ihre Wahl zwischen hellem und dunklem Design bleibt in Ihrem Browser, ebenso Ihre Entscheidung im Cookie-Banner und Ihre Sprachwahl.
 - Jedes Cookie mit Zweck und Laufzeit nennt die [Cookie-Richtlinie](page:cookies).
 
 ## Bereitstellung durch {{HOSTING_NAME}}
@@ -31,6 +31,8 @@ Diese Website wird von {{HOSTING_NAME}} ausgeliefert. Beim Aufruf einer Seite ve
 ## Speicherung in Ihrem Browser
 
 Sie können zwischen hellem Design, dunklem Design und dem Design Ihres Systems wählen. Wählen Sie hell oder dunkel, speichert die Website diese Wahl im lokalen Speicher Ihres Browsers. Wählen Sie das Design Ihres Systems, löscht sie den Eintrag wieder. Der Eintrag verlässt Ihr Gerät nie. Sie können ihn jederzeit in den Einstellungen Ihres Browsers löschen. Mehr dazu steht in der [Cookie-Richtlinie](page:cookies).
+
+Ihr Browser speichert außerdem Ihre Sprachwahl oder dass Sie das Sprachfenster geschlossen haben (Eintrag `site-language`). Dieser Eintrag bleibt auf Ihrem Gerät, bis Sie ihn löschen.
 
 ## Cookies und Ihre Einwilligung
 

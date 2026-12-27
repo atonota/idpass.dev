@@ -320,7 +320,7 @@
     "settings": "Ayarlar",
     "save": "Seçimimi kaydet",
     "necessary": "Zorunlu",
-    "necessaryText": "Tema ve çerez seçiminizi cihazınızda saklar. Her zaman açıktır.",
+    "necessaryText": "Tema, dil ve çerez seçiminizi cihazınızda saklar. Her zaman açıktır.",
     "always": "Her zaman açık",
     "analytics": "Ölçüm",
     "analyticsText": "Google Analytics, Yandex Metrica ve Microsoft Clarity hangi sayfaların işe yaradığını gösterir. Bu hizmetler Google Tag Manager ile yüklenir.",

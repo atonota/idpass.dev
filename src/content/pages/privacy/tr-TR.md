@@ -23,7 +23,7 @@ Bize bu adrese mektup göndererek ulaşabilirsiniz. Zarfa alıcı olarak {{COMPA
 - Bu site yalnız onayınızla çerez kullanır.
 - Onay verirseniz site ziyaretleri üç hizmetle ölçer: Google Analytics 4, Yandex Metrica ve Microsoft Clarity.
 - Onay vermezseniz site başka şirketlerden içerik yüklemez. Yazı tipleri de sitenin kendi sunucusundan gelir.
-- Açık ya da koyu tema seçiminiz yalnız tarayıcınızda kalır. Çerez bildirimindeki kararınız da orada saklanır.
+- Açık ya da koyu tema seçiminiz yalnız tarayıcınızda kalır. Çerez bildirimindeki kararınız ve dil seçiminiz de orada saklanır.
 - [Çerez politikası](page:cookies) her çerezin amacını ve süresini anlatır.
 
 ## {{HOSTING_NAME}} ile yayın
@@ -32,9 +32,11 @@ Bu siteyi {{HOSTING_NAME}} yayınlar. Bir sayfayı açınca bu şirket bazı tek
 
 Bu işlemin hukuki dayanağı meşru menfaatimizdir. Meşru menfaat, hukukun kabul ettiği haklı bir çıkardır. Bizim çıkarımız güvenli ve sorunsuz çalışan bir sitedir. Ayrıntılar [{{HOSTING_NAME}} gizlilik bildiriminde](ext:hostingPrivacy) yazılıdır.
 
-## Tarayıcınızdaki kayıt
+## Tarayıcınızdaki kayıtlar
 
 Siteyi açık ya da koyu temayla görebilirsiniz. Sistem temasını da seçebilirsiniz. Açık ya da koyu temayı seçerseniz site seçiminizi kaydeder. Kayıt tarayıcınızın yerel deposunda durur. Yerel depo, tarayıcının sitelere ayırdığı küçük bir saklama alanıdır. Sistem temasını seçerseniz site bu kaydı siler. Kayıt cihazınızdan hiç çıkmaz. Kaydı tarayıcı ayarlarından istediğiniz zaman silebilirsiniz. Ayrıntılar [çerez politikasında](page:cookies) yazılıdır.
+
+Tarayıcınız dil seçiminizi de saklar. Pencereyi kapattıysanız bunu saklar. Kaydın adı `site-language` olur. Siz silene kadar bu kayıt cihazınızda kalır.
 
 ## Çerezler ve onayınız
 

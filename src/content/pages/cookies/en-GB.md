@@ -21,18 +21,19 @@ Some cookies come from the website itself, others from providers whose services 
 
 ## Three categories
 
-- **Strictly necessary:** without these entries, a feature you have asked for would not work, such as remembering your theme or your cookie decision. They are always on and need no consent under regulation 6(4) of PECR and § 25(2) of the German TDDDG.
+- **Strictly necessary:** without these entries, a feature you have asked for would not work, such as remembering your theme, your language or your cookie decision. They are always on and need no consent under regulation 6(4) of PECR and § 25(2) of the German TDDDG.
 - **Analytics:** these services count visits, show which pages are read and help us make the website clearer. They run only with your consent.
 - **Marketing:** this choice lets Google use your visit to measure advertising. The website uses no other advertising service. Marketing, too, runs only with your consent.
 
 ## Strictly necessary entries
 
-Both entries live solely in your browser's local storage. They are never sent to a server, and technically they are not cookies.
+All three entries live solely in your browser's local storage. They are never sent to a server, and technically they are not cookies. Your browser also stores your language choice, or that you closed the language window (entry `site-language`). This entry stays on your device until you delete it.
 
 | Name | Purpose | Lifetime | Provider |
 | --- | --- | --- | --- |
 | `idpass-consent` | Stores your cookie decision with its date | 12 months | this website |
 | `idpass-theme` | Remembers the light or dark theme | until you delete it | this website |
+| `site-language` | Remembers your language choice, or that you closed the language window | until you delete it | this website |
 
 ## How the services load
 

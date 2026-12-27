@@ -320,7 +320,7 @@
     "settings": "Settings",
     "save": "Save my choice",
     "necessary": "Necessary",
-    "necessaryText": "Keeps your theme and cookie choice on your device. Always on.",
+    "necessaryText": "Keeps your theme, language and cookie choice on your device. Always on.",
     "always": "Always on",
     "analytics": "Analytics",
     "analyticsText": "Google Analytics, Yandex Metrica and Microsoft Clarity show us which pages help. They load through Google Tag Manager.",
