@@ -1,4 +1,5 @@
 import { expect, test, type Page } from '@playwright/test';
+import { NO_CONSENT } from '../playwright.config';
 import { CONSENT_STORAGE_KEY } from '../src/site.config.mjs';
 import { holdMeasurement, open, pathOf } from './helpers';
 
@@ -6,7 +7,7 @@ import { holdMeasurement, open, pathOf } from './helpers';
 // again, or decides before the slide-in has started. The last action counts; an earlier one that
 // finishes late must not undo it.
 
-test.use({ storageState: { cookies: [], origins: [] } });
+test.use({ storageState: NO_CONSENT });
 
 const banner = (page: Page) => page.locator('[data-consent-banner]');
 const stored = (page: Page) => page.evaluate((k) => JSON.parse(localStorage.getItem(k) ?? 'null'), CONSENT_STORAGE_KEY);

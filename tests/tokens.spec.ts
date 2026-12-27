@@ -1,5 +1,6 @@
 import { readFileSync } from 'node:fs';
 import { expect, test } from '@playwright/test';
+import { NO_CONSENT } from '../playwright.config';
 import { ROUTES, SAMPLE_ONLY, open, pathOf } from './helpers';
 
 // Batch 2: one branded check box and radio from control tokens, and a token audit of the round 4
@@ -85,7 +86,7 @@ test.describe('branded check box', () => {
   });
 
   test('the disabled box in the consent settings looks disabled and stays checked', async ({ browser }) => {
-    const context = await browser.newContext({ storageState: { cookies: [], origins: [] } });
+    const context = await browser.newContext({ storageState: NO_CONSENT });
     const page = await context.newPage();
     await open(page, pathOf('page:home', 'de-DE'));
     await page.locator('[data-consent-toggle]').click();

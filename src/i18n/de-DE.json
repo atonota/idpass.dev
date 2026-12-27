@@ -302,6 +302,14 @@
     "rights": "Code: MIT-Lizenz. Suchmaschinen und KI-Modelle dürfen unsere eigenen Inhalte auf dieser Website lesen, zitieren und daraus lernen, auch für das Training von Modellen. Dazu gehören die Texte, unsere eigenen Bilder und Logos und der Code. Fotos aus anderen Quellen behalten die Lizenz ihrer Quelle laut Bildnachweis.",
     "defaultImageAlt": "{product}: die Farben des Logos auf dunkelblauem Grund"
   },
+  "language": {
+    "name": "Deutsch",
+    "title": "Sprache wählen",
+    "text": "In welcher Sprache möchten Sie diese Website lesen?",
+    "confirm": "Weiter",
+    "close": "Schließen",
+    "note": "Sie können die Sprache später im Menü ändern."
+  },
   "consent": {
     "skip": "Zu den Cookie-Einstellungen",
     "label": "Cookie-Einwilligung",
@@ -312,7 +320,7 @@
     "settings": "Einstellungen",
     "save": "Auswahl speichern",
     "necessary": "Notwendig",
-    "necessaryText": "Speichert Ihre Design- und Cookie-Wahl auf Ihrem Gerät. Immer aktiv.",
+    "necessaryText": "Speichert Ihre Design-, Sprach- und Cookie-Wahl auf Ihrem Gerät. Immer aktiv.",
     "always": "Immer aktiv",
     "analytics": "Analyse",
     "analyticsText": "Google Analytics, Yandex Metrica und Microsoft Clarity zeigen uns, welche Seiten helfen. Sie laden über den Google Tag Manager.",

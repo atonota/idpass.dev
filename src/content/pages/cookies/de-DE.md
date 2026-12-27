@@ -21,18 +21,19 @@ Manche Cookies stammen von der Website selbst, andere von Anbietern, deren Diens
 
 ## Drei Kategorien
 
-- **Unbedingt erforderlich:** Ohne diese Einträge funktioniert eine von Ihnen gewünschte Funktion nicht, etwa das Merken Ihres Designs oder Ihrer Cookie-Entscheidung. Sie sind immer aktiv und brauchen keine Einwilligung (§ 25 Abs. 2 Nr. 2 TDDDG).
+- **Unbedingt erforderlich:** Ohne diese Einträge funktioniert eine von Ihnen gewünschte Funktion nicht, etwa das Merken Ihres Designs, Ihrer Sprache oder Ihrer Cookie-Entscheidung. Sie sind immer aktiv und brauchen keine Einwilligung (§ 25 Abs. 2 Nr. 2 TDDDG).
 - **Analyse:** Diese Dienste zählen Besuche, messen, welche Seiten gelesen werden, und helfen uns, die Website verständlicher zu machen. Sie laufen nur mit Ihrer Einwilligung.
 - **Marketing:** Diese Wahl erlaubt Google, Ihren Besuch für die Messung von Werbung zu nutzen. Andere Werbedienste setzt die Website nicht ein. Auch Marketing läuft nur mit Ihrer Einwilligung.
 
 ## Unbedingt erforderliche Einträge
 
-Diese beiden Einträge liegen ausschließlich im lokalen Speicher Ihres Browsers. Sie werden nie an einen Server gesendet und sind keine Cookies im technischen Sinn.
+Diese drei Einträge liegen ausschließlich im lokalen Speicher Ihres Browsers. Sie werden nie an einen Server gesendet und sind keine Cookies im technischen Sinn. Zwei davon sind Ihre Cookie-Entscheidung und Ihre Design-Wahl. Ihr Browser speichert außerdem Ihre Sprachwahl oder dass Sie das Sprachfenster geschlossen haben (Eintrag `site-language`). Dieser Eintrag bleibt auf Ihrem Gerät, bis Sie ihn löschen.
 
 | Name | Zweck | Laufzeit | Anbieter |
 | --- | --- | --- | --- |
 | `idpass-consent` | Speichert Ihre Entscheidung im Cookie-Banner mit Datum | 12 Monate | diese Website |
 | `idpass-theme` | Merkt sich das helle oder dunkle Design | bis Sie ihn löschen | diese Website |
+| `site-language` | Merkt sich Ihre Sprachwahl oder dass Sie das Sprachfenster geschlossen haben | bis Sie ihn löschen | diese Website |
 
 ## So werden die Dienste geladen
 

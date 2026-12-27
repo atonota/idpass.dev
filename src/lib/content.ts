@@ -1,6 +1,7 @@
 // Loads the content records once per build and gives pages one model: records with their three
 // translations, the published routes, and helpers that turn record references into addresses.
 import { getCollection, type CollectionEntry } from 'astro:content';
+import { familyLink } from 'bulunabilirlik/language';
 import { LOCALES } from '../i18n/locales.mjs';
 import { formatDate, t } from '../i18n/index.mjs';
 import { EXTERNAL_LINKS, PLACEHOLDERS } from '../site.config.mjs';
@@ -9,6 +10,9 @@ import { isDemoWhole, withoutDemoItems, withoutDemoPassages } from './demo.mjs';
 
 /** Sample content is shown only by the dev server; every build leaves it out (src/lib/demo.mjs). */
 const SHOW_DEMO = import.meta.env.DEV;
+
+/** Address prefix of each language; the sister sites use the same ones. */
+const PREFIXES = Object.fromEntries(LOCALES.map((l) => [l.code, l.prefix]));
 
 export type Locale = 'de-DE' | 'en-GB' | 'tr-TR';
 export type Translation = CollectionEntry<'texts'>['data'];
@@ -112,7 +116,8 @@ async function makeSite() {
         const [name, ...below] = target.split('/');
         const url = EXTERNAL_LINKS[name as keyof typeof EXTERNAL_LINKS];
         if (!url) throw new Error(`Unknown outside link ext:${target}`);
-        return `href="${url}${below.length ? `/${below.join('/')}` : ''}${tail}"`;
+        // A sister site opens in the language of this page.
+        return `href="${familyLink(`${url}${below.length ? `/${below.join('/')}` : ''}${tail}`, locale, PREFIXES)}"`;
       }
       // A link to a record that is invented as a whole keeps its words and loses the link.
       const linked = byKey.get(`${scheme}:${target}`);

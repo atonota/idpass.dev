@@ -1,4 +1,5 @@
 import { defineConfig, devices } from '@playwright/test';
+import { CLOSED, STORAGE_KEY } from 'bulunabilirlik/language';
 import { CONSENT_STORAGE_KEY, SITE_BASE } from './src/site.config.mjs';
 
 // Pseudo-localisation run: build with "npm run build:pseudo" first. Every message string is about
@@ -14,10 +15,10 @@ export default defineConfig({
   timeout: 180_000,
   use: {
     baseURL: `http://127.0.0.1:${PORT}${SITE_BASE}/`,
-    // A stored cookie choice keeps the consent banner closed during the layout checks.
+    // A closed language window and a stored cookie choice keep both out of the layout checks.
     storageState: {
       cookies: [],
-      origins: [{ origin: `http://127.0.0.1:${PORT}`, localStorage: [{ name: CONSENT_STORAGE_KEY, value: JSON.stringify({ v: 1, date: new Date().toISOString(), analytics: false, marketing: false }) }] }],
+      origins: [{ origin: `http://127.0.0.1:${PORT}`, localStorage: [{ name: STORAGE_KEY, value: CLOSED }, { name: CONSENT_STORAGE_KEY, value: JSON.stringify({ v: 1, date: new Date().toISOString(), analytics: false, marketing: false }) }] }],
     },
   },
   webServer: {
