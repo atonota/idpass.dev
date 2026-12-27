@@ -123,6 +123,20 @@ test.describe('without JavaScript', () => {
 test.describe('other pages without a form endpoint', () => {
   test.skip(FORM_ON, MAIL_ONLY);
 
+  test('the privacy notice describes contact by e-mail and no form that sends', async ({ page }) => {
+    const notice: Record<string, { heading: string; noForm: string }> = {
+      'de-DE': { heading: 'Kontakt per E-Mail', noForm: 'Auf dieser Website gibt es derzeit kein Formular.' },
+      'en-GB': { heading: 'Contact by email', noForm: 'There is no form on this website today.' },
+      'tr-TR': { heading: 'E-posta ile iletişim', noForm: 'Bu sitede bugün form yoktur.' },
+    };
+    for (const l of LOCALES) {
+      await open(page, pathOf('page:privacy', l.code));
+      await expect(page.getByRole('heading', { level: 2, name: notice[l.code].heading, exact: true })).toBeVisible();
+      await expect(page.locator('main')).toContainText(notice[l.code].noForm);
+      await expect(page.getByRole('heading', { level: 2, name: /^(Formulare|Forms|Formlar)$/ })).toHaveCount(0);
+    }
+  });
+
   test('the support page shows the address in place of the form', async ({ page }) => {
     for (const l of LOCALES) {
       await page.setViewportSize({ width: 320, height: 640 });

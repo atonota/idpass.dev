@@ -58,9 +58,9 @@ The legal basis is your consent, under Article 6(1)(a) of the UK GDPR and the GD
 
 Data may be transferred to countries outside the European Union, the UK and Türkiye, for example to the United States. Some of these countries have no adequacy decision. The [cookie policy](page:cookies) explains for each service which safeguards apply. You may withdraw your consent at any time. Processing carried out before you withdraw remains lawful.
 
-## Forms
+## Contact by email
 
-In this version, the forms send no data. After you submit a form, you only see a confirmation page. Once a recipient for the forms is set up, your details go only to us. We use them only to answer your request. We will update this notice at that point.
+If you write to us by email, we receive your address and your message. We use these details only to answer your request. There is no form on this website today.
 
 ## Links to other websites
 
