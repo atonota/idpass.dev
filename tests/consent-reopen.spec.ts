@@ -38,11 +38,14 @@ for (const wait of [0, 120]) {
     await expect(banner(page)).toBeVisible();
     await expect(page.locator('[data-consent-skip]')).not.toHaveAttribute('hidden');
     await expect(page.locator('#consent-title')).toBeFocused();
+    // The page still keeps room for the banner, so its last lines stay reachable.
+    expect(await page.evaluate(() => parseFloat(document.body.style.paddingBlockEnd) - document.querySelector<HTMLElement>('[data-consent-banner]')!.offsetHeight)).toBe(0);
 
     // Withdrawing works at the first try, the banner closes and focus returns to the footer link.
     await page.locator('[data-consent-action="reject"]').click();
     await expect(banner(page)).toBeHidden();
     await expect(banner(page)).toHaveAttribute('hidden');
+    expect(await page.evaluate(() => document.body.style.paddingBlockEnd)).toBe('');
     await expect(page.locator('footer a[data-consent-open]')).toBeFocused();
     expect(await stored(page)).toMatchObject({ v: 1, analytics: false, marketing: false });
   });
