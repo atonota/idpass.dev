@@ -27,7 +27,7 @@ Some cookies come from the website itself, others from providers whose services 
 
 ## Strictly necessary entries
 
-All three entries live solely in your browser's local storage. They are never sent to a server, and technically they are not cookies. Your browser also stores your language choice, or that you closed the language window (entry `site-language`). This entry stays on your device until you delete it.
+All three entries live solely in your browser's local storage. They are never sent to a server, and technically they are not cookies. Two of them are your cookie decision and your theme choice. Your browser also stores your language choice, or that you closed the language window (entry `site-language`). This entry stays on your device until you delete it.
 
 | Name | Purpose | Lifetime | Provider |
 | --- | --- | --- | --- |

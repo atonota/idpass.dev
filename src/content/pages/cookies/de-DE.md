@@ -27,7 +27,7 @@ Manche Cookies stammen von der Website selbst, andere von Anbietern, deren Diens
 
 ## Unbedingt erforderliche Einträge
 
-Diese drei Einträge liegen ausschließlich im lokalen Speicher Ihres Browsers. Sie werden nie an einen Server gesendet und sind keine Cookies im technischen Sinn. Ihr Browser speichert außerdem Ihre Sprachwahl oder dass Sie das Sprachfenster geschlossen haben (Eintrag `site-language`). Dieser Eintrag bleibt auf Ihrem Gerät, bis Sie ihn löschen.
+Diese drei Einträge liegen ausschließlich im lokalen Speicher Ihres Browsers. Sie werden nie an einen Server gesendet und sind keine Cookies im technischen Sinn. Zwei davon sind Ihre Cookie-Entscheidung und Ihre Design-Wahl. Ihr Browser speichert außerdem Ihre Sprachwahl oder dass Sie das Sprachfenster geschlossen haben (Eintrag `site-language`). Dieser Eintrag bleibt auf Ihrem Gerät, bis Sie ihn löschen.
 
 | Name | Zweck | Laufzeit | Anbieter |
 | --- | --- | --- | --- |

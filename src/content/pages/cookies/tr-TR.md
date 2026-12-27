@@ -27,7 +27,7 @@ Bazı çerezler sitenin kendisine aittir. Bazıları ise sitenin içine yerleşt
 
 ## Zorunlu kayıtlar
 
-Bu üç kayıt yalnız tarayıcınızın yerel deposunda durur. Hiçbir sunucuya gönderilmez ve teknik anlamda çerez sayılmaz. Tarayıcınız dil seçiminizi de saklar. Pencereyi kapattıysanız bunu saklar. Kaydın adı `site-language` olur. Siz silene kadar bu kayıt cihazınızda kalır.
+Bu üç kayıt yalnız tarayıcınızın yerel deposunda durur. Hiçbir sunucuya gönderilmez ve teknik anlamda çerez sayılmaz. Birincisi çerez kararınızdır. İkincisi tema seçiminizdir. Tarayıcınız dil seçiminizi de saklar. Pencereyi kapattıysanız bunu saklar. Kaydın adı `site-language` olur. Siz silene kadar bu kayıt cihazınızda kalır.
 
 | Ad | Amaç | Süre | Sağlayıcı |
 | --- | --- | --- | --- |
