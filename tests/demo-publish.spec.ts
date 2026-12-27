@@ -175,6 +175,7 @@ test('no built file names the sample company, and the privacy and cookie pages n
       const main = textOf(file!.raw.match(/<main[\s\S]*?<\/main>/)?.[0] ?? '');
       expect(main, `${route.path}: company name`).toContain(plainPunctuation(COMPANY.legal_company_name));
       expect(main, `${route.path}: company address`).toContain(plainPunctuation(COMPANY.registered_address));
+      expect(file!.raw, `${route.path}: support address`).toContain(`href="mailto:${COMPANY.support_email}"`);
     }
   }
 });

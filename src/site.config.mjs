@@ -119,6 +119,8 @@ export const COMPANY = {
   legal_company_name: 'AtonotA Arge Teknolojileri A.Ş.',
   registered_address:
     'Woop Point Hazır Ofis Hizmetleri A.Ş. Deposite Şubesi, İkitelli OSB Mah., Giyim Sanatkarları 1A Blok Sk., Giyim Sanatkarları Tic. Merkezi 1A Blok No:1 A-Blok 1B023, 34490 Başakşehir, İstanbul, Türkiye',
+  /** The only contact address, for every language (owner's decision, 27 Dec 2026). */
+  support_email: 'support@idpass.dev',
   /** Real profile addresses only, for example { label: 'GitHub', url: '…' }. */
   social_links: [{ label: 'GitHub', url: GITHUB_ORG_URL }],
   /** Optional external status page. Shown in the trust centre only when set. */
@@ -183,10 +185,12 @@ export const PLACEHOLDERS = {
   /** The controller named on the privacy and cookie pages. */
   COMPANY_NAME: COMPANY.legal_company_name,
   COMPANY_ADDRESS: COMPANY.registered_address,
+  SUPPORT_EMAIL: COMPANY.support_email,
 };
 
 /** Outside addresses the Markdown bodies may link as ext:<key>. */
 export const EXTERNAL_LINKS = {
+  supportEmail: `mailto:${COMPANY.support_email}`,
   productRepo: REPOS.product.url,
   productIssues: CONTACT_CHANNELS.technical_issues_url,
   siteIssues: CONTACT_CHANNELS.site_issues_url,

@@ -115,13 +115,17 @@ Wie lange ein Cookie bleibt, steht in den Tabellen. Die Daten, die ein Anbieter 
 
 Nach Art. 15 bis 21 DSGVO haben Sie das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch. Nach Art. 11 KVKK stehen Ihnen gleichwertige Rechte zu, etwa zu erfahren, ob und wofür Daten verarbeitet werden, und an wen sie im In- und Ausland gehen. Sie können sich bei einer Datenschutz-Aufsichtsbehörde beschweren (Art. 77 DSGVO), in der Türkei bei der Datenschutzbehörde nach dem KVKK.
 
+Um diese Rechte auszuüben, schreiben Sie uns per E-Mail oder per Post. Beide Adressen stehen im Abschnitt „Kontakt“.
+
 ## Kontakt
 
 Verantwortlich ist die **{{COMPANY_NAME}}** Die Anschrift lautet:
 
 {{COMPANY_ADDRESS}}
 
-Bei Fragen zu Cookies und zum Datenschutz schreiben Sie uns bitte per Post an diese Adresse. Nennen Sie als Empfänger bitte {{COMPANY_NAME}} Welche Daten beim Besuch sonst anfallen, erklärt der [Datenschutzhinweis](page:privacy).
+Bei Fragen zu Cookies und zum Datenschutz schreiben Sie uns bitte an [{{SUPPORT_EMAIL}}](ext:supportEmail).
+
+Sie können uns auch per Post unter der Anschrift oben schreiben. Nennen Sie als Empfänger bitte {{COMPANY_NAME}} Welche Daten beim Besuch sonst anfallen, erklärt der [Datenschutzhinweis](page:privacy).
 
 ## Änderungen
 

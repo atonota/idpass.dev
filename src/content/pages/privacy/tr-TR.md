@@ -16,7 +16,9 @@ Veri sorumlusu, verilerinizi işleyen ve bundan sorumlu olan şirkettir. Bu site
 
 {{COMPANY_ADDRESS}}
 
-Bize bu adrese mektup göndererek ulaşabilirsiniz. Zarfa alıcı olarak {{COMPANY_NAME}} yazın.
+Bize [{{SUPPORT_EMAIL}}](ext:supportEmail) adresinden e-posta ile ulaşabilirsiniz.
+
+Şirketin yukarıdaki posta adresine mektup da gönderebilirsiniz. Zarfa alıcı olarak {{COMPANY_NAME}} yazın.
 
 ## Kısaca
 
@@ -79,6 +81,6 @@ KVKK'nın 11. maddesi ve GDPR size bazı haklar verir. Bu haklar şunlardır:
 - Verilerinizin başka bir yere aktarılmasını isteyebilirsiniz.
 - Bir veri koruma kurumuna şikâyette bulunabilirsiniz. Türkiye'de bu kurum Kişisel Verileri Koruma Kuruludur.
 
-Bu hakları kullanmak için bize mektup gönderin. Adresimiz “Veri sorumlusu” bölümündedir.
+Bu hakları kullanmak için bize e-posta ya da mektup gönderin. İki adresimiz de “Veri sorumlusu” bölümündedir.
 
 Bildirim en son {{date:2026-12-27}} tarihinde güncellendi.

@@ -59,7 +59,7 @@ test('status badges use the three labels of the page language, and "ready" only 
   }
 });
 
-test('outside links point only to known hosts; e-mail links only to example domains', async ({ page }) => {
+test('outside links point only to known hosts; e-mail links only to the support address', async ({ page }) => {
   // The comparison fact page cites the official documentation of the services it names.
   const allowed = new Set(['github.com', 'docs.github.com', 'karacaismail.github.io', 'corecore.dev', 'corecore.app', 'atonota.com', ...Object.values(VENDOR_DOCS).map((u) => new URL(u).host)]);
   for (const route of ROUTES) {
@@ -67,11 +67,11 @@ test('outside links point only to known hosts; e-mail links only to example doma
     const hrefs = await page.locator('a[href]').evaluateAll((els) => els.map((a) => (a as HTMLAnchorElement).href));
     for (const href of hrefs) {
       const url = new URL(href);
-      if (url.protocol === 'mailto:') expect(url.pathname, href).toMatch(/@example\.(com|org|net)$/);
+      if (url.protocol === 'mailto:') expect(url.pathname, href).toBe(COMPANY.support_email);
       else if (url.host !== new URL(page.url()).host) expect(allowed.has(url.host), `${href} on ${route.path}`).toBe(true);
     }
     const text = await page.locator('main').innerText();
-    for (const mail of text.match(/[\w.+-]+@[\w-]+(\.[\w-]+)+/g) ?? []) expect(mail, route.path).toMatch(/@example\.(com|org|net)$/);
+    for (const mail of text.match(/[\w.+-]+@[\w-]+(\.[\w-]+)+/g) ?? []) expect(mail, route.path).toBe(COMPANY.support_email);
   }
 });
 
