@@ -1,6 +1,6 @@
 import { expect, test, type Page } from '@playwright/test';
 import { LOCALES } from '../src/i18n/locales.mjs';
-import { msg, open, pageOverflow, pathOf, tabKey } from './helpers';
+import { headerOverflow, msg, open, pageOverflow, pathOf, tabKey } from './helpers';
 
 // Phones: logo, theme button and menu button share one row, and the primary action lives in the menu.
 // From 40rem on the action stands in that row, too. The action is in the page twice, but never shown twice.
@@ -83,9 +83,11 @@ for (const size of [
       const toggle = page.locator('.menu-toggle');
       await toggle.click();
       expect(await pageOverflow(page)).toBeLessThanOrEqual(0);
+      expect(await headerOverflow(page), 'inside the open menu').toBeLessThanOrEqual(0);
       await shown(page).scrollIntoViewIfNeeded();
       await expect(shown(page)).toBeInViewport();
       await page.locator('.nav-trigger').last().click();
+      expect(await headerOverflow(page), 'inside the open menu').toBeLessThanOrEqual(0);
       const last = page.locator('#site-menu a').last();
       await last.scrollIntoViewIfNeeded();
       await expect(last).toBeInViewport();
@@ -136,6 +138,7 @@ test('tablets with 200 % text: the action shows once and nothing leaves the page
     await expect(shown(page)).toHaveCount(1);
     await expect(shown(page)).toBeInViewport({ ratio: 1 });
     expect(await pageOverflow(page)).toBeLessThanOrEqual(0);
+    expect(await headerOverflow(page), 'inside the open menu').toBeLessThanOrEqual(0);
   }
 });
 
@@ -296,6 +299,30 @@ test.describe('menu opened far down the page', () => {
       await expect(toggle).toHaveAttribute('aria-expanded', 'false');
     });
   }
+
+  test('200 % text: a menu opened far down the page stays in view when the phone is turned', async ({ page }) => {
+    await page.setViewportSize({ width: 390, height: 844 });
+    await open(page, pathOf('product:idp-pass', 'de-DE'));
+    await page.evaluate(() => { document.documentElement.style.fontSize = '200%'; });
+    await page.waitForTimeout(300);
+    expect((await headerState(page)).tall, 'the bar sticks in portrait').toBe(false);
+    await page.evaluate(() => window.scrollTo(0, 1200));
+    await press(page, '.menu-toggle', 844);
+    await page.setViewportSize({ width: 844, height: 390 });
+    await page.waitForTimeout(300);
+    const state = await headerState(page);
+    expect(state.top).toBeGreaterThanOrEqual(-state.tuck - 0.5);
+    expect(state.top).toBeLessThanOrEqual(0);
+    await expect(page.locator('.menu-toggle')).toHaveAttribute('aria-expanded', 'true');
+    await expect(page.locator('.menu-toggle')).toBeInViewport({ ratio: 0.8 });
+    const last = page.locator('#site-menu .nav-trigger').last();
+    await page.mouse.move(400, 300);
+    await page.mouse.wheel(0, 3000);
+    await expect(last).toBeInViewport({ ratio: 0.9 });
+    // Closed, the bar is too high for this view: the header leaves its sticky place as before.
+    await press(page, '.menu-toggle', 390);
+    await expect.poll(async () => (await headerState(page)).tall).toBe(true);
+  });
 
   test('when the bar alone is too high the header does not stick, open or closed', async ({ page }) => {
     await page.setViewportSize({ width: 320, height: 320 });

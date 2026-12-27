@@ -253,7 +253,8 @@ Formların görünmesi için bir form adresi gerekir. Şu adımları izleyin:
 2. Gizlilik bildirimini bu duruma göre güncelleyin.
 3. Teşekkür sayfasının metnini güncelleyin.
 4. Kurumsal yönetim ve tedarikçi sayfalarındaki etik bildirim cümlesini güncelleyin.
-5. `npm run test:form` komutunu çalıştırın.
+5. İletişim sayfasının özetini güncelleyin. Özet bugün yalnız e-postayı anlatır.
+6. `npm run test:form` komutunu çalıştırın.
 
 Adres yazılınca dört yerde de form görünür. Formlar bilgileri o adrese gönderir.
 

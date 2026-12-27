@@ -79,6 +79,11 @@ export async function pageOverflow(page: Page) {
   });
 }
 
+/** Sideways overflow inside the header. The open menu is a scroll box, so the page itself never shows it. */
+export async function headerOverflow(page: Page) {
+  return page.locator('.site-header').evaluate((el) => el.scrollWidth - el.clientWidth);
+}
+
 /** The deepest elements that reach past the right edge of the viewport (for failure messages). */
 export async function widestElements(page: Page) {
   return page.evaluate(() => {

@@ -49,6 +49,21 @@ test.describe('contact page without a form endpoint', () => {
     });
   }
 
+  for (const size of [{ width: 640, height: 320 }, { width: 568, height: 320 }]) {
+    test(`${size.width}x${size.height}: the whole address button is in the first view, with and without a subject`, async ({ page }) => {
+      await page.setViewportSize(size);
+      for (const l of LOCALES) {
+        for (const query of ['', '?intent=sales', '?intent=sales&product_id=organisations']) {
+          await open(page, `${pathOf('page:contact', l.code)}${query}`);
+          if (query) await expect(page.locator('[data-mail-context]')).toBeVisible();
+          const box = (await page.locator('main a[href^="mailto:"]').first().boundingBox())!;
+          expect(box.height).toBeGreaterThanOrEqual(44);
+          expect(box.y + box.height, `${l.code} ${query}`).toBeLessThanOrEqual(size.height);
+        }
+      }
+    });
+  }
+
   test('the page the visitor came from sets the subject and shows it', async ({ page }) => {
     const path = pathOf('page:contact', 'en-GB');
     const link = page.locator('main a[href^="mailto:"]').first();
@@ -126,6 +141,18 @@ test.describe('other pages without a form endpoint', () => {
     }
   });
 
+  test('pages without a form neither fetch nor preload the form module', async ({ page }) => {
+    const seen: string[] = [];
+    page.on('request', (r) => seen.push(r.url()));
+    for (const key of ['page:home', 'page:contact', 'page:support']) {
+      await open(page, pathOf(key, 'de-DE'));
+      await page.waitForLoadState('networkidle');
+      expect(await page.locator('script[src*="Form.astro"], link[href*="Form.astro"], link[rel="modulepreload"]').count(), key).toBe(0);
+    }
+    expect(seen.some((u) => u.includes('Base.astro')), 'the shared module is fetched, so names are readable here').toBe(true);
+    expect(seen.filter((u) => u.includes('Form.astro'))).toEqual([]);
+  });
+
   test('no page has a form that sends nothing, names a contact form or leads to the thank-you page', async ({ page }, info) => {
     test.skip(info.project.name !== 'chromium', 'Content is engine independent.');
     // The privacy and cookie pages are legal texts; the owner changes them.
@@ -150,6 +177,8 @@ test('no page promises an anonymous report, and Turkish boxes say "siz"', () => 
     for (const l of LOCALES) expect(readFileSync(`src/content/pages/${page}/${l.code}.md`, 'utf8'), `${page} ${l.code}`).not.toMatch(PROMISE);
   }
   expect(['form.supportTitle', 'form.speakUpTitle', 'form.applyTitle', 'form.consentLink'].map((k) => msg('tr-TR', k))).toEqual(['Destek isteyin', 'Bildirim yapın', 'Hemen başvurun', 'Gizlilik bildirimini okuyun']);
+  expect(msg('tr-TR', 'contact.technicalLink')).toMatch(/ gidin$/);
+  expect(msg('tr-TR', 'contact.securityLink')).toMatch(/ gidin$/);
 });
 
 // Sample pages: only the dev server shows them (npm run test:form).

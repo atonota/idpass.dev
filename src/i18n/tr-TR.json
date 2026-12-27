@@ -164,9 +164,9 @@
     "contextTopic": "Ürün, hizmet ya da çözüm: {topic}",
     "channelsTitle": "Diğer kanallar",
     "technical": "Teknik sorularınızı {repo} deposunda konu açarak sorun.",
-    "technicalLink": "{repo} deposundaki konulara git",
+    "technicalLink": "{repo} deposundaki konulara gidin",
     "security": "Güvenlik açığını herkese açık yazmayın. Önce güven merkezi sayfasını okuyun.",
-    "securityLink": "Güven merkezine git",
+    "securityLink": "Güven merkezine gidin",
     "intent": {
       "sales": "Satış",
       "demo": "Tanıtım",
@@ -245,7 +245,7 @@
     "free": "Ücretsiz",
     "onRequest": "Teklif üzerine",
     "popular": "Önerilen",
-    "cta": "Bu plan hakkında bilgi al",
+    "cta": "Bu plan hakkında bilgi alın",
     "features": "Dâhil olanlar",
     "provisional": "Geçici fiyatlar",
     "provisionalNote": "Kesin fiyat listesi henüz yayımlanmadı."
@@ -413,7 +413,7 @@
     "demo": {
       "title": "{product} ürününü bir tanıtımda görün",
       "text": "Tanıtımda size giriş adımlarını gösteririz. Giriş ile yetkinin nasıl ayrıldığını da gösteririz. Sorularınızı da yanıtlarız.",
-      "action": "Tanıtım iste"
+      "action": "Tanıtım isteyin"
     },
     "product": {
       "title": "{product} ürününü tanıyın",

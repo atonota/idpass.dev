@@ -18,7 +18,10 @@ export function setupStickyHeader() {
   const measure = () => {
     const height = bar && phoneMenuOpen() ? bar.offsetHeight : header.offsetHeight;
     root.style.setProperty('--header-h', `${height}px`);
-    root.classList.toggle('header-tall', height > window.innerHeight * MAX_SHARE);
+    // While the phone menu is open a sticking header stays where it is: turning the phone may make the
+    // bar too high, and letting go then would take the open menu out of view. Closing measures again.
+    const tall = height > window.innerHeight * MAX_SHARE;
+    root.classList.toggle('header-tall', tall && !(phoneMenuOpen() && !root.classList.contains('header-tall')));
   };
   new ResizeObserver(measure).observe(header);
   window.addEventListener('resize', measure, { passive: true });

@@ -17,13 +17,19 @@ export function setupScrim() {
   const menuToggle = document.querySelector<HTMLButtonElement>('.menu-toggle');
   add(menuToggle, () => header, () => menuToggle?.click(), 10);
   document.querySelectorAll<HTMLButtonElement>('.nav-trigger').forEach((t) => add(t, () => header, () => t.click(), 10));
-  document.querySelectorAll<HTMLElement>('[role="combobox"]').forEach((c) =>
-    add(c, () => c.closest<HTMLElement>('.combo'), () => c.dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape', bubbles: true })), 30),
-  );
   const consentToggle = document.querySelector<HTMLButtonElement>('[data-consent-toggle]');
   add(consentToggle, () => document.querySelector<HTMLElement>('[data-consent-banner]'), () => consentToggle?.click(), 60);
 
-  const open = () => overlays.filter((o) => o.control.getAttribute('aria-expanded') === 'true' && visible(o.control) && !o.control.closest('[hidden]'));
+  // The topic dropdowns come from the form module, which may run later, so they are looked up when asked.
+  const combos = (): Overlay[] =>
+    Array.from(document.querySelectorAll<HTMLElement>('[role="combobox"]'), (c) => ({
+      control: c,
+      layer: () => c.closest<HTMLElement>('.combo'),
+      close: () => c.dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape', bubbles: true })),
+      z: 30,
+    }));
+
+  const open = () => [...overlays, ...combos()].filter((o) => o.control.getAttribute('aria-expanded') === 'true' && visible(o.control) && !o.control.closest('[hidden]'));
   const sync = () => {
     const active = open();
     document.querySelectorAll('.scrim-raised').forEach((el) => el.classList.remove('scrim-raised'));

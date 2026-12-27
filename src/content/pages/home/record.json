@@ -497,14 +497,14 @@
         "tr-TR": "Tanıtım isteyin"
       },
       "lead": {
-        "de-DE": "Wir zeigen Ihnen {{PRODUCT_NAME}} gern. Hinterlassen Sie Ihre Angaben, und wir melden uns bei Ihnen.",
-        "en-GB": "We are glad to show you {{PRODUCT_NAME}}. Leave your details, and we will get in touch.",
-        "tr-TR": "{{PRODUCT_NAME}} ürününü size göstermekten memnuniyet duyarız. Bilgilerinizi bırakın, size haber verelim."
+        "de-DE": "Wir zeigen Ihnen {{PRODUCT_NAME}} gern. Schreiben Sie uns dafür eine E-Mail.",
+        "en-GB": "We are glad to show you {{PRODUCT_NAME}}. Just write us an email.",
+        "tr-TR": "{{PRODUCT_NAME}} ürününü size göstermekten memnuniyet duyarız. Bunun için bize e-posta yazın."
       },
       "action": {
         "de-DE": "Vorführung anfragen",
         "en-GB": "Book a demo",
-        "tr-TR": "Tanıtım iste"
+        "tr-TR": "Tanıtım isteyin"
       }
     }
   ]

@@ -1,7 +1,7 @@
 ---
 title: "İletişim"
 nav: "İletişim"
-summary: "{{PRODUCT_NAME}} hakkında bize yazın. Konunuzu seçin ve sorunuzu kısaca anlatın."
+summary: "{{PRODUCT_NAME}} hakkında bize e-posta yazın. Hazır konuları aşağıda bulursunuz."
 path: "/iletisim"
 status: "published"
 ---

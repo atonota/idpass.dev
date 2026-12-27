@@ -1,4 +1,5 @@
 import { defineConfig, devices } from '@playwright/test';
+import { CLOSED, STORAGE_KEY } from 'bulunabilirlik/language';
 import { CONSENT_STORAGE_KEY, CONTACT_CHANNELS, SITE_BASE } from './src/site.config.mjs';
 
 // The two contact states on dev servers (npm run test:form). The first server has a form endpoint and
@@ -16,13 +17,13 @@ const server = (port: number, endpoint: string) => ({
   reuseExistingServer: false,
   timeout: 120_000,
 });
-// A stored cookie choice keeps the consent banner closed.
+// A closed language window and a stored cookie choice keep both out of the way.
 const use = (port: number, device: string) => ({
   ...devices[device],
   baseURL: `http://127.0.0.1:${port}${SITE_BASE}/`,
   storageState: {
     cookies: [],
-    origins: [{ origin: `http://127.0.0.1:${port}`, localStorage: [{ name: CONSENT_STORAGE_KEY, value: JSON.stringify({ v: 1, date: new Date().toISOString(), analytics: false, marketing: false }) }] }],
+    origins: [{ origin: `http://127.0.0.1:${port}`, localStorage: [{ name: STORAGE_KEY, value: CLOSED }, { name: CONSENT_STORAGE_KEY, value: JSON.stringify({ v: 1, date: new Date().toISOString(), analytics: false, marketing: false }) }] }],
   },
 });
 

@@ -1,6 +1,6 @@
 ---
 // The e-mail address in the head of the contact page. While there is no form, the page the visitor
-// came from (?intent=…&product_id=…) becomes the subject and is shown above the address. Without
+// came from (?intent=…&product_id=…) becomes the subject and is shown below the address. Without
 // script the address still works, and the topics further down carry their own subjects.
 import { t } from '../i18n/index.mjs';
 import type { Locale } from '../lib/content';
@@ -24,8 +24,8 @@ const context = HAS_FORM
     };
 ---
 
+<a class="btn btn-pastel" data-mail-head href={mailHref()} {...context}>{COMPANY.support_email}</a>
 {!HAS_FORM && <p class="mail-context" data-mail-context hidden />}
-<a class="btn btn-pastel" href={mailHref()} {...context}>{COMPANY.support_email}</a>
 
 <script>
   const link = document.querySelector<HTMLAnchorElement>('[data-mail-contact]');
@@ -67,5 +67,21 @@ const context = HAS_FORM
 
   .mail-context > :global(span) {
     display: block;
+  }
+
+  /* A phone held sideways: less air in this page head, so the address is whole in the first view. */
+  @media (max-height: 30rem) and (min-width: 30rem) {
+    :global(.page-head:has([data-mail-head])) {
+      padding-block-start: var(--sp-2);
+    }
+
+    :global(.page-head:has([data-mail-head]) .breadcrumbs ol) {
+      margin-block-end: 0;
+    }
+
+    :global(.page-head:has([data-mail-head]) .lead),
+    :global(.page-head:has([data-mail-head]) .head-meta) {
+      margin-block-start: var(--sp-2);
+    }
   }
 </style>

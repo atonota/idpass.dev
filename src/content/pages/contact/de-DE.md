@@ -1,7 +1,7 @@
 ---
 title: "Kontakt"
 nav: "Kontakt"
-summary: "Schreiben Sie uns zu {{PRODUCT_NAME}}. Wählen Sie Ihr Anliegen und schildern Sie kurz Ihre Frage."
+summary: "Schreiben Sie uns eine E-Mail zu {{PRODUCT_NAME}}. Vorbereitete Themen finden Sie weiter unten."
 path: "/kontakt"
 status: "published"
 ---
