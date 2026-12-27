@@ -22,7 +22,7 @@ demo: true
 
 ## Birlikte çalışmaya giden yol
 
-1. **Tanışma.** Şirketinizi [tedarikçi formu](page:contact?intent=supplier) üzerinden bize tanıtın.
+1. **Tanışma.** [İletişim sayfasından](page:contact?intent=supplier) bize yazın ve şirketinizi tanıtın.
 2. **İlk görüşme.** Hizmeti, kapsamını ve avro cinsinden fiyatları konuşuruz.
 3. **İnceleme.** Güvenlik ve kişisel verilerle ilgili soru formumuzu doldurursunuz. Gerekirse sizden belge isteriz.
 4. **Sözleşme.** Tedarik sözleşmesini ve gerekiyorsa veri işleme sözleşmesini imzalarız.
@@ -35,4 +35,4 @@ Faturalarınızı PDF olarak faturalar@example.com adresine gönderin ve her fat
 
 ## Sorular
 
-Süren bir siparişle ilgili sorunuz mu var? Bize satinalma@example.com adresinden yazın. Beklentilerimize aykırı bir durumu [etik bildirim](page:speak_up) sayfasından gizlilik içinde bildirebilirsiniz.
+Süren bir siparişle ilgili sorunuz mu var? Bize satinalma@example.com adresinden yazın. Beklentilerimize aykırı bir durumu [etik bildirim](page:speak_up) sayfasından bildirebilirsiniz. Bildiriminiz genel e-posta adresimize gelir. E-posta ile yaptığınız bildirim isimsiz olmaz.

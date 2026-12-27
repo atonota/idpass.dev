@@ -45,4 +45,4 @@ Wichtige Produktentscheidungen halten wir schriftlich in einem Entscheidungsprot
 
 ## Hinweise auf Verstöße
 
-Wenn Sie einen Verstoß bemerken, melden Sie ihn bitte über unser [Hinweisgebersystem](page:speak_up). Sie können dort auch anonym bleiben.
+Wenn Sie einen Verstoß bemerken, melden Sie ihn bitte über unser [Hinweisgebersystem](page:speak_up). Ihr Hinweis geht per E-Mail an unsere allgemeine Adresse. Er ist dann nicht anonym.

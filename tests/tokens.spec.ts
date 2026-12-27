@@ -1,6 +1,7 @@
 import { readFileSync } from 'node:fs';
 import { expect, test } from '@playwright/test';
 import { ROUTES, SAMPLE_ONLY, open, pathOf } from './helpers';
+import { FORM_ON, FORM_ONLY } from './form-state';
 
 // Batch 2: one branded check box and radio from control tokens, and a token audit of the round 4
 // building blocks (radius, spacing and sizes come from tokens.css only).
@@ -19,7 +20,8 @@ test('the round 4 stylesheet takes radius, spacing and sizes from tokens only', 
 
 test.describe('branded check box', () => {
   for (const scheme of ['light', 'dark'] as const) {
-    test(`size, radius, gap, first-line alignment, clear space and states (${scheme})`, async ({ page }) => {
+    test(`size, radius, gap, first-line alignment, clear space and states (${scheme})`, { tag: '@form' }, async ({ page }) => {
+      test.skip(!FORM_ON, FORM_ONLY);
       await page.emulateMedia({ colorScheme: scheme });
       await page.setViewportSize({ width: 320, height: 800 });
       await open(page, pathOf('page:contact', 'de-DE'));
@@ -70,7 +72,8 @@ test.describe('branded check box', () => {
     });
   }
 
-  test('keyboard focus underlines the label and draws no ring', async ({ page, browserName }) => {
+  test('keyboard focus underlines the label and draws no ring', { tag: '@form' }, async ({ page, browserName }) => {
+    test.skip(!FORM_ON, FORM_ONLY);
     await open(page, pathOf('page:contact', 'en-GB'));
     await page.locator('#contact-message').focus();
     await page.keyboard.press(browserName === 'webkit' ? 'Alt+Tab' : 'Tab');
@@ -97,7 +100,8 @@ test.describe('branded check box', () => {
 
   test.describe('without JavaScript', () => {
     test.use({ javaScriptEnabled: false });
-    test('the styled native box still checks', async ({ page }) => {
+    test('the styled native box still checks', { tag: '@form' }, async ({ page }) => {
+      test.skip(!FORM_ON, FORM_ONLY);
       await open(page, pathOf('page:contact', 'de-DE'));
       await page.locator('#contact-consent').check();
       await expect(page.locator('#contact-consent')).toBeChecked();

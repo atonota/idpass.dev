@@ -15,6 +15,7 @@
     "build:pseudo": "PSEUDO_LOCALE=1 ASTRO_OUT_DIR=./dist-pseudo astro build",
     "test:e2e": "playwright test",
     "test:pseudo": "playwright test -c playwright.pseudo.config.ts",
+    "test:form": "FORM_ENDPOINT=https://form.example/idpass playwright test -c playwright.form.config.ts",
     "check:deny": "node scripts/check-deny.mjs",
     "check:answer-engine": "node scripts/check-answer-engine.mjs dist",
     "test:turkce": "node scripts/turkce-denetim.mjs",

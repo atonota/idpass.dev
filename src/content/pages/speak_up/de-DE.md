@@ -1,7 +1,7 @@
 ---
 title: "Hinweisgebersystem"
 nav: "Hinweisgebersystem"
-summary: "Sie haben einen Missstand bemerkt? Melden Sie ihn sicher und auf Wunsch anonym. Wer einen Hinweis aus gutem Grund gibt, ist vor Benachteiligung geschützt."
+summary: "Sie haben einen Missstand bemerkt? Melden Sie ihn uns. Wer einen Hinweis aus gutem Grund gibt, ist vor Benachteiligung geschützt."
 path: "/unternehmen/hinweisgebersystem"
 status: "published"
 demo: true
@@ -26,19 +26,19 @@ Sicherheitslücken in der Software melden Sie bitte nicht hier, sondern über da
 
 ## So läuft eine Meldung ab
 
-1. **Hinweis geben:** Sie füllen das Formular auf dieser Seite aus. Ihren Namen müssen Sie nicht angeben.
+1. **Hinweis geben:** Sie schreiben uns, was Sie bemerkt haben. Den Weg dafür finden Sie unten auf dieser Seite.
 2. **Eingangsbestätigung:** Wenn Sie eine Kontaktmöglichkeit angeben, bestätigen wir den Eingang innerhalb von sieben Tagen.
-3. **Prüfung:** Unsere Meldestelle prüft den Hinweis vertraulich. Zugriff haben nur zwei benannte Personen.
+3. **Prüfung:** Unsere Meldestelle prüft den Hinweis vertraulich.
 4. **Aufklärung:** Ist der Hinweis stichhaltig, klären wir den Sachverhalt auf. Bei Bedarf ziehen wir externe Fachleute hinzu.
 5. **Rückmeldung:** Spätestens drei Monate nach der Eingangsbestätigung teilen wir Ihnen mit, welche Folgemaßnahmen wir ergriffen haben oder planen und warum. Grenzen setzen dabei nur laufende Ermittlungen und die Rechte anderer Beteiligter.
 6. **Abschluss:** Wir dokumentieren den Fall und löschen die Daten, sobald wir sie nicht mehr brauchen und das Gesetz es erlaubt.
 
 ## Vertraulichkeit
 
-- Ihre Identität kennen nur die zuständigen Personen der Meldestelle.
+- Wir behandeln Ihre Identität vertraulich.
 - Ohne Ihre Zustimmung geben wir Ihren Namen nicht weiter, es sei denn, ein Gesetz verlangt es.
 - Personen, die in einem Hinweis genannt werden, schützen wir mit derselben Vertraulichkeit.
-- Anonyme Hinweise behandeln wir genauso sorgfältig wie alle anderen.
+- Erreicht uns ein Hinweis ohne Namen, behandeln wir ihn genauso sorgfältig wie alle anderen.
 
 ## Schutz vor Benachteiligung
 

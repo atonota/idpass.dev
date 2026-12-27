@@ -20,7 +20,7 @@ Sophie Wagner şöyle dedi: “Birçok güvenlik açığı, bir uygulamanın gir
 
 ## Konuşmaya gelen ilgi
 
-Güvenlik ve yazılım geliştirme alanından yaklaşık 300 uzman konuşmayı izledi. Ardından gelen soru cevap bölümünde neredeyse her şey iki konunun etrafında döndü: şirket girişi ve hesap kurtarma. Sunum dosyasını size seve seve göndeririz. [İletişim formu](page:contact?intent=general) üzerinden bize yazmanız yeterli.
+Güvenlik ve yazılım geliştirme alanından yaklaşık 300 uzman konuşmayı izledi. Ardından gelen soru cevap bölümünde neredeyse her şey iki konunun etrafında döndü: şirket girişi ve hesap kurtarma. Sunum dosyasını size seve seve göndeririz. [İletişim sayfasından](page:contact?intent=general) bize yazmanız yeterli.
 
 ## Ürün hakkında daha fazla bilgi
 

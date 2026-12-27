@@ -1,5 +1,6 @@
 import { expect, test, type Page } from '@playwright/test';
 import { open, pathOf } from './helpers';
+import { FORM_ON, FORM_ONLY } from './form-state';
 
 // HAREKET.md section 8: one shared scrim (2 px blur, black at 0.2) behind every open overlay. It fades
 // with the motion contract, a click on it closes the overlay, Escape returns focus, the opener stays
@@ -57,7 +58,8 @@ test('the mobile menu shows the scrim and a tap on it closes the menu', async ({
   await expect(scrim(page)).not.toHaveClass(/is-on/);
 });
 
-test('the topic dropdown of the contact form shows the scrim and stays above it', async ({ page }) => {
+test('the topic dropdown of the contact form shows the scrim and stays above it', { tag: '@form' }, async ({ page }) => {
+  test.skip(!FORM_ON, FORM_ONLY);
   await page.setViewportSize({ width: 1366, height: 900 });
   await open(page, pathOf('page:contact', 'de-DE'));
   const combo = page.locator('[role="combobox"]').first();

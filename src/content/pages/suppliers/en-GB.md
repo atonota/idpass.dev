@@ -22,7 +22,7 @@ We mainly buy server services, software, consulting and office equipment. For th
 
 ## The path to working together
 
-1. **Enquiry:** introduce your company through the [supplier contact form](page:contact?intent=supplier).
+1. **Enquiry:** write to us through the [contact page](page:contact?intent=supplier) and introduce your company.
 2. **First conversation:** we agree on the service, its scope and prices in euros.
 3. **Review:** you complete our questionnaire on security and data protection. If needed, we ask for evidence.
 4. **Contract:** we sign the supply contract and, where needed, the data processing agreement.
@@ -35,4 +35,4 @@ Please send invoices as a PDF to invoices@example.com and always include our pur
 
 ## Questions
 
-Do you have a question about a current order? Write to purchasing@example.com. You can report a breach of our requirements in confidence through [Speak up](page:speak_up).
+Do you have a question about a current order? Write to purchasing@example.com. You can report a breach of our requirements through [Speak up](page:speak_up). Your report goes to our general address by email, so it is not anonymous.

@@ -86,6 +86,23 @@ function setupMenus() {
       toggle.focus();
     }
   });
+  // The open phone menu lies over the page. When focus moves on into the page, the menu closes, so it
+  // never hides the focused element.
+  document.addEventListener('focusin', (event) => {
+    if (!(event.target instanceof Element) || !event.target.closest('main, footer')) return;
+    if (!toggle || toggle.getAttribute('aria-expanded') !== 'true' || !visible(toggle)) return;
+    setMenu(false);
+    event.target.scrollIntoView({ block: 'nearest' });
+  });
+  // When the header grows wide the toggle disappears, and so does the phone menu's open state. An open
+  // sub menu keeps its state and the focus in it.
+  if (toggle && panel && 'ResizeObserver' in window) {
+    new ResizeObserver(() => {
+      if (toggle.getAttribute('aria-expanded') !== 'true' || visible(toggle)) return;
+      toggle.setAttribute('aria-expanded', 'false');
+      panel.dataset.open = 'false';
+    }).observe(toggle);
+  }
   // A click outside the navigation closes an open dropdown.
   document.addEventListener('click', (event) => {
     if (!(event.target instanceof Node) || !panel || panel.contains(event.target)) return;
@@ -213,9 +230,7 @@ function setupForms() {
         return;
       }
       if (summary) summary.hidden = true;
-      // Demo mode sends nothing: it only opens the thank-you page.
-      if (data.demo === 'true') location.assign(form.action.split('?')[0]);
-      else form.submit();
+      form.submit();
     });
   }
 }

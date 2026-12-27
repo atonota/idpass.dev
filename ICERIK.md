@@ -234,11 +234,32 @@ Yeni bir hizmet eklenecekse önce çerez politikasını güncelleyin. Hizmeti Ta
 
 ## Formlar
 
-Formlar bugün hiçbir şey göndermez. Gönder düğmesi yalnız teşekkür sayfasını açar.
+Sitede bugün form görünmez. Çünkü formun mesajı göndereceği bir adres yoktur. Proje sahibi 27 Aralık 2026 Pazar günü bu kararı verdi.
+
+Form yerine e-posta adresi görünür. Adres `src/site.config.mjs` dosyasında `COMPANY.support_email` alanındadır. Dört yer bu kurala uyar:
+
+- İletişim sayfası adresi sayfanın başında gösterir. Altı konunun her biri hazır konu satırıyla e-posta açar.
+- Destek sayfası adresi bir kutuda gösterir.
+- Etik bildirim sayfası adresi bir kutuda gösterir. Kutu, e-postanın isimsiz olmadığını da söyler.
+- İş ilanı adresi bir kutuda gösterir. Konu satırında ilanın adı yazar.
+
+Teşekkür sayfasına bugün hiçbir bağlantı gitmez. Sayfanın adresi yine çalışır. Sayfa, mesaj almadığını söyler ve e-posta adresini verir.
+
+### Formu açmak
+
+Formların görünmesi için bir form adresi gerekir. Şu adımları izleyin:
+
+1. Adresi `src/site.config.mjs` dosyasında `CONTACT_CHANNELS.form_endpoint` alanına yazın.
+2. Gizlilik bildirimini bu duruma göre güncelleyin.
+3. Teşekkür sayfasının metnini güncelleyin.
+4. Kurumsal yönetim ve tedarikçi sayfalarındaki etik bildirim cümlesini güncelleyin.
+5. `npm run test:form` komutunu çalıştırın.
+
+Adres yazılınca dört yerde de form görünür. Formlar bilgileri o adrese gönderir.
+
+`npm run test:form` komutu formları deneme adresiyle açar ve sınar. Komut gerçek bir adrese hiçbir şey göndermez.
 
 İletişim formunda konu bir açılır listeden seçilir. Bildirim formunda da tür bir açılır listeden seçilir. JavaScript kapalıysa aynı seçenekler düğmeli liste olarak görünür.
-
-Formların gerçekten göndermesi için bir form adresi gerekir. Adresi `src/site.config.mjs` dosyasında `CONTACT_CHANNELS.form_endpoint` alanına yazın. Adres yazılınca formlar bilgileri o adrese gönderir. Gizlilik bildirimini de bu duruma göre güncelleyin.
 
 ## Arama motorları
 

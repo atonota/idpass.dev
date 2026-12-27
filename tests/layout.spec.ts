@@ -88,6 +88,13 @@ test.describe('enlarged text and short viewports', () => {
           await toggle.click();
           for (const trigger of await page.locator('.nav-trigger').all()) if (await trigger.isVisible()) await trigger.click();
           expect(await pageOverflow(page), `overflow with menu open at ${vp.width}: ${await widestElements(page)}`).toBeLessThanOrEqual(0);
+          // The bar stays while the menu scrolls under it (phone-header.spec.ts). Unrolled to its full
+          // height nothing is scrolled or cut off, so any overlap left is a real one.
+          await page.locator('.site-header').evaluate((el) => {
+            el.style.maxBlockSize = 'none';
+            el.style.overflow = 'visible';
+            window.scrollTo(0, 0);
+          });
           expect(await overlappingControls(page), `overlap with menu open at ${vp.width}`).toEqual([]);
         }
       }

@@ -1,5 +1,6 @@
 import { expect, test } from '@playwright/test';
 import { open, pathOf } from './helpers';
+import { FORM_ON, FORM_ONLY } from './form-state';
 
 // Form fields have their own surface (TUR4 section 9): different from page and card in both themes,
 // with a border of at least 3:1 against field, card and page.
@@ -13,7 +14,8 @@ const ratio = (a: string, b: string) => {
 };
 
 for (const scheme of ['light', 'dark'] as const) {
-  test(`fields stand on their own surface with a 3:1 border (${scheme})`, async ({ page }) => {
+  test(`fields stand on their own surface with a 3:1 border (${scheme})`, { tag: '@form' }, async ({ page }) => {
+    test.skip(!FORM_ON, FORM_ONLY);
     await page.emulateMedia({ colorScheme: scheme });
     await open(page, pathOf('page:support', 'en-GB'));
     const colours = await page.evaluate(() => {
@@ -46,7 +48,8 @@ for (const scheme of ['light', 'dark'] as const) {
   });
 }
 
-test('the topic dropdown button uses the field surface', async ({ page }) => {
+test('the topic dropdown button uses the field surface', { tag: '@form' }, async ({ page }) => {
+  test.skip(!FORM_ON, FORM_ONLY);
   await open(page, pathOf('page:contact', 'de-DE'));
   const [combo, field] = await page.evaluate(() => [
     getComputedStyle(document.querySelector('[role="combobox"]')!).backgroundColor,

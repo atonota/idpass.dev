@@ -3,6 +3,7 @@ import { expect, test, type Page } from '@playwright/test';
 import { CONSENT_STORAGE_KEY, EXTERNAL_LINKS, GTM_CONTAINER_ID, SITE_BASE } from '../src/site.config.mjs';
 import { LOCALES } from '../src/i18n/locales.mjs';
 import { RECORDS, ROUTES, SAMPLE_ONLY, holdMeasurement, msg, open, pageOverflow, pathOf, routeOf, tabKey, widestElements } from './helpers';
+import { FORM_ON, FORM_ONLY, anyPathOf } from './form-state';
 
 // Round 4: topic combobox, consent banner, content sections, listing characters, the human sitemap,
 // the legal changes and the AtonotA investor story.
@@ -13,7 +14,8 @@ const axe = async (page: Page) =>
   (await new AxeBuilder({ page }).withTags(TAGS).analyze()).violations.map((v) => `${v.id}: ${v.nodes.map((n) => n.target.join(' ')).slice(0, 3).join(' | ')}`);
 
 test.describe('topic combobox (APG select-only)', () => {
-  test('keyboard: open, move, type ahead, choose, close, focus stays', async ({ page }) => {
+  test('keyboard: open, move, type ahead, choose, close, focus stays', { tag: '@form' }, async ({ page }) => {
+    test.skip(!FORM_ON, FORM_ONLY);
     await open(page, pathOf('page:contact', 'de-DE'));
     const form = page.locator('form[data-form="contact"]');
     const combo = form.getByRole('combobox');
@@ -55,9 +57,9 @@ test.describe('topic combobox (APG select-only)', () => {
     await expect(combo).toBeFocused();
   });
 
-  test('an empty choice is an error that points to the combobox', async ({ page }) => {
-    test.skip(!routeOf('page:speak_up', 'en-GB'), SAMPLE_ONLY);
-    await open(page, pathOf('page:speak_up', 'en-GB'));
+  test('an empty choice is an error that points to the combobox', { tag: '@form' }, async ({ page }) => {
+    test.skip(!FORM_ON, FORM_ONLY);
+    await open(page, anyPathOf('page:speak_up', 'en-GB'));
     const form = page.locator('form[data-form="speak_up"]');
     await form.locator('button[type="submit"]').click();
     const combo = form.getByRole('combobox');
@@ -68,7 +70,8 @@ test.describe('topic combobox (APG select-only)', () => {
     await expect(combo).toBeFocused();
   });
 
-  test('the open list has no axe violations in light and dark', async ({ page }) => {
+  test('the open list has no axe violations in light and dark', { tag: '@form' }, async ({ page }) => {
+    test.skip(!FORM_ON, FORM_ONLY);
     for (const scheme of ['light', 'dark'] as const) {
       await page.emulateMedia({ colorScheme: scheme });
       await open(page, pathOf('page:contact', 'tr-TR'));
@@ -81,13 +84,18 @@ test.describe('topic combobox (APG select-only)', () => {
 test.describe('without JavaScript', () => {
   test.use({ javaScriptEnabled: false });
 
-  test('topic radios stay and work; tabs show every panel; type filters still filter', async ({ page }) => {
+  test('topic radios stay and work', { tag: '@form' }, async ({ page }) => {
+    test.skip(!FORM_ON, FORM_ONLY);
     await open(page, pathOf('page:contact', 'de-DE'));
     const form = page.locator('form[data-form="contact"]');
     await expect(form.getByRole('combobox')).toHaveCount(0);
     await expect(form.locator('input[name="intent"]')).toHaveCount(6);
     await form.locator('input[name="intent"][value="demo"]').check();
     await expect(form.locator('input[name="intent"][value="demo"]')).toBeChecked();
+  });
+
+  test('tabs show every panel; type filters still filter; the banner stays closed', async ({ page }) => {
+    await open(page, pathOf('page:contact', 'de-DE'));
     await expect(page.locator('[data-consent-banner]')).toBeHidden();
 
     await open(page, pathOf('page:home', 'en-GB'));

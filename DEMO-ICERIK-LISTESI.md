@@ -6,11 +6,11 @@ Sitede örnek içerik vardır. Örnek içerik gerçek değildir. Yayından önce
 
 Bu liste bir yayın engeli değildir. Liste, gerçek bilgiyle değiştirmeniz gereken içeriği gösterir.
 
-Listede 257 madde var.
+Listede 253 madde var.
 
 ## Ayarlar
 
-- [ ] Form adresi boştur. Formlar bu yüzden hiçbir şey göndermez. Adresi `src/site.config.mjs` dosyasında `CONTACT_CHANNELS.form_endpoint` alanına yazın.
+- [ ] Form adresi boştur. Site bu yüzden form yerine e-posta adresini gösterir. Formu açmak için adresi `src/site.config.mjs` dosyasında `CONTACT_CHANNELS.form_endpoint` alanına yazın.
 
 ## Görseller
 
@@ -288,13 +288,6 @@ Fotoğrafların kaynakları `GORSEL-KAYNAKLARI.md` dosyasındadır. Fotoğrafı 
 - [ ] Almanca metin (yayında): `src/content/pages/terms/de-DE.md`
 - [ ] İngilizce metin (yayında): `src/content/pages/terms/en-GB.md`
 - [ ] Türkçe metin (yayında): `src/content/pages/terms/tr-TR.md`
-
-### pages/thank_you
-
-- [ ] Kayıt verisi: `src/content/pages/thank_you/record.json`. İçinde 3 demo liste öğesi var. Not: The reply promise (two working days, reply by e-mail) is demo content. In this version the forms send nothing and only lead to this page.
-- [ ] Almanca metin (yayında): `src/content/pages/thank_you/de-DE.md`
-- [ ] İngilizce metin (yayında): `src/content/pages/thank_you/en-GB.md`
-- [ ] Türkçe metin (yayında): `src/content/pages/thank_you/tr-TR.md`
 
 ### pages/trust
 

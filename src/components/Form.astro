@@ -1,10 +1,9 @@
 ---
-// Contact, support, speak-up and application forms. While contact_channels.form_endpoint is empty the
-// form is in demo mode: it sends nothing, personal fields carry no name (so nothing lands in an
-// address), and a valid submission only opens the thank-you page. With an endpoint set, the same form
-// posts there. Validation errors are announced in a summary and next to each field. Topic and
-// category radio groups (data-combo) become a select-only combobox with script; without script the
-// radios stay and work on their own.
+// Contact, support, speak-up and application forms. They post to CONTACT_CHANNELS.form_endpoint. While
+// that address is empty the pages show the e-mail address instead (MailPanel.astro, MailHead.astro), so
+// a form that sends nothing can never be shown. Validation errors are announced in a summary and next
+// to each field. Topic and category radio groups (data-combo) become a select-only combobox with
+// script; without script the radios stay and work on their own.
 import { t } from '../i18n/index.mjs';
 import { CONTACT_CHANNELS } from '../site.config.mjs';
 import type { Locale, Site } from '../lib/content';
@@ -23,12 +22,9 @@ interface Props {
 
 const { kind, locale, site, context = {}, topics = {} } = Astro.props;
 const endpoint = CONTACT_CHANNELS.form_endpoint;
-const demo = !endpoint;
-const thanks = site.mustHref('page:thank_you', locale);
+if (!endpoint) throw new Error(`The ${kind} form needs CONTACT_CHANNELS.form_endpoint`);
 const privacy = site.mustHref('page:privacy', locale);
 const id = (name: string) => `${kind}-${name}`;
-/** Personal fields get a name only when the form really sends. */
-const nameAttr = (name: string) => (demo ? undefined : name);
 const TITLES: Record<Kind, string> = { contact: 'form.contactTitle', support: 'form.supportTitle', speak_up: 'form.speakUpTitle', apply: 'form.applyTitle' };
 const INTENTS = ['sales', 'demo', 'partnership', 'supplier', 'media', 'general'];
 const EXTRA: Record<string, { field: string; type: string }> = {
@@ -58,9 +54,8 @@ const autocomplete: Record<string, string> = { name: 'name', email: 'email', com
 <form
   class="form"
   data-form={kind}
-  data-demo={String(demo)}
-  action={demo ? thanks : endpoint}
-  method={demo ? 'get' : 'post'}
+  action={endpoint}
+  method="post"
   aria-labelledby={id('title')}
   data-error-required={t(locale, 'form.errorRequired', { field: '{field}' })}
   data-error-email={t(locale, 'form.errorEmail')}
@@ -122,7 +117,7 @@ const autocomplete: Record<string, string> = { name: 'name', email: 'email', com
   {
     kind === 'speak_up' && (
       <label class="choice">
-        <input type="checkbox" id={id('anonymous')} name={nameAttr('anonymous')} />
+        <input type="checkbox" id={id('anonymous')} name="anonymous" />
         <span class="choice-text">{t(locale, 'form.anonymous')}</span>
       </label>
     )
@@ -134,12 +129,12 @@ const autocomplete: Record<string, string> = { name: 'name', email: 'email', com
           {f.label} <span class="field-hint">({t(locale, f.required ? 'form.required' : 'form.optional')})</span>
         </label>
         {f.type === 'textarea' ? (
-          <textarea id={id(f.name)} name={nameAttr(f.name)} placeholder=" " required={f.required} data-label={f.label} aria-describedby={id(`${f.name}-error`)} rows="5" />
+          <textarea id={id(f.name)} name={f.name} placeholder=" " required={f.required} data-label={f.label} aria-describedby={id(`${f.name}-error`)} rows="5" />
         ) : (
           <input
             id={id(f.name)}
             type={f.type}
-            name={nameAttr(f.name)}
+            name={f.name}
             placeholder=" "
             required={f.required}
             data-label={f.label}

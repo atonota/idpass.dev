@@ -45,4 +45,4 @@ Bağımsız bir denetim şirketi yıllık hesapları her yıl denetler. Kurallar
 
 ## Kural ihlalini bildirme
 
-Bir ihlal fark ederseniz lütfen [etik bildirim](page:speak_up) sayfasından bildirin. Orada adınızı vermeden de bildirimde bulunabilirsiniz.
+Bir ihlal fark ederseniz lütfen [etik bildirim](page:speak_up) sayfasından bildirin. Bildiriminiz genel e-posta adresimize gelir. E-posta ile yaptığınız bildirim isimsiz olmaz.

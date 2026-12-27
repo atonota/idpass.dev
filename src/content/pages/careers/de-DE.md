@@ -25,4 +25,4 @@ Die Anmeldung ist die erste Tür zu jeder Anwendung. Klemmt sie, kommt niemand h
 
 ## Ihre Stelle ist nicht dabei?
 
-Stellen Sie sich über das [Kontaktformular](page:contact?intent=general) vor. Manche der besten Gespräche beginnen ohne Anzeige.
+Schreiben Sie uns über die [Kontaktseite](page:contact?intent=general) und stellen Sie sich vor. Manche der besten Gespräche beginnen ohne Anzeige.

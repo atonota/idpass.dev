@@ -55,7 +55,7 @@
       "items": [
         {
           "title": { "de-DE": "Anfrage senden", "en-GB": "Send an enquiry", "tr-TR": "Mesajınızı gönderin" },
-          "text": { "de-DE": "Sie senden uns eine kurze Anfrage über das Kontaktformular für Partner.", "en-GB": "Send us a short enquiry through the partner contact form.", "tr-TR": "İş ortaklığı formuyla bize kısa bir mesaj gönderin." }
+          "text": { "de-DE": "Sie senden uns eine kurze Anfrage über die Kontaktseite.", "en-GB": "Send us a short enquiry through the contact page.", "tr-TR": "İletişim sayfasından bize kısa bir mesaj gönderin." }
         },
         {
           "title": { "de-DE": "Gespräch vereinbaren", "en-GB": "Arrange a call", "tr-TR": "Görüşmeyi ayarlıyoruz" },

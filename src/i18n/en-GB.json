@@ -161,13 +161,12 @@
   "contact": {
     "intentTitle": "What is your enquiry about?",
     "contextIntent": "Your enquiry: {intent}",
-    "contextTopic": "Topic: {topic}",
-    "channelsTitle": "Channels that exist today",
+    "contextTopic": "Product, service or solution: {topic}",
+    "channelsTitle": "Other channels",
     "technical": "Ask technical questions as an issue in the {repo} repository.",
     "technicalLink": "View the issues in {repo}",
     "security": "Please do not report vulnerabilities in public. Read the trust centre first.",
     "securityLink": "Go to the trust centre",
-    "noChannel": "There is no channel for customer enquiries yet. There is no email address, no telephone number and no form. When a channel is ready, it will appear on this page.",
     "intent": {
       "sales": "Sales",
       "demo": "Demonstration",
@@ -189,6 +188,18 @@
     "formEmail": "Email address",
     "formMessage": "Message",
     "formSend": "Send"
+  },
+  "mail": {
+    "topics": "Choose your topic. Your email program opens. The subject line is already filled in.",
+    "topicPrefix": "Write an email:",
+    "fallback": "If no email program opens, write to this address yourself.",
+    "fallbackAddress": "If no email program opens, write to this address yourself: {address}",
+    "support": "Send us your question by email. Include the name of your application and your organisation.",
+    "speakUp": "Send us your concern by email.",
+    "notAnonymous": "A report by email is not anonymous.",
+    "sharedAddress": "We can see your sender address. This is our general contact address. We have no separate address for reports.",
+    "apply": "Send us your application by email. Attach your CV or add a link to your profile.",
+    "applySubject": "Application"
   },
   "notFound": {
     "title": "Page not found",
@@ -292,8 +303,7 @@
     "preferredDate": "Preferred date",
     "website": "Your company's website",
     "offer": "What would you like to offer?",
-    "outlet": "Publication or newsroom",
-    "demoNote": "This version of the form does not send anything. After you submit it, you will only see the thank-you page."
+    "outlet": "Publication or newsroom"
   },
   "gallery": {
     "label": "A glimpse of our working day"

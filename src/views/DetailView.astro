@@ -1,10 +1,11 @@
 ---
-// One record's page: head with status, kind and dates, body, application form for jobs, related
+// One record's page: head with status, kind and dates, body, application form or e-mail for jobs, related
 // records on both sides of every relation, a call to action and the way back to the listing page.
 import Body from '../components/Body.astro';
 import Card from '../components/Card.astro';
 import DocAside from '../components/DocAside.astro';
 import Form from '../components/Form.astro';
+import MailPanel from '../components/MailPanel.astro';
 import PageHead from '../components/PageHead.astro';
 import PhotoBand from '../components/PhotoBand.astro';
 import Status from '../components/Status.astro';
@@ -16,6 +17,7 @@ import { crumbsFor } from '../lib/crumbs';
 import { related } from '../lib/nav';
 import { hrefOf } from '../lib/routes.mjs';
 import { bandsFor } from '../lib/bands';
+import { HAS_FORM } from '../lib/mail';
 import { headingsOf, isLong } from '../lib/reading';
 
 interface Props {
@@ -90,7 +92,14 @@ const ctaQuery = ['product', 'service', 'solution'].includes(record.type) ? `int
       )
     }
 
-    {record.type === 'job' && <Form kind="apply" locale={locale} site={site} context={{ job_id: record.id }} />}
+    {
+      record.type === 'job' &&
+        (HAS_FORM ? (
+          <Form kind="apply" locale={locale} site={site} context={{ job_id: record.id }} />
+        ) : (
+          <MailPanel kind="apply" locale={locale} site={site} subject={[t(locale, 'mail.applySubject'), tr.title]} />
+        ))
+    }
 
     {
       relatedSections.map((s) => (

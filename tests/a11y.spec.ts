@@ -1,6 +1,7 @@
 import AxeBuilder from '@axe-core/playwright';
 import { expect, test, type Page } from '@playwright/test';
 import { ALL_PATHS, SAMPLE_PATHS, open, pathOf } from './helpers';
+import { FORM_ON, FORM_ONLY } from './form-state';
 
 // Automated rules cover part of WCAG 2.2 AA only. A pass here is not a full conformance claim.
 const TAGS = ['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa', 'best-practice'];
@@ -39,7 +40,7 @@ for (const scheme of ['light', 'dark'] as const) {
       });
     }
 
-    test('open menus, open answers and form errors have no violations', async ({ page }) => {
+    test('open menus and open answers have no violations', async ({ page }) => {
       await page.emulateMedia({ colorScheme: scheme });
       await page.setViewportSize({ width: 320, height: 568 });
       await open(page, pathOf('product:idp-pass', 'de-DE'));
@@ -49,6 +50,12 @@ for (const scheme of ['light', 'dark'] as const) {
       // open through their element while the menus stay open.
       await page.locator('main details').evaluateAll((els) => els.forEach((el) => ((el as HTMLDetailsElement).open = true)));
       expect(await violations(page)).toEqual([]);
+    });
+
+    test('form errors have no violations', { tag: '@form' }, async ({ page }) => {
+      test.skip(!FORM_ON, FORM_ONLY);
+      await page.emulateMedia({ colorScheme: scheme });
+      await page.setViewportSize({ width: 320, height: 568 });
       await open(page, pathOf('page:contact', 'de-DE'));
       await page.locator('form[data-form] button[type="submit"]').click();
       await expect(page.locator('.error-summary')).toBeVisible();

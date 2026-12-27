@@ -1,12 +1,11 @@
 ---
-title: "Mesajınız için teşekkürler"
+title: "Teşekkürler"
 nav: "Teşekkürler"
-summary: "Bu sürümde formlar veri göndermez. Bu yüzden mesajınız bize ulaşmadı. Bu arada kaynaklarımıza göz atabilirsiniz."
+summary: "Bize yazmak istediğiniz için teşekkürler. Bize e-posta ile ulaşabilirsiniz."
 path: "/tesekkurler"
 status: "published"
-demo: true
 ---
 
-Bu sürümde talebiniz bize ulaşmaz. Form, yazdığınız bilgileri hiçbir yere göndermedi. <!-- demo -->Formlar çalıştığında ekibimizden biri talebinizi okuyacak ve iki iş günü içinde size yanıt verecek. Yanıtımız, formda yazdığınız e-posta adresine gelecek.<!-- /demo -->
+Bu sayfa mesaj almaz. Mesajınızı [{{SUPPORT_EMAIL}}](ext:supportEmail) adresine yazın. Lütfen parola, kod ya da kimlik bilgisi göndermeyin.
 
-Bu arada [kaynaklarımıza](page:resources) göz atabilir ya da [ana sayfaya](page:home) dönebilirsiniz.
+İsterseniz [kaynaklarımıza](page:resources) göz atabilir ya da [ana sayfaya](page:home) dönebilirsiniz.
