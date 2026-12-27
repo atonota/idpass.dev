@@ -131,7 +131,9 @@ Veri sorumlusu **{{COMPANY_NAME}}** şirketidir. Şirketin adresi şudur:
 
 {{COMPANY_ADDRESS}}
 
-Çerezlerle ve veri korumayla ilgili sorularınızı bu adrese mektupla gönderebilirsiniz. Zarfa alıcı olarak {{COMPANY_NAME}} yazın. Ziyaret sırasında işlenen diğer verileri [gizlilik bildirimi](page:privacy) anlatır.
+Çerezlerle ve veri korumayla ilgili sorularınızı [{{SUPPORT_EMAIL}}](ext:supportEmail) adresine yazın.
+
+Bize yukarıdaki adrese mektup da gönderebilirsiniz. Zarfa alıcı olarak {{COMPANY_NAME}} yazın. Ziyaret sırasında işlenen diğer verileri [gizlilik bildirimi](page:privacy) anlatır.
 
 ## Değişiklikler
 

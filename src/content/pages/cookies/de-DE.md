@@ -121,7 +121,9 @@ Verantwortlich ist die **{{COMPANY_NAME}}** Die Anschrift lautet:
 
 {{COMPANY_ADDRESS}}
 
-Bei Fragen zu Cookies und zum Datenschutz schreiben Sie uns bitte per Post an diese Adresse. Nennen Sie als Empfänger bitte {{COMPANY_NAME}} Welche Daten beim Besuch sonst anfallen, erklärt der [Datenschutzhinweis](page:privacy).
+Bei Fragen zu Cookies und zum Datenschutz schreiben Sie uns bitte an [{{SUPPORT_EMAIL}}](ext:supportEmail).
+
+Sie können uns auch per Post unter der Anschrift oben schreiben. Nennen Sie als Empfänger bitte {{COMPANY_NAME}} Welche Daten beim Besuch sonst anfallen, erklärt der [Datenschutzhinweis](page:privacy).
 
 ## Änderungen
 

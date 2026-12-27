@@ -121,7 +121,9 @@ The controller is **{{COMPANY_NAME}}** The company's address is:
 
 {{COMPANY_ADDRESS}}
 
-Please send questions about cookies and data protection by post to this address. Please address your letter to {{COMPANY_NAME}} The [privacy notice](page:privacy) explains which other data is processed when you visit.
+Please send questions about cookies and data protection to [{{SUPPORT_EMAIL}}](ext:supportEmail).
+
+You can also write to us by post at the address above. Please address your letter to {{COMPANY_NAME}} The [privacy notice](page:privacy) explains which other data is processed when you visit.
 
 ## Changes
 
