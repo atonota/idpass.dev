@@ -37,6 +37,9 @@ export function setupConsent() {
   const root = document.documentElement;
   const skip = document.querySelector<HTMLElement>('[data-consent-skip]');
   let opener: HTMLElement | null = null;
+  // Every opening and closing takes a new number. A late frame or timer of an earlier one sees another
+  // number and does nothing, so it cannot hide a reopened banner or show a closed one.
+  let turn = 0;
 
   // Keeps the page's last lines and any focused control clear of the banner.
   const reserve = () => {
@@ -47,6 +50,7 @@ export function setupConsent() {
   const observer = 'ResizeObserver' in window ? new ResizeObserver(reserve) : null;
 
   const open = (focus: boolean) => {
+    const current = ++turn;
     const c = read();
     boxes.forEach((b) => (b.checked = !!c?.[b.dataset.consentCategory as 'analytics' | 'marketing']));
     banner.hidden = false;
@@ -56,6 +60,7 @@ export function setupConsent() {
     // focus can move into it then.
     requestAnimationFrame(() =>
       requestAnimationFrame(() => {
+        if (current !== turn) return;
         banner.classList.add('is-open');
         if (focus) banner.querySelector<HTMLElement>('#consent-title')?.focus();
       }),
@@ -63,16 +68,21 @@ export function setupConsent() {
     reserve();
   };
   const close = () => {
+    const current = ++turn;
     const hadFocus = banner.contains(document.activeElement);
     banner.classList.remove('is-open');
     const done = () => {
+      if (current !== turn) return;
       banner.hidden = true;
       if (skip) skip.hidden = true;
       observer?.unobserve(banner);
       reserve();
     };
-    if (getComputedStyle(banner).transitionDuration.split(',').every((d) => parseFloat(d) === 0)) done();
-    else banner.addEventListener('transitionend', done, { once: true });
+    // A timer, not "transitionend": that event also comes from the slide-in and from the buttons inside,
+    // and it never comes when the banner closes before its slide-in has started.
+    const slide = Math.max(...getComputedStyle(banner).transitionDuration.split(',').map(parseFloat)) * 1000;
+    if (slide > 0) setTimeout(done, slide + 20);
+    else done();
     // Safari does not focus a clicked button, so a banner opened from the footer link always returns there.
     if (hadFocus || opener) (opener ?? document.getElementById('main'))?.focus();
     opener = null;
