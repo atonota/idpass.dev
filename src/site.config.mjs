@@ -128,11 +128,13 @@ export const COMPANY = {
 };
 
 /**
- * Contact channels. The contact form is rendered only when form_endpoint holds a real address.
+ * Contact channels. The forms are rendered only when form_endpoint holds a real address; until then
+ * every page shows COMPANY.support_email in their place (owner's decision, 27 Dec 2026). FORM_ENDPOINT
+ * sets the address for one run, so the form tests can check the form (npm run test:form).
  * Technical questions go to the product repository's issues, which are switched on.
  */
 export const CONTACT_CHANNELS = {
-  form_endpoint: '',
+  form_endpoint: env.FORM_ENDPOINT || '',
   technical_issues_url: `${REPOS.product.url}/issues`,
   site_issues_url: `${REPOS.site.url}/issues`,
 };

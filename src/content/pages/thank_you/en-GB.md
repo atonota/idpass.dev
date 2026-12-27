@@ -1,12 +1,11 @@
 ---
-title: "Thank you for writing to us"
+title: "Thank you"
 nav: "Thank you"
-summary: "Thank you for wanting to write to us. In this version the form sends no data yet. Here is what happens next."
+summary: "Thank you for wanting to write to us. You can reach us by email."
 path: "/thank-you"
 status: "published"
-demo: true
 ---
 
-In this version the form sends no data yet, so your message has not reached us. <!-- demo -->Once the form delivers messages, a member of our team will read every request and reply within two working days, at the email address you entered.<!-- /demo -->
+This page does not take messages. Please write to us at [{{SUPPORT_EMAIL}}](ext:supportEmail). Please do not send passwords, codes or ID data.
 
-In the meantime, feel free to browse our [resources](page:resources). Or head back to the [home page](page:home).
+You can also browse our [resources](page:resources). Or head back to the [home page](page:home).

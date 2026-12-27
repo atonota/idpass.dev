@@ -20,7 +20,7 @@ Musterstadt, {{date:2026-10-21}}. Sophie Wagner, Head of Identity and Security, 
 
 ## Response
 
-Around 300 experts from security and development followed the talk. In the questions afterwards, almost everything turned on two subjects: company sign-in and account recovery. We are happy to send you the slides. Just write to us through the [contact form](page:contact?intent=general).
+Around 300 experts from security and development followed the talk. In the questions afterwards, almost everything turned on two subjects: company sign-in and account recovery. We are happy to send you the slides. Just write to us through the [contact page](page:contact?intent=general).
 
 ## Find out more
 

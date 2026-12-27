@@ -84,7 +84,7 @@
       "items": [
         {
           "title": { "de-DE": "Bewerbung senden", "en-GB": "Send your application", "tr-TR": "Başvurunuzu gönderin" },
-          "text": { "de-DE": "Sie schicken uns Ihren Lebenslauf über das Formular der Stellenanzeige. Ein Anschreiben brauchen wir nicht.", "en-GB": "Send us your CV through the form on the job advert. We do not need a cover letter.", "tr-TR": "Özgeçmişinizi ilandaki form üzerinden bize iletin. Ön yazıya gerek yok." }
+          "text": { "de-DE": "Sie schicken uns Ihren Lebenslauf. Die Stellenanzeige zeigt Ihnen den Weg. Ein Anschreiben brauchen wir nicht.", "en-GB": "Send us your CV. The job advert shows you how. We do not need a cover letter.", "tr-TR": "Özgeçmişinizi bize gönderin. Nasıl göndereceğinizi ilanda anlatırız. Ön yazıya gerek yok." }
         },
         {
           "title": { "de-DE": "Erstes Gespräch", "en-GB": "First conversation", "tr-TR": "İlk görüşme" },

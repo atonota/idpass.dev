@@ -12,4 +12,4 @@ Jede Meldung hält den Stand an ihrem Datum fest. Alle Funktionen zeigt immer di
 
 ## Presse
 
-Für Presseanfragen nutzen Sie bitte das [Kontaktformular für Medien](page:contact?intent=media). Wir melden uns so schnell wie möglich bei Ihnen.
+Presseanfragen senden Sie uns bitte über die [Kontaktseite](page:contact?intent=media). Wir melden uns so schnell wie möglich bei Ihnen.

@@ -1,7 +1,7 @@
 ---
 title: "Etik bildirim"
 nav: "Etik bildirim"
-summary: "Bir usulsüzlük mü fark ettiniz? Güvenle ve isterseniz adınızı vermeden bildirin. Bildirimini makul bir nedene dayanarak yapan herkes misillemeye karşı korunur."
+summary: "Bir usulsüzlük mü fark ettiniz? Bunu bize bildirin. Bildirimini makul bir nedene dayanarak yapan herkes misillemeye karşı korunur."
 path: "/sirket/etik-bildirim"
 status: "published"
 demo: true
@@ -26,19 +26,19 @@ Yazılımdaki güvenlik açıklarını lütfen burada değil, [güven merkezi](p
 
 ## Bildirim nasıl ilerler?
 
-1. **Bildirim.** Bu sayfadaki formu doldurursunuz. Adınızı yazmak zorunda değilsiniz.
+1. **Bildirim.** Fark ettiğiniz olayı bize yazarsınız. Bunu nasıl yapacağınızı bu sayfanın altında anlatırız.
 2. **Alındı teyidi.** Size ulaşabileceğimiz bir yol bırakırsanız, bildiriminizi aldığımızı yedi gün içinde teyit ederiz.
-3. **İnceleme.** Bildirim birimimiz bildirimi gizlilik içinde inceler. Bildirime yalnızca adı belli iki kişi erişebilir.
+3. **İnceleme.** Bildirim birimimiz bildirimi gizlilik içinde inceler.
 4. **Araştırma.** Bildirim yerindeyse olayı aydınlatırız. Gerekirse dışarıdan uzman desteği alırız.
 5. **Geri bildirim.** Alındı teyidinden en geç üç ay sonra, hangi önlemleri aldığımızı ya da planladığımızı ve nedenlerini size bildiririz. Bu bilgiyi yalnızca süren soruşturmalar ve ilgili diğer kişilerin hakları sınırlayabilir.
 6. **Kapanış.** Dosyayı kayda geçiririz. Verilere artık ihtiyaç kalmadığında ve yasa da izin verdiğinde onları sileriz.
 
 ## Gizlilik
 
-- Kimliğinizi yalnızca bildirim birimindeki yetkili kişiler bilir.
+- Kimliğinizi gizli tutarız.
 - Bir yasa zorunlu kılmadıkça adınızı onayınız olmadan kimseyle paylaşmayız.
 - Bildirimde adı geçen kişileri de aynı gizlilikle koruruz.
-- İsimsiz bildirimleri de diğerleriyle aynı özenle ele alırız.
+- Bize isimsiz bir bildirim ulaşırsa onu da aynı özenle ele alırız.
 
 ## Bildirimde bulunan kişiyi koruruz
 

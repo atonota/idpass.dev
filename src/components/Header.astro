@@ -2,7 +2,8 @@
 // Site header from the owner's information architecture: logo to home, menus as buttons with real
 // links (depth two), the primary action, the language selector and the theme button. One structure
 // serves every width: a container query on the header turns the menu into a band when it fits and
-// keeps it a disclosure otherwise (German labels are the long case).
+// keeps it a disclosure otherwise (German labels are the long case). The primary action is written
+// twice, first in the menu for phones and in the bar from 40rem on; a query shows one of them.
 import { t } from '../i18n/index.mjs';
 import { PRODUCT_NAME } from '../site.config.mjs';
 import type { Locale, Site } from '../lib/content';
@@ -43,7 +44,11 @@ const isCurrent = (key: string) => key === routeKey;
         </button>
         <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="site-menu">
           <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-            <path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
+            <g stroke="currentColor" stroke-width="2" stroke-linecap="round">
+              <path class="menu-line" d="M4 7h16"></path>
+              <path class="menu-line" d="M4 12h16"></path>
+              <path class="menu-line" d="M4 17h16"></path>
+            </g>
           </svg>
           <span>{t(locale, 'header.menu')}</span>
         </button>
@@ -52,6 +57,7 @@ const isCurrent = (key: string) => key === routeKey;
     </div>
     <nav class="site-nav" id="site-menu" aria-label={t(locale, 'header.navLabel')}>
       <ul class="nav-list" role="list">
+        {model.primary && <li class="nav-item menu-action"><a class="btn btn-primary" href={model.primary.href}>{model.primary.label}</a></li>}
         {
           model.items.map((item) =>
             item.type === 'link' ? (
@@ -142,6 +148,20 @@ const isCurrent = (key: string) => key === routeKey;
     max-block-size: calc(100dvh + var(--header-tuck));
     overflow-y: auto;
     overscroll-behavior: contain;
+    scroll-padding-block-start: calc(var(--header-h, 0px) + var(--sp-1));
+  }
+
+  /* The bar with the close button stays while the menu scrolls under it. A block, not a grid: a grid
+     would hold the bar inside its own row. */
+  :global(:root.js:not(.header-tall)) .site-header:has(.menu-toggle[aria-expanded='true']) .header-inner {
+    display: block;
+  }
+
+  :global(:root.js:not(.header-tall)) .site-header:has(.menu-toggle[aria-expanded='true']) .bar {
+    position: sticky;
+    inset-block-start: 0;
+    z-index: 1;
+    background: var(--c-surface);
   }
 
   .site-header:global(.is-stuck) {
@@ -153,13 +173,12 @@ const isCurrent = (key: string) => key === routeKey;
     grid-template-columns: minmax(0, 1fr);
   }
 
-  /* One wrapping row: when the logo and the buttons do not fit (long labels, large text),
-     the buttons move below the logo. The primary action takes its own row on narrow headers. */
+  /* One row from 320 px on. It may wrap: with very large text the buttons move below the logo. */
   .bar {
     display: flex;
     flex-wrap: wrap;
     align-items: center;
-    gap: var(--sp-2) var(--sp-3);
+    gap: var(--sp-2);
     padding-block: var(--sp-3);
   }
 
@@ -168,7 +187,7 @@ const isCurrent = (key: string) => key === routeKey;
     align-items: center;
     margin-inline-end: auto;
     min-block-size: var(--hit);
-    padding-inline: var(--sp-4);
+    padding-inline: var(--sp-3);
     border-radius: var(--r-pill);
     background: var(--c-logo-ground);
     font-size: var(--fs-lead);
@@ -194,8 +213,17 @@ const isCurrent = (key: string) => key === routeKey;
     gap: var(--sp-2);
   }
 
+  /* Phones show the action in the menu (.menu-action), headers from 40rem on here in the bar. */
   .primary-action {
-    flex: 1 0 100%;
+    display: none;
+  }
+
+  .menu-action {
+    padding-block-end: var(--sp-2);
+  }
+
+  .menu-action .btn {
+    inline-size: 100%;
   }
 
   .icon-btn,
@@ -249,6 +277,26 @@ const isCurrent = (key: string) => key === routeKey;
   .menu-toggle[aria-expanded='true'],
   .nav-trigger[aria-expanded='true'] {
     background: var(--c-accent-soft);
+  }
+
+  /* The three lines turn into a cross while the menu is open, and back. */
+  .menu-line {
+    transform-origin: 12px 12px;
+    transition:
+      transform var(--dur) var(--ease),
+      opacity var(--dur) var(--ease);
+  }
+
+  .menu-toggle[aria-expanded='true'] .menu-line:first-child {
+    transform: rotate(45deg) translateY(5px);
+  }
+
+  .menu-toggle[aria-expanded='true'] .menu-line:nth-child(2) {
+    opacity: 0;
+  }
+
+  .menu-toggle[aria-expanded='true'] .menu-line:last-child {
+    transform: rotate(-45deg) translateY(-5px);
   }
 
   .nav-trigger[aria-expanded='true'] svg:last-child {
@@ -350,10 +398,25 @@ const isCurrent = (key: string) => key === routeKey;
     display: none;
   }
 
+  /* From here on the row has room for the primary action, so the menu does not repeat it. */
+  @container header (min-width: 40rem) {
+    .primary-action {
+      display: inline-grid;
+    }
+
+    .menu-action {
+      display: none;
+    }
+  }
+
   /* Wide header: logo, primary action and theme on the first row; the menu as a band below it. */
   @container header (min-width: 64rem) {
-    .primary-action {
-      flex: 0 0 auto;
+    .bar {
+      gap: var(--sp-2) var(--sp-3);
+    }
+
+    .wordmark {
+      padding-inline: var(--sp-4);
     }
 
     .menu-toggle {

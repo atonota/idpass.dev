@@ -1,8 +1,9 @@
 import AxeBuilder from '@axe-core/playwright';
 import { expect, test, type Page } from '@playwright/test';
 import { CLOSED, STORAGE_KEY, WAIT_ATTRIBUTE } from 'bulunabilirlik/language';
-import { CONSENT_STORAGE_KEY, SITE_BASE } from '../src/site.config.mjs';
+import { COMPANY, CONSENT_STORAGE_KEY, PRODUCT_NAME, SITE_BASE } from '../src/site.config.mjs';
 import { LOCALES } from '../src/i18n/locales.mjs';
+import { FORM_ON, FORM_ONLY, MAIL_ONLY } from './form-state';
 import { ROUTES, focusIndicatorProblem, holdMeasurement, msg, open, pageOverflow, pathOf, ready, routeOf, smallText, tabKey, widestElements } from './helpers';
 
 // Language window (owner's decision, December 2026). It opens on the first visit through the root
@@ -156,12 +157,30 @@ test.describe('inner pages', () => {
     expect(await stored(page)).toBe('en-GB');
   });
 
-  test('the query and the section mark of the address go along, so the contact form keeps its subject and product', async ({ page }) => {
+  const carriesTheQuery = async (page: Page) => {
     await open(page, `${pathOf('page:contact', 'de-DE')}?intent=sales&product_id=idp-pass#main`);
     await expectWindow(page, 'tr-TR');
     await confirm(page).click();
     await page.waitForURL((url) => url.pathname === href('page:contact', 'tr-TR') && url.hash === '#main');
     expect(new URL(page.url()).search).toBe('?intent=sales&product_id=idp-pass');
+  };
+
+  test('the query and the section mark of the address go along, so the e-mail keeps its subject and product', async ({ page }) => {
+    test.skip(FORM_ON, MAIL_ONLY);
+    await carriesTheQuery(page);
+    const context = page.locator('[data-mail-context]');
+    await expect(context).toBeVisible();
+    const sales = msg('tr-TR', 'contact.intent.sales');
+    await expect(context).toContainText(msg('tr-TR', 'contact.contextIntent').replace('{intent}', sales));
+    await expect(context).toContainText(msg('tr-TR', 'contact.contextTopic').replace('{topic}', PRODUCT_NAME));
+    const mail = await page.locator('[data-mail-contact]').getAttribute('href');
+    expect(decodeURIComponent(mail!)).toBe(`mailto:${COMPANY.support_email}?subject=${PRODUCT_NAME}: ${sales}`);
+  });
+
+  test('the query and the section mark of the address go along, so the contact form keeps its subject and product', { tag: '@form' }, async ({ page }) => {
+    test.skip(!FORM_ON, FORM_ONLY);
+    await carriesTheQuery(page);
+    await expect(page.locator('input[name="intent"][value="sales"]')).toBeChecked();
     await expect(page.locator('input[name="product_id"]')).toHaveValue('idp-pass');
   });
 

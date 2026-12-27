@@ -15,7 +15,7 @@
       "items": [
         {
           "title": { "de-DE": "Anfrage senden", "en-GB": "Send a request", "tr-TR": "Talebinizi iletin" },
-          "text": { "de-DE": "Über den Kanal Ihres Plans: Issue, Formular, E-Mail oder Telefon.", "en-GB": "Through the channel of your plan: issue, form, email or phone.", "tr-TR": "Planınızın kanalını kullanın. Bu kanal depoda açılan bir konu, form, e-posta ya da telefon olabilir." }
+          "text": { "de-DE": "Über den Kanal Ihres Plans: Issue, E-Mail oder Telefon.", "en-GB": "Through the channel of your plan: issue, email or phone.", "tr-TR": "Planınızın kanalını kullanın. Bu kanal depoda açılan bir konu, e-posta ya da telefon olabilir." }
         },
         {
           "title": { "de-DE": "Einordnen", "en-GB": "Classify", "tr-TR": "Önceliği birlikte belirleriz" },

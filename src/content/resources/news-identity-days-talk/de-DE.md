@@ -20,7 +20,7 @@ Musterstadt, {{date:2026-10-21}}. Sophie Wagner, Leiterin Identität und Sicherh
 
 ## Resonanz
 
-Rund 300 Fachleute aus Sicherheit und Entwicklung verfolgten den Vortrag. In der Fragerunde danach drehte sich fast alles um zwei Themen: Firmenanmeldungen und die Wiederherstellung von Konten. Die Folien schicken wir Ihnen gern zu. Schreiben Sie uns einfach über das [Kontaktformular](page:contact?intent=general).
+Rund 300 Fachleute aus Sicherheit und Entwicklung verfolgten den Vortrag. In der Fragerunde danach drehte sich fast alles um zwei Themen: Firmenanmeldungen und die Wiederherstellung von Konten. Die Folien schicken wir Ihnen gern zu. Schreiben Sie uns einfach über die [Kontaktseite](page:contact?intent=general).
 
 ## Mehr erfahren
 

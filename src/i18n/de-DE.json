@@ -161,13 +161,12 @@
   "contact": {
     "intentTitle": "Worum geht es?",
     "contextIntent": "Ihr Anliegen: {intent}",
-    "contextTopic": "Es geht um: {topic}",
-    "channelsTitle": "Kanäle, die es heute gibt",
+    "contextTopic": "Produkt, Dienstleistung oder Lösung: {topic}",
+    "channelsTitle": "Weitere Kanäle",
     "technical": "Technische Fragen stellen Sie als Issue im Repository {repo}.",
     "technicalLink": "Issues von {repo} öffnen",
     "security": "Sicherheitslücken melden Sie bitte nicht öffentlich. Lesen Sie zuerst das Trust Center.",
     "securityLink": "Zum Trust Center",
-    "noChannel": "Für Kundenanfragen gibt es noch keinen Kanal: keine E-Mail-Adresse, kein Telefon und kein Formular. Sobald ein Kanal bereitsteht, nennen wir ihn auf dieser Seite.",
     "intent": {
       "sales": "Vertrieb",
       "demo": "Vorführung",
@@ -189,6 +188,18 @@
     "formEmail": "E-Mail-Adresse",
     "formMessage": "Nachricht",
     "formSend": "Senden"
+  },
+  "mail": {
+    "topics": "Wählen Sie Ihr Anliegen. Ihr E-Mail-Programm öffnet sich. Der Betreff ist schon ausgefüllt.",
+    "topicPrefix": "E-Mail schreiben:",
+    "fallback": "Öffnet sich kein E-Mail-Programm? Schreiben Sie dann selbst an diese Adresse.",
+    "fallbackAddress": "Öffnet sich kein E-Mail-Programm? Schreiben Sie dann selbst an diese Adresse: {address}",
+    "support": "Schreiben Sie uns Ihre Frage per E-Mail. Nennen Sie auch die Anwendung und Ihre Organisation.",
+    "speakUp": "Schreiben Sie uns Ihren Hinweis per E-Mail.",
+    "notAnonymous": "Ein Hinweis per E-Mail ist nicht anonym.",
+    "sharedAddress": "Wir sehen Ihre Absenderadresse. Diese Adresse ist unsere allgemeine Kontaktadresse. Eine eigene Adresse für Hinweise haben wir nicht.",
+    "apply": "Senden Sie uns Ihre Bewerbung per E-Mail. Fügen Sie Ihren Lebenslauf oder einen Link zu Ihrem Profil bei.",
+    "applySubject": "Bewerbung"
   },
   "notFound": {
     "title": "Seite nicht gefunden",
@@ -292,8 +303,7 @@
     "preferredDate": "Wunschtermin",
     "website": "Website Ihres Unternehmens",
     "offer": "Was möchten Sie anbieten?",
-    "outlet": "Medium oder Redaktion",
-    "demoNote": "In dieser Version sendet das Formular nichts. Nach dem Absenden sehen Sie nur die Dankeseite."
+    "outlet": "Medium oder Redaktion"
   },
   "gallery": {
     "label": "Einblicke in unseren Arbeitsalltag"

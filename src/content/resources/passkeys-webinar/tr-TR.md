@@ -34,4 +34,4 @@ Seminerde gerçek giriş akışını gösteriyoruz. {{PRODUCT_NAME}} giriş sunu
 
 ## Kayıt
 
-[İletişim formumuzdan](page:contact?intent=general&product_id=idp-pass) kaydolun. Katılım bağlantısını seminerden bir gün önce e-postanıza göndereceğiz.
+Kaydolmak için [iletişim sayfasından](page:contact?intent=general&product_id=idp-pass) bize yazın. Katılım bağlantısını seminerden bir gün önce e-postanıza göndereceğiz.

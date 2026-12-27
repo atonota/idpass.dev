@@ -34,4 +34,4 @@ Im Webinar zeigen wir den echten Anmeldeablauf. Der Anmeldeserver von {{PRODUCT_
 
 ## Anmeldung
 
-Melden Sie sich über unser [Kontaktformular](page:contact?intent=general&product_id=idp-pass) an. Den Zugangslink schicken wir Ihnen einen Tag vor dem Webinar per E-Mail.
+Melden Sie sich über unsere [Kontaktseite](page:contact?intent=general&product_id=idp-pass) an. Den Zugangslink schicken wir Ihnen einen Tag vor dem Webinar per E-Mail.

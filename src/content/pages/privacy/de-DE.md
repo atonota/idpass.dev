@@ -58,9 +58,9 @@ Rechtsgrundlage ist Ihre Einwilligung nach Art. 6 Abs. 1 lit. a DSGVO. Der Zugri
 
 Daten können in Länder außerhalb der Europäischen Union und der Türkei übermittelt werden, zum Beispiel in die Vereinigten Staaten. Für manche dieser Länder gibt es keinen Angemessenheitsbeschluss. Welche Garantien bei jedem Dienst gelten, erklärt die [Cookie-Richtlinie](page:cookies). Sie können Ihre Einwilligung jederzeit widerrufen. Die Rechtmäßigkeit der Verarbeitung bis zum Widerruf bleibt unberührt.
 
-## Formulare
+## Kontakt per E-Mail
 
-In dieser Version senden die Formulare keine Daten. Nach dem Absenden sehen Sie nur eine Bestätigungsseite. Sobald ein Empfänger für die Formulare eingerichtet ist, gehen Ihre Angaben ausschließlich an uns. Wir nutzen sie nur, um Ihre Anfrage zu beantworten. Wenn es so weit ist, passen wir auch diesen Hinweis an.
+Wenn Sie uns eine E-Mail schreiben, erhalten wir Ihre Adresse und Ihre Nachricht. Wir nutzen diese Angaben nur, um Ihre Anfrage zu beantworten. Auf dieser Website gibt es derzeit kein Formular.
 
 ## Links zu anderen Websites
 
