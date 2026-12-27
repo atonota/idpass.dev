@@ -70,7 +70,7 @@ test('every header and footer reference resolves to a published page of the same
   for (const l of LOCALES) {
     await open(page, pathOf('page:home', l.code));
     const hrefs = await page.locator('header a[href], footer a[href]').evaluateAll((els) => els.map((a) => a.getAttribute('href') ?? ''));
-    // The configured social profiles (the GitHub organisation) are the only outside addresses.
+    // The configured social profiles (GitHub, LinkedIn and YouTube) are the only outside addresses.
     const social = new Set(COMPANY.social_links.map((s: any) => s.url));
     for (const href of hrefs.filter((h) => !social.has(h))) {
       const clean = href.split(/[?#]/)[0];

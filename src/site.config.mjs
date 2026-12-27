@@ -122,7 +122,11 @@ export const COMPANY = {
   /** The only contact address, for every language (owner's decision, 27 Dec 2026). */
   support_email: 'support@idpass.dev',
   /** Real profile addresses only, for example { label: 'GitHub', url: '…' }. */
-  social_links: [{ label: 'GitHub', url: GITHUB_ORG_URL }],
+  social_links: [
+    { label: 'GitHub', url: GITHUB_ORG_URL },
+    { label: 'LinkedIn', url: 'https://www.linkedin.com/company/atonota/' },
+    { label: 'YouTube', url: 'https://www.youtube.com/@atonota' },
+  ],
   /** Optional external status page. Shown in the trust centre only when set. */
   status_page_url: '',
 };
