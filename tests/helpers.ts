@@ -258,3 +258,19 @@ export async function holdMeasurement(page: Page) {
   );
   return outside;
 }
+
+/**
+ * The banner keeps to 45 % of the screen while its text part has at least 8rem. Where the buttons would leave
+ * less (short screens, large text) it may grow, but only until the text has those 8rem and never past the
+ * screen (tests/consent-room.spec.ts covers every small screen).
+ */
+export async function expectBannerHeight(page: Page, height: number, where = '') {
+  const now = await page.locator('[data-consent-banner]').evaluate((banner) => ({
+    height: banner.getBoundingClientRect().height,
+    text: banner.querySelector('.consent-body')!.clientHeight,
+    least: 8 * parseFloat(getComputedStyle(document.documentElement).fontSize),
+  }));
+  if (now.height <= height * 0.45 + 1) return;
+  expect(now.height, `${where}: banner inside the screen`).toBeLessThanOrEqual(height + 0.5);
+  if (now.height < height - 1) expect(Math.abs(now.text - now.least), `${where}: no higher than the text needs`).toBeLessThanOrEqual(1);
+}

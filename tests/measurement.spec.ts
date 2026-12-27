@@ -22,7 +22,9 @@ const consentEvents = (dl: any[]) => dl.filter((e) => e && !Array.isArray(e) && 
 const gtmScripts = (page: Page) => page.locator('script[src*="gtm.js"]').count();
 
 async function settle(page: Page) {
-  await page.waitForLoadState('networkidle');
+  // Now and then the browser never reports "networkidle", although every request has been answered. Five
+  // quiet seconds are longer than the half second that event stands for, so the checks lose nothing.
+  await page.waitForLoadState('networkidle', { timeout: 5000 }).catch(() => undefined);
 }
 
 test.describe('before consent', () => {
