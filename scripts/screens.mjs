@@ -1,6 +1,6 @@
 // Takes full-page screenshots of the built site (dist) in Chromium for a visual review.
 // Usage: node scripts/screens.mjs <out-dir> [path ...] [--widths=390,1366] [--banner] [--dark]
-// Without --banner the consent choice is preset, so the banner stays closed.
+// Without --banner the consent choice is preset, so the banner stays closed. The language window is always preset as closed.
 import { spawn } from 'node:child_process';
 import { mkdirSync } from 'node:fs';
 import { chromium } from '@playwright/test';
@@ -29,8 +29,8 @@ try {
       viewport: { width, height: width < 600 ? 844 : 900 },
       colorScheme: dark ? 'dark' : 'light',
       storageState: banner
-        ? undefined
-        : { cookies: [], origins: [{ origin: base, localStorage: [{ name: 'idpass-consent', value: JSON.stringify({ v: 1, date: new Date().toISOString(), analytics: false, marketing: false }) }] }] },
+        ? { cookies: [], origins: [{ origin: base, localStorage: [{ name: 'site-language', value: 'closed' }] }] }
+        : { cookies: [], origins: [{ origin: base, localStorage: [{ name: 'site-language', value: 'closed' }, { name: 'idpass-consent', value: JSON.stringify({ v: 1, date: new Date().toISOString(), analytics: false, marketing: false }) }] }] },
     });
     const page = await context.newPage();
     for (const path of paths.length ? paths : ['/de']) {

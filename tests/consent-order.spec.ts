@@ -1,11 +1,12 @@
 import { expect, test } from '@playwright/test';
+import { NO_CONSENT } from '../playwright.config';
 import { focusIndicatorProblem, msg, open, pathOf, tabKey } from './helpers';
 
 // Findability (bulunabilirlik package): the consent banner comes after the main content in the HTML, so
 // crawlers and screen readers meet the page first. While the banner is shown, a second skip link at the
 // top of the page leads keyboard users to it.
 
-test.use({ storageState: { cookies: [], origins: [] } });
+test.use({ storageState: NO_CONSENT });
 
 test('the banner comes after the main content; while it is shown a skip link leads to it', async ({ page, browserName }) => {
   await page.setViewportSize({ width: 390, height: 844 });

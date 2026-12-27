@@ -1,4 +1,5 @@
 import { expect, test, type Page } from '@playwright/test';
+import { NO_CONSENT } from '../playwright.config';
 import { CONSENT_STORAGE_KEY, GTM_CONTAINER_ID } from '../src/site.config.mjs';
 import { holdMeasurement, msg, open, pathOf } from './helpers';
 
@@ -7,7 +8,6 @@ import { holdMeasurement, msg, open, pathOf } from './helpers';
 // sends Google's consent signals first and loads the Tag Manager container exactly once.
 // The real services are never contacted: holdMeasurement answers every request to another host.
 
-const NO_CONSENT = { cookies: [], origins: [] };
 const GTM = `https://www.googletagmanager.com/gtm.js?id=${GTM_CONTAINER_ID}`;
 
 /** The data layer as plain values: gtag() pushes an Arguments object, which becomes an array. */

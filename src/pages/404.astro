@@ -54,7 +54,7 @@ const icon = hrefOf('brand/favicon-48.png');
       <div class="wrap nf-bar">
         <a class="wordmark" href={first.home} aria-label={first.logo} data-nf="logo"><LogoMark /></a>
         <nav aria-label={first.languages} data-nf="languages">
-          <ul class="nf-languages" role="list">
+          <ul class="nf-languages" role="list" data-language-links>
             {
               blocks.map((b) => (
                 <li>
@@ -95,7 +95,7 @@ const icon = hrefOf('brand/favicon-48.png');
     <footer class="site-footer">
       <div class="wrap nf-foot">
         <span class="wordmark"><LogoMark lazy /></span>
-        <ul class="nf-languages" role="list">
+        <ul class="nf-languages" role="list" data-language-links>
           {
             blocks.map((b) => (
               <li>
@@ -130,8 +130,11 @@ const icon = hrefOf('brand/favicon-48.png');
       })();
     </script>
     <script>
+      import { startLanguageChoice } from 'bulunabilirlik/language';
       import { setupLogoMarks } from '../scripts/logo-mark';
       setupLogoMarks();
+      // No window here: a click on a language link still counts as the visitor's choice.
+      startLanguageChoice();
     </script>
   </body>
 </html>

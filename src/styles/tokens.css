@@ -110,6 +110,10 @@
   --measure-wide: 56rem;
   --table-min: 44rem;
   --list-max: 18rem;
+  /* Dialog: width, and room around and inside it that stops growing with very large text on a phone. */
+  --dialog-max: 28rem;
+  --dialog-margin: min(var(--gutter), 5vw);
+  --dialog-pad: min(var(--sp-5), 6vw);
   --tile-min: 5rem;
   --fs-figure: clamp(2rem, 1.6rem + 1.6vw, 2.75rem);
   --fs-quote: clamp(1.375rem, 1.1rem + 1.2vw, 2rem);

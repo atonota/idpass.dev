@@ -227,8 +227,9 @@ strong {
   font-weight: var(--fw-strong);
 }
 
-/* No transition runs before the page has loaded (see the head script in Base.astro). */
-:root.preload *,
+/* No transition runs before the page has loaded (see the head script in Base.astro). The language
+   window is never part of the first paint, so it may move in while pictures still load. */
+:root.preload :not(.language-dialog),
 :root.preload *::before,
 :root.preload *::after {
   transition: none !important;
@@ -262,9 +263,11 @@ strong {
   border-end-end-radius: 0;
 }
 
-/* Radio buttons and check boxes are too small for an inner bar: their label text is underlined. */
+/* Radio buttons and check boxes are too small for an inner bar: their label text is underlined. WebKit
+   drops :focus-visible when an arrow key moves to the next radio button, so there plain focus counts;
+   the keyboard mode still decides whether the mark shows. */
 :root:not(.js) .choice:has(input:focus-visible) .choice-text,
-:root[data-kbd] .choice:has(input:focus-visible) .choice-text {
+:root[data-kbd] .choice:has(input:is(:focus-visible, [type='radio']:focus)) .choice-text {
   text-decoration-line: underline;
   text-decoration-thickness: var(--focus-bar);
   text-decoration-color: var(--focus-color);
@@ -274,6 +277,12 @@ strong {
 :root:not(.js) .choice input:focus-visible,
 :root[data-kbd] .choice input:focus-visible {
   box-shadow: none;
+  border-radius: var(--r-control);
+}
+
+:root:not(.js) .choice input[type='radio']:focus-visible,
+:root[data-kbd] .choice input[type='radio']:focus-visible {
+  border-radius: var(--r-pill);
 }
 
 @media (forced-colors: active) {
@@ -1334,6 +1343,13 @@ thead th {
 
 .choice input[type='radio']:checked::before {
   transform: scale(1);
+}
+
+/* Forced colours drop our fills, so the dot of the chosen radio button takes a system colour. */
+@media (forced-colors: active) {
+  .choice input[type='radio']::before {
+    background: CanvasText;
+  }
 }
 
 @media (hover: hover) {

@@ -1,11 +1,12 @@
 import { expect, test, type Page } from '@playwright/test';
+import { NO_CONSENT } from '../playwright.config';
 import { holdMeasurement, open, pathOf } from './helpers';
 
 // Consent banner on phones (owner's screenshots, iPhone Safari, 1 December 2026): the banner must fit
 // the part of the screen the browser really shows, its answers always fully visible and usable, its
 // text part scrolling inside it. 390x664 and 320x568 are phone screens minus Safari's bars.
 
-test.use({ storageState: { cookies: [], origins: [] } });
+test.use({ storageState: NO_CONSENT });
 
 const SIZES = [
   { width: 390, height: 664 },

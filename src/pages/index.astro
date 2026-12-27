@@ -1,7 +1,9 @@
 ---
 // Site root. GitHub Pages cannot answer with a 301, so this page sends visitors to the German home
-// page (the owner's default locale) with a refresh, a canonical address and a visible link. It never
-// redirects by browser language or location.
+// page (the owner's default locale) with a refresh, a canonical address and a visible link. The inline
+// script only follows a language the visitor chose earlier on this device. It never guesses: everyone
+// else goes to the German home page, where the language window asks (LanguageDialog.astro).
+import { rootScript } from 'bulunabilirlik/language';
 import { DEFAULT_LOCALE, LOCALES } from '../i18n/locales.mjs';
 import { t } from '../i18n/index.mjs';
 import { PRODUCT_NAME, SEARCH_INDEXING } from '../site.config.mjs';
@@ -13,6 +15,7 @@ const site = await loadSite();
 const homes = LOCALES.map((l) => ({ ...l, route: site.index.get('page:home', l.code) })).filter((l) => l.route);
 const target = homes.find((l) => l.code === DEFAULT_LOCALE)!;
 const locale = DEFAULT_LOCALE as Locale;
+const script = rootScript({ homes: Object.fromEntries(homes.map((l) => [l.code, hrefOf(l.route.path)])), defaultLocale: DEFAULT_LOCALE });
 ---
 
 <!doctype html>
@@ -23,6 +26,7 @@ const locale = DEFAULT_LOCALE as Locale;
     <meta name="robots" content={robotsContent({ indexable: false, searchIndexing: SEARCH_INDEXING })} />
     <meta name="googlebot" content={robotsContent({ indexable: false, searchIndexing: SEARCH_INDEXING })} />
     <link rel="author" href={hrefOf('humans.txt')} />
+    <script is:inline set:html={script} />
     <meta http-equiv="refresh" content={`0; url=${hrefOf(target.route.path)}`} />
     <link rel="canonical" href={absoluteOf(target.route.path)} />
     <title>{`${PRODUCT_NAME}: ${t(locale, 'redirect.title')}`}</title>

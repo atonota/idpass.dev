@@ -1,6 +1,7 @@
 // Small enhancements on top of plain HTML: theme button, menu disclosure, dropdown menus, keyboard
 // access to boxes that scroll sideways, and form checks. Each part works on its own; a missing
 // element just skips that part.
+import { startLanguageChoice } from 'bulunabilirlik/language';
 import { THEME_STORAGE_KEY } from '../site.config.mjs';
 import { setupComboboxes } from './combobox';
 import { setupConsent } from './consent';
@@ -244,3 +245,5 @@ setupLogoMarks();
 setupScrim();
 setupReveal();
 setupContents();
+// Last: it tells the cookie banner (setupConsent) when the language question is out of the way.
+startLanguageChoice();
