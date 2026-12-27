@@ -37,9 +37,19 @@ export function setupConsent() {
   const root = document.documentElement;
   const skip = document.querySelector<HTMLElement>('[data-consent-skip]');
   let opener: HTMLElement | null = null;
+  let back: HTMLElement | null = null;
   // Every opening and closing takes a new number. A late frame or timer of an earlier one sees another
   // number and does nothing, so it cannot hide a reopened banner or show a closed one.
   let turn = 0;
+  // True from the opening until a decision. A press on the banner that is already closing does nothing.
+  let shown = false;
+  let titleWaits = false;
+  // The title can take the focus only once the banner is visible.
+  const focusTitle = () => {
+    if (!titleWaits || !banner.classList.contains('is-open')) return;
+    titleWaits = false;
+    banner.querySelector<HTMLElement>('#consent-title')?.focus();
+  };
 
   // Keeps the page's last lines and any focused control clear of the banner.
   const reserve = () => {
@@ -50,6 +60,10 @@ export function setupConsent() {
   const observer = 'ResizeObserver' in window ? new ResizeObserver(reserve) : null;
 
   const open = (focus: boolean) => {
+    titleWaits = focus;
+    // An open banner keeps the settings the visitor has not saved yet; only the focus moves there.
+    if (shown) return focusTitle();
+    shown = true;
     const current = ++turn;
     const c = read();
     boxes.forEach((b) => (b.checked = !!c?.[b.dataset.consentCategory as 'analytics' | 'marketing']));
@@ -62,14 +76,16 @@ export function setupConsent() {
       requestAnimationFrame(() => {
         if (current !== turn) return;
         banner.classList.add('is-open');
-        if (focus) banner.querySelector<HTMLElement>('#consent-title')?.focus();
+        focusTitle();
       }),
     );
     reserve();
   };
   const close = () => {
+    shown = false;
     const current = ++turn;
     const hadFocus = banner.contains(document.activeElement);
+    back = opener ?? document.getElementById('main');
     banner.classList.remove('is-open');
     const done = () => {
       if (current !== turn) return;
@@ -84,7 +100,7 @@ export function setupConsent() {
     if (slide > 0) setTimeout(done, slide + 20);
     else done();
     // Safari does not focus a clicked button, so a banner opened from the footer link always returns there.
-    if (hadFocus || opener) (opener ?? document.getElementById('main'))?.focus();
+    if (hadFocus || opener) back?.focus();
     opener = null;
   };
   const save = (analytics: boolean, marketing: boolean) => {
@@ -99,7 +115,18 @@ export function setupConsent() {
     close();
   };
 
+  // The closing banner takes no focus: neither a second press nor the Tab key may move it away from
+  // where it returned to, because it would vanish together with the banner.
+  banner.addEventListener('focusin', () => {
+    if (!shown) back?.focus();
+  });
+  banner.addEventListener('mousedown', (e) => {
+    if (!shown) e.preventDefault();
+  });
+
   banner.addEventListener('click', (e) => {
+    // This also stops the policy link, which slides down to where the buttons were.
+    if (!shown) return e.preventDefault();
     const button = (e.target as HTMLElement).closest<HTMLButtonElement>('button');
     if (!button) return;
     if (button === toggle && panel) {
@@ -118,13 +145,18 @@ export function setupConsent() {
     }
   });
 
-  document.querySelectorAll<HTMLAnchorElement>('[data-consent-open]').forEach((link) =>
+  document.querySelectorAll<HTMLAnchorElement>('[data-consent-open]').forEach((link) => {
     link.addEventListener('click', (e) => {
       e.preventDefault();
       opener = link;
       open(true);
-    }),
-  );
+    });
+    // Enter held down on a decision goes on repeating here, where the focus returned to. That is still
+    // the same press, so it must not open the banner again.
+    link.addEventListener('keydown', (e) => {
+      if (e.repeat && e.key === 'Enter') e.preventDefault();
+    });
+  });
 
   if (!read()) open(false);
 }
