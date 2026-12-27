@@ -16,7 +16,7 @@ The controller for this website is **{{COMPANY_NAME}}** The company's address is
 
 You can reach us by email at [{{SUPPORT_EMAIL}}](ext:supportEmail).
 
-You can also write to us by post at the address above. Please address your letter to {{COMPANY_NAME}}
+You can also write to us by post at the company address above. Please address your letter to {{COMPANY_NAME}}
 
 ## The key points
 

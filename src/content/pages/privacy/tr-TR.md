@@ -16,9 +16,9 @@ Veri sorumlusu, verilerinizi işleyen ve bundan sorumlu olan şirkettir. Bu site
 
 {{COMPANY_ADDRESS}}
 
-Bize e-posta ile ulaşabilirsiniz. E-posta adresimiz [{{SUPPORT_EMAIL}}](ext:supportEmail) şeklindedir.
+Bize [{{SUPPORT_EMAIL}}](ext:supportEmail) adresinden e-posta ile ulaşabilirsiniz.
 
-Bize yukarıdaki adrese mektup da gönderebilirsiniz. Zarfa alıcı olarak {{COMPANY_NAME}} yazın.
+Şirketin yukarıdaki posta adresine mektup da gönderebilirsiniz. Zarfa alıcı olarak {{COMPANY_NAME}} yazın.
 
 ## Kısaca
 
