@@ -161,13 +161,12 @@
   "contact": {
     "intentTitle": "Konunuz nedir?",
     "contextIntent": "Talebiniz: {intent}",
-    "contextTopic": "Konu: {topic}",
-    "channelsTitle": "Bugün açık olan kanallar",
+    "contextTopic": "Ürün, hizmet ya da çözüm: {topic}",
+    "channelsTitle": "Diğer kanallar",
     "technical": "Teknik sorularınızı {repo} deposunda konu açarak sorun.",
-    "technicalLink": "{repo} deposundaki konulara git",
+    "technicalLink": "{repo} deposundaki konulara gidin",
     "security": "Güvenlik açığını herkese açık yazmayın. Önce güven merkezi sayfasını okuyun.",
-    "securityLink": "Güven merkezine git",
-    "noChannel": "Müşteri talepleri için kanal henüz açılmadı. E-posta adresi, telefon ve form yoktur. Kanal açılınca bu sayfada duyuracağız.",
+    "securityLink": "Güven merkezine gidin",
     "intent": {
       "sales": "Satış",
       "demo": "Tanıtım",
@@ -189,6 +188,18 @@
     "formEmail": "E-posta adresiniz",
     "formMessage": "Mesajınız",
     "formSend": "Mesajı gönder"
+  },
+  "mail": {
+    "topics": "Konunuzu seçin. E-posta programınız açılır. Konu satırı hazır gelir.",
+    "topicPrefix": "E-posta yazın:",
+    "fallback": "E-posta programınız açılmazsa bu adrese kendiniz yazın.",
+    "fallbackAddress": "E-posta programınız açılmazsa şu adrese kendiniz yazın: {address}",
+    "support": "Sorunuzu bize e-posta ile yazın. Uygulamanızın ve kuruluşunuzun adını da ekleyin.",
+    "speakUp": "Bildiriminizi bize e-posta ile yazın.",
+    "notAnonymous": "E-posta ile yaptığınız bildirim isimsiz olmaz.",
+    "sharedAddress": "Biz gönderen adresinizi görürüz. Bu adres bizim genel iletişim adresimizdir. Bildirimler için ayrı bir adresimiz yoktur.",
+    "apply": "Başvurunuzu bize e-posta ile gönderin. Özgeçmişinizi ya da profilinizin bağlantısını ekleyin.",
+    "applySubject": "Başvuru"
   },
   "notFound": {
     "title": "Sayfa bulunamadı",
@@ -234,7 +245,7 @@
     "free": "Ücretsiz",
     "onRequest": "Teklif üzerine",
     "popular": "Önerilen",
-    "cta": "Bu plan hakkında bilgi al",
+    "cta": "Bu plan hakkında bilgi alın",
     "features": "Dâhil olanlar",
     "provisional": "Geçici fiyatlar",
     "provisionalNote": "Kesin fiyat listesi henüz yayımlanmadı."
@@ -274,12 +285,12 @@
     "subject": "Konu",
     "profile": "Profilinizin ya da özgeçmişinizin bağlantısı",
     "consent": "Gizlilik bildirimini okudum.",
-    "consentLink": "Gizlilik bildirimini oku",
+    "consentLink": "Gizlilik bildirimini okuyun",
     "send": "Mesajı gönder",
     "contactTitle": "Ekibimize mesaj gönderin",
-    "supportTitle": "Destek iste",
-    "speakUpTitle": "Bildirim yap",
-    "applyTitle": "Hemen başvur",
+    "supportTitle": "Destek isteyin",
+    "speakUpTitle": "Bildirim yapın",
+    "applyTitle": "Hemen başvurun",
     "category": "Bildirimin türü",
     "categoryCorruption": "Rüşvet ya da dolandırıcılık",
     "categoryDiscrimination": "Ayrımcılık ya da taciz",
@@ -292,8 +303,7 @@
     "preferredDate": "İstediğiniz tarih",
     "website": "Şirketinizin web sitesi",
     "offer": "Ne sunmak istiyorsunuz?",
-    "outlet": "Yayın ya da yayın kuruluşu",
-    "demoNote": "Bu sürümde form hiçbir şey göndermez. Gönderince yalnız teşekkür sayfası açılır."
+    "outlet": "Yayın ya da yayın kuruluşu"
   },
   "gallery": {
     "label": "Çalışma günümüzden kareler"
@@ -403,7 +413,7 @@
     "demo": {
       "title": "{product} ürününü bir tanıtımda görün",
       "text": "Tanıtımda size giriş adımlarını gösteririz. Giriş ile yetkinin nasıl ayrıldığını da gösteririz. Sorularınızı da yanıtlarız.",
-      "action": "Tanıtım iste"
+      "action": "Tanıtım isteyin"
     },
     "product": {
       "title": "{product} ürününü tanıyın",

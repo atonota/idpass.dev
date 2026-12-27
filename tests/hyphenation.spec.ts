@@ -1,16 +1,17 @@
-import { expect, test } from '@playwright/test';
+import { expect, test, type Page, type TestInfo } from '@playwright/test';
 import { ROUTES, open } from './helpers';
+import { FORM_ON, FORM_ONLY } from './form-state';
 
 // Only long words may be hyphenated. A word of 10 letters or fewer, with or without punctuation
 // around it, must stay on one line on the German pages at 320 px. Chromium enforces it; WebKit
 // supports fewer hyphenation limits, so its count is reported as an annotation.
 const GERMAN = ROUTES.filter((r) => r.locale === 'de-DE');
 
-test('short German words are never split across lines at 320 px', async ({ page, browserName }, info) => {
+async function checkWords(page: Page, browserName: string, info: TestInfo, routes: typeof ROUTES, words: string[]) {
   await page.setViewportSize({ width: 320, height: 568 });
   const problems: string[] = [];
   const checked = new Set<string>();
-  for (const route of GERMAN) {
+  for (const route of routes) {
     await open(page, route.path);
     const split = await page.evaluate(() => {
       const out: string[] = [];
@@ -44,6 +45,15 @@ test('short German words are never split across lines at 320 px', async ({ page,
   console.log(line);
   info.annotations.push({ type: 'short words split', description: line });
   // Words the QA found split with punctuation around them ("(optio-nal)", "anmel-den“,", "Post-fach.“").
-  for (const word of ['optional', 'anmelden', 'Postfach']) expect(checked.has(word), `"${word}" is on a German page and checked`).toBe(true);
+  for (const word of words) expect(checked.has(word), `"${word}" is on a German page and checked`).toBe(true);
   if (browserName === 'chromium') expect(problems).toEqual([]);
+}
+
+test('short German words are never split across lines at 320 px', async ({ page, browserName }, info) => {
+  await checkWords(page, browserName, info, GERMAN, ['anmelden', 'Postfach']);
+});
+
+test('short German words in the forms are never split across lines at 320 px', { tag: '@form' }, async ({ page, browserName }, info) => {
+  test.skip(!FORM_ON, FORM_ONLY);
+  await checkWords(page, browserName, info, GERMAN.filter((r) => ['page:contact', 'page:support'].includes(r.key)), ['optional']);
 });

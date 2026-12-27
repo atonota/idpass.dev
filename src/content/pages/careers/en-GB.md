@@ -25,4 +25,4 @@ Sign-in is the front door to every application. If it sticks, nobody gets in. If
 
 ## Can't see your role listed?
 
-Introduce yourself through the [contact form](page:contact?intent=general). Some of the best conversations start without an advert.
+Write to us through the [contact page](page:contact?intent=general) and introduce yourself. Some of the best conversations start without an advert.

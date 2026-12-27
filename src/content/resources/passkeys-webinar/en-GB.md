@@ -34,4 +34,4 @@ In the webinar we show the real sign-in flow. The {{PRODUCT_NAME}} sign-in serve
 
 ## Registration
 
-Register through our [contact form](page:contact?intent=general&product_id=idp-pass). We will send you the access link by email one day before the webinar.
+Register through our [contact page](page:contact?intent=general&product_id=idp-pass). We will send you the access link by email one day before the webinar.

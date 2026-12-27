@@ -25,4 +25,4 @@ Giriş, her uygulamanın ön kapısıdır. Kapı sıkışırsa kimse içeri gire
 
 ## Aradığınız pozisyon listede yok mu?
 
-[İletişim formu](page:contact?intent=general) üzerinden kendinizi tanıtın. En iyi sohbetlerin bazıları bir ilan olmadan başlar.
+[İletişim sayfasından](page:contact?intent=general) bize yazın ve kendinizi tanıtın. En iyi sohbetlerin bazıları bir ilan olmadan başlar.

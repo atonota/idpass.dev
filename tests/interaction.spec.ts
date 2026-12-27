@@ -147,11 +147,13 @@ test.describe('menu disclosure and dropdowns', () => {
     await expect(page.locator('#site-menu a[aria-current="page"]')).toHaveText(/Çözümler/);
   });
 
-  test('the primary action is visible at 320 px', async ({ page }) => {
+  test('the primary action is in the phone menu at 320 px', async ({ page }) => {
+    // Owner's decision, 27 Dec 2026: it left the header row, so the header takes one row on phones.
     await page.setViewportSize({ width: 320, height: 568 });
     await open(page, 'de');
-    await expect(page.locator('.primary-action')).toBeVisible();
-    await expect(page.locator('.primary-action')).toHaveAttribute('href', /\/de\/kontakt\?intent=sales$/);
+    await page.locator('button.menu-toggle').click();
+    await expect(page.locator('.menu-action a')).toBeVisible();
+    await expect(page.locator('.menu-action a')).toHaveAttribute('href', /\/de\/kontakt\?intent=sales$/);
   });
 });
 

@@ -45,4 +45,4 @@ We record important product decisions in writing. They are kept in a decision lo
 
 ## Reporting misconduct
 
-If you notice misconduct, please report it through [Speak up](page:speak_up). You can stay anonymous there.
+If you notice misconduct, please report it through [Speak up](page:speak_up). Your report goes to our general address by email, so it is not anonymous.

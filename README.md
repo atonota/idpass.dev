@@ -20,6 +20,7 @@ Canlı site `https://idpass.dev` adresindedir. Site alan adının kökünde duru
 
 - `npm run build && npm run test:e2e` bütün tarayıcı testlerini çalıştırır. Testler Chromium ve WebKit kullanır.
 - `npm run build:pseudo && npm run test:pseudo` uzun metin testini çalıştırır.
+- `npm run test:form` formları bir deneme adresiyle sınar. Form adresi boşken sitede form görünmez.
 - `npm run test:turkce` Türkçe sayfaları yalın dil kurallarına göre tarar. Site sahibi 1 Aralık 2026 Salı günü sayfa metinleri için zengin dili seçti. Bu yüzden komut yalnız rapor verir. Hata sayısını görmek için komutu çalıştırın. Komutun hata verip durması için `--strict` ekleyin.
 
 ## Fotoğraflar

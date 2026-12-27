@@ -55,6 +55,6 @@ Geschäftsberichte, Präsentationen und Mitteilungen senden wir Ihnen auf Anfrag
 
 ## Kontakt für Investorinnen und Investoren
 
-Ihr Ansprechpartner ist Jonas Richter, Geschäftsführer Finanzen und Recht. Schreiben Sie uns über das [Kontaktformular](page:contact?intent=general) oder an investoren@example.com.
+Ihr Ansprechpartner ist Jonas Richter, Geschäftsführer Finanzen und Recht. Schreiben Sie uns über die [Kontaktseite](page:contact?intent=general) oder an investoren@example.com.
 
 <div data-embed="section:contact-cta"></div>

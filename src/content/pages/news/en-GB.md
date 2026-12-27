@@ -12,4 +12,4 @@ Each announcement records the situation on its date. The [product page](product:
 
 ## Press
 
-For press enquiries, please use the [media contact form](page:contact?intent=media). We will get back to you as soon as we can.
+For press enquiries, please write to us through the [contact page](page:contact?intent=media). We will get back to you as soon as we can.

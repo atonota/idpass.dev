@@ -1,0 +1,87 @@
+---
+// The e-mail address in the head of the contact page. While there is no form, the page the visitor
+// came from (?intent=…&product_id=…) becomes the subject and is shown below the address. Without
+// script the address still works, and the topics further down carry their own subjects.
+import { t } from '../i18n/index.mjs';
+import type { Locale } from '../lib/content';
+import { CONTACT_INTENTS, HAS_FORM, SUBJECT_START, mailHref } from '../lib/mail';
+import { COMPANY, PRODUCT_NAME } from '../site.config.mjs';
+
+interface Props {
+  locale: Locale;
+  /** Titles of records a context link may name, by "type:id". */
+  topics: Record<string, string>;
+}
+
+const { locale, topics } = Astro.props;
+const intents = Object.fromEntries(CONTACT_INTENTS.map((i) => [i, t(locale, `contact.intent.${i}`)]));
+const context = HAS_FORM
+  ? {}
+  : {
+      'data-mail-contact': JSON.stringify({ intents, topics, product: PRODUCT_NAME, start: SUBJECT_START }),
+      'data-context-intent': t(locale, 'contact.contextIntent', { intent: '{intent}' }),
+      'data-context-topic': t(locale, 'contact.contextTopic', { topic: '{topic}' }),
+    };
+---
+
+<a class="btn btn-pastel" data-mail-head href={mailHref()} {...context}>{COMPANY.support_email}</a>
+{!HAS_FORM && <p class="mail-context" data-mail-context hidden />}
+
+<script>
+  const link = document.querySelector<HTMLAnchorElement>('[data-mail-contact]');
+  const box = document.querySelector<HTMLElement>('[data-mail-context]');
+  if (link && box) {
+    const { intents, topics, product, start } = JSON.parse(link.dataset.mailContact ?? '{}');
+    const own = (map: Record<string, string>, key: string) => (Object.hasOwn(map, key) ? map[key] : '');
+    const params = new URLSearchParams(location.search);
+    // Only names the page itself knows are used; anything else in the address is ignored.
+    const intent = own(intents, params.get('intent') ?? '');
+    const topic = ['product', 'service', 'solution'].map((type) => own(topics, `${type}:${params.get(`${type}_id`)}`)).find(Boolean) ?? '';
+    const subject = [intent, topic === product ? '' : topic].filter(Boolean);
+    if (subject.length) link.href += `?subject=${encodeURIComponent(start + subject.join(', '))}`;
+    // The topics further down keep their own subject and carry the product name, too.
+    if (topic && topic !== product) {
+      document.querySelectorAll<HTMLAnchorElement>('[data-mail-topic]').forEach((a) => {
+        a.href += encodeURIComponent(`, ${topic}`);
+      });
+    }
+    const lines = [
+      intent && (link.dataset.contextIntent ?? '').replace('{intent}', () => intent),
+      topic && (link.dataset.contextTopic ?? '').replace('{topic}', () => topic),
+    ].filter(Boolean);
+    box.replaceChildren(
+      ...lines.map((text) => {
+        const line = document.createElement('span');
+        line.textContent = text;
+        return line;
+      }),
+    );
+    box.hidden = !lines.length;
+  }
+</script>
+
+<style>
+  .mail-context {
+    flex-basis: 100%;
+  }
+
+  .mail-context > :global(span) {
+    display: block;
+  }
+
+  /* A phone held sideways: less air in this page head, so the address is whole in the first view. */
+  @media (max-height: 30rem) and (min-width: 30rem) {
+    :global(.page-head:has([data-mail-head])) {
+      padding-block-start: var(--sp-2);
+    }
+
+    :global(.page-head:has([data-mail-head]) .breadcrumbs ol) {
+      margin-block-end: 0;
+    }
+
+    :global(.page-head:has([data-mail-head]) .lead),
+    :global(.page-head:has([data-mail-head]) .head-meta) {
+      margin-block-start: var(--sp-2);
+    }
+  }
+</style>

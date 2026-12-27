@@ -6,11 +6,11 @@ Sitede örnek içerik vardır. Örnek içerik gerçek değildir. Yayından önce
 
 Bu liste bir yayın engeli değildir. Liste, gerçek bilgiyle değiştirmeniz gereken içeriği gösterir.
 
-Listede 257 madde var.
+Listede 253 madde var.
 
 ## Ayarlar
 
-- [ ] Form adresi boştur. Formlar bu yüzden hiçbir şey göndermez. Adresi `src/site.config.mjs` dosyasında `CONTACT_CHANNELS.form_endpoint` alanına yazın.
+- [ ] Form adresi boştur. Site bu yüzden form yerine e-posta adresini gösterir. Formu açmak için adresi `src/site.config.mjs` dosyasında `CONTACT_CHANNELS.form_endpoint` alanına yazın.
 
 ## Görseller
 
@@ -164,7 +164,7 @@ Fotoğrafların kaynakları `GORSEL-KAYNAKLARI.md` dosyasındadır. Fotoğrafı 
 
 ### pages/cookies
 
-- [ ] Kayıt verisi: `src/content/pages/cookies/record.json`. İçinde 3 demo liste öğesi var. Not: Draft cookie policy awaiting legal review. Real since the owner's decision of 26 Dec 2026: after analytics or marketing consent the site loads Google Tag Manager (container in src/site.config.mjs), which loads Google Analytics 4, Yandex Metrica and Microsoft Clarity; before consent nothing loads and no cookie is set. The consent choice and the theme live only in local storage (idpass-consent, idpass-theme). Cookie names and lifetimes follow the vendors' own lists as checked on 26 Dec 2026 (Google Analytics help, Yandex Metrica cookie usage, Microsoft Clarity cookie list); check them again when a vendor changes. The controller comes from COMPANY in src/site.config.mjs (owner's data). The contact address is COMPANY.support_email; the postal address stays as well. Demo: the transfer statements.
+- [ ] Kayıt verisi: `src/content/pages/cookies/record.json`. İçinde 3 demo liste öğesi var. Not: Draft cookie policy awaiting legal review. Real since the owner's decision of 26 Dec 2026: after analytics or marketing consent the site loads Google Tag Manager (container in src/site.config.mjs), which loads Google Analytics 4, Yandex Metrica and Microsoft Clarity; before consent nothing loads and no cookie is set. The consent choice, the theme and the language choice live only in local storage (idpass-consent, idpass-theme, site-language). Cookie names and lifetimes follow the vendors' own lists as checked on 26 Dec 2026 (Google Analytics help, Yandex Metrica cookie usage, Microsoft Clarity cookie list); check them again when a vendor changes. The controller comes from COMPANY in src/site.config.mjs (owner's data). The contact address is COMPANY.support_email; the postal address stays as well. Demo: the transfer statements.
 - [ ] Almanca metin (yayında): `src/content/pages/cookies/de-DE.md`
 - [ ] İngilizce metin (yayında): `src/content/pages/cookies/en-GB.md`
 - [ ] Türkçe metin (yayında): `src/content/pages/cookies/tr-TR.md`
@@ -288,13 +288,6 @@ Fotoğrafların kaynakları `GORSEL-KAYNAKLARI.md` dosyasındadır. Fotoğrafı 
 - [ ] Almanca metin (yayında): `src/content/pages/terms/de-DE.md`
 - [ ] İngilizce metin (yayında): `src/content/pages/terms/en-GB.md`
 - [ ] Türkçe metin (yayında): `src/content/pages/terms/tr-TR.md`
-
-### pages/thank_you
-
-- [ ] Kayıt verisi: `src/content/pages/thank_you/record.json`. İçinde 3 demo liste öğesi var. Not: The reply promise (two working days, reply by e-mail) is demo content. In this version the forms send nothing and only lead to this page.
-- [ ] Almanca metin (yayında): `src/content/pages/thank_you/de-DE.md`
-- [ ] İngilizce metin (yayında): `src/content/pages/thank_you/en-GB.md`
-- [ ] Türkçe metin (yayında): `src/content/pages/thank_you/tr-TR.md`
 
 ### pages/trust
 

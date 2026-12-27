@@ -22,7 +22,7 @@ Wir kaufen vor allem Serverleistungen, Software, Beratung und Büroausstattung e
 
 ## Der Weg zur Zusammenarbeit
 
-1. **Anfrage:** Sie stellen Ihr Unternehmen über das [Kontaktformular für Lieferanten](page:contact?intent=supplier) vor.
+1. **Anfrage:** Sie schreiben uns über die [Kontaktseite](page:contact?intent=supplier) und stellen Ihr Unternehmen vor.
 2. **Erstes Gespräch:** Wir klären Leistung, Umfang und Preise in Euro.
 3. **Prüfung:** Sie füllen unseren Fragebogen zu Sicherheit und Datenschutz aus. Bei Bedarf fordern wir Nachweise an.
 4. **Vertrag:** Wir schließen den Liefervertrag und, wo nötig, den Vertrag zur Auftragsverarbeitung.
@@ -35,4 +35,4 @@ Bitte senden Sie Rechnungen als PDF an rechnungen@example.com und nennen Sie dar
 
 ## Fragen
 
-Haben Sie Fragen zu einer laufenden Bestellung? Schreiben Sie an einkauf@example.com. Einen Verstoß gegen unsere Anforderungen können Sie vertraulich über das [Hinweisgebersystem](page:speak_up) melden.
+Haben Sie Fragen zu einer laufenden Bestellung? Schreiben Sie an einkauf@example.com. Einen Verstoß gegen unsere Anforderungen können Sie über das [Hinweisgebersystem](page:speak_up) melden. Ihr Hinweis geht per E-Mail an unsere allgemeine Adresse. Er ist dann nicht anonym.

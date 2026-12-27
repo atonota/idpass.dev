@@ -55,6 +55,6 @@ We are happy to send annual reports, presentations and announcements on request.
 
 ## Investor contact
 
-Your contact is Jonas Richter, Managing Director, Finance and Legal. Write to us through the [contact form](page:contact?intent=general) or to investors@example.com.
+Your contact is Jonas Richter, Managing Director, Finance and Legal. Write to us through the [contact page](page:contact?intent=general) or to investors@example.com.
 
 <div data-embed="section:contact-cta"></div>

@@ -55,6 +55,6 @@ Faaliyet raporlarını, sunumları ve duyuruları isteğiniz üzerine memnuniyet
 
 ## Yatırımcılar için iletişim
 
-Sorularınızı finans ve hukuk müdürümüz Jonas Richter yanıtlar. Bize [iletişim formu](page:contact?intent=general) üzerinden ya da yatirimci@example.com adresinden yazabilirsiniz.
+Sorularınızı finans ve hukuk müdürümüz Jonas Richter yanıtlar. Bize [iletişim sayfasından](page:contact?intent=general) ya da yatirimci@example.com adresinden yazabilirsiniz.
 
 <div data-embed="section:contact-cta"></div>

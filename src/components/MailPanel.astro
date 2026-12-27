@@ -1,0 +1,35 @@
+---
+// Stands where the support, speak-up or application form would be while there is no form endpoint:
+// what to write, the e-mail address as a button, and what to do if no mail program opens.
+import { t } from '../i18n/index.mjs';
+import type { Locale, Site } from '../lib/content';
+import { mailHref } from '../lib/mail';
+import { COMPANY } from '../site.config.mjs';
+
+interface Props {
+  kind: 'support' | 'speak_up' | 'apply';
+  locale: Locale;
+  site: Site;
+  /** Subject of the e-mail after the product name. */
+  subject: string[];
+}
+
+const { kind, locale, site, subject } = Astro.props;
+const KEYS = { support: 'support', speak_up: 'speakUp', apply: 'apply' };
+const key = KEYS[kind];
+---
+
+<section class="card mail-panel" data-mail-panel={kind} aria-labelledby={`mail-${kind}`}>
+  <h2 id={`mail-${kind}`}>{t(locale, `form.${key}Title`)}</h2>
+  <p>{t(locale, `mail.${key}`)}</p>
+  {kind === 'speak_up' && <p><strong>{t(locale, 'mail.notAnonymous')}</strong> {t(locale, 'mail.sharedAddress')}</p>}
+  <p><a class="btn btn-primary" href={mailHref(...subject)}>{COMPANY.support_email}</a></p>
+  <p class="muted">{t(locale, 'mail.fallback')}</p>
+  <p><a class="hit-link" href={site.mustHref('page:privacy', locale)}>{t(locale, 'form.consentLink')}</a></p>
+</section>
+
+<style>
+  .mail-panel {
+    max-inline-size: var(--text-max);
+  }
+</style>

@@ -1,7 +1,7 @@
 ---
 title: "Speak up"
 nav: "Speak up"
-summary: "Have you noticed wrongdoing? Report it safely and, if you wish, anonymously. Anyone who raises a concern on reasonable grounds is protected from retaliation."
+summary: "Have you noticed wrongdoing? Report it to us. Anyone who raises a concern on reasonable grounds is protected from retaliation."
 path: "/company/speak-up"
 status: "published"
 demo: true
@@ -26,19 +26,19 @@ Please do not report software security vulnerabilities here. Use the [Trust cent
 
 ## How a report is handled
 
-1. **Raise a concern:** you fill in the form on this page. You do not have to give your name.
+1. **Raise a concern:** you write to us about what you have noticed. You will find out how further down this page.
 2. **Acknowledgement:** if you give us a way to reach you, we confirm receipt within seven days.
-3. **Review:** our reporting office reviews the concern in confidence. Only two named people have access.
+3. **Review:** our reporting office reviews the concern in confidence.
 4. **Investigation:** if the concern is substantiated, we investigate the facts. If needed, we bring in external experts.
 5. **Feedback:** no later than three months after the acknowledgement, we tell you what follow-up action we have taken or plan to take, and why. The only limits are ongoing investigations and the rights of others involved.
 6. **Closure:** we document the case and delete the data as soon as we no longer need it and the law allows.
 
 ## Confidentiality
 
-- Only the responsible people in the reporting office know who you are.
+- We treat your identity as confidential.
 - We do not pass on your name without your consent, unless a law requires it.
 - People named in a concern are protected by the same confidentiality.
-- We treat anonymous concerns with the same care as all others.
+- If a concern reaches us without a name, we treat it with the same care as all others.
 
 ## Protection from retaliation
 

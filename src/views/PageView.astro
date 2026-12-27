@@ -1,21 +1,25 @@
 ---
 // Every registry page except the home page: head, body, and what the page id adds (record listings,
-// contact intents and form, support and speak-up forms, the human sitemap).
+// contact topics, support and speak-up, each with the e-mail address or the form, the human sitemap).
 import Body from '../components/Body.astro';
 import DocAside from '../components/DocAside.astro';
 import Form from '../components/Form.astro';
+import Icon from '../components/Icon.astro';
 import Listing from '../components/Listing.astro';
+import MailHead from '../components/MailHead.astro';
+import MailPanel from '../components/MailPanel.astro';
 import PageHead from '../components/PageHead.astro';
 import PhotoBand from '../components/PhotoBand.astro';
 import Section from '../components/Section.astro';
 import SitemapGroups from '../components/SitemapGroups.astro';
 import { t } from '../i18n/index.mjs';
-import { CONTACT_CHANNELS, PRODUCT_NAME, REPOS } from '../site.config.mjs';
+import { COMPANY, CONTACT_CHANNELS, PRODUCT_NAME, REPOS } from '../site.config.mjs';
 import { keyOf, type Locale, type Route, type Site, type SiteRecord } from '../lib/content';
 import { modifiedOf } from '../lib/seo';
 import { crumbsFor } from '../lib/crumbs';
 import { sectionsOf } from '../lib/sections';
 import { bandsFor } from '../lib/bands';
+import { CONTACT_INTENTS, HAS_FORM, mailHref } from '../lib/mail';
 import { headingsOf, isLong } from '../lib/reading';
 
 interface Props {
@@ -65,7 +69,9 @@ const bands = bandsFor(site, record, locale, route.path, {
 });
 ---
 
-<PageHead locale={locale} title={tr.title} lead={tr.summary} crumbs={crumbsFor(site, route)} draft={isLegal} photo={(record as any).image} updated={modifiedOf(record, locale)} />
+<PageHead locale={locale} title={tr.title} lead={tr.summary} crumbs={crumbsFor(site, route)} draft={isLegal} photo={(record as any).image} updated={modifiedOf(record, locale)}>
+  {record.id === 'contact' && <MailHead locale={locale} topics={topics} />}
+</PageHead>
 
 <div class="section">
   <div class="wrap stack-page">
@@ -106,18 +112,36 @@ const bands = bandsFor(site, record, locale, route.path, {
         <>
           <section aria-labelledby="intents-title">
             <h2 id="intents-title">{t(locale, 'contact.intentTitle')}</h2>
+            {!HAS_FORM && (
+              <div class="intents-lead">
+                <p>{t(locale, 'mail.topics')}</p>
+                <p class="muted">{t(locale, 'mail.fallbackAddress', { address: COMPANY.support_email })}</p>
+              </div>
+            )}
             <dl class="grid-3 intents">
-              {['sales', 'demo', 'partnership', 'supplier', 'media', 'general'].map((i) => (
+              {CONTACT_INTENTS.map((i) => (
                 <div class="card">
                   <dt>
-                    <strong>{t(locale, `contact.intent.${i}`)}</strong>
+                    {HAS_FORM ? (
+                      <strong>{t(locale, `contact.intent.${i}`)}</strong>
+                    ) : (
+                      <a class="card-link topic-link" href={mailHref(t(locale, `contact.intent.${i}`))} data-mail-topic>
+                        <Icon name="mail" />
+                        <span><span class="sr-only">{t(locale, 'mail.topicPrefix')} </span>{t(locale, `contact.intent.${i}`)}</span>
+                      </a>
+                    )}
                   </dt>
                   <dd>{t(locale, `contact.intentText.${i}`, { product: PRODUCT_NAME })}</dd>
                 </div>
               ))}
             </dl>
+            {!HAS_FORM && (
+              <div class="intents-after">
+                <p><a class="hit-link" href={site.mustHref('page:privacy', locale)}>{t(locale, 'form.consentLink')}</a></p>
+              </div>
+            )}
           </section>
-          <Form kind="contact" locale={locale} site={site} topics={topics} />
+          {HAS_FORM && <Form kind="contact" locale={locale} site={site} topics={topics} />}
           <section aria-labelledby="channels-title">
             <h2 id="channels-title">{t(locale, 'contact.channelsTitle')}</h2>
             <ul class="link-list" role="list">
@@ -133,8 +157,10 @@ const bands = bandsFor(site, record, locale, route.path, {
       )
     }
 
-    {record.id === 'support' && <Form kind="support" locale={locale} site={site} />}
-    {record.id === 'speak_up' && <Form kind="speak_up" locale={locale} site={site} />}
+    {
+      (record.id === 'support' || record.id === 'speak_up') &&
+        (HAS_FORM ? <Form kind={record.id} locale={locale} site={site} /> : <MailPanel kind={record.id} locale={locale} site={site} subject={[tr.title]} />)
+    }
 
     {record.id === 'site_map' && <SitemapGroups site={site} locale={locale} />}
 
@@ -174,7 +200,18 @@ const bands = bandsFor(site, record, locale, route.path, {
     margin: 0;
   }
 
-  .intents {
+  .intents,
+  .intents-after {
     margin-block-start: var(--sp-4);
+  }
+
+  .intents-lead {
+    margin-block-start: var(--sp-2);
+  }
+
+  .topic-link {
+    grid-template-columns: auto minmax(0, 1fr);
+    gap: var(--sp-2);
+    font-weight: var(--fw-strong);
   }
 </style>

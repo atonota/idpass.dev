@@ -62,9 +62,9 @@ Bu işlemin hukuki dayanağı açık rızanızdır. Açık rıza, bir konuda bil
 
 Veriler Türkiye ve Avrupa Birliği dışındaki ülkelere gidebilir. Örneğin Amerika Birleşik Devletleri'ne gidebilir. Bu ülkelerin bazıları için yeterlilik kararı yoktur. Her hizmette hangi güvencelerin geçerli olduğunu [çerez politikası](page:cookies) anlatır. Onayınızı istediğiniz an geri alabilirsiniz. Geri almadan önce yapılan işlemler hukuka uygun kalır.
 
-## Formlar
+## E-posta ile iletişim
 
-Bu sürümde formlar hiçbir veri göndermez. Formu gönderince yalnız bir onay sayfası açılır. İleride formlar için bir alıcı ayarlanabilir. O zaman bilgileriniz yalnız bize gelir. Bu bilgileri yalnız talebinizi yanıtlamak için kullanırız. O zaman bu bildirimi de güncelleriz.
+Bize e-posta yazarsanız adresinizi ve mesajınızı alırız. Bu bilgileri yalnız talebinizi yanıtlamak için kullanırız. Bu sitede bugün form yoktur.
 
 ## Başka sitelere bağlantılar
 

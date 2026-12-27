@@ -16,7 +16,7 @@ for (const p of problems.filter((x) => x.kind !== 'setting' && x.kind !== 'image
 }
 
 const SETTING_TEXT = {
-  'CONTACT_CHANNELS.form_endpoint': 'Form adresi boştur. Formlar bu yüzden hiçbir şey göndermez. Adresi `src/site.config.mjs` dosyasında `CONTACT_CHANNELS.form_endpoint` alanına yazın.',
+  'CONTACT_CHANNELS.form_endpoint': 'Form adresi boştur. Site bu yüzden form yerine e-posta adresini gösterir. Formu açmak için adresi `src/site.config.mjs` dosyasında `CONTACT_CHANNELS.form_endpoint` alanına yazın.',
 };
 const settingLine = (p) => `- [ ] ${SETTING_TEXT[p.key] ?? `Şirket bilgisi boştur: \`${p.key}\`. Bu bilgiyi \`src/site.config.mjs\` dosyasında \`COMPANY\` alanına yazın.`}`;
 const itemLine = (p) => {

@@ -63,9 +63,20 @@ test('the open phone menu scrolls inside the sticky header, so every link is in 
   await page.setViewportSize({ width: 390, height: 844 });
   await open(page, PRODUCT());
   await page.evaluate(() => window.scrollTo(0, 1200));
-  await page.locator('.menu-toggle').click();
+  // A real press at the button's place: Playwright's own click would scroll the page first.
+  const button = (await page.locator('.menu-toggle').boundingBox())!;
+  expect(button.y).toBeGreaterThanOrEqual(0);
+  await page.mouse.click(button.x + button.width / 2, button.y + button.height / 2);
+  await expect(page.locator('.menu-toggle')).toHaveAttribute('aria-expanded', 'true');
+  await page.evaluate(() => new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r))));
+  const opened = await headerBox(page);
+  expect(opened.position).toBe('sticky');
+  expect(opened.top).toBeGreaterThanOrEqual(-20);
+  expect(opened.top).toBeLessThanOrEqual(0);
   for (const trigger of await page.locator('.nav-trigger').all()) if (await trigger.isVisible()) await trigger.click();
   const h = await headerBox(page);
+  expect(h.top).toBeGreaterThanOrEqual(-20);
+  expect(h.top).toBeLessThanOrEqual(0);
   expect(h.bottom).toBeLessThanOrEqual(844 + 1);
   const last = page.locator('#site-menu a').last();
   await last.scrollIntoViewIfNeeded();

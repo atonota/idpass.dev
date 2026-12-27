@@ -82,6 +82,9 @@ jobs:
           PW_WORKERS: 2
       - name: Pseudo-localisation
         run: npm run build:pseudo && npm run test:pseudo
+      # The contact forms with a test endpoint, and the sample pages without one (dev servers).
+      - name: Contact forms
+        run: npm run test:form
       - if: always()
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:

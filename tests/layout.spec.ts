@@ -1,5 +1,5 @@
 import { expect, test } from '@playwright/test';
-import { ALL_PATHS, ROUTES, SAMPLE_PATHS, VIEWPORTS, open, overflowingBoxes, overlappingControls, pageOverflow, ready, smallText, widestElements } from './helpers';
+import { ALL_PATHS, ROUTES, SAMPLE_PATHS, VIEWPORTS, headerOverflow, open, overflowingBoxes, overlappingControls, pageOverflow, ready, smallText, widestElements } from './helpers';
 
 // Mobile first: every page is accepted at 320 CSS px first, then the wider samples in order.
 // Chromium checks every page at every width; WebKit checks every page at 320 and 1366.
@@ -88,6 +88,19 @@ test.describe('enlarged text and short viewports', () => {
           await toggle.click();
           for (const trigger of await page.locator('.nav-trigger').all()) if (await trigger.isVisible()) await trigger.click();
           expect(await pageOverflow(page), `overflow with menu open at ${vp.width}: ${await widestElements(page)}`).toBeLessThanOrEqual(0);
+          expect(await headerOverflow(page), `overflow inside the open menu at ${vp.width}`).toBeLessThanOrEqual(0);
+          // The bar stays while the menu scrolls under it (phone-header.spec.ts). Unrolled to its full
+          // height nothing is scrolled or cut off, so any overlap left is a real one.
+          await page.locator('.site-header').evaluate(async (el) => {
+            const frames = () => new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r)));
+            el.style.maxBlockSize = 'none';
+            el.style.overflow = 'visible';
+            // The browser may move the page to keep its place, so the page goes to its top after that.
+            await frames();
+            window.scrollTo(0, 0);
+            await frames();
+          });
+          expect(await pageOverflow(page), `overflow with the menu unrolled at ${vp.width}: ${await widestElements(page)}`).toBeLessThanOrEqual(0);
           expect(await overlappingControls(page), `overlap with menu open at ${vp.width}`).toEqual([]);
         }
       }

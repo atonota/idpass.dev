@@ -223,7 +223,7 @@ test('the end of the page can be scrolled clear of the open banner; the room goe
   }
 });
 
-test('a page link reached by Tab is not hidden behind the banner', async ({ page, browserName }) => {
+test('a page link reached by Tab is not hidden behind the banner or the sticky header', async ({ page, browserName }) => {
   for (const screen of [[320, 480, 100], [568, 320, 100]]) {
     await show(page, LOCALES[0][1], screen);
     let links = 0;
@@ -234,7 +234,9 @@ test('a page link reached by Tab is not hidden behind the banner', async ({ page
         const box = document.querySelector(banner)!;
         if (el === document.body || box.contains(el) || el.matches('.skip-link, .consent-skip')) return null;
         const r = el.getBoundingClientRect();
-        return { name: el.outerHTML.slice(0, 120), clear: box.getBoundingClientRect().top - r.top, bottom: r.bottom };
+        const header = document.querySelector('.site-header')!;
+        const covered = header.contains(el) || getComputedStyle(header).position !== 'sticky' ? 0 : header.getBoundingClientRect().bottom;
+        return { name: el.outerHTML.slice(0, 120), clear: box.getBoundingClientRect().top - r.top, bottom: r.bottom - covered };
       }, BANNER);
       const at = await place();
       if (!at) continue;
@@ -383,4 +385,13 @@ test('the skip link used while the banner still waits for its file leads to the 
   await page.keyboard.press('Enter');
   await expect(page.locator(`${BANNER}.is-open`)).toBeVisible();
   await expect(page.locator('#consent-title')).toBeFocused();
+});
+
+test('the header sticks again once the banner that left it no room is closed', async ({ page }) => {
+  await show(page, LOCALES[0][1], [568, 320, 100]);
+  const header = page.locator('.site-header');
+  await expect(header).not.toHaveCSS('position', 'sticky');
+  await page.locator('[data-consent-action="reject"]').click();
+  await expect(page.locator(BANNER)).toBeHidden();
+  await expect(header).toHaveCSS('position', 'sticky');
 });
