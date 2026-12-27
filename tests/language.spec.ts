@@ -520,10 +520,13 @@ test.describe('motion', () => {
         (event) => {
           const el = event.target as HTMLElement;
           if (!el.matches?.('dialog.language-dialog') || event.pseudoElement) return;
-          for (const a of el.getAnimations() as CSSTransition[]) {
-            const { duration, easing } = a.effect!.getTiming();
-            seen.push({ open: (el as HTMLDialogElement).open, property: a.transitionProperty, duration, easing });
-          }
+          // Read from the styles: on a slow machine the transition itself can be over before this event arrives.
+          const s = getComputedStyle(el);
+          const list = (value: string) => value.split(/,\s*(?![^(]*\))/);
+          const i = list(s.transitionProperty).indexOf(event.propertyName);
+          const at = (values: string[]) => values[i % values.length];
+          const duration = at(list(s.transitionDuration));
+          seen.push({ open: (el as HTMLDialogElement).open, property: event.propertyName, duration: parseFloat(duration) * (duration.endsWith('ms') ? 1 : 1000), easing: at(list(s.transitionTimingFunction)) });
         },
         true,
       );
@@ -541,9 +544,12 @@ test.describe('motion', () => {
     const scrim = await page.evaluate(() => {
       const el = document.querySelector('.scrim')!;
       const shown = getComputedStyle(el).opacity;
-      document.querySelector<HTMLElement>('.language-dialog [data-language-close]')!.click();
+      const win = document.querySelector<HTMLDialogElement>('dialog.language-dialog')!;
+      win.querySelector<HTMLElement>('[data-language-close]')!.click();
       return {
         shown,
+        // Read in the same step as the click: the window leaves the page when its motion ends.
+        window: win.getAnimations().map((a) => ({ open: win.open, property: (a as CSSTransition).transitionProperty, duration: Number(a.effect!.getTiming().duration), easing: a.effect!.getTiming().easing })),
         below: getComputedStyle(el).opacity,
         moves: el.getAnimations().map((a) => [(a as CSSTransition).transitionProperty, Number(a.effect!.getTiming().duration), a.effect!.getTiming().easing]),
       };
@@ -552,7 +558,7 @@ test.describe('motion', () => {
     expect(scrim.below).toBe('1');
     expect(scrim.moves).toContainEqual(['opacity', 240, 'cubic-bezier(0.65, 0, 0.35, 1)']);
     await expect(dialog(page)).toHaveCount(0);
-    const all = await moves(page);
+    const all = [...(await moves(page)).filter((m) => m.open), ...scrim.window];
     for (const state of [true, false]) {
       const part = all.filter((m) => m.open === state);
       expect(part.map((m) => m.property), state ? 'opening' : 'closing').toContain('opacity');
