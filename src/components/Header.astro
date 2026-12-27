@@ -145,7 +145,7 @@ const isCurrent = (key: string) => key === routeKey;
   }
 
   :global(:root.js:not(.header-tall)) .site-header:has(.menu-toggle[aria-expanded='true']) {
-    max-block-size: calc(100dvh + var(--header-tuck));
+    max-block-size: max(var(--header-h, 0px), 100dvh - var(--banner-h, 0px) + var(--header-tuck));
     overflow-y: auto;
     overscroll-behavior: contain;
     scroll-padding-block-start: calc(var(--header-h, 0px) + var(--sp-1));

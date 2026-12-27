@@ -395,3 +395,28 @@ test('the header sticks again once the banner that left it no room is closed', a
   await expect(page.locator(BANNER)).toBeHidden();
   await expect(header).toHaveCSS('position', 'sticky');
 });
+
+for (const screen of [[320, 480, 100], [320, 568, 100], [568, 320, 100]]) {
+  test(`${screen.join(' ')}: no link of the open phone menu is hidden behind the banner`, async ({ page, browserName }) => {
+    await show(page, LOCALES[0][1], screen);
+    const toggle = page.locator('.menu-toggle');
+    await toggle.focus();
+    await page.keyboard.press('Enter');
+    await expect(toggle).toHaveAttribute('aria-expanded', 'true');
+    // The part of the focused menu control between the screen's top and the banner; null outside the menu.
+    const visible = () => page.evaluate((banner) => {
+      const el = document.activeElement!;
+      if (!el.closest('#site-menu')) return null;
+      const r = el.getBoundingClientRect();
+      return Math.min(r.bottom, document.querySelector(banner)!.getBoundingClientRect().top) - Math.max(r.top, 0);
+    }, BANNER);
+    let links = 0;
+    for (let i = 0; i < 12; i++) {
+      await page.keyboard.press(tabOf(browserName));
+      if ((await visible()) === null) break;
+      links++;
+      await expect.poll(visible, `menu control ${links}`).toBeGreaterThan(20);
+    }
+    expect(links).toBeGreaterThan(4);
+  });
+}
