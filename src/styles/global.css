@@ -332,6 +332,9 @@ strong {
 
 .skip-link:focus,
 .consent-skip:focus {
+  /* Above the consent banner, which can fill a small screen; fixed, so it shows wherever the page is scrolled. */
+  position: fixed;
+  z-index: var(--z-above-consent);
   transform: none;
 }
 

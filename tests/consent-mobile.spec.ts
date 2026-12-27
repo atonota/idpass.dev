@@ -1,10 +1,10 @@
 import { expect, test, type Page } from '@playwright/test';
 import { NO_CONSENT } from '../playwright.config';
-import { holdMeasurement, open, pathOf } from './helpers';
+import { expectBannerHeight, holdMeasurement, open, pathOf } from './helpers';
 
 // Consent banner on phones (owner's screenshots, iPhone Safari, 1 December 2026): the banner must fit
 // the part of the screen the browser really shows, its answers always fully visible and usable, its
-// text part scrolling inside it. 390x664 and 320x568 are phone screens minus Safari's bars.
+// text part scrolling inside it (with 200 % text the whole banner scrolls). 390x664 and 320x568 are phone screens minus Safari's bars.
 
 test.use({ storageState: NO_CONSENT });
 
@@ -13,15 +13,15 @@ const SIZES = [
   { width: 320, height: 568 },
 ];
 
-async function expectAnswersInView(page: Page, height: number, where: string, largeText = false) {
+async function expectAnswersInView(page: Page, height: number, where: string) {
   const banner = page.locator('[data-consent-banner]');
   await expect(banner).toBeVisible();
   // Measure the banner at rest, after it has slid in.
   await banner.evaluate((el) => Promise.all(el.getAnimations().map((a) => a.finished.catch(() => undefined))));
   await expect.poll(() => banner.evaluate((el) => getComputedStyle(el).transform)).toBe('none');
   const box = (await banner.boundingBox())!;
-  // With 200 % text the answers alone need more room; the banner may then grow so they stay whole.
-  if (!largeText) expect(box.height, `${where}: banner at most 45 % of the view`).toBeLessThanOrEqual(height * 0.45 + 1);
+  // At most 45 % of the view, or more where the answers would leave the text less than 8rem.
+  await expectBannerHeight(page, height, where);
   expect(box.height, `${where}: banner at least 30 % of the view`).toBeGreaterThanOrEqual(height * 0.3 - 1);
   expect(box.y + box.height, `${where}: banner ends at the view's bottom`).toBeLessThanOrEqual(height + 0.5);
   for (const button of await banner.locator('.consent-actions button').all()) {
@@ -49,15 +49,24 @@ for (const size of SIZES) {
     await expect(page.locator('[data-consent-banner]')).toBeHidden();
   });
 
-  test(`${size.width}x${size.height} at 200 % text: the text scrolls, the answers stay in view`, async ({ page }) => {
+  test(`${size.width}x${size.height} at 200 % text: the whole banner scrolls, every answer comes into view whole`, async ({ page }) => {
     await page.setViewportSize(size);
     await open(page, pathOf('page:home', 'de-DE'));
     await page.addStyleTag({ content: 'html { font-size: 200% !important; }' });
-    await expectAnswersInView(page, size.height, '200 %', true);
+    // These screens cannot hold the answers and 8rem of text at once. Pinned answers used to hide the
+    // text here, so the banner now scrolls as one piece and its text part does not scroll on its own.
+    const banner = page.locator('[data-consent-banner]');
+    await expect(banner).toHaveClass(/is-open/);
+    await expect.poll(() => banner.evaluate((el) => el.scrollHeight > el.clientHeight && getComputedStyle(el).overflowY === 'auto')).toBe(true);
+    await expectBannerHeight(page, size.height, '200 %');
+    for (const button of await banner.locator('.consent-actions button').all()) {
+      await button.scrollIntoViewIfNeeded();
+      await expect(button).toBeInViewport({ ratio: 0.97 });
+      await button.click({ trial: true });
+    }
     // No answer is cut: every button shows its whole label.
     expect(await page.locator('.consent-actions button').evaluateAll((els) => els.filter((b) => b.scrollWidth > b.clientWidth + 1).length)).toBe(0);
-    const body = page.locator('.consent-body');
-    expect(await body.evaluate((el) => el.scrollHeight > el.clientHeight && getComputedStyle(el).overflowY === 'auto')).toBe(true);
+    expect(await page.locator('.consent-body').evaluate((el) => getComputedStyle(el).overflowY)).toBe('visible');
     const small = await page.locator('[data-consent-banner] :is(p, h2, button, a, span)').evaluateAll((els) => els.filter((e) => parseFloat(getComputedStyle(e).fontSize) < 14).length);
     expect(small).toBe(0);
   });

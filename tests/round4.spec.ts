@@ -3,7 +3,7 @@ import { expect, test, type Page } from '@playwright/test';
 import { NO_CONSENT } from '../playwright.config';
 import { CONSENT_STORAGE_KEY, EXTERNAL_LINKS, GTM_CONTAINER_ID, SITE_BASE } from '../src/site.config.mjs';
 import { LOCALES } from '../src/i18n/locales.mjs';
-import { RECORDS, ROUTES, SAMPLE_ONLY, holdMeasurement, msg, open, pageOverflow, pathOf, routeOf, tabKey, widestElements } from './helpers';
+import { RECORDS, ROUTES, SAMPLE_ONLY, expectBannerHeight, holdMeasurement, msg, open, pageOverflow, pathOf, routeOf, tabKey, widestElements } from './helpers';
 
 // Round 4: topic combobox, consent banner, content sections, listing characters, the human sitemap,
 // the legal changes and the AtonotA investor story.
@@ -123,7 +123,9 @@ test.describe('consent banner', () => {
       const box = (await banner.boundingBox())!;
       const share = box.height / size.height;
       expect(share, `${size.width}x${size.height}`).toBeGreaterThanOrEqual(0.3 - 0.005);
-      expect(share, `${size.width}x${size.height}`).toBeLessThanOrEqual(0.45 + 0.005);
+      // 320x568 is too short for 45 %: the text would have under 8rem next to the answers.
+      if (size.height > 568) expect(share, `${size.width}x${size.height}`).toBeLessThanOrEqual(0.45 + 0.005);
+      await expectBannerHeight(page, size.height, `${size.width}x${size.height}`);
       expect(Math.round(box.y + box.height)).toBe(size.height);
       const accept = banner.getByRole('button', { name: msg('de-DE', 'consent.accept') });
       const reject = banner.getByRole('button', { name: msg('de-DE', 'consent.reject') });
@@ -215,7 +217,11 @@ test.describe('consent banner', () => {
     await page.waitForTimeout(600);
     expect(await pageOverflow(page), await widestElements(page)).toBeLessThanOrEqual(0);
     const banner = page.locator('[data-consent-banner]');
-    await expect(banner.getByRole('button', { name: msg('tr-TR', 'consent.reject') })).toBeInViewport();
+    // With 200 % text this screen cannot hold the answers and enough text at once, so the whole banner
+    // scrolls and the answers follow the text (consent-room.spec.ts).
+    const reject = banner.getByRole('button', { name: msg('tr-TR', 'consent.reject') });
+    await reject.scrollIntoViewIfNeeded();
+    await expect(reject).toBeInViewport({ ratio: 0.97 });
   });
 
   test('reduced motion: the banner appears without a transition longer than 1 ms', async ({ page }) => {

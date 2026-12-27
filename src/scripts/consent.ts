@@ -3,6 +3,7 @@
 // window. measurement.ts listens for it and loads Google Tag Manager only after consent.
 import { SETTLED_EVENT, WAIT_ATTRIBUTE } from 'bulunabilirlik/language';
 import { CONSENT_STORAGE_KEY } from '../site.config.mjs';
+import fitUrl from './consent-fit.js?url&no-inline';
 
 type Choice = { v: 1; date: string; analytics: boolean; marketing: boolean };
 type State = { decided: boolean; necessary: true; analytics: boolean; marketing: boolean; date: string | null };
@@ -52,13 +53,11 @@ export function setupConsent() {
     banner.querySelector<HTMLElement>('#consent-title')?.focus();
   };
 
-  // Keeps the page's last lines and any focused control clear of the banner.
-  const reserve = () => {
-    const h = banner.hidden ? 0 : banner.offsetHeight;
-    document.body.style.paddingBlockEnd = h ? `${h}px` : '';
-    root.style.scrollPaddingBlockEnd = h ? `${h}px` : '';
-  };
-  const observer = 'ResizeObserver' in window ? new ResizeObserver(reserve) : null;
+  // The skip link works while the banner still waits to open: the title then takes the focus.
+  skip?.addEventListener('click', () => {
+    titleWaits = true;
+    focusTitle();
+  });
 
   const open = (focus: boolean) => {
     titleWaits = focus;
@@ -70,17 +69,19 @@ export function setupConsent() {
     boxes.forEach((b) => (b.checked = !!c?.[b.dataset.consentCategory as 'analytics' | 'marketing']));
     banner.hidden = false;
     if (skip) skip.hidden = false;
-    observer?.observe(banner);
+    // Sizes the banner and the room it needs on the page. It runs once and then follows the banner itself.
+    // The banner waits for it for at most a second, so it opens in its final size. Without it the banner
+    // scrolls as one piece.
+    const sized = Promise.race([import(/* @vite-ignore */ fitUrl).catch(() => {}), new Promise((r) => setTimeout(r, 1000))]);
     // The next frame starts the slide-in from the bottom. The banner is visible from that moment, so
     // focus can move into it then.
-    requestAnimationFrame(() =>
+    sized.then(() => requestAnimationFrame(() =>
       requestAnimationFrame(() => {
         if (current !== turn) return;
         banner.classList.add('is-open');
         focusTitle();
       }),
-    );
-    reserve();
+    ));
   };
   const close = () => {
     shown = false;
@@ -92,8 +93,6 @@ export function setupConsent() {
       if (current !== turn) return;
       banner.hidden = true;
       if (skip) skip.hidden = true;
-      observer?.unobserve(banner);
-      reserve();
     };
     // A timer, not "transitionend": that event also comes from the slide-in and from the buttons inside,
     // and it never comes when the banner closes before its slide-in has started.
@@ -134,7 +133,6 @@ export function setupConsent() {
       const show = panel.hidden;
       panel.hidden = !show;
       toggle.setAttribute('aria-expanded', String(show));
-      reserve();
       return;
     }
     const action = button.dataset.consentAction;
