@@ -117,3 +117,21 @@ test('a second tap on the closing banner changes nothing @touch', async ({ page 
   await expect(link(page)).toBeFocused();
   expect(await stored(page)).toMatchObject({ analytics: false, marketing: false });
 });
+
+test('first visit: a second press on the closing banner opens no link and leaves the focus on the main content', async ({ page }) => {
+  await holdMeasurement(page);
+  await open(page, pathOf('page:home', 'en-GB'));
+  await expect(banner(page)).toHaveClass(/is-open/);
+  await slideOver(page);
+  await slowSlide(page);
+  const before = page.url();
+  await page.locator('[data-consent-action="reject"]').focus();
+  await page.keyboard.press('Enter');
+  await expect(page.locator('#main')).toBeFocused();
+  // The banner slides down under a resting pointer, so the second press can meet the policy link.
+  await banner(page).locator('a').evaluate((a: HTMLElement) => a.click());
+  await expect(banner(page), 'the second press came while the banner was closing').not.toHaveAttribute('hidden');
+  await expect(banner(page)).toHaveAttribute('hidden');
+  expect(page.url()).toBe(before);
+  await expect(page.locator('#main')).toBeFocused();
+});

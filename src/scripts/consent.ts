@@ -125,7 +125,8 @@ export function setupConsent() {
   });
 
   banner.addEventListener('click', (e) => {
-    if (!shown) return;
+    // This also stops the policy link, which slides down to where the buttons were.
+    if (!shown) return e.preventDefault();
     const button = (e.target as HTMLElement).closest<HTMLButtonElement>('button');
     if (!button) return;
     if (button === toggle && panel) {
