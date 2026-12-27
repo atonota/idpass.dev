@@ -3,6 +3,7 @@ import { join, relative } from 'node:path';
 import { expect, test } from '@playwright/test';
 import { readRecords } from '../scripts/lib/records.mjs';
 import { LOCALES } from '../src/i18n/locales.mjs';
+import { COMPANY } from '../src/site.config.mjs';
 import { buildRoutes, hrefOf } from '../src/lib/routes.mjs';
 
 // Owner's decision of 26 Dec 2026: the public site carries only real data. Search engines and AI
@@ -161,4 +162,25 @@ test('stripping leaves no demo mark, no raw Markdown link and no unresolved reco
     if (/<a\b[^>]*data-demo-link/.test(f.raw)) found.push(`${f.file}: unwrapped link left`);
   }
   expect(found.slice(0, 40), `${found.length} findings`).toEqual([]);
+});
+
+// The legal pages name the controller. The name comes from COMPANY, never from the German sample company.
+test('no built file names the sample company, and the privacy and cookie pages name the real controller', () => {
+  const sample = /Musterfirma|Musterstra(ß|ss)e|Musterstadt|datenschutz@example\.com/i;
+  expect(FILES.filter((f) => sample.test(f.text) || sample.test(f.raw)).map((f) => f.file)).toEqual([]);
+  for (const id of ['privacy', 'cookies']) {
+    for (const route of ALL_ROUTES.filter((r: any) => r.type === 'page' && r.recordId === id)) {
+      const file = FILES.find((f) => f.file === `${route.path.replace(/^\//, '')}.html`);
+      expect(file, route.path).toBeTruthy();
+      const main = textOf(file!.raw.match(/<main[\s\S]*?<\/main>/)?.[0] ?? '');
+      expect(main, `${route.path}: company name`).toContain(plainPunctuation(COMPANY.legal_company_name));
+      expect(main, `${route.path}: company address`).toContain(plainPunctuation(COMPANY.registered_address));
+    }
+  }
+});
+
+// Measurement services load after consent (src/scripts/measurement.ts), so no page may deny them outright.
+test('no built file claims that the site never uses cookies or analytics', () => {
+  const denial = /Bu site çerez kullanmaz\.|Diese Website setzt keine Cookies und|This site sets no cookies and/;
+  expect(FILES.filter((f) => denial.test(f.text)).map((f) => f.file)).toEqual([]);
 });

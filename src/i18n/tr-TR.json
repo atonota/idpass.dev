@@ -42,7 +42,7 @@
     "legal": "Yasal metinler",
     "cookieSettings": "Çerez ayarları",
     "notLive": "{product} ücretli satışa henüz açılmadı.",
-    "noCookies": "Bu site çerez kullanmaz. Bu site analiz ya da reklam hizmeti yüklemez.",
+    "cookies": "Bu site yalnız onayınızla çerez kullanır. Ölçüm hizmetleri de yalnız onayınızla yüklenir.",
     "checked": "Metinler {date} günü proje belgeleriyle karşılaştırıldı.",
     "copyright": "© {year} {company}"
   },

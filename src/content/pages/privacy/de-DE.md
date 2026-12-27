@@ -4,14 +4,17 @@ nav: "Datenschutzhinweis"
 summary: "Welche personenbezogenen Daten bei Ihrem Besuch anfallen. Messdienste laufen nur mit Ihrer Einwilligung."
 path: "/rechtliches/datenschutz"
 status: "published"
-demo: true
 ---
 
 Dieser Hinweis gilt nur für diese Website, nicht für das Produkt {{PRODUCT_NAME}}. Er erklärt nach der Datenschutz-Grundverordnung (DSGVO), welche personenbezogenen Daten bei Ihrem Besuch anfallen.
 
 ## Verantwortlicher
 
-Verantwortlich für diese Website ist die Musterfirma GmbH, Musterstraße 1, 12345 Musterstadt, Deutschland. Sie erreichen uns unter datenschutz@example.com.
+Verantwortlich für diese Website ist die **{{COMPANY_NAME}}** Die Anschrift lautet:
+
+{{COMPANY_ADDRESS}}
+
+Sie erreichen uns per Post unter dieser Adresse. Nennen Sie als Empfänger bitte {{COMPANY_NAME}}
 
 ## Das Wichtigste in Kürze
 
@@ -61,6 +64,6 @@ Einige Links führen zu anderen Websites, zum Beispiel zu GitHub oder zur Projek
 
 ## Ihre Rechte
 
-Sie haben das Recht auf Auskunft, Berichtigung, Löschung und Einschränkung der Verarbeitung. Sie können der Verarbeitung widersprechen und Ihre Daten übertragen lassen. Außerdem können Sie sich bei einer Datenschutz-Aufsichtsbehörde beschweren. Schreiben Sie uns dazu an datenschutz@example.com.
+Sie haben das Recht auf Auskunft, Berichtigung, Löschung und Einschränkung der Verarbeitung. Sie können der Verarbeitung widersprechen und Ihre Daten übertragen lassen. Außerdem können Sie sich bei einer Datenschutz-Aufsichtsbehörde beschweren. Schreiben Sie uns dazu per Post an die Adresse im Abschnitt „Verantwortlicher“.
 
-Stand: {{date:2026-12-26}}
+Stand: {{date:2026-12-27}}

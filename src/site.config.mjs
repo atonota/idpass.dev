@@ -180,6 +180,9 @@ export const PLACEHOLDERS = {
   SDK_PACKAGE: `@${GITHUB_ORG}/idpass`,
   CORECORE_REPO: REPOS.corecore.name,
   HOSTING_NAME: HOSTING.name,
+  /** The controller named on the privacy and cookie pages. */
+  COMPANY_NAME: COMPANY.legal_company_name,
+  COMPANY_ADDRESS: COMPANY.registered_address,
 };
 
 /** Outside addresses the Markdown bodies may link as ext:<key>. */

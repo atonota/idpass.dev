@@ -11,7 +11,7 @@ Bu politika, sitenin çerezleri ve benzer teknikleri nasıl ele aldığını anl
 
 ## Bugünkü durum
 
-Bu site ziyaretleri üç hizmetle ölçer: Google Analytics 4, Yandex Metrica ve Microsoft Clarity. Site bu hizmetleri Google Tag Manager ile yükler. Tag Manager yalnız bildirimde ölçüme ya da pazarlamaya izin verince yüklenir. Üç ölçüm hizmeti yalnız ölçüme izin verirseniz çalışır. İzin vermezseniz site hiçbir çerez bırakmaz. Site bu sağlayıcılardan hiçbir şey de yüklemez. Onayınızı sayfanın altındaki “Çerez ayarları” bağlantısıyla istediğiniz an geri alabilirsiniz.
+Bu site ziyaretleri üç hizmetle ölçer: Google Analytics 4, Yandex Metrica ve Microsoft Clarity. Site bu hizmetleri Google Tag Manager ile yükler. Tag Manager yalnız bildirimde ölçüme ya da pazarlamaya izin verince yüklenir. Üç ölçüm hizmeti yalnız ölçüme izin verirseniz çalışır. İkisine de izin vermezseniz site hiçbir çerez bırakmaz. Site bu sağlayıcılardan hiçbir şey de yüklemez. Onayınızı sayfanın altındaki “Çerez ayarları” bağlantısıyla istediğiniz an geri alabilirsiniz.
 
 ## Çerez ve benzer teknikler nedir?
 
@@ -91,7 +91,7 @@ Bu site hiçbir reklam hizmeti kullanmaz. Pazarlamaya izin verirseniz site bunu 
 
 Zorunlu kayıtlar, sitenin istediğiniz biçimde çalışması için gereklidir. Bu kayıtların dayanağı, işleyen bir siteye olan meşru menfaatimizdir.
 
-Bütün ölçüm ve pazarlama hizmetleri açık rızanızı gerektirir. Türkiye'den gelen ziyaretçiler için dayanak KVKK'nın 5. maddesinin 1. fıkrasıdır. Yurt dışına aktarım KVKK'nın 9. maddesine göre yapılır. Yeterlilik kararı yoksa aktarım, Kurula bildirilmiş standart sözleşmelere dayanır. Avrupa Birliği'nden gelen ziyaretçiler için dayanak GDPR'ın 6. maddesinin 1. fıkrasının (a) bendidir.
+Bütün ölçüm ve pazarlama hizmetleri açık rızanızı gerektirir. Türkiye'den gelen ziyaretçiler için dayanak KVKK'nın 5. maddesinin 1. fıkrasıdır. Yurt dışına aktarım KVKK'nın 9. maddesine göre yapılır. Avrupa Birliği'nden gelen ziyaretçiler için dayanak GDPR'ın 6. maddesinin 1. fıkrasının (a) bendidir.
 
 ## Onayımı nasıl veririm, nasıl geri alırım?
 
@@ -127,10 +127,14 @@ GDPR'ın 15. ile 21. maddeleri de size benzer haklar tanır. Bir veri koruma kur
 
 ## İletişim
 
-Veri sorumlusu Musterfirma GmbH şirketidir. Şirket Musterstraße 1, 12345 Musterstadt, Almanya adresindedir. Çerezlerle ve veri korumayla ilgili sorularınızı datenschutz@example.com adresine yazabilirsiniz. Ziyaret sırasında işlenen diğer verileri [gizlilik bildirimi](page:privacy) anlatır.
+Veri sorumlusu **{{COMPANY_NAME}}** şirketidir. Şirketin adresi şudur:
+
+{{COMPANY_ADDRESS}}
+
+Çerezlerle ve veri korumayla ilgili sorularınızı bu adrese mektupla gönderebilirsiniz. Zarfa alıcı olarak {{COMPANY_NAME}} yazın. Ziyaret sırasında işlenen diğer verileri [gizlilik bildirimi](page:privacy) anlatır.
 
 ## Değişiklikler
 
 Yeni bir hizmet eklersek bu politikayı önceden güncelleriz. Bir sağlayıcıyı ya da bir süreyi değiştirirsek de önceden güncelleriz. Önemli bir şey değişirse onayınızı yeniden isteriz.
 
-Politika en son {{date:2026-12-26}} tarihinde güncellendi.
+Politika en son {{date:2026-12-27}} tarihinde güncellendi.

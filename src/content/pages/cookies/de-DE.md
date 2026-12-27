@@ -9,9 +9,9 @@ demo: true
 
 Diese Richtlinie erklärt nach der Datenschutz-Grundverordnung (DSGVO), dem Telekommunikation-Digitale-Dienste-Datenschutz-Gesetz (TDDDG) und dem türkischen Gesetz Nr. 6698 über den Schutz personenbezogener Daten (KVKK), wie diese Website mit Cookies und ähnlichen Techniken umgeht. Sie gilt nur für diese Website, nicht für das Produkt {{PRODUCT_NAME}}.
 
-## Der heutige Stand in einem Satz
+## Der heutige Stand
 
-Diese Website misst Besuche mit Google Analytics 4, Yandex Metrica und Microsoft Clarity und lädt alle drei über den Google Tag Manager. Der Tag Manager lädt erst, wenn Sie im Banner Analyse oder Marketing erlauben. Die drei Messdienste laufen nur, wenn Sie Analyse erlauben. Bis dahin setzt die Website kein Cookie und lädt nichts von diesen Anbietern. Ihre Einwilligung widerrufen Sie jederzeit über den Link „Cookie-Einstellungen“ im Seitenfuß.
+Diese Website misst Besuche mit Google Analytics 4, Yandex Metrica und Microsoft Clarity und lädt alle drei über den Google Tag Manager. Der Tag Manager lädt erst, wenn Sie im Banner Analyse oder Marketing erlauben. Die drei Messdienste laufen nur, wenn Sie Analyse erlauben. Solange Sie beides nicht erlauben, setzt die Website kein Cookie und lädt nichts von diesen Anbietern. Ihre Einwilligung widerrufen Sie jederzeit über den Link „Cookie-Einstellungen“ im Seitenfuß.
 
 ## Was Cookies und ähnliche Techniken sind
 
@@ -117,10 +117,14 @@ Nach Art. 15 bis 21 DSGVO haben Sie das Recht auf Auskunft, Berichtigung, Lösch
 
 ## Kontakt
 
-Verantwortlich ist die Musterfirma GmbH, Musterstraße 1, 12345 Musterstadt, Deutschland. Fragen zu Cookies und zum Datenschutz beantworten wir unter datenschutz@example.com. Welche Daten beim Besuch sonst anfallen, erklärt der [Datenschutzhinweis](page:privacy).
+Verantwortlich ist die **{{COMPANY_NAME}}** Die Anschrift lautet:
+
+{{COMPANY_ADDRESS}}
+
+Bei Fragen zu Cookies und zum Datenschutz schreiben Sie uns bitte per Post an diese Adresse. Nennen Sie als Empfänger bitte {{COMPANY_NAME}} Welche Daten beim Besuch sonst anfallen, erklärt der [Datenschutzhinweis](page:privacy).
 
 ## Änderungen
 
 Bevor wir einen Dienst hinzufügen oder einen Anbieter oder eine Laufzeit ändern, passen wir diese Richtlinie an. Ändert sich etwas Wesentliches, fragen wir Sie erneut nach Ihrer Einwilligung.
 
-Stand: {{date:2026-12-26}}
+Stand: {{date:2026-12-27}}

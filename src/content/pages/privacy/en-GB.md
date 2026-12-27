@@ -4,14 +4,17 @@ nav: "Privacy notice"
 summary: "Which personal data this website processes when you visit. Measurement services run only with your consent."
 path: "/legal/privacy"
 status: "published"
-demo: true
 ---
 
 This notice covers this website only, not the product {{PRODUCT_NAME}}. It explains, under the UK GDPR and the EU General Data Protection Regulation (GDPR), which personal data is processed when you visit.
 
 ## Controller
 
-The controller for this website is Musterfirma GmbH, Musterstraße 1, 12345 Musterstadt, Germany. You can reach us at datenschutz@example.com.
+The controller for this website is **{{COMPANY_NAME}}** The company's address is:
+
+{{COMPANY_ADDRESS}}
+
+You can reach us by post at this address. Please address your letter to {{COMPANY_NAME}}
 
 ## The key points
 
@@ -53,7 +56,7 @@ Data may be transferred to countries outside the European Union, the UK and Tür
 
 ## Forms
 
-In this version, the forms send no data. After you submit a form, you only see a confirmation page. Once a recipient for the forms is set up, your details go only to the operator of this website. The operator uses them only to answer your request. We will update this notice at that point.
+In this version, the forms send no data. After you submit a form, you only see a confirmation page. Once a recipient for the forms is set up, your details go only to us. We use them only to answer your request. We will update this notice at that point.
 
 ## Links to other websites
 
@@ -61,6 +64,6 @@ Some links lead to other websites, for example to GitHub or to the project docum
 
 ## Your rights
 
-You have the right of access, rectification, erasure and restriction of processing. You may object to processing and ask for your data to be transferred. You can also complain to a data protection supervisory authority. To use these rights, write to us at datenschutz@example.com.
+You have the right of access, rectification, erasure and restriction of processing. You may object to processing and ask for your data to be transferred. You can also complain to a data protection supervisory authority. To use these rights, write to us by post at the address in the “Controller” section.
 
-Last updated: {{date:2026-12-26}}
+Last updated: {{date:2026-12-27}}

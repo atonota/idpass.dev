@@ -11,7 +11,7 @@ This policy explains how this website handles cookies and similar technologies u
 
 ## Where things stand today
 
-This website measures visits with Google Analytics 4, Yandex Metrica and Microsoft Clarity. It loads all three through Google Tag Manager. Tag Manager loads only after you allow analytics or marketing in the banner. The three measurement services run only if you allow analytics. Until then, the website sets no cookie and loads nothing from these providers. You can withdraw your consent at any time with the “Cookie settings” link in the footer.
+This website measures visits with Google Analytics 4, Yandex Metrica and Microsoft Clarity. It loads all three through Google Tag Manager. Tag Manager loads only after you allow analytics or marketing in the banner. The three measurement services run only if you allow analytics. If you allow neither, the website sets no cookie and loads nothing from these providers. You can withdraw your consent at any time with the “Cookie settings” link in the footer.
 
 ## What cookies and similar technologies are
 
@@ -117,10 +117,14 @@ Under Articles 15 to 21 of the UK GDPR and the GDPR, you have the right of acces
 
 ## Contact
 
-The controller is Musterfirma GmbH, Musterstraße 1, 12345 Musterstadt, Germany. We answer questions about cookies and data protection at datenschutz@example.com. The [privacy notice](page:privacy) explains which other data is processed when you visit.
+The controller is **{{COMPANY_NAME}}** The company's address is:
+
+{{COMPANY_ADDRESS}}
+
+Please send questions about cookies and data protection by post to this address. Please address your letter to {{COMPANY_NAME}} The [privacy notice](page:privacy) explains which other data is processed when you visit.
 
 ## Changes
 
 Should we add a service, change a provider or alter a lifetime, we will update this policy beforehand. If anything material changes, we will ask for your consent again.
 
-Last updated: {{date:2026-12-26}}
+Last updated: {{date:2026-12-27}}

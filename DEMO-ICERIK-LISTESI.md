@@ -6,7 +6,7 @@ Sitede örnek içerik vardır. Örnek içerik gerçek değildir. Yayından önce
 
 Bu liste bir yayın engeli değildir. Liste, gerçek bilgiyle değiştirmeniz gereken içeriği gösterir.
 
-Listede 261 madde var.
+Listede 257 madde var.
 
 ## Ayarlar
 
@@ -164,7 +164,7 @@ Fotoğrafların kaynakları `GORSEL-KAYNAKLARI.md` dosyasındadır. Fotoğrafı 
 
 ### pages/cookies
 
-- [ ] Kayıt verisi: `src/content/pages/cookies/record.json`. İçinde 3 demo liste öğesi var. Not: Draft cookie policy awaiting legal review. Real since the owner's decision of 26 Dec 2026: after analytics or marketing consent the site loads Google Tag Manager (container in src/site.config.mjs), which loads Google Analytics 4, Yandex Metrica and Microsoft Clarity; before consent nothing loads and no cookie is set. The consent choice and the theme live only in local storage (idpass-consent, idpass-theme). Cookie names and lifetimes follow the vendors' own lists as checked on 26 Dec 2026 (Google Analytics help, Yandex Metrica cookie usage, Microsoft Clarity cookie list); check them again when a vendor changes. Demo: the transfer statements and the controller placeholder (Musterfirma GmbH, datenschutz@example.com).
+- [ ] Kayıt verisi: `src/content/pages/cookies/record.json`. İçinde 3 demo liste öğesi var. Not: Draft cookie policy awaiting legal review. Real since the owner's decision of 26 Dec 2026: after analytics or marketing consent the site loads Google Tag Manager (container in src/site.config.mjs), which loads Google Analytics 4, Yandex Metrica and Microsoft Clarity; before consent nothing loads and no cookie is set. The consent choice and the theme live only in local storage (idpass-consent, idpass-theme). Cookie names and lifetimes follow the vendors' own lists as checked on 26 Dec 2026 (Google Analytics help, Yandex Metrica cookie usage, Microsoft Clarity cookie list); check them again when a vendor changes. The controller comes from COMPANY in src/site.config.mjs (owner's data). There is no e-mail address yet, so the page gives the postal address. Demo: the transfer statements.
 - [ ] Almanca metin (yayında): `src/content/pages/cookies/de-DE.md`
 - [ ] İngilizce metin (yayında): `src/content/pages/cookies/en-GB.md`
 - [ ] Türkçe metin (yayında): `src/content/pages/cookies/tr-TR.md`
@@ -221,13 +221,6 @@ Fotoğrafların kaynakları `GORSEL-KAYNAKLARI.md` dosyasındadır. Fotoğrafı 
 - [ ] Almanca metin (yayında): `src/content/pages/partners/de-DE.md`
 - [ ] İngilizce metin (yayında): `src/content/pages/partners/en-GB.md`
 - [ ] Türkçe metin (yayında): `src/content/pages/partners/tr-TR.md`
-
-### pages/privacy
-
-- [ ] Kayıt verisi: `src/content/pages/privacy/record.json`. İçinde 3 demo liste öğesi var. Not: Only the controller (Musterfirma GmbH, address, datenschutz@example.com) is demo content. Everything else describes this static site truthfully: no cookies, no analytics, no third-party requests, self-hosted fonts, theme choice in local storage, hosting by the configured host, forms that send nothing until an endpoint is set.
-- [ ] Almanca metin (yayında): `src/content/pages/privacy/de-DE.md`
-- [ ] İngilizce metin (yayında): `src/content/pages/privacy/en-GB.md`
-- [ ] Türkçe metin (yayında): `src/content/pages/privacy/tr-TR.md`
 
 ### pages/products
 

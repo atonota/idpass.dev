@@ -4,7 +4,6 @@ nav: "Gizlilik bildirimi"
 summary: "Bu bildirim, siteyi ziyaret edince işlenen verileri anlatır. Ölçüm hizmetleri yalnız onayınızla çalışır."
 path: "/yasal/gizlilik"
 status: "published"
-demo: true
 ---
 
 Bu bildirim yalnız bu site için geçerlidir. Bildirim {{PRODUCT_NAME}} ürünü için geçerli değildir. Bildirim, siteyi ziyaret edince hangi kişisel verilerin işlendiğini anlatır. Kişisel veri, sizi tanımaya yarayan her bilgidir.
@@ -13,7 +12,11 @@ Bildirim 6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK) için hazırl
 
 ## Veri sorumlusu
 
-Veri sorumlusu, verilerinizi işleyen ve bundan sorumlu olan şirkettir. Bu sitenin veri sorumlusu Musterfirma GmbH şirketidir. Şirket Musterstraße 1, 12345 Musterstadt, Almanya adresindedir. Bize datenschutz@example.com adresinden ulaşabilirsiniz.
+Veri sorumlusu, verilerinizi işleyen ve bundan sorumlu olan şirkettir. Bu sitenin veri sorumlusu **{{COMPANY_NAME}}** şirketidir. Şirketin adresi şudur:
+
+{{COMPANY_ADDRESS}}
+
+Bize bu adrese mektup göndererek ulaşabilirsiniz. Zarfa alıcı olarak {{COMPANY_NAME}} yazın.
 
 ## Kısaca
 
@@ -43,7 +46,7 @@ Sayfanın altındaki “Çerez ayarları” bağlantısı bildirimi istediğiniz
 
 ## Ziyaret ölçümü
 
-Ölçüme ya da pazarlamaya izin verirseniz site Google Tag Manager'ı yükler. Ölçüme de izin verirseniz Tag Manager üç hizmeti yükler. Bu hizmetler sitenin nasıl kullanıldığını gösterir. Hizmetlerin sağlayıcıları şunlardır:
+Ölçüme ya da pazarlamaya izin verirseniz site Google Tag Manager'ı yükler. Ölçüme izin verirseniz Tag Manager üç hizmeti yükler. Bu hizmetler sitenin nasıl kullanıldığını gösterir. Hizmetlerin sağlayıcıları şunlardır:
 
 - Google Tag Manager ve Google Analytics 4 hizmetlerini Google Ireland Limited şirketi sağlar. Şirket İrlanda'nın Dublin kentindedir.
 - Yandex Metrica hizmetinin sağlayıcısı duruma göre değişir. GDPR ya da Birleşik Krallık hukuku geçerliyse sağlayıcı Air Smart Advertising Solutions FZ-LLC şirketidir. Öteki durumlarda sağlayıcı Rusya'daki YANDEX LLC şirketidir.
@@ -57,7 +60,7 @@ Veriler Türkiye ve Avrupa Birliği dışındaki ülkelere gidebilir. Örneğin 
 
 ## Formlar
 
-Bu sürümde formlar hiçbir veri göndermez. Formu gönderince yalnız bir onay sayfası açılır. İleride formlar için bir alıcı ayarlanabilir. O zaman bilgileriniz yalnız bu sitenin işletmecisine gider. İşletmeci bu bilgileri yalnız talebinizi yanıtlamak için kullanır. O zaman bu bildirimi de güncelleriz.
+Bu sürümde formlar hiçbir veri göndermez. Formu gönderince yalnız bir onay sayfası açılır. İleride formlar için bir alıcı ayarlanabilir. O zaman bilgileriniz yalnız bize gelir. Bu bilgileri yalnız talebinizi yanıtlamak için kullanırız. O zaman bu bildirimi de güncelleriz.
 
 ## Başka sitelere bağlantılar
 
@@ -74,8 +77,8 @@ KVKK'nın 11. maddesi ve GDPR size bazı haklar verir. Bu haklar şunlardır:
 - İşlemenin sınırlanmasını isteyebilirsiniz.
 - İşlemeye itiraz edebilirsiniz.
 - Verilerinizin başka bir yere aktarılmasını isteyebilirsiniz.
-- Bir veri koruma kurumuna şikâyette bulunabilirsiniz. Türkiye'de bu kurum Kişisel Verileri Koruma Kurulu'dur.
+- Bir veri koruma kurumuna şikâyette bulunabilirsiniz. Türkiye'de bu kurum Kişisel Verileri Koruma Kuruludur.
 
-Bu haklar için bize datenschutz@example.com adresinden yazın.
+Bu hakları kullanmak için bize mektup gönderin. Adresimiz “Veri sorumlusu” bölümündedir.
 
-Bildirim en son {{date:2026-12-26}} tarihinde güncellendi.
+Bildirim en son {{date:2026-12-27}} tarihinde güncellendi.
