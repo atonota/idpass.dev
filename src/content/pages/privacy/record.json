@@ -5,5 +5,5 @@
   "order": 11,
   "legal_draft": false,
   "demo": false,
-  "demo_note": "The controller comes from COMPANY in src/site.config.mjs (owner's data). There is no e-mail address yet, so the page gives the postal address. The rest describes this static site; the services that load after consent are on the cookie page."
+  "demo_note": "The controller comes from COMPANY in src/site.config.mjs (owner's data). The contact address is COMPANY.support_email; the postal address stays as well. The rest describes this static site; the services that load after consent are on the cookie page."
 }

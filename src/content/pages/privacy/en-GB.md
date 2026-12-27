@@ -14,7 +14,9 @@ The controller for this website is **{{COMPANY_NAME}}** The company's address is
 
 {{COMPANY_ADDRESS}}
 
-You can reach us by post at this address. Please address your letter to {{COMPANY_NAME}}
+You can reach us by email at [{{SUPPORT_EMAIL}}](ext:supportEmail).
+
+You can also write to us by post at the company address above. Please address your letter to {{COMPANY_NAME}}
 
 ## The key points
 
@@ -66,6 +68,6 @@ Some links lead to other websites, for example to GitHub or to the project docum
 
 ## Your rights
 
-You have the right of access, rectification, erasure and restriction of processing. You may object to processing and ask for your data to be transferred. You can also complain to a data protection supervisory authority. To use these rights, write to us by post at the address in the “Controller” section.
+You have the right of access, rectification, erasure and restriction of processing. You may object to processing and ask for your data to be transferred. You can also complain to a data protection supervisory authority. To use these rights, write to us by email or by post. Both addresses are in the “Controller” section.
 
 Last updated: {{date:2026-12-27}}

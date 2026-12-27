@@ -116,13 +116,17 @@ The tables show how long each cookie lasts. The data a provider derives from its
 
 Under Articles 15 to 21 of the UK GDPR and the GDPR, you have the right of access, rectification, erasure, restriction of processing, data portability and objection. Article 11 of the KVKK grants you equivalent rights, such as learning whether and why data is processed and to whom it is passed at home or abroad. You may complain to a data protection supervisory authority: in the UK, the Information Commissioner's Office, and in Türkiye, the Personal Data Protection Authority.
 
+To use these rights, write to us by email or by post. Both addresses are in the “Contact” section.
+
 ## Contact
 
 The controller is **{{COMPANY_NAME}}** The company's address is:
 
 {{COMPANY_ADDRESS}}
 
-Please send questions about cookies and data protection by post to this address. Please address your letter to {{COMPANY_NAME}} The [privacy notice](page:privacy) explains which other data is processed when you visit.
+Please send questions about cookies and data protection to [{{SUPPORT_EMAIL}}](ext:supportEmail).
+
+You can also write to us by post at the company address above. Please address your letter to {{COMPANY_NAME}} The [privacy notice](page:privacy) explains which other data is processed when you visit.
 
 ## Changes
 

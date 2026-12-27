@@ -14,7 +14,9 @@ Verantwortlich für diese Website ist die **{{COMPANY_NAME}}** Die Anschrift lau
 
 {{COMPANY_ADDRESS}}
 
-Sie erreichen uns per Post unter dieser Adresse. Nennen Sie als Empfänger bitte {{COMPANY_NAME}}
+Sie erreichen uns per E-Mail unter [{{SUPPORT_EMAIL}}](ext:supportEmail).
+
+Sie können uns auch per Post unter der Anschrift oben schreiben. Nennen Sie als Empfänger bitte {{COMPANY_NAME}}
 
 ## Das Wichtigste in Kürze
 
@@ -66,6 +68,6 @@ Einige Links führen zu anderen Websites, zum Beispiel zu GitHub oder zur Projek
 
 ## Ihre Rechte
 
-Sie haben das Recht auf Auskunft, Berichtigung, Löschung und Einschränkung der Verarbeitung. Sie können der Verarbeitung widersprechen und Ihre Daten übertragen lassen. Außerdem können Sie sich bei einer Datenschutz-Aufsichtsbehörde beschweren. Schreiben Sie uns dazu per Post an die Adresse im Abschnitt „Verantwortlicher“.
+Sie haben das Recht auf Auskunft, Berichtigung, Löschung und Einschränkung der Verarbeitung. Sie können der Verarbeitung widersprechen und Ihre Daten übertragen lassen. Außerdem können Sie sich bei einer Datenschutz-Aufsichtsbehörde beschweren. Schreiben Sie uns dazu per E-Mail oder per Post. Beide Adressen stehen im Abschnitt „Verantwortlicher“.
 
 Stand: {{date:2026-12-27}}

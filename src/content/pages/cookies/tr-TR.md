@@ -126,13 +126,17 @@ KVKK'nın 11. maddesi size şu hakları verir:
 
 GDPR'ın 15. ile 21. maddeleri de size benzer haklar tanır. Bir veri koruma kurumuna şikâyette bulunabilirsiniz. Türkiye'de bu kurum Kişisel Verileri Koruma Kuruludur.
 
+Bu hakları kullanmak için bize e-posta ya da mektup gönderin. İki adresimiz de “İletişim” bölümündedir.
+
 ## İletişim
 
 Veri sorumlusu **{{COMPANY_NAME}}** şirketidir. Şirketin adresi şudur:
 
 {{COMPANY_ADDRESS}}
 
-Çerezlerle ve veri korumayla ilgili sorularınızı bu adrese mektupla gönderebilirsiniz. Zarfa alıcı olarak {{COMPANY_NAME}} yazın. Ziyaret sırasında işlenen diğer verileri [gizlilik bildirimi](page:privacy) anlatır.
+Çerezlerle ve veri korumayla ilgili sorularınızı [{{SUPPORT_EMAIL}}](ext:supportEmail) adresine yazın.
+
+Şirketin yukarıdaki posta adresine mektup da gönderebilirsiniz. Zarfa alıcı olarak {{COMPANY_NAME}} yazın. Ziyaret sırasında işlenen diğer verileri [gizlilik bildirimi](page:privacy) anlatır.
 
 ## Değişiklikler
 
