@@ -115,7 +115,7 @@ test.describe('without JavaScript', () => {
 test.describe('consent banner', () => {
   test.use({ storageState: NO_CONSENT });
 
-  test('appears from the bottom, covers 30 to 45 % of the view, inverse theme, equal answers', async ({ page }) => {
+  test('appears from the bottom, covers 30 to 45 % of the view, equal answers', async ({ page }) => {
     for (const size of [
       { width: 320, height: 568 },
       { width: 390, height: 844 },
@@ -148,18 +148,14 @@ test.describe('consent banner', () => {
     }
   });
 
-  test('inverse colours: dark on the light theme, light on the dark theme', async ({ page }) => {
-    const lum = (rgb: string) => {
-      const [r, g, b] = rgb.match(/\d+(\.\d+)?/g)!.slice(0, 3).map(Number);
-      return (0.2126 * r + 0.7152 * g + 0.0722 * b) / 255;
-    };
+  // From the UX findings the owner approved in December 2026: the brand's cream in both themes. Its edge against light and dark
+  // sections is measured in consent-look.spec.ts.
+  test('colours: the cream of the brand on the light and on the dark theme', async ({ page }) => {
     for (const scheme of ['light', 'dark'] as const) {
       await page.emulateMedia({ colorScheme: scheme });
       await open(page, pathOf('page:home', 'en-GB'));
       const bannerBg = await page.locator('[data-consent-banner]').evaluate((el) => getComputedStyle(el).backgroundColor);
-      const pageBg = await page.evaluate(() => getComputedStyle(document.body).backgroundColor);
-      if (scheme === 'light') expect(lum(bannerBg)).toBeLessThan(lum(pageBg));
-      else expect(lum(bannerBg)).toBeGreaterThan(lum(pageBg));
+      expect(bannerBg, scheme).toBe('rgb(245, 242, 234)');
       expect(await axe(page), scheme).toEqual([]);
     }
   });
