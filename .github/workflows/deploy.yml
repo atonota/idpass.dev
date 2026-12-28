@@ -34,6 +34,7 @@ jobs:
         env:
           SITE_URL: https://idpass.dev
           SITE_BASE: ''
+      - run: node --test tests/atonota.test.mjs tests/company-status.test.mjs
       # Findability check (bulunabilirlik package): fails when a crawler is blocked, an AI-training
       # reservation appears, a page has no real content without JavaScript, JSON-LD is invalid,
       # hreflang is not reciprocal, a canonical or sitemap entry is missing, or llms.txt is stale.

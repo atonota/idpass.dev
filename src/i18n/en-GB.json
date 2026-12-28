@@ -1,4 +1,7 @@
 {
+  "productStatus": {
+    "checked": "We checked the status of both products on {date}."
+  },
   "entity": {
     "description": "{product} is a shared sign-in service for applications."
   },
