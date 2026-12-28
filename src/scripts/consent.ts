@@ -46,6 +46,24 @@ export function setupConsent() {
   // True from the opening until a decision. A press on the banner that is already closing does nothing.
   let shown = false;
   let titleWaits = false;
+  const headerHeight = () => document.querySelector<HTMLElement>('.site-header')?.offsetHeight ?? 0;
+  // The page stays where it is when the focus goes back. Left to itself the browser scrolls the focused
+  // element into the part of the view above the banner (scroll-padding), and that part can be tiny or gone.
+  // Only a footer link that is out of view is brought back, to the middle: clear of the header.
+  const focusBack = () => {
+    if (!back) return;
+    back.focus({ preventScroll: true });
+    if (back.id === 'main') return;
+    const { top, bottom } = back.getBoundingClientRect();
+    if (top < headerHeight() || bottom > innerHeight) scrollTo({ top: scrollY + (top + bottom - innerHeight) / 2, behavior: 'instant' });
+  };
+  // At the end of the page the main content and its focus bar are above the view or behind the header. A
+  // keyboard user then goes to the footer link that reopens the banner.
+  const restingPlace = () => {
+    const main = document.getElementById('main');
+    const gone = root.hasAttribute('data-kbd') && !!main && main.getBoundingClientRect().bottom < headerHeight() + 8;
+    return (gone && document.querySelector<HTMLElement>('footer [data-consent-open]')) || main;
+  };
   // The title can take the focus only once the banner is visible.
   const focusTitle = () => {
     if (!titleWaits || !banner.classList.contains('is-open')) return;
@@ -87,7 +105,7 @@ export function setupConsent() {
     shown = false;
     const current = ++turn;
     const hadFocus = banner.contains(document.activeElement);
-    back = opener ?? document.getElementById('main');
+    back = opener ?? restingPlace();
     banner.classList.remove('is-open');
     const done = () => {
       if (current !== turn) return;
@@ -100,7 +118,7 @@ export function setupConsent() {
     if (slide > 0) setTimeout(done, slide + 20);
     else done();
     // Safari does not focus a clicked button, so a banner opened from the footer link always returns there.
-    if (hadFocus || opener) back?.focus();
+    if (hadFocus || opener) focusBack();
     opener = null;
   };
   const save = (analytics: boolean, marketing: boolean) => {
@@ -118,7 +136,7 @@ export function setupConsent() {
   // The closing banner takes no focus: neither a second press nor the Tab key may move it away from
   // where it returned to, because it would vanish together with the banner.
   banner.addEventListener('focusin', () => {
-    if (!shown) back?.focus();
+    if (!shown) focusBack();
   });
   banner.addEventListener('mousedown', (e) => {
     if (!shown) e.preventDefault();

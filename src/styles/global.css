@@ -245,10 +245,11 @@ strong {
   box-shadow: none;
 }
 
-/* Links: a thick underline in the focus colour. Without script the browser's keyboard heuristics
+/* Links, and headings that take the focus from a script (the title of the consent banner): a thick
+   underline in the focus colour. Without script the browser's keyboard heuristics
    decide when :focus-visible applies, so keyboard users still see the mark. */
-:root:not(.js) a[href]:focus-visible,
-:root[data-kbd] a[href]:focus-visible {
+:root:not(.js) :is(a[href], h2[tabindex='-1']):focus-visible,
+:root[data-kbd] :is(a[href], h2[tabindex='-1']):focus-visible {
   text-decoration-line: underline;
   text-decoration-thickness: var(--focus-bar);
   text-decoration-color: var(--focus-color);
@@ -285,10 +286,38 @@ strong {
   border-radius: var(--r-pill);
 }
 
+/* The main content takes the focus from the skip link and after a cookie decision. It is taller than the
+   screen, so its bar is drawn above the content and stays at the top of the visible part, below the
+   sticky header. It takes no room; the line in the ground colour keeps it visible on any picture. */
+:root:not(.js) main:focus-visible::before,
+:root[data-kbd] main:focus-visible::before {
+  content: "";
+  display: block;
+  position: sticky;
+  inset-block-start: var(--sticky-top, 0px);
+  z-index: var(--z-focus-main);
+  block-size: var(--focus-bar);
+  margin-block-end: calc(-1 * var(--focus-bar));
+  background: var(--c-focus);
+  box-shadow: 0 var(--focus-bar) 0 var(--c-bg);
+}
+
 @media (forced-colors: active) {
   :root:not(.js) :focus-visible,
   :root[data-kbd] :focus-visible {
     outline: 2px solid CanvasText;
+  }
+
+  /* The outline of the whole main content would lie off the screen: the bar carries it instead. */
+  :root:not(.js) main:focus-visible,
+  :root[data-kbd] main:focus-visible {
+    outline: none;
+  }
+
+  :root:not(.js) main:focus-visible::before,
+  :root[data-kbd] main:focus-visible::before {
+    outline: 2px solid CanvasText;
+    outline-offset: -2px;
   }
 }
 
@@ -1672,9 +1701,17 @@ main:has(> .band:last-child) + footer.site-footer {
   margin-block-start: 0;
 }
 
-/* Sticky header (header.ts): linked and focused content scrolls clear of the header's visible part. */
+/* Sticky header (header.ts): linked and focused content scrolls clear of the header's visible part.
+   --sticky-top is the first free line of the view: below the header, or below the reading-progress line
+   where the header does not stick. */
+:root:has(.reading-progress) {
+  --sticky-top: var(--focus-bar);
+}
+
 :root.js:not(.header-tall) {
-  scroll-padding-top: calc(var(--header-h, 0px) - var(--header-tuck) + var(--sp-3));
+  /* Never above the screen: the 404 page has no sticky header, so no height is measured there. */
+  --sticky-top: max(0px, var(--header-h, 0px) - var(--header-tuck));
+  scroll-padding-top: calc(var(--sticky-top) + var(--sp-3));
 }
 
 /* ---------- Tables on narrow screens (owner's decision, 25 December 2026) ----------

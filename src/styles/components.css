@@ -1287,7 +1287,7 @@
   }
 }
 
-/* ---------- Consent banner (inverse theme, from the bottom, 30 to 45 % of the view) ---------- */
+/* ---------- Consent banner (cream paper in both themes, from the bottom, 30 to 45 % of the view) ---------- */
 
 .consent {
   position: fixed;
@@ -1305,10 +1305,12 @@
   overflow: hidden;
   border-start-start-radius: var(--r-lg);
   border-start-end-radius: var(--r-lg);
-  background: var(--c-inverse);
-  color: var(--c-inverse-ink);
+  background: var(--c-paper);
+  color: var(--c-paper-ink);
+  /* Its scroll bar belongs to the light surface. */
+  color-scheme: light;
   box-shadow: var(--sh-3);
-  --focus-color: var(--c-inverse-ink);
+  --focus-color: var(--c-paper-ink);
   transform: translateY(100%);
   visibility: hidden;
   /* Visibility switches at once when the banner opens and only after the slide when it closes. */
@@ -1389,11 +1391,11 @@ body:has(.consent:not([hidden])) {
 
 .consent p,
 .consent .small {
-  color: var(--c-inverse-ink-2);
+  color: var(--c-paper-ink-2);
 }
 
 .consent a {
-  color: var(--c-inverse-ink);
+  color: var(--c-paper-ink);
 }
 
 .consent-settings {
@@ -1407,20 +1409,20 @@ body:has(.consent:not([hidden])) {
 }
 
 .consent .choice {
-  background: var(--c-inverse-soft);
-  --control-on: var(--c-inverse-accent);
-  --control-mark: var(--c-inverse-on-accent);
-  --control-line: var(--c-inverse-ink-2);
-  --control-ground: var(--c-inverse);
+  background: var(--c-paper-soft);
+  --control-on: var(--c-paper-accent);
+  --control-mark: var(--c-paper-on-accent);
+  --control-line: var(--c-paper-ink-2);
+  --control-ground: var(--c-paper);
 }
 
 .consent .choice-text {
-  color: var(--c-inverse-ink);
+  color: var(--c-paper-ink);
 }
 
 .consent .choice input:disabled:checked {
-  border-color: var(--c-inverse-ink-2);
-  background: var(--c-inverse-ink-2);
+  border-color: var(--c-paper-ink-2);
+  background: var(--c-paper-ink-2);
 }
 
 /* The two answers stay in view at the banner's lower edge, even while its text scrolls. */
@@ -1431,7 +1433,7 @@ body:has(.consent:not([hidden])) {
   gap: var(--sp-3);
   /* The bottom edge clears the home indicator of phones without a button (safe area). */
   padding-block: var(--sp-4) var(--consent-pad-end);
-  background: var(--c-inverse);
+  background: var(--c-paper);
 }
 
 .consent-actions .btn {
@@ -1461,27 +1463,32 @@ body:has(.consent:not([hidden])) {
   }
 }
 
-.btn-consent {
-  background: var(--c-inverse-accent);
-  color: var(--c-inverse-on-accent);
-  --focus-color: var(--c-inverse-on-accent);
+/* The yellow of the main buttons is too light to stand out from the cream alone, so every answer has the
+   same even edge as a form field (3:1). The padding gives up the width of that edge. */
+.btn-consent,
+.btn-consent-quiet {
+  border: var(--line-w) solid var(--c-paper-line);
+  padding: calc(var(--sp-2) - var(--line-w)) calc(var(--sp-5) - var(--line-w));
 }
 
 .btn-consent-quiet {
-  background: var(--c-inverse-soft);
-  color: var(--c-inverse-ink);
-  --focus-color: var(--c-inverse-ink);
+  background: var(--c-paper-soft);
+  color: var(--c-paper-ink);
+  --focus-color: var(--c-paper-ink);
 }
 
 @media (hover: hover) {
-  .btn-consent:hover {
-    background: var(--c-inverse-accent-hover);
-    color: var(--c-inverse-on-accent);
-  }
-
   .btn-consent-quiet:hover {
-    color: var(--c-inverse-ink);
+    color: var(--c-paper-ink);
     box-shadow: var(--sh-2);
+  }
+}
+
+/* System colours take the shadow away: a line marks the banner's edge. */
+@media (forced-colors: active) {
+  .consent {
+    outline: var(--line-w) solid CanvasText;
+    outline-offset: calc(-1 * var(--line-w));
   }
 }
 
@@ -1538,7 +1545,7 @@ body:has(.consent:not([hidden])) {
 
   /* Below the sticky header (header.ts measures it). */
   :root.js:not(.header-tall) .doc-aside {
-    inset-block-start: calc(var(--header-h, 0px) - var(--header-tuck) + var(--sp-5));
+    inset-block-start: calc(var(--sticky-top) + var(--sp-5));
   }
 }
 
