@@ -1,51 +1,17 @@
-// Small enhancements on top of plain HTML: theme button, menu disclosure, dropdown menus, keyboard
-// access to boxes that scroll sideways. Each part works on its own; a missing element just skips
-// that part. The forms have their own module (form.ts), loaded only by pages that show one.
+// Small enhancements on top of plain HTML: menu disclosure, dropdown menus, keyboard access to boxes
+// that scroll sideways. Each part works on its own; a missing element just skips that part. The theme
+// button has its script next to it (Header.astro), so its name is right on the first paint. The forms have
+// their own module (form.ts), loaded only by pages that show one.
 import { startLanguageChoice } from 'bulunabilirlik/language';
-import { THEME_STORAGE_KEY } from '../site.config.mjs';
 import { setupConsent } from './consent';
 import { setupMeasurement } from './measurement';
 import { setupLogoMarks } from './logo-mark';
 import { setupScrim } from './scrim';
+import { setupReadingPlace } from './reading-place.js';
 import { setupContents, setupReveal } from './reveal';
 import { setupStickyHeader } from './header';
 import { setupTabs } from './tabs';
 import { setupTableLists } from './table-list';
-
-type Theme = 'auto' | 'light' | 'dark';
-
-const root = document.documentElement;
-const NEXT: Record<Theme, Theme> = { auto: 'light', light: 'dark', dark: 'auto' };
-
-function currentTheme(): Theme {
-  const value = root.getAttribute('data-theme');
-  return value === 'light' || value === 'dark' ? value : 'auto';
-}
-
-function setupTheme() {
-  const button = document.querySelector<HTMLButtonElement>('.theme-toggle');
-  const label = button?.querySelector('.theme-label');
-  if (!button || !label) return;
-  const paint = () => {
-    const now = currentTheme();
-    button.dataset.state = now;
-    const next = NEXT[now];
-    label.textContent = button.dataset[`label${next[0].toUpperCase()}${next.slice(1)}` as 'labelLight'] ?? '';
-  };
-  button.addEventListener('click', () => {
-    const next = NEXT[currentTheme()];
-    if (next === 'auto') root.removeAttribute('data-theme');
-    else root.setAttribute('data-theme', next);
-    try {
-      if (next === 'auto') localStorage.removeItem(THEME_STORAGE_KEY);
-      else localStorage.setItem(THEME_STORAGE_KEY, next);
-    } catch {
-      // Storage can be blocked; the choice then lasts for this page only.
-    }
-    paint();
-  });
-  paint();
-}
 
 const visible = (el: HTMLElement) => el.offsetParent !== null || getComputedStyle(el).position === 'fixed';
 
@@ -137,13 +103,13 @@ function setupBands() {
 }
 
 setupStickyHeader();
-setupTheme();
 setupBands();
 setupMenus();
 setupScrollBoxes();
 setupTableLists();
 setupTabs();
 setupConsent();
+setupReadingPlace();
 setupMeasurement();
 setupLogoMarks();
 setupScrim();

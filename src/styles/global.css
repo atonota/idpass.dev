@@ -305,7 +305,7 @@ strong {
 @media (forced-colors: active) {
   :root:not(.js) :focus-visible,
   :root[data-kbd] :focus-visible {
-    outline: 2px solid CanvasText;
+    outline: var(--focus-outline) solid CanvasText;
   }
 
   /* The outline of the whole main content would lie off the screen: the bar carries it instead. */
@@ -316,7 +316,7 @@ strong {
 
   :root:not(.js) main:focus-visible::before,
   :root[data-kbd] main:focus-visible::before {
-    outline: 2px solid CanvasText;
+    outline: var(--focus-outline) solid CanvasText;
     outline-offset: -2px;
   }
 }
@@ -1873,6 +1873,6 @@ main:has(> .band:last-child) + footer.site-footer {
 @media (forced-colors: active) {
   :root[data-kbd] .table-list__item:focus-visible,
   :root[data-kbd] .table-sheet__close:focus-visible {
-    outline: 2px solid CanvasText;
+    outline: var(--focus-outline) solid CanvasText;
   }
 }
