@@ -1,4 +1,7 @@
 {
+  "productStatus": {
+    "checked": "Wir haben den Produktstatus am {date} geprüft."
+  },
   "entity": {
     "description": "{product} ist ein gemeinsamer Anmeldedienst für Anwendungen."
   },

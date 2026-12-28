@@ -1,4 +1,7 @@
 {
+  "productStatus": {
+    "checked": "Ürün durumlarını {date} günü kontrol ettik."
+  },
   "entity": {
     "description": "{product}, uygulamalar için ortak bir giriş hizmetidir."
   },

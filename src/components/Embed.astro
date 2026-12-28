@@ -29,6 +29,7 @@ interface Props {
 }
 
 const { name, record, locale, site } = Astro.props;
+const [beforeDate, afterDate] = t(locale, 'productStatus.checked', { date: '{date}' }).split('{date}');
 const KNOWN = ['capabilities', 'environments', 'flow', 'gallery', 'logos', 'offices', 'pricing', 'product-status', 'requirements', 'roadmap', 'security-report', 'stats', 'team', 'testimonials', 'timeline'];
 // "section:ID" renders the entry with that id from the record's sections list.
 const sectionId = name.startsWith('section:') ? name.slice(8) : null;
@@ -41,7 +42,7 @@ if (!sectionId && !KNOWN.includes(name)) throw new Error(`${record.type} ${recor
 {name === 'capabilities' && <Capabilities record={record} locale={locale} site={site} />}
 {name === 'product-status' && (
   <div data-product-status>
-    <p><time datetime={status.checkedAt}>{formatDate(locale, status.checkedAt)}</time></p>
+    <p>{beforeDate}<time datetime={status.checkedAt}>{formatDate(locale, status.checkedAt)}</time>{afterDate}</p>
     <ul>
       <li><strong>{CORECORE.name}</strong> · {status.products.corecore.labels[locale]}</li>
       <li><strong>{PRODUCT_NAME}</strong> · {status.products['idp-pass'].labels[locale]}</li>
