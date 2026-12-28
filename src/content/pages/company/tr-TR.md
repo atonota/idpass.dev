@@ -52,7 +52,7 @@ Bugün kim olduğumuzu birkaç sayıyla anlatalım.
 
 <div data-embed="timeline"></div>
 
-## Yatırımcımız
+## İki ürünü geliştiren şirket
 
 <!-- demo -->
 
@@ -62,7 +62,9 @@ AtonotA'nın neden yatırım yaptığını, paranın neye harcandığını ve y�
 
 <!-- /demo -->
 
-AtonotA, {{PRODUCT_NAME}} ve corecore ürünlerinin holding şirketidir. Holding kendini [atonota.com](ext:atonota) adresinde tanıtır.
+[AtonotA](ext:atonota), corecore ve {{PRODUCT_NAME}} ürünlerini geliştirir. AtonotA araştırma ve geliştirme yapar. Ayrıca şirket dışındaki teknoloji girişimlerine yatırım yapar. [Yatırım yaklaşımını inceleyin](ext:atonota/tr/yatirim-yaklasimi)
+
+<div data-embed="product-status"></div>
 
 ## {{PRODUCT_NAME}} ve corecore
 

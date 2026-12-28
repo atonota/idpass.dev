@@ -52,7 +52,7 @@ Work on {{PRODUCT_NAME}} began on {{date:2026-11-23}}. Since that day we have re
 
 <div data-embed="timeline"></div>
 
-## Our investor
+## The company behind both products
 
 <!-- demo -->
 
@@ -62,7 +62,9 @@ Why AtonotA invested, what the money pays for and how governance is arranged are
 
 <!-- /demo -->
 
-AtonotA is the holding company of {{PRODUCT_NAME}} and corecore. You can find out more about the holding company at [atonota.com](ext:atonota).
+[AtonotA](ext:atonota) develops its own products, corecore and {{PRODUCT_NAME}}. AtonotA conducts research and development and also invests in independent technology startups. [Explore the investment approach](ext:atonota/en-gb/investment-approach)
+
+<div data-embed="product-status"></div>
 
 ## {{PRODUCT_NAME}} and corecore
 
