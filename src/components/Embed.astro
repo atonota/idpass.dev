@@ -1,6 +1,6 @@
 ---
 import status from '../product-status.json';
-import { CORECORE, PRODUCT_NAME } from '../site.config.mjs';
+import { CORECORE, PRODUCT_NAME, STATUS_IDS } from '../site.config.mjs';
 // Renders one embed named in a Markdown body (<div data-embed="name"></div>). Unknown names stop the build.
 import { formatDate, t } from '../i18n/index.mjs';
 import type { Locale, Site, SiteRecord } from '../lib/content';
@@ -44,8 +44,8 @@ if (!sectionId && !KNOWN.includes(name)) throw new Error(`${record.type} ${recor
   <div data-product-status>
     <p>{beforeDate}<time datetime={status.checkedAt}>{formatDate(locale, status.checkedAt)}</time>{afterDate}</p>
     <ul>
-      <li><strong>{CORECORE.name}</strong> · {status.products.corecore.labels[locale]}</li>
-      <li><strong>{PRODUCT_NAME}</strong> · {status.products['idp-pass'].labels[locale]}</li>
+      <li><strong>{CORECORE.name}:</strong> {status.products[STATUS_IDS.product].labels[locale]}</li>
+      <li><strong>{PRODUCT_NAME}:</strong> {status.products[STATUS_IDS.identity].labels[locale]}</li>
     </ul>
   </div>
 )}
