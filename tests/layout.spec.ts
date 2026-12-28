@@ -1,5 +1,5 @@
 import { expect, test } from '@playwright/test';
-import { ALL_PATHS, ROUTES, SAMPLE_PATHS, VIEWPORTS, headerOverflow, open, overflowingBoxes, overlappingControls, pageOverflow, ready, smallText, widestElements } from './helpers';
+import { ALL_PATHS, ROUTES, SAMPLE_PATHS, VIEWPORTS, headerOverflow, open, overflowingBoxes, overlappingControls, pageOverflow, ready, smallText, standaloneControls, widestElements } from './helpers';
 
 // Mobile first: every page is accepted at 320 CSS px first, then the wider samples in order.
 // Chromium checks every page at every width; WebKit checks every page at 320 and 1366.
@@ -106,6 +106,19 @@ test.describe('enlarged text and short viewports', () => {
       }
     });
   }
+});
+
+test('controls are measured only after the page has stopped moving', async ({ page }) => {
+  // Larger text moves the blocks that still wait below the view. Read during that move, one group of
+  // links can show two different positions and seem to overlap.
+  await page.setViewportSize({ width: 320, height: 568 });
+  await open(page, SAMPLE_PATHS.find((p) => p.endsWith('/sitemap'))!);
+  await page.evaluate(() => {
+    document.documentElement.style.fontSize = '200%';
+  });
+  const measured = await standaloneControls(page);
+  await page.waitForTimeout(1000);
+  expect(measured).toEqual(await standaloneControls(page));
 });
 
 test.describe('German pages without a hyphenation dictionary, at 200 % root text on 320 px', () => {
