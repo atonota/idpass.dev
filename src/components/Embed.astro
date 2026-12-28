@@ -44,8 +44,8 @@ if (!sectionId && !KNOWN.includes(name)) throw new Error(`${record.type} ${recor
   <div data-product-status>
     <p>{beforeDate}<time datetime={status.checkedAt}>{formatDate(locale, status.checkedAt)}</time>{afterDate}</p>
     <ul>
-      <li><strong>{CORECORE.name}</strong> · {status.products.corecore.labels[locale]}</li>
-      <li><strong>{PRODUCT_NAME}</strong> · {status.products['idp-pass'].labels[locale]}</li>
+      <li><strong>{CORECORE.name}</strong> ({status.products.corecore.labels[locale]})</li>
+      <li><strong>{PRODUCT_NAME}</strong> ({status.products['idp-pass'].labels[locale]})</li>
     </ul>
   </div>
 )}
