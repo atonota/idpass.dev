@@ -397,6 +397,27 @@ test('a press right behind a link does not lead back to it', async ({ page, brow
   }
 });
 
+// The line begins with a link and the press lands on the room left of it: that link is the next one to read.
+test('a press left of a line that begins with a link: Tab goes to that link', async ({ page, browserName }) => {
+  await page.setViewportSize({ width: 1280, height: 800 });
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  await start(page, PLACES[0][1], false);
+  await page.evaluate(SENTENCE);
+  await page.evaluate(() => {
+    document.getElementById('words')!.outerHTML = '<p style="padding-left:80px"><a id="begin" href="#t"><b>first words</b></a> and more words</p>';
+    scrollTo({ top: document.getElementById('begin')!.getBoundingClientRect().top + scrollY - 300, behavior: 'instant' });
+  });
+  await page.waitForTimeout(300);
+  for (const [back, next] of [[false, 'begin'], [true, 'one']] as const) {
+    const box = (await page.locator('#begin').boundingBox())!;
+    await page.mouse.click(box.x - 20, box.y + box.height / 2);
+    await expect(page.locator('main')).toBeFocused();
+    await page.waitForTimeout(300);
+    await page.keyboard.press(key(browserName, back));
+    await expect(page.locator(`#${next}`), back ? 'Shift+Tab' : 'Tab').toBeFocused();
+  }
+});
+
 test('closed answers and hidden parts are no stops, and marks of the page itself stay', async ({ page, browserName }) => {
   await page.setViewportSize({ width: 1280, height: 800 });
   await page.emulateMedia({ reducedMotion: 'reduce' });
