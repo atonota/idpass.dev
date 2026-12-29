@@ -106,7 +106,12 @@
   translate: 0 var(--sp-3);
 }
 
+/* A block that rises is no anchor for the scroll position. WebKit takes the rise for a shift of the
+   content and moves the page by the same distance at the next layout, for example when the cookie
+   banner closes. That layout can come long after the rise has ended, so the rule must also cover
+   blocks that have already risen (.is-in). */
 :root.reveal [data-reveal] {
+  overflow-anchor: none;
   transition:
     opacity var(--dur) var(--ease),
     translate var(--dur) var(--ease),
