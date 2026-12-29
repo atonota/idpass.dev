@@ -5,7 +5,7 @@
 // keeps it a disclosure otherwise (German labels are the long case). The primary action is written
 // twice, first in the menu for phones and in the bar from 40rem on; a query shows one of them.
 import { t } from '../i18n/index.mjs';
-import { PRODUCT_NAME } from '../site.config.mjs';
+import { PRODUCT_NAME, THEME_STORAGE_KEY } from '../site.config.mjs';
 import type { Locale, Site } from '../lib/content';
 import { headerModel, languageOptions } from '../lib/nav';
 import LogoMark from './LogoMark.astro';
@@ -42,6 +42,36 @@ const isCurrent = (key: string) => key === routeKey;
           </svg>
           <span class="sr-only theme-label">{t(locale, 'theme.toLight')}</span>
         </button>
+        {/* Runs before the button is painted. From "system" the first press turns the theme that shows
+            around, so that press always changes something; the name says what the next press does. */}
+        <script is:inline define:vars={{ key: THEME_STORAGE_KEY }}>
+          const root = document.documentElement;
+          const button = document.querySelector('.theme-toggle');
+          const systemDark = matchMedia('(prefers-color-scheme: dark)');
+          const current = () => root.getAttribute('data-theme') ?? 'auto';
+          const next = () => {
+            const [first, second] = systemDark.matches ? ['light', 'dark'] : ['dark', 'light'];
+            return { auto: first, [first]: second, [second]: 'auto' }[current()];
+          };
+          const paint = () => {
+            button.dataset.state = current();
+            button.querySelector('.theme-label').textContent = button.getAttribute(`data-label-${next()}`);
+          };
+          button.addEventListener('click', () => {
+            const theme = next();
+            if (theme === 'auto') root.removeAttribute('data-theme');
+            else root.setAttribute('data-theme', theme);
+            try {
+              if (theme === 'auto') localStorage.removeItem(key);
+              else localStorage.setItem(key, theme);
+            } catch {
+              // Storage can be blocked; the choice then lasts for this page only.
+            }
+            paint();
+          });
+          systemDark.addEventListener('change', paint);
+          paint();
+        </script>
         <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="site-menu">
           <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
             <g stroke="currentColor" stroke-width="2" stroke-linecap="round">

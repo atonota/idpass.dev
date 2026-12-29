@@ -146,6 +146,7 @@
   /* Interaction */
   --hit: 44px;
   --focus-bar: 3px;
+  --focus-outline: 2px; /* high contrast only */
   /* The bar of the focused main content: over the shadow of the header (10), below open
      overlays. It starts where the header ends and never covers it. */
   --z-focus-main: 11;

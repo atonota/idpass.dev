@@ -62,7 +62,7 @@ Warum AtonotA investiert hat, wofür das Geld arbeitet und wie die Governance ge
 
 <!-- /demo -->
 
-[AtonotA](ext:atonota) entwickelt die eigenen Produkte corecore und {{PRODUCT_NAME}}. AtonotA betreibt Forschung und Entwicklung und investiert auch in externe Technologie-Start-ups. [Mehr zum Investmentansatz](ext:atonota/de/investmentansatz)
+[AtonotA](ext:atonota) entwickelt die eigenen Produkte {{CORECORE_NAME}} und {{PRODUCT_NAME}}. AtonotA betreibt Forschung und Entwicklung und investiert auch in externe Technologie-Start-ups. [Mehr zum Investmentansatz](ext:investmentApproachDe)
 
 <div data-embed="product-status"></div>
 
