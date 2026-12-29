@@ -62,7 +62,7 @@ AtonotA'nın neden yatırım yaptığını, paranın neye harcandığını ve y�
 
 <!-- /demo -->
 
-[AtonotA](ext:atonota), corecore ve {{PRODUCT_NAME}} ürünlerini geliştirir. AtonotA araştırma ve geliştirme yapar. Ayrıca şirket dışındaki teknoloji girişimlerine yatırım yapar. [Yatırım yaklaşımını inceleyin](ext:atonota/tr/yatirim-yaklasimi)
+[AtonotA](ext:atonota), {{CORECORE_NAME}} ve {{PRODUCT_NAME}} ürünlerini geliştirir. AtonotA araştırma ve geliştirme yapar. Ayrıca şirket dışındaki teknoloji girişimlerine yatırım yapar. [Yatırım yaklaşımını inceleyin](ext:investmentApproachTr)
 
 <div data-embed="product-status"></div>
 

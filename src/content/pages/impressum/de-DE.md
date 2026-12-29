@@ -14,8 +14,8 @@ status: "published"
 
 ## Steuerangaben
 
-- Finanzamt (Vergi Dairesi): {{COMPANY_TAX_OFFICE}}
-- Steuernummer (Vergi Kimlik Numarası, VKN): {{COMPANY_TAX_NUMBER}}
+- Finanzamt (<span lang="tr">Vergi Dairesi</span>): <span lang="tr">{{COMPANY_TAX_OFFICE}}</span>
+- Steuernummer (<span lang="tr">Vergi Kimlik Numarası</span>, VKN): {{COMPANY_TAX_NUMBER}}
 
 ## Kontakt
 

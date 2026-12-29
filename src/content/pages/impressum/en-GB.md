@@ -14,8 +14,8 @@ status: "published"
 
 ## Tax details
 
-- Tax office (Vergi Dairesi): {{COMPANY_TAX_OFFICE}}
-- Tax number (Vergi Kimlik Numarası, VKN): {{COMPANY_TAX_NUMBER}}
+- Tax office (<span lang="tr">Vergi Dairesi</span>): <span lang="tr">{{COMPANY_TAX_OFFICE}}</span>
+- Tax number (<span lang="tr">Vergi Kimlik Numarası</span>, VKN): {{COMPANY_TAX_NUMBER}}
 
 ## Contact
 

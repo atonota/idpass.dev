@@ -62,7 +62,7 @@ Why AtonotA invested, what the money pays for and how governance is arranged are
 
 <!-- /demo -->
 
-[AtonotA](ext:atonota) develops its own products, corecore and {{PRODUCT_NAME}}. AtonotA conducts research and development and also invests in independent technology startups. [Explore the investment approach](ext:atonota/en-gb/investment-approach)
+[AtonotA](ext:atonota) develops its own products, {{CORECORE_NAME}} and {{PRODUCT_NAME}}. AtonotA conducts research and development and also invests in independent technology startups. [Explore the investment approach](ext:investmentApproachEn)
 
 <div data-embed="product-status"></div>
 

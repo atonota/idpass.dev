@@ -189,6 +189,7 @@ export const PLACEHOLDERS = {
   PRODUCT_REPO: REPOS.product.name,
   /** The SDK package name of the product (docs/surum/0.1.0.md in the product repository). */
   SDK_PACKAGE: `@${GITHUB_ORG}/idpass`,
+  CORECORE_NAME: CORECORE.name,
   CORECORE_REPO: REPOS.corecore.name,
   HOSTING_NAME: HOSTING.name,
   /** The controller named on the privacy, cookie and legal notice pages. */
@@ -211,6 +212,9 @@ export const EXTERNAL_LINKS = {
   securityReport: SECURITY_REPORT_URL,
   hostingPrivacy: HOSTING.privacyUrl,
   atonota: ATONOTA.url,
+  investmentApproachDe: `${ATONOTA.url}/de/investmentansatz`,
+  investmentApproachEn: `${ATONOTA.url}/en-gb/investment-approach`,
+  investmentApproachTr: `${ATONOTA.url}/tr/yatirim-yaklasimi`,
   // Fact pages: ext:productFile/<path> opens a file of the product repository at PRODUCT_FACTS_COMMIT.
   productFile: `${REPOS.product.url}/blob/${PRODUCT_FACTS_COMMIT}`,
   productPull: `${REPOS.product.url}/pull`,
@@ -220,3 +224,6 @@ export const EXTERNAL_LINKS = {
   oktaHelp: VENDOR_DOCS.oktaHelp,
   okta: VENDOR_DOCS.okta,
 };
+
+// The keys of src/product-status.json. That file is the same in every site of the company, so it keeps its own ids.
+export const STATUS_IDS = { product: 'corecore', identity: 'idp-pass' };

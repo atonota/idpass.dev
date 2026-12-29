@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
+import { EXTERNAL_LINKS } from '../src/site.config.mjs';
 
 const cases = [
   ['de-DE', 'Forschung und Entwicklung', 'Technologie-Start-ups', 'de/investmentansatz'],
@@ -14,6 +15,7 @@ for (const [locale, research, startups, path] of cases) {
       .replace(/<!-- demo -->[\s\S]*?<!-- \/demo -->/g, '');
     assert.ok(copy.includes(research));
     assert.ok(copy.includes(startups));
-    assert.ok(copy.includes(`ext:atonota/${path}`));
+    const [key] = Object.entries(EXTERNAL_LINKS).find(([, url]) => url === `https://atonota.com/${path}`);
+    assert.ok(copy.includes(`(ext:${key})`));
   });
 }
