@@ -34,7 +34,6 @@ jobs:
         env:
           SITE_URL: https://idpass.dev
           SITE_BASE: ''
-      - run: node --test tests/atonota.test.mjs tests/company-status.test.mjs
       # Findability check (bulunabilirlik package): fails when a crawler is blocked, an AI-training
       # reservation appears, a page has no real content without JavaScript, JSON-LD is invalid,
       # hreflang is not reciprocal, a canonical or sitemap entry is missing, or llms.txt is stale.
@@ -55,6 +54,8 @@ jobs:
 
   # Owner's decision (1 Dec 2026): publish at once. The tests run in their own job, report, and never hold the deploy back.
   test:
+    needs: [build-and-test, deploy]
+    if: always() && !cancelled() && needs.build-and-test.result == 'success' && (github.event_name == 'pull_request' || needs.deploy.result == 'success')
     name: Test
     runs-on: ubuntu-24.04
     timeout-minutes: 90
@@ -74,6 +75,7 @@ jobs:
         env:
           SITE_URL: https://idpass.dev
           SITE_BASE: ''
+      - run: node --test tests/atonota.test.mjs tests/company-status.test.mjs
       - run: npx playwright install --with-deps chromium webkit
       # Includes the answer-engine tests (tests/answer-engine.spec.ts) and the no-JavaScript content
       # test (tests/no-js.spec.ts).
