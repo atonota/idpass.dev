@@ -151,8 +151,21 @@ export async function smallText(page: Page, min = 14) {
   }, min);
 }
 
+/**
+ * Waits until every timed movement has ended. Blocks below the first view move when the page opens and
+ * when the text grows (motion.css). WebKit can read one moving block at two different moments, so its
+ * links seem to overlap. Movements tied to scrolling and endless ones do not count.
+ */
+export async function still(page: Page) {
+  await page.evaluate(async () => {
+    const moving = () => document.getAnimations().filter((a) => a.timeline === document.timeline && a.playState === 'running' && Number.isFinite(a.effect?.getComputedTiming().endTime));
+    for (let list = moving(); list.length; list = moving()) await Promise.all(list.map((a) => a.finished.catch(() => undefined)));
+  });
+}
+
 /** Standalone controls: inline text links inside running text are exempt. */
 export async function standaloneControls(page: Page) {
+  await still(page);
   return page.evaluate(() => {
     const INLINE = 'p, td, th, dd, figcaption, blockquote, .body li, .inline-text';
     return Array.from(document.querySelectorAll<HTMLElement>('a[href], button, summary, [role="button"], .choice'))
