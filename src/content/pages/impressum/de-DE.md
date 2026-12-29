@@ -1,28 +1,22 @@
 ---
 title: "Impressum"
 nav: "Impressum"
-summary: "Angaben zum Anbieter dieser Website nach § 5 DDG: Name und Anschrift, Kontakt und die Verantwortung für den Inhalt."
+summary: "Angaben zum Anbieter dieser Website: der Name des Unternehmens, die Anschrift in Istanbul, die Steuerangaben und die Wege, auf denen Sie uns heute erreichen."
 path: "/impressum"
 status: "published"
-demo: true
 ---
 
 ## Anbieter
 
-Musterfirma GmbH\
-Musterstraße 1\
-12345 Musterstadt\
-Deutschland
+**{{COMPANY_NAME}}**
+
+{{COMPANY_ADDRESS}}
+
+## Steuerangaben
+
+- Finanzamt (<span lang="tr">Vergi Dairesi</span>): <span lang="tr">{{COMPANY_TAX_OFFICE}}</span>
+- Steuernummer (<span lang="tr">Vergi Kimlik Numarası</span>, VKN): {{COMPANY_TAX_NUMBER}}
 
 ## Kontakt
 
-Telefon: +49 30 1234567\
-E-Mail: info@example.com
-
-## Verantwortlich für den Inhalt
-
-Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV ist Max Mustermann, Musterstraße 1, 12345 Musterstadt.
-
-## Verbraucherstreitbeilegung
-
-Wir sind nicht bereit und nicht verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.
+Schreiben Sie uns per E-Mail an [{{SUPPORT_EMAIL}}](ext:supportEmail) oder per Post an die oben genannte Anschrift. Fragen und Fehler zu dieser Website können Sie auch [als Issue auf GitHub melden](ext:siteIssues). Ein Issue ist öffentlich.

@@ -1,29 +1,23 @@
 ---
 title: "Künye"
 nav: "Künye"
-summary: "Bu sitenin sağlayıcısı hakkında yasal bilgiler. Almanya'daki yasa bu bilgileri ister."
-path: "/kunye"
-status: "draft"
-demo: true
+summary: "Bu sayfa sitenin sağlayıcısını yasal olarak tanıtır. Sayfada şirketin unvanı, İstanbul'daki adresi, vergi bilgileri ve bize ulaşma yolları yer alır."
+path: "/yasal/kunye"
+status: "published"
 ---
-
-Almanya'daki Dijital Hizmetler Yasası (DDG) bu bilgileri ister. Bu sayfa Almanca künyenin çevirisidir.
 
 ## Sağlayıcı
 
-Musterfirma GmbH\
-Musterstraße 1\
-12345 Musterstadt\
-Almanya
+Bu sitenin sağlayıcısı şu şirkettir:
+
+**{{COMPANY_NAME}}**
+
+{{COMPANY_ADDRESS}}
+
+## Vergi bilgileri
+
+Vergi dairemizin adı {{COMPANY_TAX_OFFICE}} şeklindedir. Vergi kimlik numaramız {{COMPANY_TAX_NUMBER}} şeklindedir. Bu numaranın kısa adı VKN'dir.
 
 ## İletişim
 
-Bizi +49 30 1234567 numarasından arayabilirsiniz. Bize info@example.com adresinden yazabilirsiniz.
-
-## İçerikten sorumlu kişi
-
-Bu sitenin içeriğinden Max Mustermann sorumludur. Max Mustermann, Musterstraße 1, 12345 Musterstadt adresindedir. Bu kural Almanya'daki Eyaletlerarası Medya Antlaşması'ndan (MStV) gelir.
-
-## Tüketici uyuşmazlıkları
-
-Tüketici hakem kurulundaki uyuşmazlık süreçlerine katılmayız. Bu süreçlere katılmak zorunda da değiliz.
+Bize [{{SUPPORT_EMAIL}}](ext:supportEmail) adresinden e-posta ile ulaşabilirsiniz. Yukarıdaki adrese mektup da gönderebilirsiniz. Bu siteyle ilgili soruları ve hataları [GitHub'da bildirebilirsiniz](ext:siteIssues). Bu bildirimin adı “issue” olur. Issue herkese açıktır.

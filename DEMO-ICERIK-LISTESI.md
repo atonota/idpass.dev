@@ -6,7 +6,7 @@ Sitede örnek içerik vardır. Örnek içerik gerçek değildir. Yayından önce
 
 Bu liste bir yayın engeli değildir. Liste, gerçek bilgiyle değiştirmeniz gereken içeriği gösterir.
 
-Listede 253 madde var.
+Listede 249 madde var.
 
 ## Ayarlar
 
@@ -196,13 +196,6 @@ Fotoğrafların kaynakları `GORSEL-KAYNAKLARI.md` dosyasındadır. Fotoğrafı 
 - [ ] Almanca metin (yayında): `src/content/pages/home/de-DE.md`
 - [ ] İngilizce metin (yayında): `src/content/pages/home/en-GB.md`
 - [ ] Türkçe metin (yayında): `src/content/pages/home/tr-TR.md`
-
-### pages/impressum
-
-- [ ] Kayıt verisi: `src/content/pages/impressum/record.json`. İçinde 3 demo liste öğesi var. Not: All provider data is the German placeholder convention (Musterfirma GmbH, Musterstraße 1, 12345 Musterstadt, Max Mustermann as the person responsible for the content, info@example.com, +49 30 1234567). The register and VAT section and the representation line were removed on the owner's instruction (round 4). Only de-DE is published. Replace everything with the real company data before launch.
-- [ ] Almanca metin (yayında): `src/content/pages/impressum/de-DE.md`
-- [ ] İngilizce metin (taslak): `src/content/pages/impressum/en-GB.md`
-- [ ] Türkçe metin (taslak): `src/content/pages/impressum/tr-TR.md`
 
 ### pages/investors
 

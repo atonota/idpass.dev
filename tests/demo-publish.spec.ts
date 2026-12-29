@@ -165,11 +165,13 @@ test('stripping leaves no demo mark, no raw Markdown link and no unresolved reco
 });
 
 // The legal pages name the controller. The name comes from COMPANY, never from the German sample company.
-test('no built file names the sample company, and the privacy and cookie pages name the real controller', () => {
+test('no built file names the sample company, and the privacy, cookie and legal notice pages name the real company', () => {
   const sample = /Musterfirma|Musterstra(ß|ss)e|Musterstadt|datenschutz@example\.com/i;
   expect(FILES.filter((f) => sample.test(f.text) || sample.test(f.raw)).map((f) => f.file)).toEqual([]);
-  for (const id of ['privacy', 'cookies']) {
-    for (const route of ALL_ROUTES.filter((r: any) => r.type === 'page' && r.recordId === id)) {
+  for (const id of ['privacy', 'cookies', 'impressum']) {
+    const routes = ALL_ROUTES.filter((r: any) => r.type === 'page' && r.recordId === id);
+    expect(routes.map((r: any) => r.locale).sort(), `${id} is published in every language`).toEqual(LOCALES.map((l) => l.code).sort());
+    for (const route of routes) {
       const file = FILES.find((f) => f.file === `${route.path.replace(/^\//, '')}.html`);
       expect(file, route.path).toBeTruthy();
       const main = textOf(file!.raw.match(/<main[\s\S]*?<\/main>/)?.[0] ?? '');

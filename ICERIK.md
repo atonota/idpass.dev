@@ -62,10 +62,7 @@ Dil dosyasındaki `status` satırı çevirinin durumunu gösterir.
 
 Taslak sayfa menüde, alt bilgide ve site haritasında görünmez. Dil seçicide “Henüz mevcut değil” notuyla görünür.
 
-Bugün iki kayıt bir dilde taslaktır:
-
-- Künye sayfası yalnız Almanca yayındadır.
-- Yönerge belgeleri rehberi yalnız Türkçe yayındadır.
+Bugün bir kaydın iki dili taslaktır. Yönerge belgeleri rehberi yalnız Türkçe yayındadır.
 
 ## Durum adları
 
@@ -158,11 +155,13 @@ Yayından önce her portreyi gerçek bir kişinin fotoğrafıyla değiştirin. B
 
 Şu iki alanı doldurun: şirketin yasal adı ve kayıtlı adresi. Doldurulan bilgi alt bilgide görünür. Boş alan görünmez.
 
-Site sahibi 1 Aralık 2026 Salı günü iki bölümün kalkmasını istedi. Sicil ve vergi bilgileri sitede yer almaz. Şirketi kimin temsil ettiği de sitede yer almaz. Bu yüzden sicil numarası alanı ayardan kaldırıldı.
+Vergi dairesi ve vergi numarası yalnız künye sayfasında görünür. Bu bilgiler de `COMPANY` alanında durur.
+
+Sicil bilgisi sitede yer almaz. Şirketi kimin temsil ettiği de sitede yer almaz.
 
 Sosyal medya hesaplarını `social_links` alanına yazın. Her satırda platformun adı ve hesabın adresi olsun. Örneğin `{ label: "GitHub", url: "…" }` yazın.
 
-Almanca yayın için künye zorunludur. Künye sayfası bugün örnek bilgiler taşır. Yayından önce künyeyi gerçek bilgilerle doldurun.
+Almanca yayın için künye zorunludur. Künye üç dilde yayındadır. Sayfa şirketin gerçek adını, adresini, vergi bilgisini ve iletişim yollarını gösterir. Metin değişirse metni yeniden hukukçuya gösterin.
 
 ## Sayfa bölümleri
 

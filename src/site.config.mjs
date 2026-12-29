@@ -119,6 +119,9 @@ export const COMPANY = {
   legal_company_name: 'AtonotA Arge Teknolojileri A.Ş.',
   registered_address:
     'Woop Point Hazır Ofis Hizmetleri A.Ş. Deposite Şubesi, İkitelli OSB Mah., Giyim Sanatkarları 1A Blok Sk., Giyim Sanatkarları Tic. Merkezi 1A Blok No:1 A-Blok 1B023, 34490 Başakşehir, İstanbul, Türkiye',
+  // Shown on the legal notice only; the same owner's data as the corecore sites.
+  tax_office: 'Halkalı Vergi Dairesi',
+  tax_number: '5050332467',
   /** The only contact address, for every language (owner's decision, 27 Dec 2026). */
   support_email: 'support@idpass.dev',
   /** Real profile addresses only, for example { label: 'GitHub', url: '…' }. */
@@ -189,9 +192,11 @@ export const PLACEHOLDERS = {
   CORECORE_NAME: CORECORE.name,
   CORECORE_REPO: REPOS.corecore.name,
   HOSTING_NAME: HOSTING.name,
-  /** The controller named on the privacy and cookie pages. */
+  /** The controller named on the privacy, cookie and legal notice pages. */
   COMPANY_NAME: COMPANY.legal_company_name,
   COMPANY_ADDRESS: COMPANY.registered_address,
+  COMPANY_TAX_OFFICE: COMPANY.tax_office,
+  COMPANY_TAX_NUMBER: COMPANY.tax_number,
   SUPPORT_EMAIL: COMPANY.support_email,
 };
 
