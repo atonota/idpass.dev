@@ -34,7 +34,7 @@ export const FOOTER = {
     { id: 'company', label: 'footer.company', pages: ['company', 'careers', 'partners', 'suppliers', 'contact'] },
     { id: 'trust', label: 'footer.trust', pages: ['trust', 'responsibility', 'governance', 'investors', 'speak_up'] },
   ],
-  bottomLinks: ['privacy', 'cookies', 'terms', 'accessibility', 'site_map'],
+  bottomLinks: ['privacy', 'cookies', 'terms', 'accessibility', 'site_map', 'impressum'],
 };
 
 /** Every page id named by the header or the footer. */

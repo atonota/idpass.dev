@@ -4,7 +4,6 @@
   "owner": "legal",
   "order": 17,
   "legal_draft": false,
-  "demo": true,
-  "demo_whole": true,
-  "demo_note": "All provider data is the German placeholder convention (Musterfirma GmbH, Musterstraße 1, 12345 Musterstadt, Max Mustermann as the person responsible for the content, info@example.com, +49 30 1234567). The register and VAT section and the representation line were removed on the owner's instruction (round 4). Only de-DE is published. Replace everything with the real company data before launch."
+  "demo": false,
+  "demo_note": "The provider data comes from COMPANY in src/site.config.mjs (owner's data, 26 Dec 2026). The text matches the legal notice of corecore.app, which a lawyer reviewed (owner, 28 Dec 2026). Register, representation and content-responsibility data are not shown because the owner has not supplied them."
 }

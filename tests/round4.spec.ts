@@ -1,7 +1,7 @@
 import AxeBuilder from '@axe-core/playwright';
 import { expect, test, type Page } from '@playwright/test';
 import { NO_CONSENT } from '../playwright.config';
-import { CONSENT_STORAGE_KEY, EXTERNAL_LINKS, GTM_CONTAINER_ID, SITE_BASE } from '../src/site.config.mjs';
+import { COMPANY, CONSENT_STORAGE_KEY, EXTERNAL_LINKS, GTM_CONTAINER_ID, SITE_BASE } from '../src/site.config.mjs';
 import { LOCALES } from '../src/i18n/locales.mjs';
 import { RECORDS, ROUTES, SAMPLE_ONLY, expectBannerHeight, holdMeasurement, msg, open, pageOverflow, pathOf, routeOf, tabKey, widestElements } from './helpers';
 import { FORM_ON, FORM_ONLY, anyPathOf } from './form-state';
@@ -363,12 +363,24 @@ test.describe('human sitemap', () => {
 });
 
 test.describe('legal pages', () => {
-  test('no register, tax or representation sections; privacy links the cookie policy', async ({ page }) => {
-    for (const route of ROUTES.filter((r) => r.key === 'page:impressum')) {
-      await open(page, route.path);
-      const text = await page.locator('main').innerText();
-      for (const banned of [/Umsatzsteuer|Registereintrag|Registernummer|HRB|Vertreten durch/, /VAT|Register entry|Represented by/, /Sicil|vergi|temsil/]) expect(text, route.path).not.toMatch(banned);
+  // The legal notice shows the company data the owner gave (26 Dec 2026) and a lawyer reviewed (28 Dec 2026):
+  // name, address, tax details and contact. Register and representation data stay out until the owner supplies them.
+  test('the legal notice shows the tax details and no register or representation section; every footer links it', async ({ page }) => {
+    for (const { code } of LOCALES) {
+      await open(page, pathOf('page:home', code));
+      const link = page.locator(`footer nav.bottom a[href="${SITE_BASE}/${pathOf('page:impressum', code)}"]`);
+      await expect(link).toBeVisible();
+      await link.click();
+      await expect(page.locator('main h1')).toHaveText(RECORDS.find((r: any) => r.id === 'impressum')!.t[code].title);
+      const main = page.locator('main');
+      await expect(main).toContainText(COMPANY.tax_office);
+      await expect(main).toContainText(COMPANY.tax_number);
+      const text = await main.innerText();
+      for (const banned of [/Umsatzsteuer|Registereintrag|Registernummer|HRB|Vertreten durch/, /VAT|Register entry|Represented by/, /Sicil|temsil/i]) expect(text, code).not.toMatch(banned);
     }
+  });
+
+  test('privacy links the cookie policy', async ({ page }) => {
     for (const { code } of LOCALES) {
       await open(page, pathOf('page:privacy', code));
       await expect(page.locator(`main a[href="${SITE_BASE}/${pathOf('page:cookies', code)}"]`).first()).toBeVisible();

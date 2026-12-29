@@ -1,30 +1,22 @@
 ---
 title: "Legal notice"
 nav: "Legal notice"
-summary: "Legal information about the provider of this website under § 5 of the German Digital Services Act (Digitale-Dienste-Gesetz, DDG)."
-path: "/imprint"
-status: "draft"
-demo: true
+summary: "Legal information about the provider of this website: the company name, the postal address in Istanbul, the tax details and how to reach us today."
+path: "/legal/imprint"
+status: "published"
 ---
-
-German law requires this information. This page is a translation of the German Impressum.
 
 ## Provider
 
-Musterfirma GmbH\
-Musterstraße 1\
-12345 Musterstadt\
-Germany
+**{{COMPANY_NAME}}**
+
+{{COMPANY_ADDRESS}}
+
+## Tax details
+
+- Tax office (<span lang="tr">Vergi Dairesi</span>): <span lang="tr">{{COMPANY_TAX_OFFICE}}</span>
+- Tax number (<span lang="tr">Vergi Kimlik Numarası</span>, VKN): {{COMPANY_TAX_NUMBER}}
 
 ## Contact
 
-Phone: +49 30 1234567\
-Email: info@example.com
-
-## Responsible for the content
-
-Max Mustermann, Musterstraße 1, 12345 Musterstadt, is responsible for the content under § 18(2) of the German Interstate Media Treaty (MStV).
-
-## Consumer dispute resolution
-
-We are neither willing nor obliged to take part in dispute resolution proceedings before a consumer arbitration board.
+Please email us at [{{SUPPORT_EMAIL}}](ext:supportEmail) or write to us by post at the address above. You can also [report questions and errors about this website as an issue on GitHub](ext:siteIssues). An issue is public.

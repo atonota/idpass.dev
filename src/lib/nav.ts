@@ -56,8 +56,7 @@ export function footerModel(site: Site, locale: Locale) {
   const columns = FOOTER.columns
     .map((c) => ({ id: c.id, label: t(locale, c.label), links: groupLinks(site, locale, c) }))
     .filter((c) => c.links.length);
-  // The German imprint is a legal duty for a German-facing site; it joins the bottom links where it is published.
-  const bottom = [...FOOTER.bottomLinks, 'impressum'].map((id) => pageLink(site, id, locale)).filter(Boolean) as NavLink[];
+  const bottom = FOOTER.bottomLinks.map((id) => pageLink(site, id, locale)).filter(Boolean) as NavLink[];
   return { columns, bottom };
 }
 
