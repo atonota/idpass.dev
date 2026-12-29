@@ -629,13 +629,15 @@ test('the window is only in a template, on real pages only', async ({ request })
   }
 });
 
+const SISTERS = ['corecore.dev', 'corecore.app', 'atonota.com'];
 test('links to the sister sites keep the language and send the referrer', async ({ page }) => {
   for (const { code, prefix } of LOCALES) {
     await page.goto(pathOf('page:company', code));
-    const links = page.locator('main a').filter({ hasText: /^(corecore\.dev|corecore\.app|atonota\.com)$/ });
-    expect(await links.count(), code).toBeGreaterThanOrEqual(3);
+    // Found by address, not by name: a text may call the site "AtonotA" and may link a page of it.
+    const links = page.locator('main a').and(page.locator(SISTERS.map((host) => `[href^="https://${host}"]`).join(', ')));
+    for (const host of SISTERS) await expect(page.locator(`main a[href="https://${host}/${prefix}"]`).first(), `${code} ${host}`).toBeAttached();
     for (const link of await links.all()) {
-      expect(await link.getAttribute('href')).toBe(`https://${await link.textContent()}/${prefix}`);
+      expect(`${await link.getAttribute('href')}/`, code).toMatch(new RegExp(`^https://(${SISTERS.join('|')})/${prefix}/`));
       expect((await link.getAttribute('rel')) ?? '').not.toContain('noreferrer');
     }
   }

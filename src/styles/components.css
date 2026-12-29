@@ -1539,13 +1539,28 @@ body:has(.consent:not([hidden])) {
 
 @media (min-width: 64rem) and (min-height: 36rem) {
   .doc-aside {
+    display: flex;
+    flex-direction: column;
     position: sticky;
     inset-block-start: var(--sp-5);
+    max-block-size: calc(100dvh - 2 * var(--sp-5));
+  }
+
+  /* Contents taller than the screen scroll inside themselves, so every link can be seen. */
+  .doc-aside .contents {
+    min-block-size: 0;
+    overflow-y: auto;
+  }
+
+  /* They cut off what lies outside them, so the outline for high contrast is drawn inside the link. */
+  .doc-aside .contents a {
+    outline-offset: calc(-1 * var(--focus-outline));
   }
 
   /* Below the sticky header (header.ts measures it). */
   :root.js:not(.header-tall) .doc-aside {
     inset-block-start: calc(var(--sticky-top) + var(--sp-5));
+    max-block-size: calc(100dvh - var(--sticky-top) - 2 * var(--sp-5));
   }
 }
 

@@ -208,25 +208,61 @@ test.describe('answers in <details>', () => {
 });
 
 test.describe('theme button', () => {
-  test('cycles auto, light, dark, names the next state and remembers the choice', async ({ page }) => {
-    await page.setViewportSize({ width: 320, height: 568 });
-    await open(page, 'de');
+  // The first press on "system" turns the theme that shows around, so that press always changes something.
+  for (const [scheme, first, second] of [['light', 'dark', 'light'], ['dark', 'light', 'dark']] as const) {
+    const to = { light: 'theme.toLight', dark: 'theme.toDark' };
+    test(`${scheme} system: cycles auto, ${first}, ${second}, names the next state and remembers the choice`, async ({ page }) => {
+      await page.emulateMedia({ colorScheme: scheme });
+      await page.setViewportSize({ width: 320, height: 568 });
+      await open(page, 'de');
+      const button = page.locator('button.theme-toggle');
+      const html = page.locator('html');
+      const ground = () => page.evaluate(() => getComputedStyle(document.documentElement).colorScheme + getComputedStyle(document.body).backgroundColor);
+      const before = await ground();
+      await expect(html).not.toHaveAttribute('data-theme', /.+/);
+      await expect(button).toHaveAccessibleName(msg('de-DE', to[first]));
+      await button.click();
+      await expect(html).toHaveAttribute('data-theme', first);
+      await expect.poll(ground).not.toBe(before);
+      await expect(button).toHaveAccessibleName(msg('de-DE', to[second]));
+      await button.click();
+      await expect(html).toHaveAttribute('data-theme', second);
+      await expect(button).toHaveAccessibleName(msg('de-DE', 'theme.toAuto'));
+      await page.reload();
+      await expect(html).toHaveAttribute('data-theme', second);
+      await expect(button).toHaveAccessibleName(msg('de-DE', 'theme.toAuto'));
+      await page.locator('button.theme-toggle').click();
+      await expect(html).not.toHaveAttribute('data-theme', /.+/);
+      await expect(button).toHaveAccessibleName(msg('de-DE', to[first]));
+      expect(await page.evaluate(() => localStorage.getItem('idpass-theme'))).toBeNull();
+    });
+  }
+
+  test('the name follows the system while the page is open', async ({ page }) => {
+    await page.emulateMedia({ colorScheme: 'light' });
+    await open(page, 'tr');
     const button = page.locator('button.theme-toggle');
-    const html = page.locator('html');
-    await expect(html).not.toHaveAttribute('data-theme', /.+/);
-    await expect(button).toHaveAccessibleName(msg('de-DE', 'theme.toLight'));
+    await expect(button).toHaveAccessibleName(msg('tr-TR', 'theme.toDark'));
+    await page.emulateMedia({ colorScheme: 'dark' });
+    await expect(button).toHaveAccessibleName(msg('tr-TR', 'theme.toLight'));
     await button.click();
-    await expect(html).toHaveAttribute('data-theme', 'light');
-    await expect(button).toHaveAccessibleName(msg('de-DE', 'theme.toDark'));
-    await button.click();
-    await expect(html).toHaveAttribute('data-theme', 'dark');
-    await expect(button).toHaveAccessibleName(msg('de-DE', 'theme.toAuto'));
-    await page.reload();
-    await expect(html).toHaveAttribute('data-theme', 'dark');
-    await page.locator('button.theme-toggle').click();
-    await expect(html).not.toHaveAttribute('data-theme', /.+/);
-    expect(await page.evaluate(() => localStorage.getItem('idpass-theme'))).toBeNull();
+    await expect(page.locator('html')).toHaveAttribute('data-theme', 'light');
+    await expect(button).toHaveAccessibleName(msg('tr-TR', 'theme.toDark'));
+    await page.emulateMedia({ colorScheme: 'light' });
+    await expect(button).toHaveAccessibleName(msg('tr-TR', 'theme.toAuto'));
   });
+
+  for (const [scheme, stored, key] of [['light', '', 'theme.toDark'], ['dark', '', 'theme.toLight'], ['light', 'light', 'theme.toAuto'], ['dark', 'light', 'theme.toDark']] as const) {
+    test(`${scheme} system, stored "${stored}": the name is right before the page scripts run`, async ({ page }) => {
+      await page.emulateMedia({ colorScheme: scheme });
+      await page.addInitScript((v) => (v ? localStorage.setItem('idpass-theme', v) : undefined), stored);
+      // Every module file is held back: what the button says now is what the first paint shows.
+      await page.route(/\.js(\?|$)/, (route) => route.abort());
+      await page.goto(pathOf('page:home', 'en-GB'));
+      await expect(page.locator('button.theme-toggle')).toHaveAccessibleName(msg('en-GB', key));
+      await expect(page.locator('button.theme-toggle')).toHaveAttribute('data-state', stored || 'auto');
+    });
+  }
 });
 
 test.describe('without JavaScript', () => {
