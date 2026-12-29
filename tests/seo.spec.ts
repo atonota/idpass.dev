@@ -58,10 +58,12 @@ test('drafts never appear: no address, no menu link, no alternate', async ({ pag
   const total = RECORDS.length * LOCALES.length;
   // Sample records (demo_whole) get no route in a build (26 Dec 2026).
   expect(ROUTES.length + DRAFT_PATHS.length + DEMO_ROUTES.length).toBe(total);
-  // The draft English imprint must answer 404.
-  expect((await request.get('en-gb/imprint')).status()).toBe(404);
-  await open(page, 'en-gb');
-  await expect(page.locator('a[href$="/imprint"]')).toHaveCount(0);
+  // The draft English translation of a guide must answer 404.
+  const draft = RECORDS.find((r) => r.id === 'guideline-documents')!.t['en-GB'];
+  expect(draft.status).toBe('draft');
+  expect((await request.get(`${pathOf('page:resources', 'en-GB')}/${draft.slug}`)).status()).toBe(404);
+  await open(page, pathOf('page:resources', 'en-GB'));
+  await expect(page.locator(`a[href$="/${draft.slug}"]`)).toHaveCount(0);
 });
 
 test('every header and footer reference resolves to a published page of the same locale', async ({ page, request }) => {

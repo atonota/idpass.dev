@@ -175,11 +175,9 @@ test.describe('language selector', () => {
 
   test('an unpublished translation shows a disabled option, never a jump to the home page', async ({ page }) => {
     const cases: Array<[string, string, string[]]> = [
-      ['page:impressum', 'de-DE', ['en-GB', 'tr-TR']],
       ['resource:guideline-documents', 'tr-TR', ['de-DE', 'en-GB']],
     ];
-    // The German imprint holds placeholder data and is not built (26 Dec 2026); it joins once real.
-    for (const [key, locale, missing] of cases.filter(([key, locale]) => routeOf(key, locale))) {
+    for (const [key, locale, missing] of cases) {
       await open(page, pathOf(key, locale));
       for (const code of missing) {
         expect(routeOf(key, code), `${key} must stay unpublished in ${code}`).toBeUndefined();
