@@ -85,6 +85,20 @@ const focused = (page: Page) => page.evaluate(() => ({
   attributes: document.querySelectorAll('[tabindex]').length,
 }));
 
+/**
+ * Scrolls and waits until the page stays there. Right after the skip link WebKit can still finish its own jump to
+ * the main content and undo the first scroll; the page is then back at its start. The scroll is repeated once that
+ * jump is over. A page that keeps going back still fails.
+ */
+async function scrollAndStay(page: Page, scroll: () => Promise<void>) {
+  await expect(async () => {
+    await scroll();
+    const [y, half] = await page.evaluate(() => [scrollY, innerHeight / 2]);
+    await page.waitForTimeout(150);
+    expect(Math.abs((await page.evaluate(() => scrollY)) - y), 'the page stays where it was scrolled to').toBeLessThan(half);
+  }).toPass({ timeout: 10_000 });
+}
+
 /** Puts the page at a share of its height with the focus on the main content, the way a visitor gets there. */
 async function arrive(page: Page, path: string, share: number, way: Way) {
   if (way === 'skip') {
@@ -95,8 +109,7 @@ async function arrive(page: Page, path: string, share: number, way: Way) {
   } else await start(page, path, true);
   const button = page.locator(`${BANNER} [data-consent-action="${way}"]`);
   if (way !== 'skip') await button.focus();
-  await page.evaluate((s) => scrollTo({ top: Math.round((document.documentElement.scrollHeight - innerHeight) * s), behavior: 'instant' }), share);
-  await page.waitForTimeout(150);
+  await scrollAndStay(page, () => page.evaluate((s) => scrollTo({ top: Math.round((document.documentElement.scrollHeight - innerHeight) * s), behavior: 'instant' }), share));
   if (way !== 'skip') {
     const y = await page.evaluate(() => scrollY);
     await page.keyboard.press('Enter');
@@ -288,7 +301,7 @@ for (const [width, height] of [[320, 640], [1280, 800]] as const) {
     await expect(page.locator('main')).toBeFocused();
     // Back to the same place, measured now: the height above it can have changed meanwhile.
     const again = () => page.evaluate(() => scrollTo({ top: document.getElementById('one')!.getBoundingClientRect().top + scrollY - 200, behavior: 'instant' }));
-    await again();
+    await scrollAndStay(page, again);
     await page.waitForTimeout(200);
     await tab();
     await expect(page.locator('#one'), 'forgotten after the skip link').toBeFocused();
