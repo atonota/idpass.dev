@@ -24,6 +24,12 @@ Viele Teams bauen dafür eine eigene Anmeldung. Sie speichern Passwörter, pfleg
 
 Warum die Trennung so viel ausmacht, erklärt der Beitrag [Anmeldung ist keine Berechtigung](resource:signing-in-not-permission).
 
+## Rechte in einer Organisation übergeben
+
+Eine Beraterin arbeitet für zwei Kundenorganisationen. In der ersten gibt sie Einkaufsanträge frei. In der zweiten darf sie die Anträge nur lesen.
+
+Weisen Sie bei der Übergabe die Freigaberolle in der ersten Organisation der neuen Ansprechperson zu. Entziehen Sie der Beraterin diese Rolle. Testen Sie zwei Aktionen in Ihrer Anwendung. Die Anwendung sollte die Freigabe durch die Beraterin in der ersten Organisation ablehnen. In der zweiten sollte sie die Anträge weiterhin lesen können.
+
 ## Welche Funktionen diese Lösung nutzt
 
 <div data-embed="capabilities"></div>

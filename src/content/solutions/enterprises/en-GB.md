@@ -19,6 +19,10 @@ A company runs hundreds of applications. Each keeps its own user list. When some
 4. **Send the logs to your own system.** Sign-in events go to the organisation's logging system. Each organisation sets its own retention period.
 5. **Ask for a server of your own if needed.** Your organisation's sign-in traffic goes only to the server set aside for you.
 
+## When a team changes hands
+
+The warehouse manager moves to purchasing. At handover, remove the former manager from the warehouse managers group. Add the new manager to the group. Then check the permissions on both accounts. Can the new manager approve warehouse requests? Has the former manager lost that permission?
+
 ## Capabilities this solution uses
 
 <div data-embed="capabilities"></div>

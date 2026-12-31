@@ -24,6 +24,12 @@ Birçok ekip bunun için kendi giriş sistemini yazar. Parolaları saklar, rolle
 
 Bu ayrımın neden bu kadar önemli olduğunu [Giriş yetki değildir](resource:signing-in-not-permission) yazısı anlatır.
 
+## Bir kuruluşta yetki devri
+
+Bir danışman iki müşteri kuruluşunda çalışıyor. İlkinde satın alma taleplerini onaylıyor. İkincisinde yalnızca talepleri okuyor.
+
+Danışman ilk kuruluştaki görevini devrettiğinde onay rolünü yeni sorumluya verin. Danışmandan bu rolü kaldırın. Uygulamanızda iki işlemi sınayın. İlk kuruluşta danışmanın onay isteği reddedilmeli. İkinci kuruluşta okuma yetkisi sürmeli.
+
 ## Bu çözümün kullandığı özellikler
 
 <div data-embed="capabilities"></div>

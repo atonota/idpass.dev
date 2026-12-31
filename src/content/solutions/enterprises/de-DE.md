@@ -19,6 +19,10 @@ Ein Unternehmen betreibt Hunderte Anwendungen. Jede führt ihre eigene Nutzerlis
 4. **Leiten Sie Protokolle an Ihr eigenes System.** Anmeldeereignisse gehen an das Protokollsystem der Organisation. Jede Organisation legt ihre eigene Aufbewahrungsfrist fest.
 5. **Fordern Sie bei Bedarf einen eigenen Server an.** Der Anmeldeverkehr Ihrer Organisation geht nur an den für Sie reservierten Server.
 
+## Wenn die Teamleitung wechselt
+
+Die bisherige Lagerleiterin wechselt in den Einkauf. Entfernen Sie sie bei der Übergabe aus der Gruppe der Lagerleitung. Nehmen Sie die neue Leitung in die Gruppe auf. Prüfen Sie danach die Rechte beider Konten. Kann die neue Leitung Anträge aus dem Lager freigeben? Hat die bisherige Leiterin dieses Recht verloren?
+
 ## Funktionen dieser Lösung
 
 <div data-embed="capabilities"></div>

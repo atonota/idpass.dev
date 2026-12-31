@@ -19,6 +19,10 @@ Bir şirkette yüzlerce uygulama vardır. Her biri kendi kullanıcı listesini t
 4. **Kayıtları kendi sisteminize alın.** Giriş olayları kurumun kayıt sistemine iletilir. Saklama süresini her kurum kendisi belirler.
 5. **Gerekirse ayrı sunucu isteyin.** Kurumunuzun giriş trafiği yalnız size ayrılan sunucuya gider.
 
+## Ekip sorumlusu değiştiğinde
+
+Depo sorumlusu satın alma ekibine geçiyor. Devir sırasında eski sorumluyu depo yöneticileri grubundan çıkarın. Yeni sorumluyu gruba ekleyin. Ardından iki hesabın yetkilerini kontrol edin. Yeni sorumlu depo taleplerini onaylayabiliyor mu? Eski sorumlunun onay yetkisi kalktı mı?
+
 ## Bu çözümün kullandığı özellikler
 
 <div data-embed="capabilities"></div>

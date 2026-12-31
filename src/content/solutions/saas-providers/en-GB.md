@@ -24,6 +24,12 @@ Many teams build their own sign-in for this. They store passwords, keep roles in
 
 The article [Signing in is not permission](resource:signing-in-not-permission) explains why this separation matters so much.
 
+## Handing over permissions in one organisation
+
+A consultant works for two customer organisations. They approve purchase requests in the first and can only read them in the second.
+
+At handover, assign the approval role to the new approver in the first organisation. Remove that role from the consultant. Test two actions in your application. It should reject the consultant’s approval attempt in the first organisation. The consultant should still be able to read requests in the second.
+
 ## Capabilities this solution uses
 
 <div data-embed="capabilities"></div>
