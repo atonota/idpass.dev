@@ -53,7 +53,7 @@ test.describe('contact form', { tag: '@form' }, () => {
     const form = page.locator('form[data-form="contact"]');
     await expect(form.locator('input[name="intent"][value="sales"]')).toBeChecked();
     await expect(form.locator('[data-context]')).toBeVisible();
-    await expect(form.locator('[data-context]')).toContainText(RECORDS.find((r) => r.id === 'idp-pass')!.t['en-GB'].title.replace('{{PRODUCT_NAME}}', 'idp pass'));
+    await expect(form.locator('[data-context]')).toContainText(RECORDS.find((r) => r.id === 'idp-pass')!.t['en-GB'].title.replace('{{PRODUCT_NAME}}', 'idpass'));
     await expect(form.locator('input[name="product_id"]')).toHaveValue('idp-pass');
     // Fields of other intents stay hidden; switching the intent shows its own field.
     await expect(form.locator('[data-intent="sales"]')).toBeVisible();

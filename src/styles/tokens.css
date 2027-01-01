@@ -1,6 +1,6 @@
 /*
- * idp pass design tokens (Flat 2.0). Same token names and scales as corecore's tokens.css,
- * own colours derived from the idp pass logo: deep navy ground and six soft pastels.
+ * idpass design tokens (Flat 2.0). Same token names and scales as corecore's tokens.css,
+ * own colours derived from the idpass logo: deep navy ground and six soft pastels.
  * The logo is drawn for a dark surface; --c-logo-ground stays navy in both themes.
  */
 :root {

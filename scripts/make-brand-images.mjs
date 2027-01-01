@@ -1,6 +1,6 @@
 // Draws the brand icons and the default share image from the still frame of the official logo
 // (public/brand/idp-pass-logo.svg, RENK-IDPASS.md section 4). Drawn as a picture, the file never runs
-// its script, so it shows its still brand view "idp pass". The file itself is only read, never changed.
+// its script, so it shows its still brand view "idpass". The file itself is only read, never changed.
 // Output in public/brand/: icon-192.png, icon-512.png, apple-touch-icon.png (180 px), favicon-48.png
 // and og-default.png (1200 x 630).
 // Usage: node scripts/make-brand-images.mjs (run again when the official logo file changes).
@@ -14,10 +14,10 @@ const LOGO = readFileSync(new URL('idp-pass-logo.svg', OUT));
 const NAVY = '#141829';
 // Canvas of the logo file: viewBox -210 -80 420 160.
 const CANVAS = { width: 420, height: 160 };
-// Ink box of the still frame inside that canvas, and the box of its first word "idp" alone
+// Ink box of the still frame inside that canvas, and the box of its first letters "idp" alone
 // (used where the whole name would be too small to read, the 48 px favicon).
-const INK = { left: 14, top: 31, width: 392, height: 98 };
-const FIRST_WORD = { left: 14, top: 31, width: 151, height: 98 };
+const INK = { left: 56, top: 31, width: 308, height: 98 };
+const FIRST_WORD = { left: 56, top: 31, width: 151, height: 98 };
 
 // The still frame, cut to a box of the canvas and scaled to the wanted width.
 async function still(box, width) {

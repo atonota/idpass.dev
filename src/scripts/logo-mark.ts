@@ -2,7 +2,7 @@
 // The file is opened as a live document and driven only through its own handle (window.logoDemo):
 // its keyframes, colours and curve stay the file's own. Nothing in the file is changed.
 //
-// One play is the last change of the file's view cycle, "id" growing into "idp pass" (the added "p"
+// One play is the last change of the file's view cycle, "id" growing into "idpass" (the added "p"
 // appears, "d" and "p" turn together, "pass" slides in). The file moves its colours one step on every
 // change, so before a play the hidden copy is stepped, without motion, through the five changes that
 // lead to "id". After the sixth, visible change the colours are back where the cycle started: the

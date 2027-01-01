@@ -15,7 +15,7 @@ test('camel case code and product names are marked as terms', () => {
 });
 
 test('ordinary words, compounds and capitals are not terms', () => {
-  for (const text of ['Nutzungsbedingungen', 'Full-Stack-Entwickler', 'API und SDK', 'Mid-Level', 'idp pass', '']) {
+  for (const text of ['Nutzungsbedingungen', 'Full-Stack-Entwickler', 'API und SDK', 'Mid-Level', 'idpass', '']) {
     expect(splitTerms(text).some((p) => p.term), text).toBe(false);
   }
   expect(splitTerms('Nutzungsbedingungen')).toEqual([{ text: 'Nutzungsbedingungen', term: false }]);

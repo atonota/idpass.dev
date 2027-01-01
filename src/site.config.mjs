@@ -7,7 +7,7 @@ const trim = (value) => value.replace(/\/+$/, '');
 const env = typeof process !== 'undefined' ? process.env : {};
 
 /** Product name, written exactly like this (lowercase, with a space). Never translated. */
-export const PRODUCT_NAME = 'idp pass';
+export const PRODUCT_NAME = 'idpass';
 
 /** The identity product's own domain. Sign-in and gateway addresses are built from it. */
 export const IDENTITY_DOMAIN = 'idpass.dev';
@@ -107,7 +107,7 @@ export const CORECORE = {
   app: { label: 'corecore.app', url: 'https://corecore.app' },
 };
 
-/** The holding that invested in corecore and idp pass. */
+/** Investor in idpass since December 2025. */
 export const ATONOTA = { name: 'AtonotA', url: 'https://atonota.com' };
 
 /**

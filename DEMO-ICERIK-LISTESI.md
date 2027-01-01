@@ -153,7 +153,7 @@ Fotoğrafların kaynakları `GORSEL-KAYNAKLARI.md` dosyasındadır. Fotoğrafı 
 
 ### pages/company
 
-- [ ] Kayıt verisi: `src/content/pages/company/record.json`. İçinde 19 demo liste öğesi var. Not: Real: the way of working, the relation to corecore, AtonotA (atonota.com) as the holding of corecore and idp pass, the website languages and the milestones of 23, 24 and 30 Nov 2026. Demo: team, offices, the mission quote, the other figures, the amount and date of the AtonotA investment and the earlier milestones.
+- [ ] Kayıt verisi: `src/content/pages/company/record.json`. İçinde 18 demo liste öğesi var. Not: Real: the way of working, the relation to corecore, AtonotA (atonota.com) as an investor in idpass since December 2025, the website languages and the milestones of 23, 24 and 30 Nov 2026. Demo: team, offices, the mission quote, the other figures, the amount and date of the AtonotA investment and the earlier milestones.
 - [ ] Almanca metin (yayında): `src/content/pages/company/de-DE.md`
 - [ ] İngilizce metin (yayında): `src/content/pages/company/en-GB.md`
 - [ ] Türkçe metin (yayında): `src/content/pages/company/tr-TR.md`
@@ -199,7 +199,7 @@ Fotoğrafların kaynakları `GORSEL-KAYNAKLARI.md` dosyasındadır. Fotoğrafı 
 
 ### pages/investors
 
-- [ ] Kayıt verisi: `src/content/pages/investors/record.json`. İçinde 13 demo liste öğesi var. Not: Demo: AtonotA's profile, the amount and date of its investment, the quote of its partner, the governance details (advisory board, reporting rhythm, reserved matters), all figures, the financial calendar and the investor e-mail address. Real: AtonotA (atonota.com) holds corecore and idp pass; the product is not live (phase P7, after the corecore SDK); own code MIT, the open-source components under their own licences; the identity layer and the application framework stay unchanged; corecore uses idp pass as its default sign-in.
+- [ ] Kayıt verisi: `src/content/pages/investors/record.json`. İçinde 13 demo liste öğesi var. Not: Demo: AtonotA's profile, the amount and date of its investment, the quote of its partner, the governance details (advisory board, reporting rhythm, reserved matters), all figures, the financial calendar and the investor e-mail address. Real: AtonotA (atonota.com) has invested in idpass since December 2025; the product is not live (phase P7, after the corecore SDK); own code MIT, the open-source components under their own licences; the identity layer and the application framework stay unchanged; corecore uses idpass as its default sign-in.
 - [ ] Almanca metin (yayında): `src/content/pages/investors/de-DE.md`
 - [ ] İngilizce metin (yayında): `src/content/pages/investors/en-GB.md`
 - [ ] Türkçe metin (yayında): `src/content/pages/investors/tr-TR.md`

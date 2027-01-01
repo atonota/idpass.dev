@@ -5,7 +5,7 @@
   "image": "head-company",
   "order": 7,
   "demo": true,
-  "demo_note": "Real: the way of working, the relation to corecore, AtonotA (atonota.com) as the holding of corecore and idp pass, the website languages and the milestones of 23, 24 and 30 Nov 2026. Demo: team, offices, the mission quote, the other figures, the amount and date of the AtonotA investment and the earlier milestones.",
+  "demo_note": "Real: the way of working, the relation to corecore, AtonotA (atonota.com) as an investor in idpass since December 2025, the website languages and the milestones of 23, 24 and 30 Nov 2026. Demo: team, offices, the mission quote, the other figures, the amount and date of the AtonotA investment and the earlier milestones.",
   "team": [
     {
       "name": "Dr. Katharina Brandt",
@@ -149,15 +149,6 @@
         "de-DE": "Gründung in Musterstadt: zwei Schreibtische, ein Whiteboard und eine klare Idee.",
         "en-GB": "Founded in Musterstadt: two desks, one whiteboard and a clear idea.",
         "tr-TR": "Şirket Musterstadt şehrinde kuruldu: iki masa, bir yazı tahtası ve net bir fikirle."
-      }
-    },
-    {
-      "date": "2026-07-14",
-      "demo": true,
-      "text": {
-        "de-DE": "AtonotA beteiligt sich mit 4,8 Mio. €. Der größte Teil fließt in das Produkt, der Rest in Team und Märkte.",
-        "en-GB": "AtonotA invests €4.8 million. Most of it goes into the product, the rest into the team and our markets.",
-        "tr-TR": "AtonotA 4,8 milyon avro yatırım yaptı. Paranın büyük kısmı ürüne, kalanı ekibe ve pazarlara gidiyor."
       }
     },
     {

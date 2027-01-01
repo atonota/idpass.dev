@@ -1,5 +1,5 @@
 import { createHash } from 'node:crypto';
-import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs';
+import { readFileSync, readdirSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 import { expect, test, type Locator, type Page } from '@playwright/test';
 import { PRODUCT_NAME } from '../src/site.config.mjs';
@@ -12,11 +12,11 @@ import { msg, open, pathOf, tabKey } from './helpers';
 
 const ROOT = new URL('..', import.meta.url).pathname;
 const LOGO_PATH = 'brand/idp-pass-logo.svg';
-// The official file lives outside this repository; CI has only its pinned SHA-256.
-const OFFICIAL = join(ROOT, '../../logo-repo/idp-pass-logo.svg');
-const OFFICIAL_SHA256 = 'd3eeb6f5310df315c5c6a4acc62817196efbed3cef5a827b0c3948bca88f4b22';
-// Colours of the still frame (the file's fallback picture): "id" red, the added "p" green, "pass" cyan.
-const STILL_FILLS = { i: 'rgb(247, 168, 162)', d: 'rgb(247, 168, 162)', p1: 'rgb(174, 229, 160)', p2: 'rgb(154, 221, 227)', a: 'rgb(154, 221, 227)', s1: 'rgb(154, 221, 227)', s2: 'rgb(154, 221, 227)' };
+// The source and built asset must match the six-letter idpass artwork.
+const OFFICIAL = join(ROOT, 'public', LOGO_PATH);
+const OFFICIAL_SHA256 = '30c1c3a3b2f55353347f5e9745ec03f60e7e8322ef4336abb6e98344e1c09151';
+// Colours of the still frame (the file's fallback picture): "id" red, the added "p" green, "ass" cyan.
+const STILL_FILLS = { i: 'rgb(247, 168, 162)', d: 'rgb(247, 168, 162)', p1: 'rgb(174, 229, 160)', a: 'rgb(154, 221, 227)', s1: 'rgb(154, 221, 227)', s2: 'rgb(154, 221, 227)' };
 
 type LogoState = { view: string; busy: boolean; fills: string[] };
 const logoState = (mark: Locator) =>
@@ -37,7 +37,7 @@ test.describe('static checks', () => {
   test('the logo file in the build is byte-identical to the official file', () => {
     const built = readFileSync(join(ROOT, 'dist', LOGO_PATH));
     expect(createHash('sha256').update(built).digest('hex')).toBe(OFFICIAL_SHA256);
-    if (existsSync(OFFICIAL)) expect(built.equals(readFileSync(OFFICIAL)), 'same bytes as logo-repo/idp-pass-logo.svg').toBe(true);
+    expect(built.equals(readFileSync(OFFICIAL)), 'same bytes as public/brand/idp-pass-logo.svg').toBe(true);
   });
 
   test('no page draws its own copy of the logo letters', () => {
@@ -74,7 +74,7 @@ test('the header logo is the official file, plays once within 5 seconds and rest
   await expect(mark).toHaveAttribute('data-state', 'rest', { timeout: 5000 });
   expect(Date.now() - started, 'one play lasts at most 5 seconds').toBeLessThanOrEqual(5000);
   const rest = await logoState(mark);
-  expect(rest?.view).toBe('idp pass');
+  expect(rest?.view).toBe('idpass');
   expect(rest?.busy).toBe(false);
   expect(fillsOf(rest)).toEqual(STILL_FILLS);
   expect(await link.boundingBox(), 'the header does not move while the logo plays').toEqual(before);

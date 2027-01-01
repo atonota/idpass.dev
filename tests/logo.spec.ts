@@ -119,8 +119,8 @@ test.describe('moving logo on the home page', () => {
   });
 
   test('the published logo is byte-identical to the brand file', async ({ request }) => {
-    // SHA-256 of idp-pass-logo.svg from the logo work (30 Nov 2026). The file is never edited by hand.
-    const expected = 'd3eeb6f5310df315c5c6a4acc62817196efbed3cef5a827b0c3948bca88f4b22';
+    // Pin the six-letter idpass artwork.
+    const expected = '30c1c3a3b2f55353347f5e9745ec03f60e7e8322ef4336abb6e98344e1c09151';
     const local = readFileSync(new URL('../public/brand/idp-pass-logo.svg', import.meta.url));
     expect(createHash('sha256').update(local).digest('hex')).toBe(expected);
     const served = await (await request.get('brand/idp-pass-logo.svg')).body();

@@ -40,7 +40,7 @@ test('the ready status uses the owner\'s words', () => {
 });
 
 test('the theme button uses the same wording as corecore.dev', () => {
-  // The same strings on corecore.dev and idp pass. Voice cycle 1 (1 Dec 2026): a Turkish button that
+  // The same strings on corecore.dev and idpass. Voice cycle 1 (1 Dec 2026): a Turkish button that
   // names the reader's own action uses the bare form.
   const expected: Record<string, string[]> = {
     'de-DE': ['Helles Design verwenden', 'Dunkles Design verwenden', 'Systemeinstellung verwenden'],

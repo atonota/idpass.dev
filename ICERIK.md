@@ -106,7 +106,7 @@ Kaynak kayıtları silmeyin. Kayıtlar gerçek içerik için örnek olarak kalı
 
 ### Yatırımcı hikâyesi
 
-AtonotA, corecore ve idp pass ürünlerine yatırım yapan şirkettir. Yatırımcı ilişkileri sayfası bu yatırımı anlatır. Şirket sayfası ve yatırım haberi de AtonotA adını taşır.
+AtonotA, Aralık 2025’ten beri idpass yatırımcısıdır. Bu bilgi şirket sayfasında yer alır. Yatırımcı ilişkileri ve yatırım haberi örnek içeriktir.
 
 Bu sayfalardaki rakamlar, tarihler ve alıntılar örnektir. Örneğin yatırım tutarı ve AtonotA ortağının sözleri örnektir. Gerçek bilgileri yazınca `demo: true` satırlarını silin. AtonotA bağlantısı `src/site.config.mjs` dosyasında `ATONOTA` alanındadır.
 

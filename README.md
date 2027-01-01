@@ -1,6 +1,6 @@
-# idp pass web sitesi
+# idpass web sitesi
 
-Bu depo idp pass ürününün web sitesini tutar. Site statiktir. Site Astro ile yapılır.
+Bu depo idpass ürününün web sitesini tutar. Site statiktir. Site Astro ile yapılır.
 
 Site üç dilde yayımlanır. Sıra şöyledir: Almanca, İngilizce, Türkçe. Varsayılan dil Almancadır.
 

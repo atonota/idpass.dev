@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
-  idp pass: the moving logo as one SVG file. Nothing else is needed, and nothing is loaded.
+  idpass: the moving logo as one SVG file. Nothing else is needed, and nothing is loaded.
 
   Where it plays: opened in a browser, or placed in a page with <object> or <iframe>. Where it stands still: used as a picture (<img>, CSS background),
   because pictures may not run scripts, and with the "reduce motion" setting of the device.
-  Standing still, it shows the brand view "idp pass".
+  Standing still, it shows the brand view "idpass".
 
   This copy has no ground: it is see-through and the canvas is cropped to the letters.
   The pastel letters are drawn for a dark surface. Place the logo on a dark surface.
@@ -12,14 +12,14 @@
   two pasted copies share element ids, and the script then breaks.
 
   Every setting (speed, colours, order of views, cut lines) is in LOGO_CONFIG, in the script below.
-  Generated from the idp pass logo source, which is kept outside this repository.
+  Adapted for idpass from the original moving logo.
 
   Letter outlines come from Outfit.
   Copyright 2021 The Outfit Project Authors (https://github.com/Outfitio/Outfit-Fonts).
   Licensed under the SIL Open Font License, Version 1.1 (https://openfontlicense.org).
 -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="-210 -80 420 160" width="420" height="160" role="img" aria-labelledby="logo-title">
-  <title id="logo-title">idp pass</title>
+  <title id="logo-title">idpass</title>
   <defs>
     <path id="lg-i" d="M5.4 0L5.4 -48.6L20.8 -48.6L20.8 0ZM13.1 -55.2Q9.6 -55.2 7.2 -57.7Q4.8 -60.2 4.8 -63.7Q4.8 -67.3 7.2 -69.7Q9.6 -72.1 13.1 -72.1Q16.8 -72.1 19.05 -69.7Q21.3 -67.3 21.3 -63.7Q21.3 -60.2 19.05 -57.7Q16.8 -55.2 13.1 -55.2Z"/>
     <path id="lg-d" d="M26.1 1Q19.2 1 13.85 -2.3Q8.5 -5.6 5.45 -11.3Q2.4 -17 2.4 -24.3Q2.4 -31.6 5.45 -37.3Q8.5 -43 13.85 -46.3Q19.2 -49.6 26.1 -49.6Q31.1 -49.6 35.15 -47.75Q39.2 -45.9 41.85 -42.55Q44.5 -39.2 44.8 -34.8L44.8 -14.3Q44.4 -10 41.8 -6.55Q39.2 -3.1 35.15 -1.05Q31.1 1 26.1 1ZM28.8 -12.9Q32.1 -12.9 34.5 -14.3Q36.9 -15.7 38.3 -18.35Q39.7 -21 39.7 -24.4Q39.7 -27.7 38.3 -30.25Q36.9 -32.8 34.5 -34.3Q32.1 -35.8 28.9 -35.8Q25.7 -35.8 23.25 -34.3Q20.8 -32.8 19.4 -30.2Q18 -27.6 18 -24.3Q18 -21 19.35 -18.4Q20.7 -15.8 23.2 -14.35Q25.7 -12.9 28.8 -12.9ZM54.1 0L39.1 0L39.1 -13.1L41.3 -25L38.8 -36.7L38.8 -72.6L54.1 -72.6Z"/>
@@ -52,19 +52,14 @@
     <clipPath id="fb5H0"><rect x="-39.2" width="123.1" y="-90" height="55.5"/></clipPath>
     <clipPath id="fb5H1"><rect x="-39.2" width="123.1" y="-31.3" height="13.9"/></clipPath>
     <clipPath id="fb5H2"><rect x="-39.2" width="123.1" y="-14.2" height="55.5"/></clipPath>
-    <clipPath id="fb6H0"><rect x="-34.6" width="131.7" y="-90" height="55.5"/></clipPath>
-    <clipPath id="fb6H1"><rect x="-34.6" width="131.7" y="-31.3" height="13.9"/></clipPath>
-    <clipPath id="fb6H2"><rect x="-34.6" width="131.7" y="-14.2" height="13.9"/></clipPath>
-    <clipPath id="fb6H3"><rect x="-34.6" width="131.7" y="2.9" height="61"/></clipPath>
   </defs>
   <g id="logo-fallback">
-    <g transform="translate(-195.775 24.35)" fill="rgb(247, 168, 162)" opacity="1"><g><use href="#lg-i" clip-path="url(#fb0H0)" transform="matrix(1 0 0 1 0 0)" opacity="1"/><use href="#lg-i" clip-path="url(#fb0H1)" transform="matrix(1 0 0 1 0 0)" opacity="1"/><use href="#lg-i" clip-path="url(#fb0H2)" transform="matrix(1 0 0 1 0 0)" opacity="1"/><use href="#lg-i" clip-path="url(#fb0H3)" transform="matrix(1 0 0 1 0 0)" opacity="1"/></g></g>
-    <g transform="translate(-168.175 24.35)" fill="rgb(247, 168, 162)" opacity="1"><g><use href="#lg-d" clip-path="url(#fb1H0)" transform="matrix(1 0 0 1 0 0)" opacity="1"/><use href="#lg-d" clip-path="url(#fb1H1)" transform="matrix(1 0 0 1 0 0)" opacity="1"/><use href="#lg-d" clip-path="url(#fb1H2)" transform="matrix(1 0 0 1 0 0)" opacity="1"/><use href="#lg-d" clip-path="url(#fb1H3)" transform="matrix(1 0 0 1 0 0)" opacity="1"/></g></g>
-    <g transform="translate(-22.175 24.35)" fill="rgb(154, 221, 227)" opacity="1"><g><use href="#lg-p" clip-path="url(#fb2H0)" transform="matrix(1 0 0 1 0 0)" opacity="1"/><use href="#lg-p" clip-path="url(#fb2H1)" transform="matrix(1 0 0 1 0 0)" opacity="1"/><use href="#lg-p" clip-path="url(#fb2H2)" transform="matrix(1 0 0 1 0 0)" opacity="1"/><use href="#lg-p" clip-path="url(#fb2H3)" transform="matrix(1 0 0 1 0 0)" opacity="1"/></g></g>
-    <g transform="translate(38.825 24.35)" fill="rgb(154, 221, 227)" opacity="1"><g><use href="#lg-a" clip-path="url(#fb3H0)" transform="matrix(1 0 0 1 0 0)" opacity="1"/><use href="#lg-a" clip-path="url(#fb3H1)" transform="matrix(1 0 0 1 0 0)" opacity="1"/><use href="#lg-a" clip-path="url(#fb3H2)" transform="matrix(1 0 0 1 0 0)" opacity="1"/></g></g>
-    <g transform="translate(99.825 24.35)" fill="rgb(154, 221, 227)" opacity="1"><g><use href="#lg-s" clip-path="url(#fb4H0)" transform="matrix(1 0 0 1 0 0)" opacity="1"/><use href="#lg-s" clip-path="url(#fb4H1)" transform="matrix(1 0 0 1 0 0)" opacity="1"/><use href="#lg-s" clip-path="url(#fb4H2)" transform="matrix(1 0 0 1 0 0)" opacity="1"/></g></g>
-    <g transform="translate(147.075 24.35)" fill="rgb(154, 221, 227)" opacity="1"><g><use href="#lg-s" clip-path="url(#fb5H0)" transform="matrix(1 0 0 1 0 0)" opacity="1"/><use href="#lg-s" clip-path="url(#fb5H1)" transform="matrix(1 0 0 1 0 0)" opacity="1"/><use href="#lg-s" clip-path="url(#fb5H2)" transform="matrix(1 0 0 1 0 0)" opacity="1"/></g></g>
-    <g transform="translate(-107.175 24.35)" fill="rgb(174, 229, 160)" opacity="1"><g><use href="#lg-p" clip-path="url(#fb6H0)" transform="matrix(1 0 0 1 0 0)" opacity="1"/><use href="#lg-p" clip-path="url(#fb6H1)" transform="matrix(1 0 0 1 0 0)" opacity="1"/><use href="#lg-p" clip-path="url(#fb6H2)" transform="matrix(1 0 0 1 0 0)" opacity="1"/><use href="#lg-p" clip-path="url(#fb6H3)" transform="matrix(1 0 0 1 0 0)" opacity="1"/></g></g>
+    <g transform="translate(-153.275 24.35)" fill="rgb(247, 168, 162)" opacity="1"><g><use href="#lg-i" clip-path="url(#fb0H0)" transform="matrix(1 0 0 1 0 0)" opacity="1"/><use href="#lg-i" clip-path="url(#fb0H1)" transform="matrix(1 0 0 1 0 0)" opacity="1"/><use href="#lg-i" clip-path="url(#fb0H2)" transform="matrix(1 0 0 1 0 0)" opacity="1"/><use href="#lg-i" clip-path="url(#fb0H3)" transform="matrix(1 0 0 1 0 0)" opacity="1"/></g></g>
+    <g transform="translate(-125.675 24.35)" fill="rgb(247, 168, 162)" opacity="1"><g><use href="#lg-d" clip-path="url(#fb1H0)" transform="matrix(1 0 0 1 0 0)" opacity="1"/><use href="#lg-d" clip-path="url(#fb1H1)" transform="matrix(1 0 0 1 0 0)" opacity="1"/><use href="#lg-d" clip-path="url(#fb1H2)" transform="matrix(1 0 0 1 0 0)" opacity="1"/><use href="#lg-d" clip-path="url(#fb1H3)" transform="matrix(1 0 0 1 0 0)" opacity="1"/></g></g>
+    <g transform="translate(-64.675 24.35)" fill="rgb(174, 229, 160)" opacity="1"><g><use href="#lg-p" clip-path="url(#fb2H0)" transform="matrix(1 0 0 1 0 0)" opacity="1"/><use href="#lg-p" clip-path="url(#fb2H1)" transform="matrix(1 0 0 1 0 0)" opacity="1"/><use href="#lg-p" clip-path="url(#fb2H2)" transform="matrix(1 0 0 1 0 0)" opacity="1"/><use href="#lg-p" clip-path="url(#fb2H3)" transform="matrix(1 0 0 1 0 0)" opacity="1"/></g></g>
+    <g transform="translate(-3.675 24.35)" fill="rgb(154, 221, 227)" opacity="1"><g><use href="#lg-a" clip-path="url(#fb3H0)" transform="matrix(1 0 0 1 0 0)" opacity="1"/><use href="#lg-a" clip-path="url(#fb3H1)" transform="matrix(1 0 0 1 0 0)" opacity="1"/><use href="#lg-a" clip-path="url(#fb3H2)" transform="matrix(1 0 0 1 0 0)" opacity="1"/></g></g>
+    <g transform="translate(57.325 24.35)" fill="rgb(154, 221, 227)" opacity="1"><g><use href="#lg-s" clip-path="url(#fb4H0)" transform="matrix(1 0 0 1 0 0)" opacity="1"/><use href="#lg-s" clip-path="url(#fb4H1)" transform="matrix(1 0 0 1 0 0)" opacity="1"/><use href="#lg-s" clip-path="url(#fb4H2)" transform="matrix(1 0 0 1 0 0)" opacity="1"/></g></g>
+    <g transform="translate(104.575 24.35)" fill="rgb(154, 221, 227)" opacity="1"><g><use href="#lg-s" clip-path="url(#fb5H0)" transform="matrix(1 0 0 1 0 0)" opacity="1"/><use href="#lg-s" clip-path="url(#fb5H1)" transform="matrix(1 0 0 1 0 0)" opacity="1"/><use href="#lg-s" clip-path="url(#fb5H2)" transform="matrix(1 0 0 1 0 0)" opacity="1"/></g></g>
   </g>
   <script type="text/javascript"><![CDATA[
 window.LOGO_CONFIG = {
@@ -94,10 +89,10 @@ window.LOGO_CONFIG = {
   // Views in play order. The list starts again when it ends.
   // "ass" must never stand on its own: a view that would show it is dropped,
   // and a lone "p" before "ass" always travels together with it as "pass".
-  states: ['idpass', 'idp pass', 'idp', 'pass', 'id pass', 'id', 'idp pass'],
+  states: ['id pass', 'idpass', 'idp', 'pass', 'id pass', 'id', 'idpass'],
 
   // The brand name. Reduced motion shows this view.
-  heroState: 'idp pass',
+  heroState: 'idpass',
 
   // The side that new letters come from, for each change that brings new letters.
   // Sides: 'left', 'right', 'top', 'bottom'. The list starts again when it ends.
@@ -235,18 +230,16 @@ window.LOGO_CONFIG = {
   function allowed(name) { return !/(^|[^p])ass/.test(name); }
   var STATES = CFG.states.filter(allowed);
   var HERO = STATES.indexOf(CFG.heroState) >= 0 ? CFG.heroState : STATES[0];
-  // The added letter of the brand view is its first "p".
+  // The added letter in the brand view is the p in idpass.
   var FAR_KEY = CFG.far.letter + '1';
 
   // Letters of one view: glyph, identity, position (centered on x = 0) and colour group.
-  // Identity keeps "pass" together: a lone "p" that has "ass" after it is the "p" of "pass".
+  // All views share the same p.
   // In the brand view the added "p" keeps a colour of its own (shift), apart from its word.
   function layout(name) {
     var plain = name.replace(/ /g, '');
-    var pCount = plain.split('p').length - 1;
-    var hasA = plain.indexOf('a') >= 0;
     var words = name.split(' ');
-    var out = [], x = 0, pSeen = 0, sSeen = 0, w, i, ch, key, base;
+    var out = [], x = 0, sSeen = 0, w, i, ch, key, base;
     for (w = 0; w < words.length; w++) {
       if (w > 0) x += CFG.wordGap;
       // The word with "a" and without "i" is the right word. It takes the opposite colour.
@@ -254,9 +247,10 @@ window.LOGO_CONFIG = {
       for (i = 0; i < words[w].length; i++) {
         ch = words[w][i];
         if (!GLYPHS[ch]) throw new Error('No outline for letter "' + ch + '" in view "' + name + '"');
-        if (ch === 'p') key = pCount > 1 ? (pSeen++ ? 'p2' : 'p1') : (hasA ? 'p2' : 'p1');
+        if (ch === 'p') key = 'p1';
         else if (ch === 's') key = sSeen++ ? 's2' : 's1';
         else key = ch;
+        if (name === HERO && (ch === 'a' || ch === 's')) base = HALF;
         out.push({ ch: ch, key: key, x: x, base: base, shift: name === HERO && key === FAR_KEY ? CFG.far.hueShift : 0 });
         x += GLYPHS[ch].adv + CFG.tracking;
       }

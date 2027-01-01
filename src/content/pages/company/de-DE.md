@@ -52,17 +52,9 @@ Die Arbeit an {{PRODUCT_NAME}} begann am {{date:2026-11-23}}. Seit diesem Tag ha
 
 <div data-embed="timeline"></div>
 
-## Das Unternehmen hinter beiden Produkten
+## Unser Investor
 
-<!-- demo -->
-
-Seit dem Sommer 2026 ist AtonotA an uns beteiligt, eine Holding, die in offene, in Europa gebaute Infrastruktur investiert und auch corecore hält. AtonotA gibt uns Kapital und einen langen Atem. Über Fahrplan, Funktionen und Preise entscheiden weiterhin wir, und {{PRODUCT_NAME}} bleibt ein eigenständiges, markenneutrales Produkt für jede Anwendung.
-
-Warum AtonotA investiert hat, wofür das Geld arbeitet und wie die Governance geregelt ist, lesen Sie unter [Investor Relations](page:investors).
-
-<!-- /demo -->
-
-[AtonotA](ext:atonota) entwickelt die eigenen Produkte {{CORECORE_NAME}} und {{PRODUCT_NAME}}. AtonotA betreibt Forschung und Entwicklung und investiert auch in externe Technologie-Start-ups. [Mehr zum Investmentansatz](ext:investmentApproachDe)
+[AtonotA](ext:atonota) investiert seit Dezember 2025 in {{PRODUCT_NAME}}. AtonotA betreibt Forschung und Entwicklung und investiert auch in externe Technologie-Start-ups. [Mehr zum Investmentansatz](ext:investmentApproachDe)
 
 <div data-embed="product-status"></div>
 
